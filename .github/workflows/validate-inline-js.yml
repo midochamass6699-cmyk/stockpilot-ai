@@ -3,6 +3,8 @@ on:
   push:
     paths:
       - 'docs/**/*.html'
+      - 'docs/**/*.js'
+      - 'docs/_worker.js'
       - '.github/workflows/validate-inline-js.yml'
   pull_request:
     paths:
@@ -27,9 +29,19 @@ jobs:
             'docs/fr/index.html',
             'docs/us/index.html',
             'docs/de/index.html',
-            'docs/es/index.html'
+            'docs/es/index.html',
+            'docs/ar/index.html'
           ];
           let errors = 0;
+          for (const file of ['docs/assets/stockpilot-symbol-search.js']) {
+            try {
+              new vm.Script(fs.readFileSync(file, 'utf8'), { filename: file });
+              console.log(file + ': parsed shared stock search script');
+            } catch (error) {
+              errors++;
+              console.error('SYNTAX ERROR:', file, error.message);
+            }
+          }
           for (const file of files) {
             const html = fs.readFileSync(file, 'utf8');
             let count = 0;
