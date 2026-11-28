@@ -1,10 +1,8 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-11-28T14:24:52.536763+00:00",
-  "updated_sections": [
-    "crypto"
-  ],
+  "fetched_at": "2026-11-28T15:15:20.694035+00:00",
+  "updated_sections": [],
   "sections": {
     "markets": [
       {
