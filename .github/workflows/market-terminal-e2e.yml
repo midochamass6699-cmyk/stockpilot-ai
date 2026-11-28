@@ -6,7 +6,7 @@ on:
     branches: [main]
     paths:
       - 'docs/**'
-      - 'tests/market-terminal.e2e.cjs'
+      - 'tests/**'
       - '.github/workflows/market-terminal-e2e.yml'
 
 jobs:
