@@ -1,7 +1,7 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-11-28T19:27:49.158668+00:00",
+  "fetched_at": "2026-11-28T20:17:45.481901+00:00",
   "updated_sections": [
     "penny",
     "crypto"
@@ -96,45 +96,52 @@
     "penny": [
       {
         "title": "4 ETFs Im Holding for the Next 20 Years -- Even If the Market Crashes",
-        "url": "https://www.aol.com/articles/4-etfs-im-holding-next-173502000.html",
-        "source": "aol.com",
-        "published": "20261128T181500Z",
+        "url": "https://www.fool.com/investing/2026/11/28/4-etfs-holding-for-next-20-years-even-if-market-crashes/?source=iedfolrf0000001",
+        "source": "fool.com",
+        "published": "20261128T191500Z",
         "language": "English"
       }
     ],
     "crypto": [
       {
-        "title": "Binance Pay , DK Bank and Tether Sign MOU to Expand Stablecoin Payments to Merchants Across Bhutan , Starting with USD₮",
-        "url": "https://www.prnewswire.com/news-releases/binance-pay-dk-bank-and-tether-sign-mou-to-expand-stablecoin-payments-to-merchants-across-bhutan-starting-with-usd-302952039.html",
-        "source": "prnewswire.com",
-        "published": "20261128T190000Z",
-        "language": "English"
-      },
-      {
-        "title": "Binance Secures In - Principle Approval in Gelephu Mindfulness City , Plans Asia Hub in Bhutan",
-        "url": "https://www.prnewswire.com/news-releases/binance-secures-in-principle-approval-in-gelephu-mindfulness-city-plans-asia-hub-in-bhutan-302952037.html",
-        "source": "prnewswire.com",
-        "published": "20261128T190000Z",
+        "title": "Where Is Everyone From FTX Now ? From Sam Bankman - Fried Prison Cell to Caroline Ellison New Job",
+        "url": "https://www.townandcountrymag.com/society/money-and-power/a73840765/where-is-everyone-from-ftx-now-2026-explained/",
+        "source": "townandcountrymag.com",
+        "published": "20261128T194500Z",
         "language": "English"
       },
       {
         "title": "Trump - backed World Liberty crypto token falls around 50 % overnight",
-        "url": "https://wabx.net/2026/11/28/trump-backed-world-liberty-crypto-token-falls-around-50-overnight/",
-        "source": "wabx.net",
-        "published": "20261128T190000Z",
+        "url": "https://tribune.com.pk/story/2642841/trump-backed-world-liberty-crypto-token-falls-around-50-overnight",
+        "source": "tribune.com.pk",
+        "published": "20261128T194500Z",
+        "language": "English"
+      },
+      {
+        "title": "Binance founder suggests security complacency before $6 . 3bn hack",
+        "url": "https://www.thenationalnews.com/future/technology/2026/11/28/binance-changpeng-zhao-blockchain-week-netflix-the-altruists/",
+        "source": "thenationalnews.com",
+        "published": "20261128T193000Z",
+        "language": "English"
+      },
+      {
+        "title": "Islamabad Police Deny Arrest of Fazlur Rehman Son Amid CDA",
+        "url": "https://dailyk2.com/islamabad-police-deny-arrest-of-fazlur-rehmans-son-amid-cda-sealing-of-residence/",
+        "source": "dailyk2.com",
+        "published": "20261128T193000Z",
+        "language": "English"
+      },
+      {
+        "title": "Trump Family - Backed World Liberty Token Plunges 50 % Overnight",
+        "url": "https://dailyk2.com/trump-family-backed-world-liberty-token-plunges-50-overnight/",
+        "source": "dailyk2.com",
+        "published": "20261128T193000Z",
         "language": "English"
       },
       {
         "title": "Peter Schiff warns BTC and ETH investors to sell : Peter Schiff says Bitcoin and Ethereum are breaking down again , warns crypto investors have  lots of reasons to sell  as December risks mount",
         "url": "https://economictimes.indiatimes.com/world/us/peter-schiff-says-bitcoin-and-ethereum-are-breaking-down-again-warns-crypto-investors-have-lots-of-reasons-to-sell-as-december-risks-mount/articleshow/136252117.cms",
         "source": "economictimes.indiatimes.com",
-        "published": "20261128T183000Z",
-        "language": "English"
-      },
-      {
-        "title": "KuCoin Advances Australian Engagement at CryptoCon Sydney , Spotlighting Global Infrastructure and Local Accountability",
-        "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70251703-kucoin-advances-australian-engagement-at-cryptocon-sydney-spotlighting-global-infrastructure-and-local-accountability-008.htm",
-        "source": "finanznachrichten.de",
         "published": "20261128T183000Z",
         "language": "English"
       },
@@ -153,20 +160,6 @@
         "language": "English"
       },
       {
-        "title": "Mass - deleting  evidence ? Trump crypto dream turns nightmare as ex - backer cries  fraud",
-        "url": "https://www.rawstory.com/trump-crypto-2678557319/",
-        "source": "rawstory.com",
-        "published": "20261128T181500Z",
-        "language": "English"
-      },
-      {
-        "title": "Welcome to the Metalverse – Meet the first AI metal band : Frostbite Orckings ModernFix",
-        "url": "https://modernfix.com/culture/welcome-to-the-metalverse-meet-the-first-ai-metal-band-frostbite-orckings/",
-        "source": "modernfix.com",
-        "published": "20261128T174500Z",
-        "language": "English"
-      },
-      {
         "title": "Pig Butchering Crypto Scam : $674K Seized in Upstate NY Case",
         "url": "https://981thehawk.com/pig-butchering-crypto-scam-upstate-ny/",
         "source": "981thehawk.com",
@@ -174,16 +167,23 @@
         "language": "English"
       },
       {
-        "title": "Polymarket Code ROCKY updated :  Free $25  referral promo for Tennessee vs . Vanderbilt , SEC prediction markets",
-        "url": "https://www.rockytopinsider.com/2026/11/28/polymarket-referral-code-rocky-25-bonus-tennessee-vanderbilt-sec/",
-        "source": "rockytopinsider.com",
+        "title": "XRP , Dogecoin or Cardano : Which Holds Up Best Through a Fed Hike ?",
+        "url": "https://247wallst.com/investing/cryptocurrency/2026/11/28/xrp-dogecoin-or-cardano-which-holds-up-best-through-a-fed-hike/",
+        "source": "247wallst.com",
         "published": "20261128T173000Z",
         "language": "English"
       },
       {
-        "title": "XRP , Dogecoin or Cardano : Which Holds Up Best Through a Fed Hike ?",
-        "url": "https://247wallst.com/investing/cryptocurrency/2026/11/28/xrp-dogecoin-or-cardano-which-holds-up-best-through-a-fed-hike/",
-        "source": "247wallst.com",
+        "title": "Everything jury heard during week four of George Gordon murder trial",
+        "url": "https://www.liverpoolecho.co.uk/news/liverpool-news/everything-jury-heard-during-week-34952551",
+        "source": "liverpoolecho.co.uk",
+        "published": "20261128T173000Z",
+        "language": "English"
+      },
+      {
+        "title": "After Losing 65 %, Leopold Aschenbrenner Pens 167 - Page Letter Predicting Worthless Nvidia , Asteroid Gold And $1 Trillion In AI Revenue ... By Next Year",
+        "url": "http://www.zerohedge.com/markets/after-losing-65-leopold-aschenbrenner-pens-167-page-letter-predicting-worthless-nvidia",
+        "source": "zerohedge.com",
         "published": "20261128T173000Z",
         "language": "English"
       }
