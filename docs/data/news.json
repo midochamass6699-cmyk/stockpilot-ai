@@ -1,7 +1,7 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-11-28T12:13:05.747261+00:00",
+  "fetched_at": "2026-11-28T13:31:16.634894+00:00",
   "updated_sections": [
     "crypto"
   ],
@@ -103,16 +103,37 @@
     ],
     "crypto": [
       {
-        "title": "Binance Gets Preliminary Approval to Establish Asia Hub in Bhutan",
-        "url": "https://www.deccanchronicle.com/news/business-tech/binance-gets-preliminary-approval-to-establish-asia-hub-in-bhutan-2008799",
-        "source": "deccanchronicle.com",
-        "published": "20261128T104500Z",
+        "title": "Explainer : How Trump presidency has blurred the line between public office and private profit",
+        "url": "https://www.presstv.co.uk/Detail/2026/11/28/781775/how-has-trumps-presidency-become-a-source-of-personal-enrichment",
+        "source": "presstv.co.uk",
+        "published": "20261128T124500Z",
         "language": "English"
       },
       {
         "title": "Binance Secures In - Principle Approval in Gelephu Mindfulness City , Plans Asia Hub in Bhutan",
-        "url": "http://www.russiaherald.com/news/279470301/binance-secures-in-principle-approval-in-gelephu-mindfulness-city-plans-asia-hub-in-bhutan",
-        "source": "russiaherald.com",
+        "url": "https://www.floydct.com/online_features/press_releases/binance-secures-in-principle-approval-in-gelephu-mindfulness-city-plans-asia-hub-in-bhutan/article_5d211c06-fd45-59a7-acee-da17d953462f.html",
+        "source": "floydct.com",
+        "published": "20261128T124500Z",
+        "language": "English"
+      },
+      {
+        "title": "Rs 7 crore digital arrest : ED files supplementary charge sheet against 7 in offence against industrialist Oswal",
+        "url": "https://www.prokerala.com/news/articles/a1842258.html",
+        "source": "prokerala.com",
+        "published": "20261128T124500Z",
+        "language": "English"
+      },
+      {
+        "title": "Heist : Why not invest in crypto ?",
+        "url": "https://www.berkshireeagle.com/opinion-columnists/heist-why-not-invest-in-crypto/5685071",
+        "source": "berkshireeagle.com",
+        "published": "20261128T124500Z",
+        "language": "English"
+      },
+      {
+        "title": "Binance Gets Preliminary Approval to Establish Asia Hub in Bhutan",
+        "url": "https://www.deccanchronicle.com/news/business-tech/binance-gets-preliminary-approval-to-establish-asia-hub-in-bhutan-2008799",
+        "source": "deccanchronicle.com",
         "published": "20261128T104500Z",
         "language": "English"
       },
@@ -163,27 +184,6 @@
         "url": "https://www.tradersmagazine.com/news/lseg-workspace-integrates-kalshi-prediction-markets/",
         "source": "tradersmagazine.com",
         "published": "20261128T083000Z",
-        "language": "English"
-      },
-      {
-        "title": "Binance Pay , DK Bank and Tether Sign MOU to Expand Stablecoin Payments to Merchants Across Bhutan , Starting with USD₮",
-        "url": "https://www.prnewswire.com/news-releases/binance-pay-dk-bank-and-tether-sign-mou-to-expand-stablecoin-payments-to-merchants-across-bhutan-starting-with-usd-302952011.html",
-        "source": "prnewswire.com",
-        "published": "20261128T083000Z",
-        "language": "English"
-      },
-      {
-        "title": "ON THE MOVE : PIMCO Eden Simmer Launches UpLevel Impact Ventures ; State Street Appoints Jane Kizhner",
-        "url": "https://www.tradersmagazine.com/xtra/on-the-move-pimcos-eden-simmer-launches-uplevel-impact-ventures-state-street-appoints-jane-kizhner/",
-        "source": "tradersmagazine.com",
-        "published": "20261128T083000Z",
-        "language": "English"
-      },
-      {
-        "title": "Indian regulators have become more friendly , they have innovative ideas : Binance Co - CEO Yi He",
-        "url": "https://www.moneycontrol.com/news/business/indian-regulators-have-become-more-friendly-they-have-innovative-ideas-binance-co-ceo-yi-he-14090695.html",
-        "source": "moneycontrol.com",
-        "published": "20261128T071500Z",
         "language": "English"
       }
     ]
