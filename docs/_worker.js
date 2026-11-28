@@ -87,6 +87,75 @@ export default {
       html = html.replace(/<html\b/i, '<html data-site-impact="true"');
     }
 
+
+    // Show the Ask Trader welcome bubble on the six localized homepages only.
+    const homepagePaths = ["/", "/us", "/fr", "/es", "/de", "/ar"];
+    if (homepagePaths.includes(pagePath) && !html.includes("tf-ask-trader-welcome-v1")) {
+      const locale = pagePath === "/fr" ? "fr" : pagePath === "/es" ? "es" : pagePath === "/de" ? "de" : pagePath === "/ar" ? "ar" : "en";
+      const copy = {
+        en: { title: "What would you like to do next?", intro: "Choose where you'd like to start. You can explore everything at your own pace.", stock: "Check a stock", growth: "Explore Growth Sectors", research: "Advanced Research", ask: "Ask Trader", sub: "Here to help you explore" },
+        fr: { title: "Que souhaitez-vous faire ensuite ?", intro: "Choisissez par où commencer. Explorez à votre rythme.", stock: "Vérifier une action", growth: "Explorer les secteurs de croissance", research: "Recherche avancée", ask: "Ask Trader", sub: "Là pour vous guider" },
+        es: { title: "¿Qué te gustaría hacer ahora?", intro: "Elige por dónde empezar. Explora a tu propio ritmo.", stock: "Consultar una acción", growth: "Explorar sectores de crecimiento", research: "Investigación avanzada", ask: "Ask Trader", sub: "Aquí para ayudarte" },
+        de: { title: "Was möchten Sie als Nächstes tun?", intro: "Wählen Sie Ihren Einstieg und entdecken Sie alles in Ihrem eigenen Tempo.", stock: "Aktie prüfen", growth: "Wachstumssektoren entdecken", research: "Erweiterte Recherche", ask: "Ask Trader", sub: "Wir helfen Ihnen beim Einstieg" },
+        ar: { title: "ماذا تريد أن تفعل بعد ذلك؟", intro: "اختر من أين تريد البدء واستكشف الموقع بالوتيرة التي تناسبك.", stock: "ابحث عن سهم", growth: "استكشف قطاعات النمو", research: "بحث متقدم", ask: "Ask Trader", sub: "نحن هنا لمساعدتك" }
+      }[locale];
+      const welcomeStyle = `
+<style id="tf-ask-trader-welcome-v1">
+#tf-ask-trader-welcome-v1{position:fixed;right:24px;bottom:22px;z-index:99990;width:min(365px,calc(100vw - 28px));font-family:inherit;color:#173454}
+#tf-ask-trader-welcome-v1[dir="rtl"]{right:auto;left:24px}
+#tf-ask-trader-welcome-v1 .tf-at-bubble{background:#fff;border:1px solid #cbd9e8;border-radius:18px;padding:18px;box-shadow:0 16px 48px #071a3330;position:relative;transform-origin:88% 100%;animation:tfAtPop .5s cubic-bezier(.2,.9,.25,1.15) both;margin-bottom:12px}
+#tf-ask-trader-welcome-v1 .tf-at-bubble:after{content:"";position:absolute;right:30px;bottom:-9px;width:17px;height:17px;background:#fff;border-right:1px solid #cbd9e8;border-bottom:1px solid #cbd9e8;transform:rotate(45deg)}
+#tf-ask-trader-welcome-v1[dir="rtl"] .tf-at-bubble:after{right:auto;left:30px}
+#tf-ask-trader-welcome-v1 .tf-at-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px}
+#tf-ask-trader-welcome-v1 .tf-at-head strong{font-size:16px;line-height:1.3;color:#142a45}
+#tf-ask-trader-welcome-v1 .tf-at-close{border:0;border-radius:50%;width:27px;height:27px;background:#eef3f8;color:#52657b;font-size:18px;cursor:pointer;flex:0 0 27px}
+#tf-ask-trader-welcome-v1 p{margin:0 0 13px;color:#5d6c7d;font-size:13px;line-height:1.45}
+#tf-ask-trader-welcome-v1 .tf-at-choices{display:grid;gap:8px}
+#tf-ask-trader-welcome-v1 .tf-at-choice{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;padding:11px 12px;border:1px solid #dce6f1;border-radius:11px;background:#f7faff;color:#173454;text-align:start;font:700 14px/1.35 inherit;cursor:pointer;transition:background .18s,border-color .18s,transform .18s}
+#tf-ask-trader-welcome-v1 .tf-at-choice:hover{background:#eaf3ff;border-color:#8bb9e8;transform:translateX(-2px)}
+#tf-ask-trader-welcome-v1 .tf-at-choice span:last-child{font-size:20px;color:#2879c8}
+#tf-ask-trader-welcome-v1 .tf-at-launch{background:#102b4b;color:#fff;border:1px solid #31577f;border-radius:15px;padding:10px 15px;box-shadow:0 8px 25px #06132644;font-weight:850;display:flex;align-items:center;gap:10px;cursor:pointer;margin-inline-start:auto}
+#tf-ask-trader-welcome-v1 .tf-at-icon{width:36px;height:36px;border-radius:50%;background:#2879c8;display:grid;place-items:center;font-size:19px;color:#fff}
+#tf-ask-trader-welcome-v1 .tf-at-launch small{display:block;color:#c8d7ec;font-weight:500;font-size:11px}
+#tf-ask-trader-welcome-v1.tf-at-closed .tf-at-bubble{display:none}
+#tf-ask-trader-welcome-v1.tf-at-closed .tf-at-bubble{animation:none}
+@keyframes tfAtPop{from{opacity:0;transform:translateY(12px) scale(.94)}to{opacity:1;transform:translateY(0) scale(1)}}
+@media(max-width:760px){#tf-ask-trader-welcome-v1{right:12px;bottom:12px;width:min(365px,calc(100vw - 24px))}#tf-ask-trader-welcome-v1[dir="rtl"]{right:auto;left:12px}}
+@media(prefers-reduced-motion:reduce){#tf-ask-trader-welcome-v1 *{animation:none!important;transition:none!important}}
+</style>`;
+      html = html.replace(/<\/head>/i, welcomeStyle + "\\n</head>");
+      const welcomeMarkup = `
+<div id="tf-ask-trader-welcome-v1" ${locale === "ar" ? 'dir="rtl"' : ""} aria-label="Ask Trader welcome">
+  <div class="tf-at-bubble" role="dialog" aria-label="${copy.title}">
+    <div class="tf-at-head"><strong>${copy.title}</strong><button class="tf-at-close" type="button" aria-label="Close">×</button></div>
+    <p>${copy.intro}</p>
+    <div class="tf-at-choices">
+      <button class="tf-at-choice" type="button" data-target="stock"><span>${copy.stock}</span><span>›</span></button>
+      <button class="tf-at-choice" type="button" data-target="growth"><span>${copy.growth}</span><span>›</span></button>
+      <button class="tf-at-choice" type="button" data-target="research"><span>${copy.research}</span><span>›</span></button>
+    </div>
+  </div>
+  <button class="tf-at-launch" type="button"><span class="tf-at-icon">✦</span><span>${copy.ask}<small>${copy.sub}</small></span></button>
+</div>
+<script id="tf-ask-trader-welcome-script">
+(function(){
+ const root=document.getElementById("tf-ask-trader-welcome-v1");if(!root)return;
+ const bubble=root.querySelector(".tf-at-bubble"),launch=root.querySelector(".tf-at-launch");
+ function close(){root.classList.add("tf-at-closed");launch.setAttribute("aria-expanded","false")}
+ function open(){root.classList.remove("tf-at-closed");launch.setAttribute("aria-expanded","true")}
+ root.querySelector(".tf-at-close").addEventListener("click",close);
+ launch.addEventListener("click",()=>root.classList.contains("tf-at-closed")?open():close());
+ root.querySelectorAll(".tf-at-choice").forEach(btn=>btn.addEventListener("click",()=>{
+   const key=btn.dataset.target;
+   const selectors=key==="stock"?["#quick-stock-lookup","#stock-check-entry","#quick-stock-lookup","#sp-terminal-market"]:key==="growth"?["#growth-sectors","#growth-sectors-section","#tf-growth-sectors-nav","[id*=growth-sector]"]:["#market-terminal","#sp-terminal-market","#stockpilot-free-tools"];
+   let target=null;for(const sel of selectors){target=document.querySelector(sel);if(target)break}
+   if(target){target.scrollIntoView({behavior:"smooth",block:"start"});close()}
+ }));
+})();
+</script>`;
+      html = html.replace(/<\/body>/i, welcomeMarkup + "\\n</body>");
+    }
+
     // Add Statcounter to every HTML page served by this Pages Worker.
     // Existing page-level copies are left untouched to prevent duplicate tracking.
     if (!html.includes("sc_project=13368384")) {
