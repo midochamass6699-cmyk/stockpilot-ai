@@ -5,7 +5,8 @@
   var API = 'https://stockpilot-lookup.midochamass6699.workers.dev/';
   var cache = new Map();
   var language = (document.documentElement.lang || 'en').toLowerCase().slice(0, 2);
-  var region = location.pathname.indexOf('/us/') === 0 ? 'us' : 'ca';
+  var regionParam = new URLSearchParams(location.search).get('region');
+  var region = regionParam === 'us' || location.pathname.indexOf('/us/') === 0 ? 'us' : 'ca';
 
   var messages = {
     en: {label:'Check any stock',placeholder:'Company name or ticker (e.g. Microsoft, MSFT)',button:'CHECK STOCK →',search:'Searching company and exchange listings…',empty:'No matching listing was found. Try the full company name or ticker.',error:'The stock search service is temporarily unavailable. Please try again.',choose:'Choose the correct company and exchange:',direct:'Opening the selected stock…',unknown:'Exchange not confirmed — choose another listing or enter EXCHANGE:TICKER.'},
