@@ -1,7 +1,7 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-11-28T17:17:47.516043+00:00",
+  "fetched_at": "2026-11-28T18:10:32.776648+00:00",
   "updated_sections": [
     "crypto"
   ],
@@ -103,6 +103,62 @@
     ],
     "crypto": [
       {
+        "title": "Trump - backed World Liberty crypto token falls around 50 % overnight",
+        "url": "https://ksevradio.com/trump-backed-world-liberty-crypto-token-falls-around-50-overnight/",
+        "source": "ksevradio.com",
+        "published": "20261128T174500Z",
+        "language": "English"
+      },
+      {
+        "title": "Pig Butchering Crypto Scam : $674K Seized in Upstate NY Case",
+        "url": "https://981thehawk.com/pig-butchering-crypto-scam-upstate-ny/",
+        "source": "981thehawk.com",
+        "published": "20261128T174500Z",
+        "language": "English"
+      },
+      {
+        "title": "XRP , Dogecoin or Cardano : Which Holds Up Best Through a Fed Hike ?",
+        "url": "https://247wallst.com/investing/cryptocurrency/2026/11/28/xrp-dogecoin-or-cardano-which-holds-up-best-through-a-fed-hike/",
+        "source": "247wallst.com",
+        "published": "20261128T173000Z",
+        "language": "English"
+      },
+      {
+        "title": "Everything jury heard during week four of George Gordon murder trial",
+        "url": "https://www.liverpoolecho.co.uk/news/liverpool-news/everything-jury-heard-during-week-34952551",
+        "source": "liverpoolecho.co.uk",
+        "published": "20261128T173000Z",
+        "language": "English"
+      },
+      {
+        "title": "After Losing 65 %, Leopold Aschenbrenner Pens 167 - Page Letter Predicting Worthless Nvidia , Asteroid Gold And $1 Trillion In AI Revenue ... By Next Year",
+        "url": "http://www.zerohedge.com/markets/after-losing-65-leopold-aschenbrenner-pens-167-page-letter-predicting-worthless-nvidia",
+        "source": "zerohedge.com",
+        "published": "20261128T173000Z",
+        "language": "English"
+      },
+      {
+        "title": "Crypto News Today : Bitcoin Price Risks a $55K Breakdown , Ethereum Faces RSI Extremes , and XRP Defends $0 . 93 Support",
+        "url": "https://bravenewcoin.com/insights/crypto-news-today-bitcoin-price-risks-a-55k-breakdown-ethereum-faces-rsi-extremes-and-xrp-defends-0-93-support",
+        "source": "bravenewcoin.com",
+        "published": "20261128T173000Z",
+        "language": "English"
+      },
+      {
+        "title": "ED Probe Reveals Nepal Connection In S P Oswal Digital Arrest Money Laundering Case",
+        "url": "https://www.rediff.com/news/report/ed-finds-nepal-mans-role-in-ludhiana-industrialists-digital-arrest-case/20261128.htm",
+        "source": "rediff.com",
+        "published": "20261128T173000Z",
+        "language": "English"
+      },
+      {
+        "title": "Operation Scuba freezes nearly $12m of assets from alleged money launderers who washed Comanchero cash through construction industry",
+        "url": "https://www.nzherald.co.nz/nz/operation-scuba-freezes-nearly-12m-of-assets-from-alleged-money-launderers-who-washed-comanchero-cash-through-construction-industry/premium/OXJCIFPT4RH3FJQHJEFLEVZZLE/",
+        "source": "nzherald.co.nz",
+        "published": "20261128T173000Z",
+        "language": "English"
+      },
+      {
         "title": "Guyanese gold smuggled to Venezuela as tether payments bypass banking system – intl report",
         "url": "https://kaieteurnewsonline.com/2026/11/28/guyanese-gold-smuggled-to-venezuela-as-tether-payments-bypass-banking-system-intl-report/",
         "source": "kaieteurnewsonline.com",
@@ -128,62 +184,6 @@
         "url": "https://avenuemail.in/ed-files-supplementary-charge-sheet-against-seven-in-oswal-digital-arrest-case/",
         "source": "avenuemail.in",
         "published": "20261128T153000Z",
-        "language": "English"
-      },
-      {
-        "title": "Scammers coaching victims to lie to banks to bypass fraud warnings , Alberta regulator warns - WestCentralOnline : West Central Saskatchewan latest news , sports , weather , community events .",
-        "url": "https://westcentralonline.com/articles/scammers-coaching-victims-to-lie-to-banks-to-bypass-fraud-warnings-alberta-regulator-warns",
-        "source": "westcentralonline.com",
-        "published": "20261128T153000Z",
-        "language": "English"
-      },
-      {
-        "title": "Binance founder suggests security complacency before $6 . 3bn hack",
-        "url": "https://www.thenationalnews.com/business/2026/11/28/binance-founder-acknowledges-security-complacency-on-63-hack-and-calls-for-crypto-industry-alliance/",
-        "source": "thenationalnews.com",
-        "published": "20261128T144500Z",
-        "language": "English"
-      },
-      {
-        "title": "Binance team and the ecosystem got a bit complacent , says Co - founder CZ following $6 . 3 bn hack",
-        "url": "https://www.moneycontrol.com/news/cryptocurrency/binance-team-and-the-ecosystem-got-a-bit-complacent-says-co-founder-cz-following-6-3-bn-hack-14090903.html",
-        "source": "moneycontrol.com",
-        "published": "20261128T144500Z",
-        "language": "English"
-      },
-      {
-        "title": "Reader View : The holiday deals worth a second look – Troy Record",
-        "url": "https://www.troyrecord.com/2026/11/28/readers-view-the-holiday-deals-worth-a-second-look/",
-        "source": "troyrecord.com",
-        "published": "20261128T141500Z",
-        "language": "English"
-      },
-      {
-        "title": "Trumpiana : Abracadabra . Spy AI fly high !",
-        "url": "https://americanbazaaronline.com/2026/11/28/trumpiana-abracadabra-spy-ai-fly-high-493306/",
-        "source": "americanbazaaronline.com",
-        "published": "20261128T134500Z",
-        "language": "English"
-      },
-      {
-        "title": "BlackRock Bitcoin ETF Loses $2 . 8 Billion in 8 Sessions",
-        "url": "https://www.newsbtc.com/bitcoin-news/blackrock-bitcoin-etf-outflows-november-2026/",
-        "source": "newsbtc.com",
-        "published": "20261128T134500Z",
-        "language": "English"
-      },
-      {
-        "title": "5 Smart Tax Strategies for New Charitable Deduction Rules",
-        "url": "https://www.kiplinger.com/personal-finance/charity/smart-ways-to-maximize-new-charitable-deduction-rules",
-        "source": "kiplinger.com",
-        "published": "20261128T134500Z",
-        "language": "English"
-      },
-      {
-        "title": "FCC approves Elon Musk 1 - million - satellite  Starmind  orbital data center plan first 747 - sized compute unit due by 2033 despite Kessler Syndrome fears",
-        "url": "https://www.tomshardware.com/tech-industry/space/fcc-approves-elon-musks-1-million-satellite-starmind-orbital-data-center-plan-first-747-sized-compute-unit-due-by-2033-despite-kessler-syndrome-fears",
-        "source": "tomshardware.com",
-        "published": "20261128T134500Z",
         "language": "English"
       }
     ]
