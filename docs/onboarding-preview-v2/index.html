@@ -39,7 +39,7 @@ button{border:0;border-radius:8px;background:#1769c2;color:white;padding:13px 18
 @keyframes arrowBounce{0%,100%{scale:1;filter:brightness(1)}50%{scale:1.16;filter:brightness(1.18)}}
 @keyframes labelGlow{0%,100%{box-shadow:0 8px 28px #071b3560,0 0 0 0 #ffbf3666}50%{box-shadow:0 8px 28px #071b3560,0 0 0 10px #ffbf3600}}
 @keyframes shine{to{background-position:220% 0}}
-@keyframes cardPop{from{transform:translateY(24px) scale(.88)}to{transform:translateY(0) scale(1)}}
+@keyframes cardPop{from{opacity:0;filter:blur(4px)}to{opacity:1;filter:blur(0)}}
 #step1{top:220px;left:calc(50% + 120px)}
 #step1 .arrow{left:-84px;top:48px}
 #step2{top:43%;left:50%;transform:translate(-50%,16px) scale(.94)}
