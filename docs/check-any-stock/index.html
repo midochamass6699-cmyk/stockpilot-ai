@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1b2d">
+<title>Check Any Stock Free | TechnoFront</title>
+<meta name="description" content="Look up a company by name or ticker and explore its stock chart, technical analysis, fundamentals, news and trading activity with TechnoFront's free stock research tools.">
+<link rel="canonical" href="https://technofront.org/check-any-stock/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TechnoFront">
+<meta property="og:title" content="Check Any Stock — Free Stock Research | TechnoFront">
+<meta property="og:description" content="Search a company by name or ticker. Explore charts, technical analysis, fundamentals, company news and trading activity.">
+<meta property="og:url" content="https://technofront.org/check-any-stock/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Check Any Stock — Free Stock Research | TechnoFront">
+<meta name="twitter:description" content="Search a company by name or ticker and explore its market data with TechnoFront.">
+<style>
+:root{color-scheme:light;--ink:#10243a;--muted:#52677b;--line:#d5e0e9;--teal:#087f78;--navy:#0b1b2d}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(180deg,#edf5fa 0,#f8fbfd 55%,#eaf2f7 100%);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;min-height:100vh}
+a{color:inherit}.sitebar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:16px clamp(18px,5vw,64px);background:#fff;border-bottom:1px solid var(--line)}.brand{font-size:14px;font-weight:950;letter-spacing:.1em;text-decoration:none}.brand span{color:var(--teal)}.home-link{font-size:14px;font-weight:750;color:#174b69;text-decoration:none}.home-link:hover{text-decoration:underline}
+main{width:min(960px,calc(100% - 32px));margin:48px auto 64px}.eyebrow{color:var(--teal);font-size:12px;font-weight:900;letter-spacing:.16em;text-transform:uppercase}.hero{text-align:center;margin:0 auto 24px;max-width:760px}.hero h1{font-size:clamp(34px,6vw,58px);line-height:1.06;letter-spacing:-.04em;margin:12px 0;color:#10243a}.hero p{font-size:clamp(16px,2vw,19px);color:var(--muted);margin:14px auto;max-width:680px}
+.search-card{background:#fff;border:1px solid #cfdae4;border-radius:20px;padding:clamp(20px,4vw,34px);box-shadow:0 18px 48px #15324b12;max-width:760px;margin:30px auto}.search-card h2{font-size:22px;margin:0 0 5px}.search-card .hint{color:var(--muted);margin:0 0 18px;font-size:14px}
+.tf-company-quick-form{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center}.tf-company-quick-form label{grid-column:1/-1;font-weight:850;font-size:14px}.tf-company-quick-form input{width:100%;min-width:0;min-height:54px;border:1px solid #aebfce;border-radius:10px;padding:13px 15px;font:inherit;color:#10243a;background:#fff}.tf-company-quick-form input:focus{outline:3px solid #087f7833;border-color:var(--teal)}.tf-company-quick-form button{min-height:54px;padding:12px 20px;border:0;border-radius:10px;background:#087f78;color:white;font-weight:900;font-size:14px;cursor:pointer}.tf-company-quick-form button:hover{background:#066a65}.tf-company-quick-form button:disabled{opacity:.65;cursor:wait}#tf-company-status{grid-column:1/-1;margin:2px 0 0;color:#315269;font-size:14px;min-height:20px}
+.tool-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:28px auto 0;max-width:840px}.tool{background:#fff;border:1px solid var(--line);border-radius:13px;padding:16px}.tool strong{display:block;font-size:14px;margin-bottom:4px}.tool span{font-size:13px;color:var(--muted)}
+.bottom{text-align:center;color:var(--muted);font-size:13px;margin:28px auto 0}.bottom a{color:#14536e;font-weight:750}.disclaimer{max-width:760px;margin:24px auto 0;text-align:center;color:#64788a;font-size:12px}
+@media(max-width:620px){main{margin:34px auto 46px}.tf-company-quick-form{grid-template-columns:1fr}.tf-company-quick-form label,.tf-company-quick-form button,#tf-company-status{grid-column:1}.tf-company-quick-form button{width:100%}.tool-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sitebar{padding:14px 16px}.home-link{font-size:12px}}
+@media(max-width:390px){.tool-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="sitebar">
+<a class="brand" href="/" aria-label="TechnoFront home">TECHNO<span>FRONT</span></a>
+<a class="home-link" href="/">← Back to TechnoFront homepage</a>
+</header>
+<main>
+<section class="hero">
+<div class="eyebrow">Free stock research tools</div>
+<h1>Check Any Stock</h1>
+<p>Search a company by name or ticker. Get to its market information, charts and research tools without having to navigate the whole website first.</p>
+</section>
+<section class="search-card" aria-labelledby="search-title">
+<h2 id="search-title">What stock would you like to explore?</h2>
+<p class="hint">Enter a company name or ticker symbol to open its Stock Explorer workspace.</p>
+<form class="tf-company-quick-form" id="tf-company-quick-form">
+<label for="tf-company-name">Company name or ticker</label>
+<input id="tf-company-name" name="company" type="search" placeholder="e.g. NVIDIA, Apple, TELUS or MSFT" autocomplete="off" minlength="2" required>
+<button id="tf-company-submit" type="submit">CHECK STOCK →</button>
+<p id="tf-company-status" role="status" aria-live="polite"></p>
+</form>
+</section>
+<section class="tool-grid" aria-label="Available stock research features">
+<div class="tool"><strong>Interactive stock charts</strong><span>Explore price movement and market trends.</span></div>
+<div class="tool"><strong>Technical analysis</strong><span>Review technical indicators and signals.</span></div>
+<div class="tool"><strong>Company news</strong><span>Find relevant company headlines.</span></div>
+<div class="tool"><strong>Fundamentals</strong><span>Explore available company financial data.</span></div>
+<div class="tool"><strong>Trading activity</strong><span>Review available market activity.</span></div>
+<div class="tool"><strong>Compare stocks</strong><span>Compare a company with another symbol.</span></div>
+</section>
+<p class="disclaimer">Market data availability and delays depend on the exchange and data provider. Information is for educational purposes and is not investment advice.</p>
+<p class="bottom">Looking for more market tools and insights? <a href="/">Return to TechnoFront</a> and explore the full Market Terminal.</p>
+</main>
+</body>
+</html>
