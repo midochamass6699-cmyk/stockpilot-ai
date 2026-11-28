@@ -9,9 +9,22 @@
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://technofront.org/es/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://technofront.org/de/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://technofront.org/ar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/"/>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-28</lastmod>
   </url>
+  <url>
+    <loc>https://technofront.org/ar/</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://technofront.org/"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://technofront.org/us/"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://technofront.org/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://technofront.org/de/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://technofront.org/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/"/>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+
 
   <url>
   <loc>https://technofront.org/fr/</loc>
@@ -20,8 +33,9 @@
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://technofront.org/es/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://technofront.org/de/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://technofront.org/ar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/"/>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-28</lastmod>
   </url>
 
   <url>
@@ -31,8 +45,9 @@
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://technofront.org/es/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://technofront.org/de/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://technofront.org/ar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/"/>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-28</lastmod>
   </url>
 
   <url>
@@ -63,8 +78,9 @@
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://technofront.org/es/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://technofront.org/de/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://technofront.org/ar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/"/>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-28</lastmod>
   </url>
 
   <url>
@@ -120,8 +136,9 @@
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://technofront.org/es/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://technofront.org/de/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://technofront.org/ar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/"/>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-28</lastmod>
   </url>
 
   <url>
@@ -173,20 +190,20 @@
 
 <url><loc>https://technofront.org/stocks/</loc><xhtml:link rel="alternate" hreflang="en-CA" href="https://technofront.org/stocks/"/><xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/actions/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/stocks/"/><lastmod>2026-11-17</lastmod></url>
 <url><loc>https://technofront.org/fr/actions/</loc><xhtml:link rel="alternate" hreflang="en-CA" href="https://technofront.org/stocks/"/><xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/actions/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/stocks/"/><lastmod>2026-11-17</lastmod></url>
-<url><loc>https://technofront.org/stocks/nvidia-nvda.html</loc><xhtml:link rel="alternate" hreflang="en-CA" href="https://technofront.org/stocks/nvidia-nvda.html"/><xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/actions/nvidia-nvda.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/stocks/nvidia-nvda.html"/><lastmod>2026-11-17</lastmod></url>
-<url><loc>https://technofront.org/fr/actions/nvidia-nvda.html</loc><xhtml:link rel="alternate" hreflang="en-CA" href="https://technofront.org/stocks/nvidia-nvda.html"/><xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/actions/nvidia-nvda.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/stocks/nvidia-nvda.html"/><lastmod>2026-11-17</lastmod></url>
-<url><loc>https://technofront.org/stocks/tesla-tsla.html</loc><xhtml:link rel="alternate" hreflang="en-CA" href="https://technofront.org/stocks/tesla-tsla.html"/><xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/actions/tesla-tsla.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/stocks/tesla-tsla.html"/><lastmod>2026-11-17</lastmod></url>
-<url><loc>https://technofront.org/fr/actions/tesla-tsla.html</loc><xhtml:link rel="alternate" hreflang="en-CA" href="https://technofront.org/stocks/tesla-tsla.html"/><xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/actions/tesla-tsla.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/stocks/tesla-tsla.html"/><lastmod>2026-11-17</lastmod></url>
+<url><loc>https://technofront.org/stocks/nvidia-nvda.html</loc><xhtml:link rel="alternate" hreflang="en-CA" href="https://technofront.org/stocks/nvidia-nvda.html"/><xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/actions/nvidia-nvda.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/stocks/nvidia-nvda.html"/><lastmod>2026-11-28</lastmod></url>
+<url><loc>https://technofront.org/fr/actions/nvidia-nvda.html</loc><xhtml:link rel="alternate" hreflang="en-CA" href="https://technofront.org/stocks/nvidia-nvda.html"/><xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/actions/nvidia-nvda.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/stocks/nvidia-nvda.html"/><lastmod>2026-11-28</lastmod></url>
+<url><loc>https://technofront.org/stocks/tesla-tsla.html</loc><xhtml:link rel="alternate" hreflang="en-CA" href="https://technofront.org/stocks/tesla-tsla.html"/><xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/actions/tesla-tsla.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/stocks/tesla-tsla.html"/><lastmod>2026-11-28</lastmod></url>
+<url><loc>https://technofront.org/fr/actions/tesla-tsla.html</loc><xhtml:link rel="alternate" hreflang="en-CA" href="https://technofront.org/stocks/tesla-tsla.html"/><xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/actions/tesla-tsla.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/stocks/tesla-tsla.html"/><lastmod>2026-11-28</lastmod></url>
 <url><loc>https://technofront.org/stocks/microsoft-msft.html</loc><xhtml:link rel="alternate" hreflang="en-CA" href="https://technofront.org/stocks/microsoft-msft.html"/><xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/actions/microsoft-msft.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/stocks/microsoft-msft.html"/><lastmod>2026-11-17</lastmod></url>
 <url><loc>https://technofront.org/fr/actions/microsoft-msft.html</loc><xhtml:link rel="alternate" hreflang="en-CA" href="https://technofront.org/stocks/microsoft-msft.html"/><xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/actions/microsoft-msft.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/stocks/microsoft-msft.html"/><lastmod>2026-11-17</lastmod></url>
 <url><loc>https://technofront.org/stocks/amazon-amzn.html</loc><xhtml:link rel="alternate" hreflang="en-CA" href="https://technofront.org/stocks/amazon-amzn.html"/><xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/actions/amazon-amzn.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/stocks/amazon-amzn.html"/><lastmod>2026-11-17</lastmod></url>
 <url><loc>https://technofront.org/fr/actions/amazon-amzn.html</loc><xhtml:link rel="alternate" hreflang="en-CA" href="https://technofront.org/stocks/amazon-amzn.html"/><xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/actions/amazon-amzn.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/stocks/amazon-amzn.html"/><lastmod>2026-11-17</lastmod></url>
-<url><loc>https://technofront.org/stocks/apple-aapl.html</loc><xhtml:link rel="alternate" hreflang="en-CA" href="https://technofront.org/stocks/apple-aapl.html"/><xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/actions/apple-aapl.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/stocks/apple-aapl.html"/><lastmod>2026-11-17</lastmod></url>
-<url><loc>https://technofront.org/fr/actions/apple-aapl.html</loc><xhtml:link rel="alternate" hreflang="en-CA" href="https://technofront.org/stocks/apple-aapl.html"/><xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/actions/apple-aapl.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/stocks/apple-aapl.html"/><lastmod>2026-11-17</lastmod></url>
-<url><loc>https://technofront.org/stocks/alphabet-goog.html</loc><xhtml:link rel="alternate" hreflang="en-CA" href="https://technofront.org/stocks/alphabet-goog.html"/><xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/actions/alphabet-goog.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/stocks/alphabet-goog.html"/><lastmod>2026-11-17</lastmod></url>
-<url><loc>https://technofront.org/fr/actions/alphabet-goog.html</loc><xhtml:link rel="alternate" hreflang="en-CA" href="https://technofront.org/stocks/alphabet-goog.html"/><xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/actions/alphabet-goog.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/stocks/alphabet-goog.html"/><lastmod>2026-11-17</lastmod></url>
-<url><loc>https://technofront.org/stocks/broadcom-avgo.html</loc><xhtml:link rel="alternate" hreflang="en-CA" href="https://technofront.org/stocks/broadcom-avgo.html"/><xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/actions/broadcom-avgo.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/stocks/broadcom-avgo.html"/><lastmod>2026-11-17</lastmod></url>
-<url><loc>https://technofront.org/fr/actions/broadcom-avgo.html</loc><xhtml:link rel="alternate" hreflang="en-CA" href="https://technofront.org/stocks/broadcom-avgo.html"/><xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/actions/broadcom-avgo.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/stocks/broadcom-avgo.html"/><lastmod>2026-11-17</lastmod></url>
+<url><loc>https://technofront.org/stocks/apple-aapl.html</loc><xhtml:link rel="alternate" hreflang="en-CA" href="https://technofront.org/stocks/apple-aapl.html"/><xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/actions/apple-aapl.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/stocks/apple-aapl.html"/><lastmod>2026-11-28</lastmod></url>
+<url><loc>https://technofront.org/fr/actions/apple-aapl.html</loc><xhtml:link rel="alternate" hreflang="en-CA" href="https://technofront.org/stocks/apple-aapl.html"/><xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/actions/apple-aapl.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/stocks/apple-aapl.html"/><lastmod>2026-11-28</lastmod></url>
+<url><loc>https://technofront.org/stocks/alphabet-goog.html</loc><xhtml:link rel="alternate" hreflang="en-CA" href="https://technofront.org/stocks/alphabet-goog.html"/><xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/actions/alphabet-goog.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/stocks/alphabet-goog.html"/><lastmod>2026-11-28</lastmod></url>
+<url><loc>https://technofront.org/fr/actions/alphabet-goog.html</loc><xhtml:link rel="alternate" hreflang="en-CA" href="https://technofront.org/stocks/alphabet-goog.html"/><xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/actions/alphabet-goog.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/stocks/alphabet-goog.html"/><lastmod>2026-11-28</lastmod></url>
+<url><loc>https://technofront.org/stocks/broadcom-avgo.html</loc><xhtml:link rel="alternate" hreflang="en-CA" href="https://technofront.org/stocks/broadcom-avgo.html"/><xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/actions/broadcom-avgo.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/stocks/broadcom-avgo.html"/><lastmod>2026-11-28</lastmod></url>
+<url><loc>https://technofront.org/fr/actions/broadcom-avgo.html</loc><xhtml:link rel="alternate" hreflang="en-CA" href="https://technofront.org/stocks/broadcom-avgo.html"/><xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/actions/broadcom-avgo.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/stocks/broadcom-avgo.html"/><lastmod>2026-11-28</lastmod></url>
 <url><loc>https://technofront.org/stocks/walmart-wmt.html</loc><xhtml:link rel="alternate" hreflang="en-CA" href="https://technofront.org/stocks/walmart-wmt.html"/><xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/actions/walmart-wmt.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/stocks/walmart-wmt.html"/><lastmod>2026-11-17</lastmod></url>
 <url><loc>https://technofront.org/fr/actions/walmart-wmt.html</loc><xhtml:link rel="alternate" hreflang="en-CA" href="https://technofront.org/stocks/walmart-wmt.html"/><xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/actions/walmart-wmt.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/stocks/walmart-wmt.html"/><lastmod>2026-11-17</lastmod></url>
 <url><loc>https://technofront.org/stocks/eli-lilly-lly.html</loc><xhtml:link rel="alternate" hreflang="en-CA" href="https://technofront.org/stocks/eli-lilly-lly.html"/><xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/actions/eli-lilly-lly.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/stocks/eli-lilly-lly.html"/><lastmod>2026-11-17</lastmod></url>
