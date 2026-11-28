@@ -277,4 +277,36 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+
+  <url>
+    <loc>https://technofront.org/nvidia-ai-infrastructure.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://technofront.org/nvidia-ai-infrastructure.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/infrastructure-ia-nvidia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/nvidia-ai-infrastructure.html"/>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+
+  <url>
+    <loc>https://technofront.org/fr/infrastructure-ia-nvidia.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://technofront.org/nvidia-ai-infrastructure.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/infrastructure-ia-nvidia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/nvidia-ai-infrastructure.html"/>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+
+  <url>
+    <loc>https://technofront.org/tesla-q3-2026-research.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://technofront.org/tesla-q3-2026-research.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/analyse-tesla-t3-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/tesla-q3-2026-research.html"/>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+
+  <url>
+    <loc>https://technofront.org/fr/analyse-tesla-t3-2026.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://technofront.org/tesla-q3-2026-research.html"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://technofront.org/fr/analyse-tesla-t3-2026.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://technofront.org/tesla-q3-2026-research.html"/>
+    <lastmod>2026-11-28</lastmod>
+  </url>
 </urlset>
