@@ -101,7 +101,7 @@ const ROUTES = ['/us/', '/', '/fr/', '/es/', '/de/', '/ar/'];
         await quickForm.waitFor({ state: 'visible', timeout: 15000 });
         await quickForm.locator('input').first().fill(route === '/us/' ? 'Broadcom Inc.' : 'Acme Demo');
         await quickForm.locator('button[type="submit"],button').first().click();
-        await page.waitForURL(/\\/stock-explorer\\.html\\?/i, { timeout: 25000 });
+        await page.waitForURL(/\/stock-explorer\.html\?/i, { timeout: 25000 });
         const opened = new URL(page.url());
         const expectedSymbol = route === '/us/' ? 'NASDAQ:AVGO' : 'NASDAQ:ACME';
         if (opened.searchParams.get('symbol') !== expectedSymbol) {
