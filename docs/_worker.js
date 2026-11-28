@@ -54,6 +54,12 @@ export default {
     html = html.replace(/<script\b[^>]*src=["'][^"']*pagead\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js[^"']*["'][^>]*>\s*<\/script>/gi, "");
     html = html.replace(/<script\b[^>]*>[\s\S]*?impactcdn\.com[\s\S]*?<\/script>/gi, "");
 
+    // Load one shared stock-name and ticker resolver before page-level scripts.
+    // This keeps Check Any Stock and the terminal on the same search logic in every locale.
+    if (!html.includes("/assets/stockpilot-symbol-search.js")) {
+      html = html.replace(/<\\/head>/i, '<script src="/assets/stockpilot-symbol-search.js?v=20261128"></script>\\n</head>');
+    }
+
     if (!html.includes("/assets/privacy-consent.js")) {
       html = html.replace(/<\/head>/i, '<script defer src="/assets/privacy-consent.js"></script>\n</head>');
     }
