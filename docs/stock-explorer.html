@@ -99,14 +99,10 @@ function getTradingViewSymbol(item){
 }
 function renderComparison(resolved,displayName){
  if(resolved.toUpperCase()===symbol.toUpperCase()||resolved.split(':').pop()===ticker){compareStatus.textContent=L.sameStock;return;}
- const chartName=(name||ticker)+' · '+ticker;
- widget('compare-widget','https://s3.tradingview.com/external-embedding/embed-widget-symbol-overview.js',{
-  symbols:[[chartName,symbol+'|1D']],
-  compareSymbol:{symbol:resolved,lineColor:'rgba(73,224,199,1)',lineWidth:2},
-  chartOnly:true,width:'100%',height:430,locale,colorTheme:'dark',isTransparent:false,autosize:true,
-  showVolume:false,showMA:false,hideDateRanges:false,hideMarketStatus:true,hideSymbolLogo:true,
-  scalePosition:'right',scaleMode:'Percentage',fontSize:'12',noTimeScale:false,valuesTracking:'1',
-  changeMode:'price-only',chartType:'line',lineWidth:2,dateRanges:['1m|60','3m|60','6m|1D','12m|1D']
+ widget('compare-widget','https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js',{
+  autosize:true,symbol,interval:'D',timezone:'Etc/UTC',theme:'dark',backgroundColor:'#102238',
+  style:'1',locale,allow_symbol_change:true,calendar:false,support_host:'https://www.tradingview.com',
+  compareSymbols:[{symbol:resolved,position:'SameScale'}]
  });
  compareStatus.textContent=L.compareReady+displayName+' ('+resolved+').';
 }
