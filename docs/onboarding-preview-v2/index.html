@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TechnoFront — Desktop Welcome Tour Preview</title>
+<style>
+:root{--navy:#07111f;--blue:#287be0;--ink:#172235;--muted:#64748b;--paper:#f4f7fb;--line:#dce4ef;--green:#16a477}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);font:15px/1.5 Inter,Arial,sans-serif;color:var(--ink)}
+.preview-bar{background:#e8f1ff;border-bottom:1px solid #c8dcfa;padding:10px 22px;text-align:center;font-weight:700;color:#174b8e}
+.site-header{background:var(--navy);color:white;padding:18px 4%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-size:22px;font-weight:900;letter-spacing:.2px}.brand span{color:#56a4ff}
+nav{display:flex;gap:22px;font-size:13px;font-weight:700;color:#e8eef7}
+nav a{color:inherit;text-decoration:none}.nav-cta{background:#e8f1ff;color:#10213b;padding:9px 13px;border-radius:7px}
+.wrap{max-width:1180px;margin:30px auto;padding:0 24px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;align-items:stretch}
+.panel{background:white;border:1px solid var(--line);border-radius:14px;padding:24px;box-shadow:0 8px 26px #172b460a}
+.eyebrow{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:#3975bd;font-weight:900}
+h1{font-size:34px;line-height:1.12;margin:9px 0 12px;color:#101d30}
+.lead{color:#58677a;margin:0 0 20px;max-width:570px}
+.search-row{display:flex;gap:9px;margin-top:18px}
+input{flex:1;min-width:0;border:1px solid #cbd5e1;border-radius:8px;padding:13px;font-size:15px}
+button{border:0;border-radius:8px;background:#1769c2;color:white;padding:13px 18px;font-weight:800;cursor:pointer}
+.tools{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+.tool{background:#f5f8fc;border:1px solid #e2eaf4;border-radius:9px;padding:12px;font-weight:700;font-size:13px}
+.market-head{display:flex;justify-content:space-between;align-items:center;margin:28px 0 12px}
+.market-head h2{margin:0;font-size:23px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.stock{background:white;border:1px solid var(--line);border-radius:12px;padding:17px;min-height:145px}
+.stock strong{font-size:17px}.ticker{color:#6b7b8f;font-size:12px;font-weight:800}.price{font-size:25px;font-weight:900;margin:10px 0 4px}.gain{color:#07804e;font-weight:800;font-size:12px}
+.ask{position:fixed;right:30px;bottom:25px;background:#10213b;color:white;border:1px solid #344a68;border-radius:14px;padding:15px 19px;box-shadow:0 8px 25px #06132644;font-weight:800}
+.ask small{display:block;color:#c8d7ec;font-weight:500;margin-top:2px}
+
+.tour-bubble{position:fixed;z-index:60;width:min(350px,calc(100vw - 32px));background:linear-gradient(145deg,#071a33,#174d83);color:white;border:3px solid #ffbf36;border-radius:19px;padding:20px 22px;box-shadow:0 18px 55px #061326a8,0 0 0 5px #ffbf3633;opacity:0;pointer-events:none;transition:opacity .35s,transform .35s;transform:translateY(16px) scale(.94)}
+.tour-bubble.show{opacity:1;transform:translateY(0) scale(1);animation:cardPop .45s cubic-bezier(.2,.9,.25,1.2)}
+.tour-bubble .step-count{display:inline-block;background:#ffca3a;color:#172235;border-radius:999px;padding:5px 11px;font-size:11px;font-weight:1000;letter-spacing:.9px;text-transform:uppercase;margin-bottom:10px}
+.tour-bubble b{display:block;font-size:20px;line-height:1.2;margin-bottom:8px}.tour-bubble span{font-size:14px;line-height:1.5;color:#edf6ff}
+.arrow{position:absolute;display:grid;place-items:center;width:70px;height:70px;border-radius:50%;background:linear-gradient(145deg,#ffcf33,#ff8a18);border:4px solid white;color:#10213b;font-size:62px;line-height:1;font-weight:1000;text-shadow:none;box-shadow:0 8px 24px #0008,0 0 0 8px #ffbd3544;filter:none;animation:arrowBounce .85s ease-in-out infinite}
+@keyframes arrowBounce{0%,100%{scale:1;filter:brightness(1)}50%{scale:1.16;filter:brightness(1.18)}}
+@keyframes labelGlow{0%,100%{box-shadow:0 8px 28px #071b3560,0 0 0 0 #ffbf3666}50%{box-shadow:0 8px 28px #071b3560,0 0 0 10px #ffbf3600}}
+@keyframes shine{to{background-position:220% 0}}
+@keyframes cardPop{from{transform:translateY(24px) scale(.88)}to{transform:translateY(0) scale(1)}}
+#step1{top:220px;left:calc(50% + 120px)}
+#step1 .arrow{left:-84px;top:48px}
+#step2{top:43%;left:50%;transform:translate(-50%,16px) scale(.94)}
+#step2.show{transform:translate(-50%,0) scale(1)}
+#step2 .arrow{left:calc(50% - 35px);top:calc(100% + 12px)}
+#step3{right:245px;bottom:112px}
+#step3 .arrow{right:-84px;top:42px}
+.tour-focus{position:relative!important;z-index:45!important;outline:4px solid #ffbd35!important;outline-offset:7px!important;border-radius:14px;box-shadow:0 0 0 9999px #06132655,0 0 0 14px #ffbd3533!important;animation:focusPulse 1.25s ease-in-out infinite}
+@keyframes focusPulse{0%,100%{outline-offset:7px}50%{outline-offset:13px}}
+.controls{position:fixed;left:22px;bottom:20px;z-index:40;display:flex;gap:8px}
+.controls button{padding:10px 14px;font-size:12px}.controls .secondary{background:white;color:#17375e;border:1px solid #cbd8e8}
+.progress{position:fixed;top:0;left:0;height:4px;background:#2585ef;width:0;z-index:40;transition:width .4s}
+.notice{font-size:12px;color:#718096;margin-top:18px}
+@media(max-width:760px){body{background:white}.preview-bar,.site-header,nav,.wrap,.ask,.controls,.tour-bubble,.tour-label{display:none!important}.mobile-note{display:flex!important;min-height:100vh;align-items:center;justify-content:center;padding:30px;text-align:center;background:#f4f7fb}.mobile-note div{max-width:390px;background:white;padding:28px;border:1px solid var(--line);border-radius:14px}.mobile-note h2{margin-top:0}.mobile-note p{color:#5c6c80}}
+.mobile-note{display:none}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<div class="preview-bar">DESIGN PREVIEW ONLY · The live homepage has not been changed</div>
+<header class="site-header"><div class="brand">TECHNO<span>FRONT</span></div><nav><a href="#">Market Dashboard</a><a href="#">Growth Sectors</a><a href="#">Research</a><a class="nav-cta" href="#">Check Any Stock</a></nav></header>
+<main class="wrap">
+<section class="hero">
+<div class="panel" id="search-target"><div class="eyebrow">Your market research starts here</div><h1>Welcome to TechnoFront</h1><p class="lead">Explore stocks, penny stocks and cryptocurrency markets with research tools gathered in one place.</p><strong>Check Any Stock</strong><div class="search-row"><input placeholder="Enter a company name or ticker" aria-label="Company or ticker"><button>Check Stock</button></div><div class="tools"><div class="tool">Price charts</div><div class="tool">Technical analysis</div><div class="tool">Company fundamentals</div><div class="tool">News &amp; market activity</div></div></div>
+<div class="panel"><div class="eyebrow">Market workspace</div><h2 style="margin:8px 0">Research the market with more context</h2><p class="lead">Review market activity, compare companies and explore sectors shaping the next generation of technology.</p><div class="tools"><div class="tool">Stock comparison</div><div class="tool">Market screener</div><div class="tool">Company reports</div><div class="tool">Growth sectors</div></div></div>
+</section>
+<section id="top-target"><div class="market-head"><h2>Top Stocks to Watch</h2><span class="eyebrow">Illustrative preview</span></div><div class="cards"><div class="stock"><strong>Microsoft</strong><div class="ticker">NASDAQ: MSFT</div><div class="price">$—</div><div class="gain">Market data preview</div></div><div class="stock"><strong>NVIDIA</strong><div class="ticker">NASDAQ: NVDA</div><div class="price">$—</div><div class="gain">Market data preview</div></div><div class="stock"><strong>Shopify</strong><div class="ticker">NASDAQ: SHOP</div><div class="price">$—</div><div class="gain">Market data preview</div></div></div></section>
+<p class="notice">This is a visual mockup. Search fields and stock cards are illustrative and do not submit live searches or display live market prices.</p>
+</main>
+<div class="ask" id="ask-target">Ask Trader <small>Get help with market research</small></div>
+<div class="tour-bubble" id="step1"><div class="step-count">Step 1 of 3</div><b>Check Any Stock</b><i class="arrow">←</i></div>
+<div class="tour-bubble" id="step2"><div class="step-count">Step 2 of 3</div><b>Explore our top stocks below</b><i class="arrow">↓</i></div>
+<div class="tour-bubble" id="step3"><div class="step-count">Step 3 of 3</div><b>Questions? Ask Trader</b><i class="arrow">➜</i></div>
+<div class="controls"><button class="secondary" id="skip">Skip tour</button><button id="replay">Replay tour</button></div>
+<div class="mobile-note"><div><h2>Desktop preview</h2><p>The welcome-tour animation is intentionally disabled on mobile, just as requested. Open this preview on a desktop or wider screen to see it.</p></div></div>
+<script>
+const steps=[{bubble:'step1',target:'search-target'},{bubble:'step2',target:'top-target'},{bubble:'step3',target:'ask-target'}];let timer=null,idx=0;
+function hide(){steps.forEach(s=>document.getElementById(s.bubble).classList.remove('show'));document.querySelectorAll('.tour-focus').forEach(el=>el.classList.remove('tour-focus'))}
+function run(){clearTimeout(timer);hide();idx=0;document.getElementById('progress').style.width='0';showNext()}
+function showNext(){if(idx>=steps.length){document.getElementById('progress').style.width='100%';return}
+ const s=steps[idx];document.getElementById(s.target).classList.add('tour-focus');document.getElementById(s.bubble).classList.add('show');document.getElementById('progress').style.width=((idx+1)/3*100)+'%';idx++;timer=setTimeout(()=>{hide();timer=setTimeout(showNext,550)},3000)}
+document.getElementById('skip').addEventListener('click',()=>{clearTimeout(timer);hide();document.getElementById('progress').style.width='100%'});
+document.getElementById('replay').addEventListener('click',run);
+run();
+</script>
+</body></html>
