@@ -30,22 +30,25 @@ button{border:0;border-radius:8px;background:#1769c2;color:white;padding:13px 18
 .stock strong{font-size:17px}.ticker{color:#6b7b8f;font-size:12px;font-weight:800}.price{font-size:25px;font-weight:900;margin:10px 0 4px}.gain{color:#07804e;font-weight:800;font-size:12px}
 .ask{position:fixed;right:30px;bottom:25px;background:#10213b;color:white;border:1px solid #344a68;border-radius:14px;padding:15px 19px;box-shadow:0 8px 25px #06132644;font-weight:800}
 .ask small{display:block;color:#c8d7ec;font-weight:500;margin-top:2px}
-.tour-bubble{position:fixed;z-index:20;max-width:270px;background:#10213b;color:white;border:1px solid #45658c;border-radius:12px;padding:13px 16px;box-shadow:0 12px 35px #06132655;opacity:0;pointer-events:none;transition:opacity .45s,transform .45s;transform:translateY(8px)}
-.tour-bubble.show{opacity:1;transform:translateY(0)}
-.tour-bubble b{display:block;font-size:15px;margin-bottom:3px}.tour-bubble span{font-size:13px;color:#d4e1f1}
-.arrow{position:absolute;color:#2585ef;font-size:42px;line-height:1;font-weight:900;filter:drop-shadow(0 3px 5px #0003);animation:pulse 1.15s ease-in-out infinite}
-@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.13);opacity:.68}}
-#step1{top:220px;left:50%;transform:translateX(-50%)}
-#step1 .arrow{right:-35px;top:55px;transform:rotate(35deg)}
-#step2{top:555px;left:48%;transform:translateX(-50%)}
-#step2 .arrow{left:50%;top:100%;transform:rotate(90deg)}
-#step3{right:220px;bottom:115px}
-#step3 .arrow{right:-37px;top:42px;transform:rotate(35deg)}
-.controls{position:fixed;left:22px;bottom:20px;z-index:30;display:flex;gap:8px}
+.tour-label{position:fixed;z-index:35;top:18px;right:22px;background:#fff;color:#17375e;border:1px solid #cbdcf1;border-radius:999px;padding:9px 15px;font-size:12px;font-weight:900;letter-spacing:.3px;box-shadow:0 5px 20px #071b3520}
+.tour-bubble{position:fixed;z-index:35;width:min(310px,calc(100vw - 32px));background:linear-gradient(145deg,#10213b,#183b66);color:white;border:1px solid #69aaf4;border-radius:16px;padding:17px 19px;box-shadow:0 18px 48px #06132670;opacity:0;pointer-events:none;transition:opacity .35s,transform .35s;transform:translateY(10px) scale(.97)}
+.tour-bubble.show{opacity:1;transform:translateY(0) scale(1)}
+.tour-bubble .step-count{display:inline-block;background:#2e8cff;color:white;border-radius:999px;padding:4px 9px;font-size:10px;font-weight:900;letter-spacing:.8px;text-transform:uppercase;margin-bottom:8px}
+.tour-bubble b{display:block;font-size:17px;line-height:1.25;margin-bottom:6px}.tour-bubble span{font-size:13px;line-height:1.45;color:#e1edfc}
+.arrow{position:absolute;color:#65b0ff;font-size:48px;line-height:1;font-weight:900;filter:drop-shadow(0 3px 8px #0008);animation:pulse 1s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.18);opacity:.72}}
+#step1{top:235px;left:calc(50% + 145px)}
+#step1 .arrow{left:-42px;top:48px}
+#step2{top:525px;left:50%;transform:translate(-50%,10px) scale(.97)}
+#step2.show{transform:translate(-50%,0) scale(1)}
+#step2 .arrow{left:48%;top:100%;margin-top:4px}
+#step3{right:245px;bottom:105px}
+#step3 .arrow{right:-43px;top:42px}
+.controls{position:fixed;left:22px;bottom:20px;z-index:40;display:flex;gap:8px}
 .controls button{padding:10px 14px;font-size:12px}.controls .secondary{background:white;color:#17375e;border:1px solid #cbd8e8}
 .progress{position:fixed;top:0;left:0;height:4px;background:#2585ef;width:0;z-index:40;transition:width .4s}
 .notice{font-size:12px;color:#718096;margin-top:18px}
-@media(max-width:760px){body{background:white}.preview-bar,.site-header,nav,.wrap,.ask,.controls,.tour-bubble{display:none!important}.mobile-note{display:flex!important;min-height:100vh;align-items:center;justify-content:center;padding:30px;text-align:center;background:#f4f7fb}.mobile-note div{max-width:390px;background:white;padding:28px;border:1px solid var(--line);border-radius:14px}.mobile-note h2{margin-top:0}.mobile-note p{color:#5c6c80}}
+@media(max-width:760px){body{background:white}.preview-bar,.site-header,nav,.wrap,.ask,.controls,.tour-bubble,.tour-label{display:none!important}.mobile-note{display:flex!important;min-height:100vh;align-items:center;justify-content:center;padding:30px;text-align:center;background:#f4f7fb}.mobile-note div{max-width:390px;background:white;padding:28px;border:1px solid var(--line);border-radius:14px}.mobile-note h2{margin-top:0}.mobile-note p{color:#5c6c80}}
 .mobile-note{display:none}
 </style>
 </head>
@@ -62,9 +65,10 @@ button{border:0;border-radius:8px;background:#1769c2;color:white;padding:13px 18
 <p class="notice">This is a visual mockup. Search fields and stock cards are illustrative and do not submit live searches or display live market prices.</p>
 </main>
 <div class="ask" id="ask-target">Ask Trader <small>Get help with market research</small></div>
-<div class="tour-bubble" id="step1"><b>Start here: Check Any Stock</b><span>Type a company name or ticker to explore its charts, news and fundamentals.</span><i class="arrow">➜</i></div>
-<div class="tour-bubble" id="step2"><b>Explore the top stocks</b><span>See stocks and market ideas worth researching.</span><i class="arrow">↓</i></div>
-<div class="tour-bubble" id="step3"><b>Have a question? Ask Trader</b><span>Get help understanding market information and research tools.</span><i class="arrow">➜</i></div>
+<div class="tour-label">QUICK TOUR · 3 THINGS TO EXPLORE</div>
+<div class="tour-bubble" id="step1"><div class="step-count">Step 1 of 3</div><b>Start with Check Any Stock</b><span>Enter a company name or ticker to open its research tools.</span><i class="arrow">←</i></div>
+<div class="tour-bubble" id="step2"><div class="step-count">Step 2 of 3</div><b>Explore our stocks below</b><span>Browse the stock ideas featured on TechnoFront and choose one to research.</span><i class="arrow">↓</i></div>
+<div class="tour-bubble" id="step3"><div class="step-count">Step 3 of 3</div><b>Questions? Ask Trader</b><span>Ask for help understanding market information and research tools.</span><i class="arrow">→</i></div>
 <div class="controls"><button class="secondary" id="skip">Skip tour</button><button id="replay">Replay tour</button></div>
 <div class="mobile-note"><div><h2>Desktop preview</h2><p>The welcome-tour animation is intentionally disabled on mobile, just as requested. Open this preview on a desktop or wider screen to see it.</p></div></div>
 <script>
