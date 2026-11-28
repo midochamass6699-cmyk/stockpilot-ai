@@ -1,8 +1,10 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-11-28T15:15:20.694035+00:00",
-  "updated_sections": [],
+  "fetched_at": "2026-11-28T16:17:02.721062+00:00",
+  "updated_sections": [
+    "crypto"
+  ],
   "sections": {
     "markets": [
       {
@@ -101,6 +103,62 @@
     ],
     "crypto": [
       {
+        "title": "ED widens net in Rs 7 - Cr Oswal fraud , charges 7 accused",
+        "url": "https://avenuemail.in/ed-files-supplementary-charge-sheet-against-seven-in-oswal-digital-arrest-case/",
+        "source": "avenuemail.in",
+        "published": "20261128T153000Z",
+        "language": "English"
+      },
+      {
+        "title": "Scammers coaching victims to lie to banks to bypass fraud warnings , Alberta regulator warns - WestCentralOnline : West Central Saskatchewan latest news , sports , weather , community events .",
+        "url": "https://westcentralonline.com/articles/scammers-coaching-victims-to-lie-to-banks-to-bypass-fraud-warnings-alberta-regulator-warns",
+        "source": "westcentralonline.com",
+        "published": "20261128T153000Z",
+        "language": "English"
+      },
+      {
+        "title": "International Financial Centre registers first 13 companies",
+        "url": "https://timesofoman.com/article/179682-international-financial-centre-registers-first-13-companies",
+        "source": "timesofoman.com",
+        "published": "20261128T151500Z",
+        "language": "English"
+      },
+      {
+        "title": "Binance founder suggests security complacency before $6 . 3bn hack",
+        "url": "https://www.thenationalnews.com/business/2026/11/28/binance-founder-acknowledges-security-complacency-on-63-hack-and-calls-for-crypto-industry-alliance/",
+        "source": "thenationalnews.com",
+        "published": "20261128T144500Z",
+        "language": "English"
+      },
+      {
+        "title": "Binance team and the ecosystem got a bit complacent , says Co - founder CZ following $6 . 3 bn hack",
+        "url": "https://www.moneycontrol.com/news/cryptocurrency/binance-team-and-the-ecosystem-got-a-bit-complacent-says-co-founder-cz-following-6-3-bn-hack-14090903.html",
+        "source": "moneycontrol.com",
+        "published": "20261128T144500Z",
+        "language": "English"
+      },
+      {
+        "title": "GTA gun - for - hire network linked to home invasions",
+        "url": "https://www.thepeterboroughexaminer.com/news/ontario/alleged-toronto-area-gun-for-hire-network-linked-to-detailed-home-invasion-plots/article_72d03a5d-968f-53db-af55-e67b569d7611.html",
+        "source": "thepeterboroughexaminer.com",
+        "published": "20261128T144500Z",
+        "language": "English"
+      },
+      {
+        "title": "Reader View : The holiday deals worth a second look – Troy Record",
+        "url": "https://www.troyrecord.com/2026/11/28/readers-view-the-holiday-deals-worth-a-second-look/",
+        "source": "troyrecord.com",
+        "published": "20261128T141500Z",
+        "language": "English"
+      },
+      {
+        "title": "Sun calls for Trump - linked token delisting",
+        "url": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted",
+        "source": "cointelegraph.com",
+        "published": "20261128T141500Z",
+        "language": "English"
+      },
+      {
         "title": "Trumpiana : Abracadabra . Spy AI fly high !",
         "url": "https://americanbazaaronline.com/2026/11/28/trumpiana-abracadabra-spy-ai-fly-high-493306/",
         "source": "americanbazaaronline.com",
@@ -126,62 +184,6 @@
         "url": "https://www.tomshardware.com/tech-industry/space/fcc-approves-elon-musks-1-million-satellite-starmind-orbital-data-center-plan-first-747-sized-compute-unit-due-by-2033-despite-kessler-syndrome-fears",
         "source": "tomshardware.com",
         "published": "20261128T134500Z",
-        "language": "English"
-      },
-      {
-        "title": "It Time to Ditch Kirsten Gillibrand",
-        "url": "https://theintercept.com/2026/11/25/senate-democrats-kirsten-gillibrand-dscc/",
-        "source": "theintercept.com",
-        "published": "20261128T133000Z",
-        "language": "English"
-      },
-      {
-        "title": "Crypto Gauge Extends Extreme - Fear Run to 16 Consecutive Days",
-        "url": "https://econotimes.com/Crypto-Gauge-Extends-Extreme-Fear-Run-to-16-Consecutive-Days-1781367",
-        "source": "econotimes.com",
-        "published": "20261128T133000Z",
-        "language": "English"
-      },
-      {
-        "title": "US oligarchs enriched by  transactional  Trump face fierce scrutiny in new Congress | Donald Trump",
-        "url": "https://www.theguardian.com/us-news/2026/nov/28/oligarchs-trump-allies-congress-scrutiny",
-        "source": "theguardian.com",
-        "published": "20261128T133000Z",
-        "language": "English"
-      },
-      {
-        "title": "Bitcoin Pattern Resembles 2015 Market , Trader Says , With Three Bottoms",
-        "url": "https://econotimes.com/Bitcoin-Pattern-Resembles-2015-Market-Trader-Says-With-Three-Bottoms-1781365",
-        "source": "econotimes.com",
-        "published": "20261128T133000Z",
-        "language": "English"
-      },
-      {
-        "title": "ProphetX Referral Code ROTOWIRE : Get $40 Sign Up Bonus from ProphetX",
-        "url": "https://www.rotowire.com/news/prophetx-referral-code-extended-rotowire-gets-40-bonus-today-november-28-148765",
-        "source": "rotowire.com",
-        "published": "20261128T133000Z",
-        "language": "English"
-      },
-      {
-        "title": "Explainer : How Trump presidency has blurred the line between public office and private profit",
-        "url": "https://www.presstv.co.uk/Detail/2026/11/28/781775/how-has-trumps-presidency-become-a-source-of-personal-enrichment",
-        "source": "presstv.co.uk",
-        "published": "20261128T124500Z",
-        "language": "English"
-      },
-      {
-        "title": "Binance Secures In - Principle Approval in Gelephu Mindfulness City , Plans Asia Hub in Bhutan",
-        "url": "https://www.floydct.com/online_features/press_releases/binance-secures-in-principle-approval-in-gelephu-mindfulness-city-plans-asia-hub-in-bhutan/article_5d211c06-fd45-59a7-acee-da17d953462f.html",
-        "source": "floydct.com",
-        "published": "20261128T124500Z",
-        "language": "English"
-      },
-      {
-        "title": "Rs 7 crore digital arrest : ED files supplementary charge sheet against 7 in offence against industrialist Oswal",
-        "url": "https://www.prokerala.com/news/articles/a1842258.html",
-        "source": "prokerala.com",
-        "published": "20261128T124500Z",
         "language": "English"
       }
     ]
