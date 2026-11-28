@@ -100,7 +100,7 @@ export default {
         ar: { title: "ماذا تريد أن تفعل بعد ذلك؟", intro: "اختر من أين تريد البدء واستكشف الموقع بالوتيرة التي تناسبك.", stock: "ابحث عن سهم", growth: "استكشف قطاعات النمو", research: "بحث متقدم", ask: "Ask Trader", sub: "نحن هنا لمساعدتك" }
       }[locale];
       const welcomeStyle = `
-<style id="tf-ask-trader-welcome-v1">
+<style id="tf-ask-trader-welcome-style-v1">
 #tf-ask-trader-welcome-v1{position:fixed;right:24px;bottom:22px;z-index:99990;width:min(365px,calc(100vw - 28px));font-family:inherit;color:#173454}
 #tf-ask-trader-welcome-v1[dir="rtl"]{right:auto;left:24px}
 #tf-ask-trader-welcome-v1 .tf-at-bubble{background:#fff;border:1px solid #cbd9e8;border-radius:18px;padding:18px;box-shadow:0 16px 48px #071a3330;position:relative;transform-origin:88% 100%;animation:tfAtPop .5s cubic-bezier(.2,.9,.25,1.15) both;margin-bottom:12px}
@@ -111,7 +111,7 @@ export default {
 #tf-ask-trader-welcome-v1 .tf-at-close{border:0;border-radius:50%;width:27px;height:27px;background:#eef3f8;color:#52657b;font-size:18px;cursor:pointer;flex:0 0 27px}
 #tf-ask-trader-welcome-v1 p{margin:0 0 13px;color:#5d6c7d;font-size:13px;line-height:1.45}
 #tf-ask-trader-welcome-v1 .tf-at-choices{display:grid;gap:8px}
-#tf-ask-trader-welcome-v1 .tf-at-choice{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;padding:11px 12px;border:1px solid #dce6f1;border-radius:11px;background:#f7faff;color:#173454;text-align:start;font:700 14px/1.35 inherit;cursor:pointer;transition:background .18s,border-color .18s,transform .18s}
+#tf-ask-trader-welcome-v1 .tf-at-choice{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;padding:11px 12px;border:1px solid #dce6f1;border-radius:11px;background:#f7faff;color:#173454;text-align:start;font-family:inherit;font-size:14px;font-weight:700;line-height:1.35;cursor:pointer;transition:background .18s,border-color .18s,transform .18s}
 #tf-ask-trader-welcome-v1 .tf-at-choice:hover{background:#eaf3ff;border-color:#8bb9e8;transform:translateX(-2px)}
 #tf-ask-trader-welcome-v1 .tf-at-choice span:last-child{font-size:20px;color:#2879c8}
 #tf-ask-trader-welcome-v1 .tf-at-launch{background:#102b4b;color:#fff;border:1px solid #31577f;border-radius:15px;padding:10px 15px;box-shadow:0 8px 25px #06132644;font-weight:850;display:flex;align-items:center;gap:10px;cursor:pointer;margin-inline-start:auto}
