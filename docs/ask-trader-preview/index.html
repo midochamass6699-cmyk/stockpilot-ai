@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TechnoFront — Ask Trader Welcome Bubble Preview</title>
+<style>
+:root{--navy:#07172b;--blue:#1769bd;--ink:#172235;--muted:#64748b;--paper:#f3f6fa;--line:#dce4ef}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);font:15px/1.5 Inter,Arial,sans-serif;color:var(--ink)}
+.preview-bar{padding:10px 18px;text-align:center;background:#e8f1ff;color:#174b8e;border-bottom:1px solid #c8dcfa;font-size:13px;font-weight:800}
+header{background:var(--navy);color:#fff;padding:18px 4%;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.brand{font-size:22px;font-weight:900;letter-spacing:.3px}.brand span{color:#66b2ff}
+nav{display:flex;gap:22px;align-items:center;font-size:13px;font-weight:700}nav a{color:#e8eef7;text-decoration:none}.nav-cta{background:#e8f1ff;color:#10213b;padding:9px 13px;border-radius:7px}
+main{max-width:1180px;margin:30px auto;padding:0 24px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:22px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:15px;padding:25px;box-shadow:0 8px 26px #172b460a}
+.eyebrow{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:#3975bd;font-weight:900}
+h1{font-size:34px;line-height:1.12;margin:9px 0 12px;color:#101d30}.lead{color:#58677a;margin:0 0 20px;max-width:570px}
+.search{display:flex;gap:9px;margin-top:16px}.search input{flex:1;min-width:0;border:1px solid #cbd5e1;border-radius:8px;padding:13px;font-size:15px}.search button,.primary{border:0;border-radius:8px;background:#1769c2;color:#fff;padding:13px 18px;font-weight:800}
+.tools{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}.tool{background:#f5f8fc;border:1px solid #e2eaf4;border-radius:9px;padding:12px;font-weight:700;font-size:13px}
+h2{margin:0;font-size:23px}.market-head{display:flex;justify-content:space-between;align-items:center;margin:30px 0 12px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.stock{background:#fff;border:1px solid var(--line);border-radius:12px;padding:17px;min-height:140px}.stock strong{font-size:17px}.ticker{color:#6b7b8f;font-size:12px;font-weight:800}.price{font-size:25px;font-weight:900;margin:10px 0 4px}
+.ask-wrap{position:fixed;right:30px;bottom:24px;z-index:50;display:flex;flex-direction:column;align-items:flex-end;gap:12px}
+.ask{background:#102b4b;color:white;border:1px solid #31577f;border-radius:16px;padding:14px 18px;box-shadow:0 8px 25px #06132644;font-weight:850;display:flex;align-items:center;gap:11px;cursor:pointer}
+.ask-icon{width:39px;height:39px;border-radius:50%;background:#2879c8;display:grid;place-items:center;font-size:21px}
+.ask small{display:block;color:#c8d7ec;font-weight:500;font-size:12px}
+.bubble{width:min(365px,calc(100vw - 36px));background:#fff;border:1px solid #cbd9e8;border-radius:18px;padding:19px;box-shadow:0 16px 48px #071a3330;position:relative;transform-origin:88% 100%;animation:popIn .55s cubic-bezier(.2,.9,.25,1.15) both}
+.bubble:after{content:"";position:absolute;right:31px;bottom:-10px;width:18px;height:18px;background:#fff;border-right:1px solid #cbd9e8;border-bottom:1px solid #cbd9e8;transform:rotate(45deg)}
+@keyframes popIn{from{opacity:0;transform:translateY(12px) scale(.94)}to{opacity:1;transform:translateY(0) scale(1)}}
+.bubble-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:5px}.bubble-top strong{font-size:16px;color:#142a45}.bubble-top button{border:0;background:#eef3f8;color:#52657b;border-radius:50%;width:27px;height:27px;font-size:17px;cursor:pointer}
+.bubble p{margin:0 0 13px;color:#5d6c7d;font-size:13px}
+.choices{display:grid;gap:8px}.choice{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;padding:12px 13px;border:1px solid #dce6f1;border-radius:11px;background:#f7faff;color:#173454;text-align:left;font-size:14px;font-weight:800;cursor:pointer;transition:background .18s,border-color .18s,transform .18s}.choice:hover{background:#eaf3ff;border-color:#8bb9e8;transform:translateX(-2px)}.choice span:last-child{font-size:19px;color:#2879c8}
+.bubble.closed{display:none}.reopen{position:fixed;right:30px;bottom:24px;display:none}
+.note{font-size:12px;color:#718096;margin:18px 0 80px}
+@media(max-width:760px){header{align-items:flex-start;flex-direction:column}nav{gap:12px;flex-wrap:wrap}.hero{grid-template-columns:1fr}main{padding:0 14px;margin:18px auto}.cards{grid-template-columns:1fr}.ask-wrap{right:12px;bottom:12px}.bubble{width:min(365px,calc(100vw - 24px))}.reopen{right:12px;bottom:12px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="preview-bar">DESIGN PREVIEW ONLY · Separate from the live TechnoFront homepage</div>
+<header><div class="brand">TECHNO<span>FRONT</span></div><nav><a href="#market">Market Dashboard</a><a href="#growth">Growth Sectors</a><a href="#research">Advanced Research</a><a class="nav-cta" href="#check">Check Any Stock</a></nav></header>
+<main>
+<section class="hero">
+<div class="panel" id="check"><div class="eyebrow">Your market research starts here</div><h1>Welcome to TechnoFront</h1><p class="lead">Explore stocks, penny stocks and cryptocurrency markets with research tools gathered in one place.</p><strong>Check Any Stock</strong><div class="search"><input placeholder="Enter a company name or ticker" aria-label="Company or ticker"><button>Check Stock</button></div><div class="tools"><div class="tool">Price charts</div><div class="tool">Technical analysis</div><div class="tool">Company fundamentals</div><div class="tool">News &amp; market activity</div></div></div>
+<div class="panel" id="research"><div class="eyebrow">Market workspace</div><h2 style="margin:8px 0">Advanced Research</h2><p class="lead">Explore market activity, compare companies and use research tools to dig deeper.</p><div class="tools"><div class="tool">Stock comparison</div><div class="tool">Market screener</div><div class="tool">Company reports</div><div class="tool">Technical analysis</div></div></div>
+</section>
+<section id="market"><div class="market-head"><h2>Top Stocks to Watch</h2><span class="eyebrow">Illustrative preview</span></div><div class="cards"><div class="stock"><strong>Microsoft</strong><div class="ticker">NASDAQ: MSFT</div><div class="price">$—</div>Market data preview</div><div class="stock"><strong>NVIDIA</strong><div class="ticker">NASDAQ: NVDA</div><div class="price">$—</div>Market data preview</div><div class="stock"><strong>Shopify</strong><div class="ticker">NASDAQ: SHOP</div><div class="price">$—</div>Market data preview</div></div></section>
+<section class="panel" id="growth" style="margin-top:22px"><div class="eyebrow">Explore industries</div><h2 style="margin:8px 0">Growth Sectors</h2><p class="lead" style="margin-bottom:0">Explore industries and companies shaping tomorrow's markets.</p></section>
+<p class="note">This is a visual mockup. The search field and market cards are illustrative; the three welcome choices scroll to example sections on this preview page.</p>
+</main>
+<div class="ask-wrap" id="ask-wrap">
+<div class="bubble" id="welcome-bubble">
+<div class="bubble-top"><strong>What would you like to do next?</strong><button id="close-bubble" aria-label="Close welcome bubble">×</button></div>
+<p>Choose where you'd like to start. You can explore everything at your own pace.</p>
+<div class="choices">
+<button class="choice" data-target="check"><span>Check a stock</span><span>›</span></button>
+<button class="choice" data-target="growth"><span>Explore Growth Sectors</span><span>›</span></button>
+<button class="choice" data-target="research"><span>Advanced Research</span><span>›</span></button>
+</div>
+</div>
+<button class="ask" id="ask-button"><span class="ask-icon">✦</span><span>Ask Trader<small>Here to help you explore</small></span></button>
+</div>
+<button class="ask reopen" id="reopen-button"><span class="ask-icon">✦</span><span>Ask Trader</span></button>
+<script>
+const bubble=document.getElementById('welcome-bubble');
+document.getElementById('close-bubble').addEventListener('click',()=>{bubble.classList.add('closed');document.getElementById('reopen-button').style.display='flex'});
+document.getElementById('reopen-button').addEventListener('click',()=>{bubble.classList.remove('closed');document.getElementById('reopen-button').style.display='none'});
+document.getElementById('ask-button').addEventListener('click',()=>{bubble.classList.toggle('closed');document.getElementById('reopen-button').style.display=bubble.classList.contains('closed')?'flex':'none'});
+document.querySelectorAll('.choice').forEach(btn=>btn.addEventListener('click',()=>{document.getElementById(btn.dataset.target).scrollIntoView({behavior:'smooth',block:'center'})}));
+</script>
+</body>
+</html>
