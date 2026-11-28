@@ -1,7 +1,7 @@
 const { chromium } = require('playwright');
 
 const BASE = process.env.BASE_URL || 'https://technofront.org';
-const ROUTES = ['/us/', '/', '/fr/', '/es/', '/de/'];
+const ROUTES = ['/us/', '/', '/fr/', '/es/', '/de/', '/ar/'];
 
 (async () => {
   const browser = await chromium.launch({ headless: true });
@@ -19,8 +19,17 @@ const ROUTES = ['/us/', '/', '/fr/', '/es/', '/de/'];
       if (route !== '/us/') {
         await page.route('https://stockpilot-lookup.midochamass6699.workers.dev/**', async requestRoute => {
           const url = new URL(requestRoute.request().url());
-          if (url.searchParams.get('action') === 'quote') await requestRoute.abort();
-          else await requestRoute.continue();
+          if (url.searchParams.get('action') === 'quote') {
+            await requestRoute.abort();
+          } else if (url.searchParams.get('action') === 'search' && url.searchParams.get('q') === 'Acme Demo') {
+            await requestRoute.fulfill({
+              status: 200,
+              contentType: 'application/json',
+              body: JSON.stringify({ data: [{ symbol: 'ACME', name: 'Acme Demo', exchange: 'NASDAQ', country: 'United States' }] })
+            });
+          } else {
+            await requestRoute.continue();
+          }
         });
       }
       try {
@@ -87,7 +96,23 @@ const ROUTES = ['/us/', '/', '/fr/', '/es/', '/de/'];
           return text.includes('AAPL') && !text.includes('Loading…');
         }, route === '/us/', { timeout: 30000 });
 
-        console.log('PASS ' + route + ' terminal tabs, Apple resolver, chart embed injection, watchlist and practice entry');
+        // Exercise the visible Check Any Stock form and confirm it opens the chosen listing.
+        const quickForm = page.locator('#tf-company-quick-form,#tf-fr-company-form,#stock-check-entry').first();
+        await quickForm.waitFor({ state: 'visible', timeout: 15000 });
+        await quickForm.locator('input').first().fill(route === '/us/' ? 'Broadcom Inc.' : 'Acme Demo');
+        await quickForm.locator('button[type="submit"],button').first().click();
+        await page.waitForURL(/\\/stock-explorer\\.html\\?/i, { timeout: 25000 });
+        const opened = new URL(page.url());
+        const expectedSymbol = route === '/us/' ? 'NASDAQ:AVGO' : 'NASDAQ:ACME';
+        if (opened.searchParams.get('symbol') !== expectedSymbol) {
+          throw new Error('Check Any Stock opened ' + opened.searchParams.get('symbol') + ' instead of ' + expectedSymbol);
+        }
+        const compareInput = page.locator('#compare-symbol');
+        await compareInput.fill('Microsoft');
+        await page.locator('#compare-button').click();
+        await page.waitForFunction(() => (document.querySelector('#compare-status')?.textContent || '').includes('Comparison ready') || (document.querySelector('#compare-status')?.textContent || '').includes('Comparaison prête') || (document.querySelector('#compare-status')?.textContent || '').includes('Vergleich bereit') || (document.querySelector('#compare-status')?.textContent || '').includes('Comparación lista') || (document.querySelector('#compare-status')?.textContent || '').includes('المقارنة جاهزة'), null, { timeout: 15000 });
+
+        console.log('PASS ' + route + ' terminal tabs, unified stock search, comparison, chart embed injection, watchlist and practice entry');
       } catch (error) {
         failures.push(route + ': ' + (error && error.stack || error));
         console.error('FAIL ' + route + ': ' + (error && error.message || error));
