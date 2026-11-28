@@ -243,6 +243,7 @@
     target.searchParams.set('symbol', symbol);
     if (f.name) target.searchParams.set('name', f.name);
     target.searchParams.set('lang', language);
+    target.searchParams.set('region', region);
     status.textContent = t.direct;
     window.location.assign(target.toString());
   }
