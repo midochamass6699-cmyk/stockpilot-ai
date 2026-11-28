@@ -41,24 +41,28 @@ body{color:#fff} .hero p,.company,.radial-card p,.tool-note,.disclaimer{color:#c
 </main><aside class="side"><div class="radial-card"><h2>QUICK NAVIGATION</h2><p>Choose a research view. On desktop, the menu follows your pointer.</p><div class="radial" id="radial"><div class="radial-core">STOCK<br>TOOLS</div><button data-tool="chart">CHART</button><button data-tool="technicals">TECHNICALS</button><button data-tool="news">NEWS</button><button data-tool="fundamentals">FUNDAMENTALS</button><button data-tool="activity">TRADING</button><button data-tool="compare">COMPARE</button><button data-tool="report">FULL REPORT</button></div><div class="mobile-tools" id="mobile-tools"><button data-tool="chart">Chart</button><button data-tool="technicals">Technicals</button><button data-tool="news">News</button><button data-tool="fundamentals">Fundamentals</button><button data-tool="activity">Trading</button><button data-tool="compare">Compare</button><button data-tool="report">Full report</button></div><div class="tool-note" id="tool-note">Select a tool to jump directly to that part of the workspace.</div></div></aside></div>
 <script>
 (function(){
-const params=new URLSearchParams(location.search),raw=(params.get('symbol')||'NASDAQ:AAPL').toUpperCase(),name=params.get('name')||'',lang=(params.get('lang')||document.documentElement.lang||'en').slice(0,2);
+const params=new URLSearchParams(location.search),raw=(params.get('symbol')||'NASDAQ:AAPL').toUpperCase(),name=params.get('name')||'',lang=(params.get('lang')||document.documentElement.lang||'en').slice(0,2),regionParam=params.get('region')||'';
 const symbol=raw.includes(':')?raw:'NASDAQ:'+raw;const exchange=symbol.split(':')[0],ticker=symbol.split(':').slice(1).join(':');
 const labels={
 en:{back:'← Back to market home',eyebrow:'INTERACTIVE COMPANY WORKSPACE',headline:'Explore a stock from every angle.',sub:'Charts, technical signals, company fundamentals, news and market activity — in one focused workspace.',tools:'QUICK NAVIGATION',hint:'Choose a research view. On desktop, the menu follows your pointer.',loading:'Loading company data…',market:'MARKET DATA',compareTitle:'COMPARE WITH ANOTHER STOCK',comparePlaceholder:'Enter ticker or company name',compareButton:'Compare stocks',emptyCompare:'Enter a ticker or company name.',resolving:'Finding the listing…',noMatch:'No matching listing found. Try the exact ticker or EXCHANGE:TICKER.',sameStock:'Choose a different stock to compare.',compareReady:'Comparison ready: ',lookupError:'Stock search is unavailable. Try EXCHANGE:TICKER.'},
 fr:{back:'← Retour aux marchés',eyebrow:'ESPACE BOURSIER INTERACTIF',headline:'Explorez une action sous tous ses angles.',sub:'Graphiques, analyse technique, fondamentaux, actualités et activité boursière dans un seul espace.',tools:'NAVIGATION RAPIDE',hint:'Choisissez un volet de recherche. Sur ordinateur, le menu suit le pointeur.',loading:'Chargement des données…',market:'DONNÉES DE MARCHÉ',compareTitle:'COMPARER AVEC UNE AUTRE ACTION',comparePlaceholder:'Entrez un symbole ou un nom d’entreprise',compareButton:'Comparer les actions',emptyCompare:'Entrez un symbole ou un nom d’entreprise.',resolving:'Recherche du titre…',noMatch:'Aucun titre correspondant. Essayez le symbole exact ou BOURSE:SYMBOLE.',sameStock:'Choisissez une autre action pour la comparaison.',compareReady:'Comparaison prête : ',lookupError:'Recherche indisponible. Essayez BOURSE:SYMBOLE.'},
 de:{back:'← Zurück zum Markt',eyebrow:'INTERAKTIVER AKTIEN-ARBEITSPLATZ',headline:'Eine Aktie aus jedem Blickwinkel erkunden.',sub:'Charts, technische Analyse, Fundamentaldaten, Nachrichten und Handelsaktivität an einem Ort.',tools:'SCHNELLNAVIGATION',hint:'Wählen Sie eine Analyseansicht. Auf dem Desktop folgt das Menü dem Mauszeiger.',loading:'Unternehmensdaten werden geladen…',market:'MARKTDATEN',compareTitle:'MIT EINER WEITEREN AKTIE VERGLEICHEN',comparePlaceholder:'Ticker oder Unternehmensname eingeben',compareButton:'Aktien vergleichen',emptyCompare:'Ticker oder Unternehmensnamen eingeben.',resolving:'Börsenlisting wird gesucht…',noMatch:'Kein passendes Listing gefunden. Exakten Ticker oder BÖRSE:TICKER eingeben.',sameStock:'Bitte eine andere Aktie zum Vergleich auswählen.',compareReady:'Vergleich bereit: ',lookupError:'Aktien-Suche nicht verfügbar. BÖRSE:TICKER versuchen.'},
 es:{back:'← Volver al mercado',eyebrow:'ESPACIO BURSÁTIL INTERACTIVO',headline:'Explora una acción desde todos los ángulos.',sub:'Gráficos, análisis técnico, fundamentales, noticias y actividad bursátil en un solo espacio.',tools:'NAVEGACIÓN RÁPIDA',hint:'Elige una vista de análisis. En escritorio, el menú sigue el puntero.',loading:'Cargando datos de la empresa…',market:'DATOS DE MERCADO',compareTitle:'COMPARAR CON OTRA ACCIÓN',comparePlaceholder:'Introduce el ticker o el nombre de la empresa',compareButton:'Comparar acciones',emptyCompare:'Introduce un ticker o nombre de empresa.',resolving:'Buscando la cotización…',noMatch:'No se encontró una cotización. Prueba el ticker exacto o BOLSA:TICKER.',sameStock:'Elige otra acción para comparar.',compareReady:'Comparación lista: ',lookupError:'La búsqueda no está disponible. Prueba BOLSA:TICKER.'}
+,ar:{back:'← العودة إلى السوق',eyebrow:'مساحة تفاعلية لأبحاث الشركات',headline:'استكشف السهم من جميع الجوانب.',sub:'الرسوم البيانية والتحليل الفني والبيانات الأساسية والأخبار ونشاط التداول في مساحة واحدة.',tools:'التنقل السريع',hint:'اختر قسم البحث الذي تريد عرضه.',loading:'جارٍ تحميل بيانات الشركة…',market:'بيانات السوق',compareTitle:'قارن مع سهم آخر',comparePlaceholder:'أدخل رمز السهم أو اسم الشركة',compareButton:'مقارنة الأسهم',emptyCompare:'أدخل رمزاً أو اسم شركة.',resolving:'جارٍ البحث عن الإدراج…',noMatch:'لم يتم العثور على إدراج مطابق. جرّب الرمز الدقيق أو EXCHANGE:TICKER.',sameStock:'اختر سهماً مختلفاً للمقارنة.',compareReady:'المقارنة جاهزة: ',lookupError:'البحث غير متاح. جرّب EXCHANGE:TICKER.'}
 };
 const L=labels[lang]||labels.en;
 const backLink=document.getElementById('back-link');
-let marketPath=lang==='fr'?'/fr/':'/';
+let marketPath=regionParam==='us'?'/us/':({fr:'/fr/',de:'/de/',es:'/es/',ar:'/ar/'}[lang]||'/');
 try{
   const source=new URL(document.referrer);
   if(source.origin===location.origin){
     if(source.pathname.startsWith('/us/'))marketPath='/us/';
     else if(source.pathname.startsWith('/fr/'))marketPath='/fr/';
+    else if(source.pathname.startsWith('/de/'))marketPath='/de/';
+    else if(source.pathname.startsWith('/es/'))marketPath='/es/';
+    else if(source.pathname.startsWith('/ar/'))marketPath='/ar/';
     else if(source.pathname==='/'||source.pathname==='/index.html')marketPath='/';
-  }else if(lang==='en'&&name)marketPath='/us/';
+  }
 }catch(_){}
 backLink.href=marketPath+'#market-terminal';
 backLink.textContent=lang==='fr'?'← Retour à l’analyse des marchés':'← Back to Market Data Analysis';document.getElementById('eyebrow').textContent=L.eyebrow;document.getElementById('headline').textContent=L.headline;document.getElementById('subhead').textContent=L.sub;document.querySelector('.radial-card h2').textContent=L.tools;document.querySelector('.radial-card p').textContent=L.hint;document.getElementById('market-tag').textContent=L.market;document.querySelector('#compare-panel h2').textContent=L.compareTitle;document.getElementById('compare-symbol').placeholder=L.comparePlaceholder;document.getElementById('compare-button').textContent=L.compareButton;document.getElementById('compare-symbol').setAttribute('aria-label',L.comparePlaceholder);document.getElementById('symbol-label').textContent=symbol;document.getElementById('company-label').textContent=name||L.loading;document.title=ticker+' | StockPilot AI';
@@ -111,26 +115,14 @@ async function runComparison(){
  if(!q){compareStatus.textContent=L.emptyCompare;compareInput.focus();return;}
  compareButton.disabled=true;compareStatus.textContent=L.resolving;
  try{
-  if(q.includes(':')){
-   const resolved=q.toUpperCase();
-   renderComparison(resolved,resolved.split(':').pop());
-   return;
-  }
-  const u=new URL('https://stockpilot-lookup.midochamass6699.workers.dev');
-  u.searchParams.set('action','search');u.searchParams.set('q',q);
-  const res=await fetch(u,{cache:'no-store'});
-  if(!res.ok)throw new Error(L.lookupError);
-  const data=await res.json(),matches=Array.isArray(data.data)?data.data:[];
-  if(!matches.length)throw new Error(L.noMatch);
-  const norm=v=>String(v||'').toUpperCase().replace(/[.,]/g,' ').replace(/\\s+/g,' ').trim();
-  const exactTicker=matches.find(x=>norm(x.symbol||x.ticker)===norm(q));
-  const exactName=matches.find(x=>norm(x.name||x.instrument_name||x.company_name)===norm(q));
-  const found=exactTicker||exactName||(matches.length===1?matches[0]:null);
-  if(!found)throw new Error(L.noMatch+' '+matches.slice(0,4).map(x=>(x.name||x.instrument_name||x.company_name||'Company')+' ('+(x.symbol||x.ticker||'?')+')').join(', '));
-  const resolved=getTradingViewSymbol(found);
-  renderComparison(resolved,(found.name||found.instrument_name||found.company_name||found.symbol));
- }catch(err){compareStatus.textContent=err.message||L.lookupError;document.getElementById('compare-widget').replaceChildren();}
- finally{compareButton.disabled=false;}
+  if(typeof window.StockPilotResolveSymbol!=='function')throw new Error(L.lookupError);
+  const resolved=await window.StockPilotResolveSymbol(q);
+  const displayName=q.includes(':')?resolved.split(':').slice(1).join(':'):q;
+  renderComparison(resolved,displayName);
+ }catch(err){
+  compareStatus.textContent=(err&&err.message)||L.lookupError;
+  document.getElementById('compare-widget').replaceChildren();
+ }finally{compareButton.disabled=false;}
 }
 compareButton.addEventListener('click',runComparison);
 compareInput.addEventListener('keydown',event=>{if(event.key==='Enter'){event.preventDefault();runComparison();}});
