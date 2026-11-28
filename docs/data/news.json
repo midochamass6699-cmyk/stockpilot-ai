@@ -1,7 +1,7 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-11-28T16:17:02.721062+00:00",
+  "fetched_at": "2026-11-28T17:17:47.516043+00:00",
   "updated_sections": [
     "crypto"
   ],
@@ -103,6 +103,27 @@
     ],
     "crypto": [
       {
+        "title": "Guyanese gold smuggled to Venezuela as tether payments bypass banking system – intl report",
+        "url": "https://kaieteurnewsonline.com/2026/11/28/guyanese-gold-smuggled-to-venezuela-as-tether-payments-bypass-banking-system-intl-report/",
+        "source": "kaieteurnewsonline.com",
+        "published": "20261128T164500Z",
+        "language": "English"
+      },
+      {
+        "title": "Voter turnout surged in many states in the midterms , but not in Arkansas",
+        "url": "https://www.gilmermirror.com/2026/11/28/voter-turnout-surged-in-many-states-in-the-midterms-but-not-in-arkansas/",
+        "source": "gilmermirror.com",
+        "published": "20261128T164500Z",
+        "language": "English"
+      },
+      {
+        "title": "The Tech Market Correction Is Over , According to Morgan Stanley . Here Are 2 Crypto Stocks to Watch in 2027 .",
+        "url": "https://www.fool.com/investing/2026/11/28/the-tech-market-correction-is-over-according-to-mo/?source=iedfolrf0000001",
+        "source": "fool.com",
+        "published": "20261128T161500Z",
+        "language": "English"
+      },
+      {
         "title": "ED widens net in Rs 7 - Cr Oswal fraud , charges 7 accused",
         "url": "https://avenuemail.in/ed-files-supplementary-charge-sheet-against-seven-in-oswal-digital-arrest-case/",
         "source": "avenuemail.in",
@@ -114,13 +135,6 @@
         "url": "https://westcentralonline.com/articles/scammers-coaching-victims-to-lie-to-banks-to-bypass-fraud-warnings-alberta-regulator-warns",
         "source": "westcentralonline.com",
         "published": "20261128T153000Z",
-        "language": "English"
-      },
-      {
-        "title": "International Financial Centre registers first 13 companies",
-        "url": "https://timesofoman.com/article/179682-international-financial-centre-registers-first-13-companies",
-        "source": "timesofoman.com",
-        "published": "20261128T151500Z",
         "language": "English"
       },
       {
@@ -138,23 +152,9 @@
         "language": "English"
       },
       {
-        "title": "GTA gun - for - hire network linked to home invasions",
-        "url": "https://www.thepeterboroughexaminer.com/news/ontario/alleged-toronto-area-gun-for-hire-network-linked-to-detailed-home-invasion-plots/article_72d03a5d-968f-53db-af55-e67b569d7611.html",
-        "source": "thepeterboroughexaminer.com",
-        "published": "20261128T144500Z",
-        "language": "English"
-      },
-      {
         "title": "Reader View : The holiday deals worth a second look – Troy Record",
         "url": "https://www.troyrecord.com/2026/11/28/readers-view-the-holiday-deals-worth-a-second-look/",
         "source": "troyrecord.com",
-        "published": "20261128T141500Z",
-        "language": "English"
-      },
-      {
-        "title": "Sun calls for Trump - linked token delisting",
-        "url": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted",
-        "source": "cointelegraph.com",
         "published": "20261128T141500Z",
         "language": "English"
       },
