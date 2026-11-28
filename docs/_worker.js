@@ -63,6 +63,16 @@ export default {
     if (!html.includes("/assets/privacy-consent.js")) {
       html = html.replace(/<\/head>/i, '<script defer src="/assets/privacy-consent.js"></script>\n</head>');
     }
+    // Add the supplied TechnoFront edge integration site-wide.
+    // Keep the image fallback in the body: an img-only noscript block is invalid in head.
+    if (!html.includes("k65ftpmjsgqpup6r105oxn.edgecompute.app")) {
+      const edgeHead = '<script src="https://k65ftpmjsgqpup6r105oxn.edgecompute.app" async></script>\\n' +
+        '<link rel="stylesheet" href="https://k65ftpmjsgqpup6r105oxn.edgecompute.app/theme.css">\\n' +
+        '<link rel="search" type="application/opensearchdescription+xml" title="Search" href="https://k65ftpmjsgqpup6r105oxn.edgecompute.app/opensearch.xml">\\n';
+      html = html.replace(/<\\/head>/i, edgeHead + '</head>');
+      html = html.replace(/<body([^>]*)>/i, '<body$1>\\n<noscript><img src="https://k65ftpmjsgqpup6r105oxn.edgecompute.app/badge.gif" alt="TechnoFront"></noscript>');
+    }
+
     // Add the shared Technofront visual theme to site pages without changing page content.
     // Preview-only mockups and the installable PWA keep their dedicated presentation.
     if (!/^\/(?:design-preview|preview|preview-phone)(?:\.html)?\/?$/i.test(url.pathname) && !url.pathname.startsWith("/app/") && !html.includes("technofront-theme.css")) {
