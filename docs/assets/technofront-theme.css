@@ -85,28 +85,40 @@ html body .topbar .navlinks .nav-cta,html body .topbar .nav-cta{
 html body .topbar .nav-toggle span{background:#18334d!important}
 
 
-/* Banner photographs live INSIDE the fixed panels so overflow clipping cannot hide them. */
-@media (min-width:761px){
-  #free-left-banner .tf-edge-inner::before,
-  #free-right-banner .tf-edge-inner::before{
+/* Header-side photographs: sit in the outer header gutters, never inside the vertical banners. */
+@media (min-width:1500px){
+  html body .topbar{
+    position:relative!important;
+    isolation:isolate;
+  }
+  html body .topbar::before,
+  html body .topbar::after{
     content:"";
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
     display:block;
-    flex:0 0 50px;
-    width:100%;
-    min-height:50px;
-    margin:0 0 12px;
+    width:clamp(72px,calc((100vw - 1280px)/2 - 28px),142px);
+    height:64px;
+    border:1px solid rgba(41,70,107,.42);
+    border-radius:9px;
     background-size:cover;
     background-position:center;
     background-repeat:no-repeat;
-    border:1px solid rgba(41,70,107,.75);
-    border-radius:9px;
-    box-shadow:0 4px 12px rgba(7,17,31,.18);
-    box-sizing:border-box;
+    box-shadow:0 3px 10px rgba(7,17,31,.14);
+    pointer-events:none;
+    z-index:1;
   }
-  #free-left-banner .tf-edge-inner::before{
+  html body .topbar::before{
+    left:12px;
     background-image:url("https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=520&q=82");
   }
-  #free-right-banner .tf-edge-inner::before{
+  html body .topbar::after{
+    right:12px;
     background-image:url("https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=520&q=82");
+  }
+  html body .topbar>nav{
+    position:relative;
+    z-index:2;
   }
 }
