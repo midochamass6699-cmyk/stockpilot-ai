@@ -83,3 +83,28 @@ html body .topbar .navlinks .nav-cta,html body .topbar .nav-cta{
   border:1px solid #2879c7!important;
 }
 html body .topbar .nav-toggle span{background:#18334d!important}
+
+
+/* Realistic photographic caps for the two existing desktop edge banners.
+   Decorative only: keep banner position, width, content and mobile behavior unchanged. */
+@media (min-width:761px){
+  #free-left-banner .tf-edge-heading::before,
+  #free-right-banner .tf-edge-heading::before{
+    content:"";
+    display:block;
+    width:calc(100% + 26px);
+    height:clamp(92px,8.5vw,132px);
+    margin:-16px -13px 12px;
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    border-radius:13px 13px 0 0;
+    box-shadow:inset 0 -18px 22px rgba(4,17,34,.18);
+  }
+  #free-left-banner .tf-edge-heading::before{
+    background-image:url("https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=520&q=82");
+  }
+  #free-right-banner .tf-edge-heading::before{
+    background-image:url("https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=520&q=82");
+  }
+}
