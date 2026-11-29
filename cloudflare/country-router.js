@@ -93,6 +93,29 @@ export default {
     }
 
     const pagePath = url.pathname.replace(/index\.html$/i, "").replace(/\/$/, "") || "/";
+    // Add a restrained gold edge glow to the Check Any Stock field on every language homepage.
+    if (["/", "/fr", "/es", "/de", "/us", "/ar"].includes(pagePath) && !html.includes("tf-check-stock-gold-glow-v1")) {
+      const goldInputStyle = `<style id="tf-check-stock-gold-glow-v1">
+.tf-company-quick-form input[type="search"]{
+  border:1.5px solid #d6a83f!important;
+  box-shadow:0 0 0 1px rgba(232,190,83,.22),0 0 7px rgba(224,174,55,.28),inset 0 0 0 1px rgba(255,245,205,.3)!important;
+  animation:tfStockGoldGlow 4.8s ease-in-out infinite;
+  transition:border-color .25s ease,box-shadow .25s ease;
+}
+.tf-company-quick-form input[type="search"]:focus{
+  border-color:#f0c65b!important;
+  box-shadow:0 0 0 2px rgba(232,190,83,.2),0 0 11px rgba(224,174,55,.42),inset 0 0 0 1px rgba(255,245,205,.45)!important;
+  outline:none;
+}
+@keyframes tfStockGoldGlow{
+  0%,100%{box-shadow:0 0 0 1px rgba(232,190,83,.2),0 0 6px rgba(224,174,55,.22),inset 0 0 0 1px rgba(255,245,205,.28)}
+  50%{box-shadow:0 0 0 1.3px rgba(232,190,83,.32),0 0 9px rgba(224,174,55,.34),inset 0 0 0 1px rgba(255,245,205,.38)}
+}
+@media(prefers-reduced-motion:reduce){.tf-company-quick-form input[type="search"]{animation:none}}
+</style>`;
+      html = html.replace(/<\\/head>/i, goldInputStyle + "\\n</head>");
+    }
+
 
     // Add Statcounter to every HTML page served by this domain.
     // Keep existing page-level copies, and avoid adding a duplicate tracker.
