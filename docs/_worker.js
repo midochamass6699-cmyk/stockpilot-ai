@@ -109,7 +109,7 @@ export default {
 }
 @media(prefers-reduced-motion:reduce){.tf-company-quick-form input[type="search"]{animation:none}}
 </style>`;
-      html = html.replace(/<\\/head>/i, goldInputStyle + "\\n</head>");
+      html = html.replace(/<\/head>/i, goldInputStyle + "\n</head>");
     }
 
     // Show the Ask Trader welcome bubble on the six localized homepages only.
