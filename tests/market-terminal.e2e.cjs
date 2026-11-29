@@ -78,7 +78,12 @@ const ROUTES = ['/us/', '/', '/fr/', '/es/', '/de/', '/ar/'];
         await page.locator('#sp-terminal-watch-list').getByText('AAPL', { exact: true }).waitFor({ timeout: 10000 });
 
         await page.locator('#market-terminal [data-sp-tool="1"]').click();
-        await page.locator('#sp-terminal-live-screener iframe').first().waitFor({ state: 'attached', timeout: 30000 });
+        const liveScreener = page.locator('#sp-terminal-live-screener');
+        await liveScreener.waitFor({ state: 'visible', timeout: 10000 });
+        // Third-party TradingView may not finish creating its iframe in CI.
+        // Verify our page mounted the embed request without making the test
+        // depend on TradingView's external availability.
+        await liveScreener.locator('script[src*="tradingview"]').waitFor({ state: 'attached', timeout: 10000 });
         await page.locator('#sp-terminal-screen-search').fill('');
         await page.locator('#sp-terminal-screen-results .sp-terminal-tool-card').first().waitFor({ state: 'visible', timeout: 15000 });
         await page.locator('#market-terminal [data-sp-tool="2"]').click();
@@ -107,7 +112,12 @@ const ROUTES = ['/us/', '/', '/fr/', '/es/', '/de/', '/ar/'];
         await quickForm.waitFor({ state: 'visible', timeout: 15000 });
         await quickForm.locator('input').first().fill(route === '/us/' ? 'Broadcom Inc.' : 'Acme Demo');
         await quickForm.locator('button[type="submit"],button').first().click();
-        await page.waitForURL(/\/stock-explorer\.html\?/i, { timeout: 25000 });
+        // Company-name search presents a match list; select the best match
+        // before expecting navigation to the stock research page.
+        const matchButton = page.locator('#stock-check-entry [role="status"] button').first();
+        await matchButton.waitFor({ state: 'visible', timeout: 20000 });
+        await matchButton.click();
+        await page.waitForURL(/\/stock-explorer\.html\?/i, { waitUntil: 'domcontentloaded', timeout: 25000 });
         const opened = new URL(page.url());
         const expectedSymbol = route === '/us/' ? 'NASDAQ:AVGO' : 'NASDAQ:ACME';
         if (opened.searchParams.get('symbol') !== expectedSymbol) {
