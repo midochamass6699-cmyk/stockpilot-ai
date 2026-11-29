@@ -114,7 +114,7 @@ async function resolveComparisonSymbol(query){
   try{return await window.StockPilotResolveSymbol(q);}catch(_){}
  }
  if(q.includes(':')){
-  const parts=q.split(':');if(parts.length===2&&/^[A-Z0-9.\\-^]+$/i.test(parts[1]))return parts[0].toUpperCase()+':'+parts[1].toUpperCase();
+  const parts=q.split(':');if(parts.length===2&&/^[A-Z0-9.^-]+$/i.test(parts[1]))return parts[0].toUpperCase()+':'+parts[1].toUpperCase();
  }
  const key=q.toUpperCase().replace(/[^A-Z0-9]+/g,' ').trim();
  const aliases={
@@ -123,7 +123,7 @@ async function resolveComparisonSymbol(query){
   'META':['NASDAQ:META'],'FACEBOOK':['NASDAQ:META'],'TESLA':['NASDAQ:TSLA'],
   'BOMBARDIER':['TSX:BBD.B'],'AIR CANADA':['TSX:AC'],'DELTA':['NYSE:DAL'],
   'DELTA AIR':['NYSE:DAL'],'DELTA AIR LINES':['NYSE:DAL'],'TELUS':['TSX:T','NYSE:TU'],
-  'SHOPIFY':['TSX:SHOP','NYSE:SHOP'],'ROYAL BANK OF CANADA':['TSX:RY','NYSE:RY'],
+  'SHOPIFY':['TSX:SHOP','NASDAQ:SHOP'],'ROYAL BANK OF CANADA':['TSX:RY','NYSE:RY'],
   'RBC':['TSX:RY','NYSE:RY'],'TD BANK':['TSX:TD','NYSE:TD'],
   'TORONTO DOMINION BANK':['TSX:TD','NYSE:TD'],'BANK OF NOVA SCOTIA':['TSX:BNS','NYSE:BNS'],
   'SCOTIABANK':['TSX:BNS','NYSE:BNS'],'ENBRIDGE':['TSX:ENB','NYSE:ENB'],
@@ -133,7 +133,7 @@ async function resolveComparisonSymbol(query){
   const choices=aliases[key];
   return choices.find(x=>regionParam==='us'?/^(NASDAQ|NYSE|AMEX):/.test(x):/^TSX:/.test(x))||choices[0];
  }
- if(/^[A-Z0-9.\\-^]{1,15}$/i.test(q))return (regionParam==='us'?'NASDAQ:':'TSX:')+q.toUpperCase();
+ if(/^[A-Z0-9.^-]{1,15}$/i.test(q))return (regionParam==='us'?'NASDAQ:':'TSX:')+q.toUpperCase();
  const url=new URL('https://stockpilot-lookup.midochamass6699.workers.dev/');
  url.searchParams.set('action','search');url.searchParams.set('q',q);
  const response=await fetch(url.toString(),{headers:{Accept:'application/json'},cache:'no-store'});
