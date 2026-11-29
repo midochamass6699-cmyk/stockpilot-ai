@@ -130,7 +130,7 @@ export default {
   .tf-company-quick-form input{animation:none}
 }
 </style>`;
-      html = html.replace(/<\\/head>/i, goldInputStyle + "\\n</head>");
+      html = html.replace(/<\/head>/i, goldInputStyle + "\n</head>");
     }
 
     // Add Statcounter to every HTML page served by this domain.
