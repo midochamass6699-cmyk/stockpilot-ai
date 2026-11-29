@@ -88,6 +88,30 @@ export default {
     }
 
 
+    // Add a restrained gold edge glow to the Check Any Stock input on every localized homepage.
+    // The slow, low-intensity pulse keeps the field noticeable without distracting from the page.
+    if (["/", "/fr", "/es", "/de", "/us", "/ar"].includes(pagePath) && !html.includes("tf-check-stock-gold-glow-v1")) {
+      const goldInputStyle = `<style id="tf-check-stock-gold-glow-v1">
+.tf-company-quick-form input[type="search"]{
+  border:1.5px solid #d6a83f!important;
+  box-shadow:0 0 0 1px rgba(232,190,83,.28),0 0 9px rgba(224,174,55,.34),inset 0 0 0 1px rgba(255,245,205,.35)!important;
+  animation:tfStockGoldGlow 4.8s ease-in-out infinite;
+  transition:border-color .25s ease,box-shadow .25s ease;
+}
+.tf-company-quick-form input[type="search"]:focus{
+  border-color:#f0c65b!important;
+  box-shadow:0 0 0 2px rgba(232,190,83,.22),0 0 13px rgba(224,174,55,.48),inset 0 0 0 1px rgba(255,245,205,.5)!important;
+  outline:none;
+}
+@keyframes tfStockGoldGlow{
+  0%,100%{box-shadow:0 0 0 1px rgba(232,190,83,.22),0 0 7px rgba(224,174,55,.25),inset 0 0 0 1px rgba(255,245,205,.3)}
+  50%{box-shadow:0 0 0 1.5px rgba(232,190,83,.38),0 0 11px rgba(224,174,55,.4),inset 0 0 0 1px rgba(255,245,205,.42)}
+}
+@media(prefers-reduced-motion:reduce){.tf-company-quick-form input[type="search"]{animation:none}}
+</style>`;
+      html = html.replace(/<\\/head>/i, goldInputStyle + "\\n</head>");
+    }
+
     // Show the Ask Trader welcome bubble on the six localized homepages only.
     const homepagePaths = ["/", "/us", "/fr", "/es", "/de", "/ar"];
     if (homepagePaths.includes(pagePath) && !html.includes("tf-ask-trader-welcome-v1")) {
