@@ -1,7 +1,7 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-11-29T18:34:11.397816+00:00",
+  "fetched_at": "2026-11-29T19:43:15.185882+00:00",
   "updated_sections": [
     "penny",
     "crypto"
@@ -95,145 +95,96 @@
     ],
     "penny": [
       {
-        "title": "Billionaire Steve Cohen 10 Biggest New Buys for 2027",
-        "url": "https://www.insidermonkey.com/news/billionaire-steve-cohens-10-biggest-new-buys-for-2027-1871371/",
-        "source": "insidermonkey.com",
-        "published": "20261129T163000Z",
-        "language": "English"
-      },
-      {
-        "title": "10 Energy Stocks Jim Cramer Likes - Insider Monkey",
-        "url": "https://www.insidermonkey.com/news/10-energy-stocks-jim-cramer-likes-1871491/",
-        "source": "insidermonkey.com",
-        "published": "20261129T163000Z",
-        "language": "English"
-      },
-      {
-        "title": "10 Best Nuclear Power Stocks to Buy for 2027",
-        "url": "https://www.insidermonkey.com/news/10-best-nuclear-power-stocks-to-buy-for-2027-1871153/",
-        "source": "insidermonkey.com",
-        "published": "20261129T163000Z",
-        "language": "English"
-      },
-      {
-        "title": "10 Best Nancy Pelosi Stocks to Buy for 2027",
-        "url": "https://www.insidermonkey.com/news/10-best-nancy-pelosi-stocks-to-buy-for-2027-1871457/",
-        "source": "insidermonkey.com",
-        "published": "20261129T163000Z",
-        "language": "English"
-      },
-      {
-        "title": "10 Safest Stocks to Buy for 2027 According to Bill Gate Portfolio",
-        "url": "https://www.insidermonkey.com/news/10-safest-stocks-to-buy-for-2027-according-to-bill-gates-portfolio-1871205/",
-        "source": "insidermonkey.com",
-        "published": "20261129T163000Z",
-        "language": "English"
-      },
-      {
         "title": "Trump Rescheduling Push Wont Save Canopy Growth . Europe Might .",
         "url": "https://www.fool.com/investing/2026/11/29/trumps-rescheduling-push-wont-save-canopy-growth-europe-might/",
         "source": "fool.com",
         "published": "20261129T124500Z",
         "language": "English"
-      },
-      {
-        "title": "4 ETFs Im Holding for the Next 20 Years -- Even If the Market Crashes",
-        "url": "https://www.fool.com/investing/2026/11/28/4-etfs-holding-for-next-20-years-even-if-market-crashes/?source=iedfolrf0000001",
-        "source": "fool.com",
-        "published": "20261128T191500Z",
-        "language": "English"
-      },
-      {
-        "title": "₹50 , 000 vs ₹1 lakh vs ₹2 lakh monthly salary : How differently should you invest at each income level ? Plan by expert",
-        "url": "https://www.livemint.com/money/personal-finance/50000-vs-1-lakh-vs-2-lakh-monthly-salary-how-differently-should-you-invest-at-each-income-level-plan-by-expert-11795885545895.html",
-        "source": "livemint.com",
-        "published": "20261128T191500Z",
-        "language": "English"
       }
     ],
     "crypto": [
       {
-        "title": "CESTAT Kolkata sets aside confiscation of 3 kg gold worth ₹81 . 5 lakh over delayed Customs notice : Here what happened",
-        "url": "https://www.livemint.com/news/india/cestat-kolkata-sets-aside-confiscation-of-3-kg-gold-worth-81-5-lakh-over-delayed-customs-notice-heres-what-happened-11795965756794.html",
-        "source": "livemint.com",
-        "published": "20261129T174500Z",
+        "title": "Samsung Plans First Humanoid Robot Debut",
+        "url": "https://veropatriot.iheart.com/content/2026-11-29-samsung-plans-first-humanoid-robot-debut/",
+        "source": "veropatriot.iheart.com",
+        "published": "20261129T191500Z",
         "language": "English"
       },
       {
-        "title": "Nancy Guthrie : Mother of NBC Today Show host has been missing for 300 days",
-        "url": "https://www.fox5ny.com/news/nancy-guthrie-mother-nbc-today-show-host-has-been-missing-300-days",
-        "source": "fox5ny.com",
-        "published": "20261129T174500Z",
+        "title": "Tiny Caribbean island turns to Bitcoin tycoon to help save its economy as citizenship program ends",
+        "url": "http://www.leadertelegram.com/news/world/tiny-caribbean-island-turns-to-bitcoin-tycoon-to-help-save-its-economy-as-citizenship-program/article_e00599bd-3cda-54d1-be43-2d459052f4a8.html",
+        "source": "leadertelegram.com",
+        "published": "20261129T191500Z",
         "language": "English"
       },
       {
-        "title": "Trump Family - Backed Crypto Token Crashes 50 % Overnight After Investors Already Lost 90 % of Its Value",
-        "url": "https://www.aol.com/articles/trumps-family-backed-crypto-token-150906000.html",
-        "source": "aol.com",
-        "published": "20261129T164500Z",
+        "title": "30 Under 30 Hall Of Shame from Forbes",
+        "url": "https://matr.net/news/30-under-30-hall-of-shame-from-forbes/",
+        "source": "matr.net",
+        "published": "20261129T191500Z",
         "language": "English"
       },
       {
-        "title": "Kevin OLeary has a new take on Jordan cards , stocks and Bitcoin",
-        "url": "https://www.aol.com/articles/kevin-oleary-jordan-cards-stocks-130700000.html",
-        "source": "aol.com",
-        "published": "20261129T164500Z",
+        "title": "Samsung Plans First Humanoid Robot Debut | NewsRadio 630 WLAP",
+        "url": "https://wlap.iheart.com/content/2026-11-29-samsung-plans-first-humanoid-robot-debut/",
+        "source": "wlap.iheart.com",
+        "published": "20261129T191500Z",
         "language": "English"
       },
       {
-        "title": "Trump Family Crypto Token Suffers Brutal Overnight Crash",
-        "url": "https://www.thedailybeast.com/trump-familys-crypto-token-suffers-brutal-overnight-crash",
-        "source": "thedailybeast.com",
-        "published": "20261129T164500Z",
+        "title": "Tiny Caribbean island turns to Bitcoin tycoon to help save its economy as citizenship program ends – Winnipeg Free Press",
+        "url": "https://www.winnipegfreepress.com/business/2026/11/29/tiny-caribbean-island-turns-to-bitcoin-tycoon-to-help-save-its-economy-as-citizenship-program-ends",
+        "source": "winnipegfreepress.com",
+        "published": "20261129T191500Z",
         "language": "English"
       },
       {
-        "title": "AguilaTrades Adds About 206 . 59 BTC , Taking Its Bitcoin ( BTC ) Long to 1 , 419 . 85 BTC",
-        "url": "https://econotimes.com/AguilaTrades-Adds-About-206-59-BTC-Taking-Its-Bitcoin-BTC-Long-to-1-419-85-BTC-1781508",
-        "source": "econotimes.com",
-        "published": "20261129T164500Z",
+        "title": "Samsung Plans First Humanoid Robot Debut | News Radio 1410 AM & 100 . 9 FM",
+        "url": "https://newsradio1410.iheart.com/content/2026-11-29-samsung-plans-first-humanoid-robot-debut/",
+        "source": "newsradio1410.iheart.com",
+        "published": "20261129T191500Z",
         "language": "English"
       },
       {
-        "title": "Golden Knights beat Canadiens 6 - 2 behind Karlsson hat trick",
-        "url": "https://econotimes.com/Golden-Knights-beat-Canadiens-6-2-behind-Karlsson-hat-trick-1781519",
-        "source": "econotimes.com",
-        "published": "20261129T164500Z",
+        "title": "Trump - backed World Liberty blames Binance after crypto coin loses half its value",
+        "url": "https://seekingalpha.com/news/4677134-trump-backed-world-liberty-blames-binance-after-crypto-coin-loses-half-its-value",
+        "source": "seekingalpha.com",
+        "published": "20261129T191500Z",
         "language": "English"
       },
       {
-        "title": "Here what experts say about what to look out for with Cyber Monday deals",
-        "url": "https://www.aol.com/articles/experts-look-cyber-monday-deals-135546000.html",
-        "source": "aol.com",
-        "published": "20261129T164500Z",
+        "title": "Bitcoin Price : $257M in Shorts at Risk Above $59 , 900",
+        "url": "https://www.newsbtc.com/news/bitcoin/bitcoin-price-short-liquidation-risk/",
+        "source": "newsbtc.com",
+        "published": "20261129T184500Z",
         "language": "English"
       },
       {
-        "title": "ERCOT Plan Could Restrict Riot Texas Bitcoin Mine if Group Demand Reaches About 2 , 500 MW",
-        "url": "https://econotimes.com/ERCOT-Plan-Could-Restrict-Riot-s-Texas-Bitcoin-Mine-if-Group-Demand-Reaches-About-2-500-MW-1781515",
-        "source": "econotimes.com",
-        "published": "20261129T164500Z",
+        "title": "The MoA Week In Review – OT 2026 - 265 – Moon of Alabama",
+        "url": "https://www.moonofalabama.org/2026/11/the-moa-week-in-review-ot-2026-265.html",
+        "source": "moonofalabama.org",
+        "published": "20261129T184500Z",
         "language": "English"
       },
       {
-        "title": "Trump Family - Backed WLFI Token Plunges 50 % Overnight After Losing More Than 90 % of Its Peak Value",
-        "url": "https://radaronline.com/p/trumps-family-backed-crypto-crashes-overnight-investors-lost-value/",
-        "source": "radaronline.com",
-        "published": "20261129T163000Z",
+        "title": "Samsung Plans First Humanoid Robot Debut | Newsradio 600 KOGO",
+        "url": "https://kogo.iheart.com/content/2026-11-29-samsung-plans-first-humanoid-robot-debut/",
+        "source": "kogo.iheart.com",
+        "published": "20261129T184500Z",
         "language": "English"
       },
       {
-        "title": "Derby fishmonger sacked after calling police on boss over heavy metal festival ticket row",
-        "url": "https://www.derbytelegraph.co.uk/news/derby-news/derby-fishmonger-sacked-after-calling-11259532",
-        "source": "derbytelegraph.co.uk",
-        "published": "20261129T161500Z",
+        "title": "Samsung Plans First Humanoid Robot Debut | News Radio 920 AM & 104 . 7 FM",
+        "url": "https://newsradiori.iheart.com/content/2026-11-29-samsung-plans-first-humanoid-robot-debut/",
+        "source": "newsradiori.iheart.com",
+        "published": "20261129T184500Z",
         "language": "English"
       },
       {
-        "title": "Sam Bankman - Fried tries to blame everyone but himself for FTX crypto - crash in new doc",
-        "url": "https://nypost.com/2026/11/29/business/sam-bankman-fried-tries-to-blame-everyone-but-himself-for-ftx-crypto-crash-in-new-doc/",
-        "source": "nypost.com",
-        "published": "20261129T144500Z",
+        "title": "Samsung Plans First Humanoid Robot Debut | NewsRadio 1360 KKTX",
+        "url": "https://1360kktx.iheart.com/content/2026-11-29-samsung-plans-first-humanoid-robot-debut/",
+        "source": "1360kktx.iheart.com",
+        "published": "20261129T184500Z",
         "language": "English"
       }
     ]
