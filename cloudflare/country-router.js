@@ -93,29 +93,45 @@ export default {
     }
 
     const pagePath = url.pathname.replace(/index\.html$/i, "").replace(/\/$/, "") || "/";
-    // Add a restrained gold edge glow to the Check Any Stock field on every language homepage.
-    if (["/", "/fr", "/es", "/de", "/us", "/ar"].includes(pagePath) && !html.includes("tf-check-stock-gold-glow-v1")) {
-      const goldInputStyle = `<style id="tf-check-stock-gold-glow-v1">
-.tf-company-quick-form input[type="search"]{
-  border:1.5px solid #d6a83f!important;
-  box-shadow:0 0 0 1px rgba(232,190,83,.22),0 0 7px rgba(224,174,55,.28),inset 0 0 0 1px rgba(255,245,205,.3)!important;
-  animation:tfStockGoldGlow 4.8s ease-in-out infinite;
-  transition:border-color .25s ease,box-shadow .25s ease;
+    // Animate a restrained golden highlight travelling around the Check Any Stock input on every language homepage.
+    if (["/", "/fr", "/es", "/de", "/us", "/ar"].includes(pagePath) && !html.includes("tf-check-stock-gold-flow-v2")) {
+      const goldInputStyle = `<style id="tf-check-stock-gold-flow-v2">
+@property --tf-stock-gold-angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
 }
-.tf-company-quick-form input[type="search"]:focus{
-  border-color:#f0c65b!important;
-  box-shadow:0 0 0 2px rgba(232,190,83,.2),0 0 11px rgba(224,174,55,.42),inset 0 0 0 1px rgba(255,245,205,.45)!important;
+.tf-company-quick-form input{
+  position:relative;
+  border:2px solid transparent!important;
+  border-radius:7px!important;
+  background:
+    linear-gradient(#fff,#fff) padding-box,
+    conic-gradient(from var(--tf-stock-gold-angle),
+      #c9972e 0deg,
+      #c9972e 235deg,
+      rgba(255,232,166,.18) 258deg,
+      #fff1b8 278deg,
+      #e6b94f 294deg,
+      #c9972e 315deg,
+      #c9972e 360deg) border-box!important;
+  box-shadow:0 0 5px rgba(218,169,58,.18),0 0 10px rgba(218,169,58,.10)!important;
+  animation:tfStockGoldFlow 5.5s linear infinite;
+  transition:box-shadow .25s ease,border-color .25s ease;
+}
+.tf-company-quick-form input:focus{
+  box-shadow:0 0 7px rgba(226,181,75,.28),0 0 14px rgba(226,181,75,.18)!important;
   outline:none;
 }
-@keyframes tfStockGoldGlow{
-  0%,100%{box-shadow:0 0 0 1px rgba(232,190,83,.2),0 0 6px rgba(224,174,55,.22),inset 0 0 0 1px rgba(255,245,205,.28)}
-  50%{box-shadow:0 0 0 1.3px rgba(232,190,83,.32),0 0 9px rgba(224,174,55,.34),inset 0 0 0 1px rgba(255,245,205,.38)}
+@keyframes tfStockGoldFlow {
+  to { --tf-stock-gold-angle: 360deg; }
 }
-@media(prefers-reduced-motion:reduce){.tf-company-quick-form input[type="search"]{animation:none}}
+@media(prefers-reduced-motion:reduce){
+  .tf-company-quick-form input{animation:none}
+}
 </style>`;
-      html = html.replace(/<\/head>/i, goldInputStyle + "\n</head>");
+      html = html.replace(/<\\/head>/i, goldInputStyle + "\\n</head>");
     }
-
 
     // Add Statcounter to every HTML page served by this domain.
     // Keep existing page-level copies, and avoid adding a duplicate tracker.
