@@ -107,13 +107,50 @@ function renderComparison(resolved,displayName){
  });
  compareStatus.textContent=L.compareReady+displayName+' ('+resolved+').';
 }
+async function resolveComparisonSymbol(query){
+ const q=String(query||'').trim();
+ if(!q)throw new Error(L.emptyCompare);
+ if(typeof window.StockPilotResolveSymbol==='function'){
+  try{return await window.StockPilotResolveSymbol(q);}catch(_){}
+ }
+ if(q.includes(':')){
+  const parts=q.split(':');if(parts.length===2&&/^[A-Z0-9.\\-^]+$/i.test(parts[1]))return parts[0].toUpperCase()+':'+parts[1].toUpperCase();
+ }
+ const key=q.toUpperCase().replace(/[^A-Z0-9]+/g,' ').trim();
+ const aliases={
+  'APPLE':['NASDAQ:AAPL'],'MICROSOFT':['NASDAQ:MSFT'],'NVIDIA':['NASDAQ:NVDA'],
+  'AMAZON':['NASDAQ:AMZN'],'GOOGLE':['NASDAQ:GOOGL'],'ALPHABET':['NASDAQ:GOOGL'],
+  'META':['NASDAQ:META'],'FACEBOOK':['NASDAQ:META'],'TESLA':['NASDAQ:TSLA'],
+  'BOMBARDIER':['TSX:BBD.B'],'AIR CANADA':['TSX:AC'],'DELTA':['NYSE:DAL'],
+  'DELTA AIR':['NYSE:DAL'],'DELTA AIR LINES':['NYSE:DAL'],'TELUS':['TSX:T','NYSE:TU'],
+  'SHOPIFY':['TSX:SHOP','NYSE:SHOP'],'ROYAL BANK OF CANADA':['TSX:RY','NYSE:RY'],
+  'RBC':['TSX:RY','NYSE:RY'],'TD BANK':['TSX:TD','NYSE:TD'],
+  'TORONTO DOMINION BANK':['TSX:TD','NYSE:TD'],'BANK OF NOVA SCOTIA':['TSX:BNS','NYSE:BNS'],
+  'SCOTIABANK':['TSX:BNS','NYSE:BNS'],'ENBRIDGE':['TSX:ENB','NYSE:ENB'],
+  'BROOKFIELD':['TSX:BN','NYSE:BN'],'CAMECO':['TSX:CCO','NYSE:CCJ']
+ };
+ if(aliases[key]){
+  const choices=aliases[key];
+  return choices.find(x=>regionParam==='us'?/^(NASDAQ|NYSE|AMEX):/.test(x):/^TSX:/.test(x))||choices[0];
+ }
+ if(/^[A-Z0-9.\\-^]{1,15}$/i.test(q))return (regionParam==='us'?'NASDAQ:':'TSX:')+q.toUpperCase();
+ const url=new URL('https://stockpilot-lookup.midochamass6699.workers.dev/');
+ url.searchParams.set('action','search');url.searchParams.set('q',q);
+ const response=await fetch(url.toString(),{headers:{Accept:'application/json'},cache:'no-store'});
+ if(!response.ok)throw new Error('Search service returned HTTP '+response.status+'.');
+ const payload=await response.json();
+ const items=Array.isArray(payload)?payload:(payload.data||payload.results||payload.matches||[]);
+ if(!items.length)throw new Error(L.noMatch);
+ const normalized=items.map(item=>({item,score:(String(item.name||item.company_name||item.description||'').toUpperCase()===key?100:0)+(String(item.symbol||item.ticker||'').toUpperCase()===key?120:0)})).sort((a,b)=>b.score-a.score);
+ const best=normalized[0].item;
+ return getTradingViewSymbol(best);
+}
 async function runComparison(){
  const q=compareInput.value.trim();
  if(!q){compareStatus.textContent=L.emptyCompare;compareInput.focus();return;}
  compareButton.disabled=true;compareStatus.textContent=L.resolving;
  try{
-  if(typeof window.StockPilotResolveSymbol!=='function')throw new Error(L.lookupError);
-  const resolved=await window.StockPilotResolveSymbol(q);
+  const resolved=await resolveComparisonSymbol(q);
   const displayName=q.includes(':')?resolved.split(':').slice(1).join(':'):q;
   renderComparison(resolved,displayName);
  }catch(err){
