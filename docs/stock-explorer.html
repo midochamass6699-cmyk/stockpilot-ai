@@ -18,12 +18,12 @@ html{scroll-behavior:smooth;scroll-padding-top:88px}
 .compare-input input:focus{outline:2px solid var(--teal);outline-offset:2px;border-color:var(--teal)}
 .compare-input button{min-height:46px;padding:11px 20px;font-size:15px}
 .compare-input button:disabled{opacity:.65;cursor:wait}
-#compare-widget{min-height:420px;margin-top:12px}
+#compare-widget{height:620px;min-height:620px;margin-top:16px;width:100%}#compare-widget .tradingview-widget-container{height:100%!important;min-height:620px!important}#compare-widget .tradingview-widget-container__widget{height:100%!important;min-height:620px!important}
 .disclaimer{font-size:12px;line-height:1.65}
 .radial-card p,.tool-note{font-size:13px;line-height:1.6}
 .radial-card h2{font-size:14px}
 @media(max-width:900px){.workspace{gap:14px}.panel{padding:18px}.chart{height:460px}}
-@media(max-width:520px){.panel{padding:15px}.panel h2{font-size:15px}.chart{height:380px}.compare-input{flex-direction:column}.compare-input button{width:100%}.hero p{font-size:15px}}
+@media(max-width:520px){.panel{padding:15px}.panel h2{font-size:15px}.chart{height:380px}#compare-widget{height:500px;min-height:500px}#compare-widget .tradingview-widget-container,#compare-widget .tradingview-widget-container__widget{min-height:500px!important}.compare-input{flex-direction:column}.compare-input button{width:100%}.hero p{font-size:15px}}
 /* High-contrast readability pass for all market editions */
 body{color:#fff} .hero p,.company,.radial-card p,.tool-note,.disclaimer{color:#c7d5e2} .back{color:#e0f2ff} .eyebrow{color:#62f0d7} .hero h1,.symbol{color:#fff} .panel{background:linear-gradient(155deg,#122b43,#0b1b2d);border-color:#496781} .panel h2,.radial-card h2{color:#f4fbff} .radial-card{background:linear-gradient(155deg,#17334d,#0a1a2b);border-color:#52738e} .market-tag{color:#d8fff8;border-color:#4e8b91;background:#123746} .status{color:#b8fff0} .compare-input input{background:#061321;color:#fff;border-color:#66839b} .compare-input input::placeholder{color:#bdcbd8;opacity:1} .compare-input button{background:#087f78;color:#fff} .radial button,.mobile-tools button{background:#142e45;color:#fff;border-color:#66869e} .radial button:hover,.radial button.active{background:#155064;border-color:#62f0d7;color:#fff} .disclaimer{color:#b5c5d3}
 @media(max-width:900px){.workspace{grid-template-columns:1fr}.side{order:-1}.radial-card{position:relative;top:auto;min-height:0}.radial{display:none}.mobile-tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.mobile-tools button{padding:11px 5px;border:1px solid #3b6077;border-radius:9px;background:#10263b;color:#eaf6fa;font-size:11px;font-weight:800}.tool-note{text-align:left;margin-top:10px}.chart{height:430px}}@media(max-width:520px){.hero{padding-top:22px}.workspace{padding:0 12px 32px}.hero{padding-left:14px;padding-right:14px}.chart{height:360px}.panel{padding:11px}.top{padding:12px 14px}}
