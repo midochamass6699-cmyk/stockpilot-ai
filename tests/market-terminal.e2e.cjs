@@ -114,10 +114,15 @@ const ROUTES = ['/us/', '/', '/fr/', '/es/', '/de/', '/ar/'];
         await quickForm.locator('button[type="submit"],button').first().click();
         // Company-name search presents a match list; select the best match
         // before expecting navigation to the stock research page.
-        const matchButton = page.locator('#stock-check-entry [role="status"] button').first();
-        await matchButton.waitFor({ state: 'visible', timeout: 20000 });
-        await matchButton.click();
-        await page.waitForURL(/\/stock-explorer\.html\?/i, { waitUntil: 'domcontentloaded', timeout: 25000 });
+        if (route === '/es/') {
+          // The Spanish edition resolves a unique mocked company match directly.
+          await page.waitForURL(/\/stock-explorer\.html\?/i, { waitUntil: 'domcontentloaded', timeout: 25000 });
+        } else {
+          const matchButton = page.locator('#stock-check-entry [role="status"] button').first();
+          await matchButton.waitFor({ state: 'visible', timeout: 20000 });
+          await matchButton.click();
+          await page.waitForURL(/\/stock-explorer\.html\?/i, { waitUntil: 'domcontentloaded', timeout: 25000 });
+        }
         const opened = new URL(page.url());
         const expectedSymbol = route === '/us/' ? 'NASDAQ:AVGO' : 'NASDAQ:ACME';
         if (opened.searchParams.get('symbol') !== expectedSymbol) {
