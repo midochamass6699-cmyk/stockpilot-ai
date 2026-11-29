@@ -1,7 +1,7 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-11-29T14:37:13.364929+00:00",
+  "fetched_at": "2026-11-29T15:34:26.909610+00:00",
   "updated_sections": [
     "penny",
     "crypto"
@@ -107,21 +107,35 @@
         "source": "fool.com",
         "published": "20261128T191500Z",
         "language": "English"
-      },
-      {
-        "title": "₹50 , 000 vs ₹1 lakh vs ₹2 lakh monthly salary : How differently should you invest at each income level ? Plan by expert",
-        "url": "https://www.livemint.com/money/personal-finance/50000-vs-1-lakh-vs-2-lakh-monthly-salary-how-differently-should-you-invest-at-each-income-level-plan-by-expert-11795885545895.html",
-        "source": "livemint.com",
-        "published": "20261128T191500Z",
-        "language": "English"
       }
     ],
     "crypto": [
       {
+        "title": "Trump - backed crypto token plunges by more than 50 percent overnight",
+        "url": "https://cedarnews.net/newstasks/1212048/trump-backed-crypto-token-plunges-more-than/",
+        "source": "cedarnews.net",
+        "published": "20261129T144500Z",
+        "language": "English"
+      },
+      {
+        "title": "Tokenized Finance Cannot Escape Liquidity Risk",
+        "url": "https://www.fairobserver.com/economics/tokenized-finance-cannot-escape-liquidity-risk/",
+        "source": "fairobserver.com",
+        "published": "20261129T143000Z",
+        "language": "English"
+      },
+      {
+        "title": "The Maga - lib meet - cute : the DC singles choosing to date across the political aisle",
+        "url": "https://www.theguardian.com/us-news/2026/nov/29/washington-dc-dating-politics-desert-5",
+        "source": "theguardian.com",
+        "published": "20261129T143000Z",
+        "language": "English"
+      },
+      {
         "title": "Scams cost Americans 60 and older more than $3 billion in losses",
-        "url": "https://www.wdsu.com/article/older-americans-lost-3-billion-to-fraud/74456596",
-        "source": "wdsu.com",
-        "published": "20261129T134500Z",
+        "url": "https://www.koat.com/article/older-americans-lost-3-billion-to-fraud/74456596",
+        "source": "koat.com",
+        "published": "20261129T143000Z",
         "language": "English"
       },
       {
@@ -178,27 +192,6 @@
         "url": "https://www.rotowire.com/news/prophetx-referral-code-extended-rotowire-gets-40-bonus-today-november-29-149049",
         "source": "rotowire.com",
         "published": "20261129T131500Z",
-        "language": "English"
-      },
-      {
-        "title": "wow Archives - Social News Daily",
-        "url": "https://socialnewsdaily.com/wow/",
-        "source": "socialnewsdaily.com",
-        "published": "20261129T124500Z",
-        "language": "English"
-      },
-      {
-        "title": "Bitcoin at $60K Why crowd fear and market positioning tell different stories",
-        "url": "https://sofokleous10.gr/2026/11/29/bitcoin-at-60k-why-crowd-fear-and-market-positioning-tell-different-stories/",
-        "source": "sofokleous10.gr",
-        "published": "20261129T123000Z",
-        "language": "English"
-      },
-      {
-        "title": "How North Korea built the world best army of hackers - LocalNews8 . com",
-        "url": "https://localnews8.com/news/national-world/cnn-world/2026/11/28/how-north-korea-built-the-worlds-best-army-of-hackers/",
-        "source": "localnews8.com",
-        "published": "20261129T123000Z",
         "language": "English"
       }
     ]
