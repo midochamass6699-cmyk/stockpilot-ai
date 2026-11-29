@@ -7897,6 +7897,25 @@ html body header.topbar::after{
   html body header.topbar .tf-header-edge-photo{display:none!important}
 }
 </style>
+
+<style id="tf-calendar-nav-visibility-fix">
+@media (min-width:761px){
+  #primary-navigation .navlinks>a.tf-calendar-nav-link{
+    display:inline-flex!important;align-items:center;justify-content:center;
+    flex:0 0 auto!important;white-space:nowrap!important;
+    padding:9px 12px!important;border:1px solid #78a7ff!important;
+    border-radius:7px!important;background:#173754!important;
+    color:#ffffff!important;font-size:11px!important;font-weight:900!important;
+    text-decoration:none!important;visibility:visible!important;opacity:1!important;
+  }
+  #primary-navigation .navlinks>a.tf-calendar-nav-link:hover{
+    background:#205078!important;border-color:#a9d7ff!important;color:#ffffff!important;
+  }
+}
+@media (max-width:760px){
+  #primary-navigation .navlinks>a.tf-calendar-nav-link{display:inline-flex!important;}
+}
+</style>
 </body>
 </html>
 )?'TSX':'NASDAQ');
