@@ -85,26 +85,43 @@ html body .topbar .navlinks .nav-cta,html body .topbar .nav-cta{
 html body .topbar .nav-toggle span{background:#18334d!important}
 
 
-/* Realistic photographic caps for the two existing desktop edge banners.
-   Decorative only: keep banner position, width, content and mobile behavior unchanged. */
+/* Place each photograph in its own strip ABOVE its desktop side banner.
+   The banner top/height and heading positions remain fixed; mobile is untouched. */
 @media (min-width:761px){
-  #free-left-banner .tf-edge-heading::before,
-  #free-right-banner .tf-edge-heading::before{
+  #free-left-banner.tf-edge-banner,
+  #free-right-banner.tf-edge-banner{
+    overflow:visible!important;
+  }
+  #free-left-banner .tf-edge-inner,
+  #free-right-banner .tf-edge-inner{
+    height:100%;
+    overflow:hidden;
+    border-radius:13px;
+  }
+  #free-left-banner.tf-edge-banner::before,
+  #free-right-banner.tf-edge-banner::before{
     content:"";
+    position:absolute;
+    top:-58px;
+    width:100%;
+    height:50px;
     display:block;
-    width:calc(100% + 26px);
-    height:clamp(92px,8.5vw,132px);
-    margin:-16px -13px 12px;
     background-size:cover;
     background-position:center;
     background-repeat:no-repeat;
-    border-radius:13px 13px 0 0;
-    box-shadow:inset 0 -18px 22px rgba(4,17,34,.18);
+    border:1px solid rgba(41,70,107,.75);
+    border-radius:9px;
+    box-shadow:0 4px 12px rgba(7,17,31,.18);
+    pointer-events:none;
   }
-  #free-left-banner .tf-edge-heading::before{
+  #free-left-banner.tf-edge-banner::before{
+    left:0;
+    right:auto;
     background-image:url("https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=520&q=82");
   }
-  #free-right-banner .tf-edge-heading::before{
+  #free-right-banner.tf-edge-banner::before{
+    right:0;
+    left:auto;
     background-image:url("https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=520&q=82");
   }
 }
