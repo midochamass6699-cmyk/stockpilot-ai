@@ -1,8 +1,9 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-11-29T13:33:20.029309+00:00",
+  "fetched_at": "2026-11-29T14:37:13.364929+00:00",
   "updated_sections": [
+    "penny",
     "crypto"
   ],
   "sections": {
@@ -94,9 +95,23 @@
     ],
     "penny": [
       {
+        "title": "Trump Rescheduling Push Wont Save Canopy Growth . Europe Might .",
+        "url": "https://www.fool.com/investing/2026/11/29/trumps-rescheduling-push-wont-save-canopy-growth-europe-might/",
+        "source": "fool.com",
+        "published": "20261129T124500Z",
+        "language": "English"
+      },
+      {
         "title": "4 ETFs Im Holding for the Next 20 Years -- Even If the Market Crashes",
         "url": "https://www.fool.com/investing/2026/11/28/4-etfs-holding-for-next-20-years-even-if-market-crashes/?source=iedfolrf0000001",
         "source": "fool.com",
+        "published": "20261128T191500Z",
+        "language": "English"
+      },
+      {
+        "title": "₹50 , 000 vs ₹1 lakh vs ₹2 lakh monthly salary : How differently should you invest at each income level ? Plan by expert",
+        "url": "https://www.livemint.com/money/personal-finance/50000-vs-1-lakh-vs-2-lakh-monthly-salary-how-differently-should-you-invest-at-each-income-level-plan-by-expert-11795885545895.html",
+        "source": "livemint.com",
         "published": "20261128T191500Z",
         "language": "English"
       }
@@ -104,9 +119,65 @@
     "crypto": [
       {
         "title": "Scams cost Americans 60 and older more than $3 billion in losses",
-        "url": "https://www.wisn.com/article/older-americans-lost-3-billion-to-fraud/74456596",
-        "source": "wisn.com",
-        "published": "20261129T124500Z",
+        "url": "https://www.wdsu.com/article/older-americans-lost-3-billion-to-fraud/74456596",
+        "source": "wdsu.com",
+        "published": "20261129T134500Z",
+        "language": "English"
+      },
+      {
+        "title": "Abbreviated Pundit Roundup : Of innocent flowers and subterranean serpents",
+        "url": "https://www.dailykos.com/stories/2026/11/29/800135185/community/abbreviated-pundit-roundup/",
+        "source": "dailykos.com",
+        "published": "20261129T134500Z",
+        "language": "English"
+      },
+      {
+        "title": "Crypto ATM kiosks may face deadline in Massachusetts",
+        "url": "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts",
+        "source": "cointelegraph.com",
+        "published": "20261129T134500Z",
+        "language": "English"
+      },
+      {
+        "title": "Ethereum Whale Reported $25M Staking Loss Raises Questions",
+        "url": "https://www.newsbtc.com/ethereum-news/ethereum-whale-staking-loss/",
+        "source": "newsbtc.com",
+        "published": "20261129T134500Z",
+        "language": "English"
+      },
+      {
+        "title": "How North Korea built the world best army of hackers",
+        "url": "https://kesq.com/news/national-world/cnn-world/2026/11/28/how-north-korea-built-the-worlds-best-army-of-hackers/",
+        "source": "kesq.com",
+        "published": "20261129T134500Z",
+        "language": "English"
+      },
+      {
+        "title": "Bitcoin mining difficulty rose by 7 . 61 % amid price drop",
+        "url": "https://www.fixygen.ua/news/20261129/bitcoin-mining-difficulty-rose-by-761-amid-price-drop.html",
+        "source": "fixygen.ua",
+        "published": "20261129T133000Z",
+        "language": "English"
+      },
+      {
+        "title": "Bitcoin Posts $46 . 59 Million in Token Outflows as Brazilian Real Leads Fiat Inflows",
+        "url": "https://econotimes.com/Bitcoin-Posts-46-59-Million-in-Token-Outflows-as-Brazilian-Real-Leads-Fiat-Inflows-1781494",
+        "source": "econotimes.com",
+        "published": "20261129T133000Z",
+        "language": "English"
+      },
+      {
+        "title": "Investors Withdrew $1 . 93 Bln from Bitcoin and Ethereum ETFs Over Week",
+        "url": "https://www.fixygen.ua/news/20261129/investors-withdrew-193-bln-from-bitcoin-and-ethereum-etfs-over-week.html",
+        "source": "fixygen.ua",
+        "published": "20261129T133000Z",
+        "language": "English"
+      },
+      {
+        "title": "ProphetX Referral Code ROTOWIRE : Get $40 Sign Up Bonus from ProphetX",
+        "url": "https://www.rotowire.com/news/prophetx-referral-code-extended-rotowire-gets-40-bonus-today-november-29-149049",
+        "source": "rotowire.com",
+        "published": "20261129T131500Z",
         "language": "English"
       },
       {
@@ -128,62 +199,6 @@
         "url": "https://localnews8.com/news/national-world/cnn-world/2026/11/28/how-north-korea-built-the-worlds-best-army-of-hackers/",
         "source": "localnews8.com",
         "published": "20261129T123000Z",
-        "language": "English"
-      },
-      {
-        "title": "These VPNs let you sign up anonymously and theyre on sale for Black Friday",
-        "url": "https://www.techradar.com/vpn/vpn-services/these-vpns-let-you-sign-up-anonymously-and-theyre-on-sale-for-black-friday",
-        "source": "techradar.com",
-        "published": "20261129T121500Z",
-        "language": "English"
-      },
-      {
-        "title": "Bitcoin Dormant Supply 2026 : Why 68 . 5 % Hasnt Moved",
-        "url": "https://memeburn.com/bitcoin-dormant-supply/",
-        "source": "memeburn.com",
-        "published": "20261129T103000Z",
-        "language": "English"
-      },
-      {
-        "title": "SafePal Says 37 , 542 Older Order Records Were Exposed in Data Flaw",
-        "url": "https://econotimes.com/SafePal-Says-37-542-Older-Order-Records-Were-Exposed-in-Data-Flaw-1781468",
-        "source": "econotimes.com",
-        "published": "20261129T103000Z",
-        "language": "English"
-      },
-      {
-        "title": "Killa Says Bitcoin Could Fall Toward $45 , 000 if Cycle Pattern Repeats",
-        "url": "https://econotimes.com/Killa-Says-Bitcoin-Could-Fall-Toward-45-000-if-Cycle-Pattern-Repeats-1781473",
-        "source": "econotimes.com",
-        "published": "20261129T103000Z",
-        "language": "English"
-      },
-      {
-        "title": "World technological infrastructure is coming apart - The Observer Media Ltd",
-        "url": "https://observer.ug/lifestyle-entertainment/world-technological-infrastructure-is-coming-apart/",
-        "source": "observer.ug",
-        "published": "20261129T103000Z",
-        "language": "English"
-      },
-      {
-        "title": "Indonesian lawmaker urges update to national defense law",
-        "url": "https://en.antaranews.com/news/446167/indonesian-lawmaker-urges-update-to-national-defense-law",
-        "source": "en.antaranews.com",
-        "published": "20261129T103000Z",
-        "language": "English"
-      },
-      {
-        "title": "Coinbase Bitcoin Premium Stays Negative for 67 Consecutive Days",
-        "url": "https://econotimes.com/Coinbase-Bitcoin-Premium-Stays-Negative-for-67-Consecutive-Days-1781465",
-        "source": "econotimes.com",
-        "published": "20261129T103000Z",
-        "language": "English"
-      },
-      {
-        "title": "Binance He Yi Favors Crypto Assets With Deep Order Books and Long - Term Value",
-        "url": "https://econotimes.com/Binance-s-He-Yi-Favors-Crypto-Assets-With-Deep-Order-Books-and-Long-Term-Value-1781475",
-        "source": "econotimes.com",
-        "published": "20261129T103000Z",
         "language": "English"
       }
     ]
