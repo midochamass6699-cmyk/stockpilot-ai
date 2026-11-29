@@ -85,56 +85,6 @@ html body .topbar .navlinks .nav-cta,html body .topbar .nav-cta{
 html body .topbar .nav-toggle span{background:#18334d!important}
 
 
-/* Header-side photographs: full-height, bright images flush to the outer header gutters. */
-@media (min-width:1500px){
-  html body header.topbar{
-    position:sticky!important;
-    top:0!important;
-    z-index:50!important;
-    isolation:isolate!important;
-  }
-  html body header.topbar.topbar::before,
-  html body header.topbar.topbar::after{
-    content:""!important;
-    position:absolute!important;
-    top:50%!important;
-    bottom:auto!important;
-    transform:translateY(-50%)!important;
-    display:block!important;
-    width:clamp(100px,calc((100vw - 1200px)/2),190px)!important;
-    height:76px!important;
-    border:1px solid rgba(41,70,107,.28)!important;
-    border-radius:0 9px 9px 0!important;
-    background-size:cover!important;
-    background-position:center!important;
-    background-repeat:no-repeat!important;
-    filter:brightness(1.28) saturate(1.22)!important;
-    box-shadow:0 3px 10px rgba(7,17,31,.12)!important;
-    pointer-events:none!important;
-    z-index:3!important;
-    animation:none!important;
-  }
-  html body header.topbar.topbar::before{
-    left:0!important;
-    right:auto!important;
-    inset-block:auto!important;
-    border-left:0!important;
-    background-image:linear-gradient(90deg,rgba(255,255,255,.10),rgba(255,255,255,.02)),url("https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=640&q=90")!important;
-  }
-  html body header.topbar.topbar::after{
-    right:0!important;
-    left:auto!important;
-    border-radius:9px 0 0 9px!important;
-    border-right:0!important;
-    background-image:linear-gradient(90deg,rgba(255,255,255,.02),rgba(255,255,255,.10)),url("https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=640&q=90")!important;
-  }
-  html body header.topbar>nav{
-    position:relative!important;
-    z-index:2!important;
-  }
-}
-
-
 /* Clean white navigation header — header-only visual update. */
 html body .topbar,html body header.topbar{
   background:#ffffff!important;
