@@ -9476,13 +9476,6 @@ item.addEventListener('mouseleave',function(){trigger.setAttribute('aria-expande
 trigger.addEventListener('focus',function(){trigger.setAttribute('aria-expanded','true');});
 trigger.addEventListener('blur',function(){if(!item.contains(document.activeElement))trigger.setAttribute('aria-expanded','false');});
 });
-var calendarOriginal=links.find(function(a){return a.classList.contains('tf-calendar-nav-link');});
-if(calendarOriginal){
- var calendarLink=calendarOriginal.cloneNode(true);
- calendarLink.removeAttribute('id');
- calendarLink.classList.add('tf-desktop-calendar-link');
- wrap.appendChild(calendarLink);
-}
 if(wrap.children.length)nav.insertBefore(wrap,nav.firstChild);
 })();
 </script>
