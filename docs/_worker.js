@@ -180,6 +180,42 @@ export default {
       html = html.replace(/<\/body>/i, welcomeMarkup + "\\n</body>");
     }
 
+    // Add the direct calendar checkout link to every page's header navigation.
+    // Existing localized links are corrected; other pages receive the same menu item.
+    if (!html.includes("tf-sitewide-calendar-nav-v1")) {
+      const calendarNavScript = `<script id="tf-sitewide-calendar-nav-v1">
+(function () {
+  var nav = document.querySelector(".navlinks");
+  if (!nav) return;
+  var lang = (document.documentElement.getAttribute("lang") || "en").toLowerCase();
+  var labels = {
+    fr: "ACHETEZ VOTRE CALENDRIER",
+    es: "COMPRA TU CALENDARIO",
+    de: "KALENDER KAUFEN",
+    ar: "اشترِ تقويمك",
+    en: "BUY YOUR CALENDAR"
+  };
+  var labelKey = lang.indexOf("fr") === 0 ? "fr" :
+    lang.indexOf("es") === 0 ? "es" :
+    lang.indexOf("de") === 0 ? "de" :
+    lang.indexOf("ar") === 0 ? "ar" : "en";
+  var link = nav.querySelector("a.tf-calendar-nav-link");
+  if (!link) {
+    link = document.createElement("a");
+    link.className = "tf-calendar-nav-link";
+    var appLink = nav.querySelector("a.nav-cta");
+    if (appLink) nav.insertBefore(link, appLink);
+    else nav.appendChild(link);
+  }
+  link.href = "https://www.paypal.com/ncp/payment/2DJ9HSJEXKXQ8";
+  link.textContent = labels[labelKey];
+  link.setAttribute("aria-label", labels[labelKey]);
+  link.setAttribute("rel", "noopener");
+})();
+</script>`;
+      html = html.replace(/<\\/body>/i, calendarNavScript + "\\n</body>");
+    }
+
     // Add Statcounter to every HTML page served by this Pages Worker.
     // Existing page-level copies are left untouched to prevent duplicate tracking.
     if (!html.includes("sc_project=13368384")) {
