@@ -1,9 +1,8 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-11-29T02:45:53.226408+00:00",
+  "fetched_at": "2026-11-29T03:50:10.104849+00:00",
   "updated_sections": [
-    "penny",
     "crypto"
   ],
   "sections": {
@@ -104,10 +103,31 @@
     ],
     "crypto": [
       {
+        "title": "Colombian Man Indicted for Allegedly Posing As Ransomware Fixer While Secretly Paying Hackers",
+        "url": "https://wcbm.com/national-headline/colombian-man-indicted-for-allegedly-posing-as-ransomware-fixer-while-secretly-paying-hackers/",
+        "source": "wcbm.com",
+        "published": "20261129T033000Z",
+        "language": "English"
+      },
+      {
         "title": "Kansas realtor accused of numerous financial crimes",
-        "url": "https://greatbendpost.com/posts/d8d0c28c-19d5-4dba-a906-c8936bb8e3df",
-        "source": "greatbendpost.com",
-        "published": "20261129T023000Z",
+        "url": "https://littleapplepost.com/posts/d8d0c28c-19d5-4dba-a906-c8936bb8e3df",
+        "source": "littleapplepost.com",
+        "published": "20261129T033000Z",
+        "language": "English"
+      },
+      {
+        "title": "Why Does Anyone Give A F ** k What Leopold Aschenbrenner Thinks ?",
+        "url": "http://www.zerohedge.com/news/2026-11-28/why-does-anyone-give-fk-what-leopold-aschenbrenner-thinks",
+        "source": "zerohedge.com",
+        "published": "20261129T033000Z",
+        "language": "English"
+      },
+      {
+        "title": "Doron Kleiner charged over biggest cryptocurrency seizure in NSW",
+        "url": "https://www.smh.com.au/national/nsw/the-humble-byron-airbnb-at-the-centre-of-state-s-biggest-crypto-bust-20261129-p61ezt.html",
+        "source": "smh.com.au",
+        "published": "20261129T033000Z",
         "language": "English"
       },
       {
@@ -115,20 +135,6 @@
         "url": "https://econotimes.com/Independent-Bitcoin-Miners-Find-41-Blocks-So-Far-in-2026-as-November-Sets-Monthly-High-1781430",
         "source": "econotimes.com",
         "published": "20261129T014500Z",
-        "language": "English"
-      },
-      {
-        "title": "Crypto Sentiment Gauge Reaches 11 as Extreme Fear Persists",
-        "url": "https://econotimes.com/Crypto-Sentiment-Gauge-Reaches-11-as-Extreme-Fear-Persists-1781429",
-        "source": "econotimes.com",
-        "published": "20261129T014500Z",
-        "language": "English"
-      },
-      {
-        "title": "Digital Mena to help shape regional digital economy policy",
-        "url": "https://tradearabia.com:443/News/490449/Digital-Mena-to-help-shape-regional-digital-economy-policy/IT",
-        "source": "tradearabia.com",
-        "published": "20261128T223000Z",
         "language": "English"
       },
       {
@@ -153,23 +159,9 @@
         "language": "English"
       },
       {
-        "title": "After  Black October  hacking spree , a new wave of cyberattacks hits the military and spy agencies",
-        "url": "https://fortune.com/2026/11/28/cyberattacks-air-force-cloud-one-cia-director-national-intelligence-dni-nga-black-october-hackers/",
-        "source": "fortune.com",
-        "published": "20261128T221500Z",
-        "language": "English"
-      },
-      {
         "title": "Iran president admits US economic warfare is more difficult than destruction caused by missiles",
         "url": "https://fortune.com/2026/11/28/iran-economy-us-blockade-economic-warfare-rationing-food-fuel-subsidies-inflation-oil-revenue/",
         "source": "fortune.com",
-        "published": "20261128T221500Z",
-        "language": "English"
-      },
-      {
-        "title": "XRP or Dogecoin : Which Is More Likely to Be a Millionaire - Maker by 2035 ?",
-        "url": "https://247wallst.com/investing/cryptocurrency/2026/11/28/xrp-or-dogecoin-which-is-more-likely-to-be-a-millionaire-maker-by-2035/",
-        "source": "247wallst.com",
         "published": "20261128T221500Z",
         "language": "English"
       },
@@ -184,6 +176,13 @@
         "title": "Trump - backed World Liberty crypto token falls around 50 % overnight",
         "url": "https://wtvbam.com/2026/11/28/trump-backed-world-liberty-crypto-token-falls-around-50-overnight/",
         "source": "wtvbam.com",
+        "published": "20261128T211500Z",
+        "language": "English"
+      },
+      {
+        "title": "Best casinos on the internet Canada : big dollar free bet no deposit Top ten safe betting sites",
+        "url": "https://www.15rounds.com/2026/11/28/best-casinos-on-the-internet-canada-big-dollar-free-bet-no-deposit-top-ten-safe-betting-sites/",
+        "source": "15rounds.com",
         "published": "20261128T211500Z",
         "language": "English"
       }
