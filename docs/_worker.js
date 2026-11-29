@@ -213,7 +213,7 @@ export default {
   link.setAttribute("rel", "noopener");
 })();
 </script>`;
-      html = html.replace(/<\\/body>/i, calendarNavScript + "\\n</body>");
+      html = html.replace(/<\/body>/i, calendarNavScript + "\n</body>");
     }
 
     // Add Statcounter to every HTML page served by this Pages Worker.
