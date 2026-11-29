@@ -1,10 +1,9 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-11-29T16:35:20.580225+00:00",
+  "fetched_at": "2026-11-29T17:36:24.750970+00:00",
   "updated_sections": [
-    "penny",
-    "crypto"
+    "penny"
   ],
   "sections": {
     "markets": [
@@ -95,6 +94,41 @@
     ],
     "penny": [
       {
+        "title": "Billionaire Steve Cohen 10 Biggest New Buys for 2027",
+        "url": "https://www.insidermonkey.com/news/billionaire-steve-cohens-10-biggest-new-buys-for-2027-1871371/",
+        "source": "insidermonkey.com",
+        "published": "20261129T163000Z",
+        "language": "English"
+      },
+      {
+        "title": "10 Energy Stocks Jim Cramer Likes - Insider Monkey",
+        "url": "https://www.insidermonkey.com/news/10-energy-stocks-jim-cramer-likes-1871491/",
+        "source": "insidermonkey.com",
+        "published": "20261129T163000Z",
+        "language": "English"
+      },
+      {
+        "title": "10 Best Nuclear Power Stocks to Buy for 2027",
+        "url": "https://www.insidermonkey.com/news/10-best-nuclear-power-stocks-to-buy-for-2027-1871153/",
+        "source": "insidermonkey.com",
+        "published": "20261129T163000Z",
+        "language": "English"
+      },
+      {
+        "title": "10 Best Nancy Pelosi Stocks to Buy for 2027",
+        "url": "https://www.insidermonkey.com/news/10-best-nancy-pelosi-stocks-to-buy-for-2027-1871457/",
+        "source": "insidermonkey.com",
+        "published": "20261129T163000Z",
+        "language": "English"
+      },
+      {
+        "title": "10 Safest Stocks to Buy for 2027 According to Bill Gate Portfolio",
+        "url": "https://www.insidermonkey.com/news/10-safest-stocks-to-buy-for-2027-according-to-bill-gates-portfolio-1871205/",
+        "source": "insidermonkey.com",
+        "published": "20261129T163000Z",
+        "language": "English"
+      },
+      {
         "title": "Trump Rescheduling Push Wont Save Canopy Growth . Europe Might .",
         "url": "https://www.fool.com/investing/2026/11/29/trumps-rescheduling-push-wont-save-canopy-growth-europe-might/",
         "source": "fool.com",
@@ -105,6 +139,13 @@
         "title": "4 ETFs Im Holding for the Next 20 Years -- Even If the Market Crashes",
         "url": "https://www.fool.com/investing/2026/11/28/4-etfs-holding-for-next-20-years-even-if-market-crashes/?source=iedfolrf0000001",
         "source": "fool.com",
+        "published": "20261128T191500Z",
+        "language": "English"
+      },
+      {
+        "title": "₹50 , 000 vs ₹1 lakh vs ₹2 lakh monthly salary : How differently should you invest at each income level ? Plan by expert",
+        "url": "https://www.livemint.com/money/personal-finance/50000-vs-1-lakh-vs-2-lakh-monthly-salary-how-differently-should-you-invest-at-each-income-level-plan-by-expert-11795885545895.html",
+        "source": "livemint.com",
         "published": "20261128T191500Z",
         "language": "English"
       }
