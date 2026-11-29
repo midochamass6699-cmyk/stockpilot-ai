@@ -1,8 +1,9 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-11-29T00:09:18.268759+00:00",
+  "fetched_at": "2026-11-29T01:49:47.398124+00:00",
   "updated_sections": [
+    "penny",
     "crypto"
   ],
   "sections": {
@@ -99,16 +100,16 @@
         "source": "fool.com",
         "published": "20261128T191500Z",
         "language": "English"
+      },
+      {
+        "title": "₹50 , 000 vs ₹1 lakh vs ₹2 lakh monthly salary : How differently should you invest at each income level ? Plan by expert",
+        "url": "https://www.livemint.com/money/personal-finance/50000-vs-1-lakh-vs-2-lakh-monthly-salary-how-differently-should-you-invest-at-each-income-level-plan-by-expert-11795885545895.html",
+        "source": "livemint.com",
+        "published": "20261128T191500Z",
+        "language": "English"
       }
     ],
     "crypto": [
-      {
-        "title": "Digital Mena to help shape regional digital economy policy",
-        "url": "https://tradearabia.com:443/News/490449/Digital-Mena-to-help-shape-regional-digital-economy-policy/IT",
-        "source": "tradearabia.com",
-        "published": "20261128T223000Z",
-        "language": "English"
-      },
       {
         "title": "Nancy Guthrie : Mother of NBC Today Show host has been missing for 300 days",
         "url": "https://www.fox10phoenix.com/news/nancy-guthrie-mother-nbc-today-show-host-has-been-missing-300-days",
@@ -131,23 +132,9 @@
         "language": "English"
       },
       {
-        "title": "After  Black October  hacking spree , a new wave of cyberattacks hits the military and spy agencies",
-        "url": "https://fortune.com/2026/11/28/cyberattacks-air-force-cloud-one-cia-director-national-intelligence-dni-nga-black-october-hackers/",
-        "source": "fortune.com",
-        "published": "20261128T221500Z",
-        "language": "English"
-      },
-      {
         "title": "Iran president admits US economic warfare is more difficult than destruction caused by missiles",
         "url": "https://fortune.com/2026/11/28/iran-economy-us-blockade-economic-warfare-rationing-food-fuel-subsidies-inflation-oil-revenue/",
         "source": "fortune.com",
-        "published": "20261128T221500Z",
-        "language": "English"
-      },
-      {
-        "title": "XRP or Dogecoin : Which Is More Likely to Be a Millionaire - Maker by 2035 ?",
-        "url": "https://247wallst.com/investing/cryptocurrency/2026/11/28/xrp-or-dogecoin-which-is-more-likely-to-be-a-millionaire-maker-by-2035/",
-        "source": "247wallst.com",
         "published": "20261128T221500Z",
         "language": "English"
       },
@@ -182,6 +169,27 @@
       {
         "title": "Prediction Markets Show Downside Thresholds for Bitcoin , Ether and Solana Through Year - End",
         "url": "https://econotimes.com/Prediction-Markets-Show-Downside-Thresholds-for-Bitcoin-Ether-and-Solana-Through-Year-End-1781403",
+        "source": "econotimes.com",
+        "published": "20261128T203000Z",
+        "language": "English"
+      },
+      {
+        "title": "Best Crypto to Buy With $1 , 000 After Bitcoin Worst Month Since 2022",
+        "url": "https://247wallst.com/investing/cryptocurrency/2026/11/28/best-crypto-to-buy-with-1000-after-bitcoins-worst-month-since-2022/",
+        "source": "247wallst.com",
+        "published": "20261128T203000Z",
+        "language": "English"
+      },
+      {
+        "title": "ChatGPT Picks the First to Reach $1 : Cardano or Dogecoin",
+        "url": "https://247wallst.com/investing/cryptocurrency/2026/11/28/chatgpt-picks-the-first-to-reach-1-cardano-or-dogecoin/",
+        "source": "247wallst.com",
+        "published": "20261128T203000Z",
+        "language": "English"
+      },
+      {
+        "title": "Ether ETFs Record $592 . 7 Million Outflows as Bitmine Stakes About 86 % of Its Ether Holdings",
+        "url": "https://econotimes.com/Ether-ETFs-Record-592-7-Million-Outflows-as-Bitmine-Stakes-About-86-of-Its-Ether-Holdings-1781405",
         "source": "econotimes.com",
         "published": "20261128T203000Z",
         "language": "English"
