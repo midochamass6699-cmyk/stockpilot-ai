@@ -2748,6 +2748,7 @@ body{background:#052a20 url('/assets/green-digital-globe.webp') center center / 
 <a href="/ai-assisted-trading.html">KI-ANALYSE</a>
 <a href="/margin-account-guide.html">MARGIN-LEITFADEN</a>
 <details class="tf-growth-menu"><summary>WACHSTUMSBRANCHEN</summary><div class="tf-growth-dropdown" aria-label="WACHSTUMSBRANCHEN sections"><a href="/growth-sectors/#ai-chips">KI & HALBLEITER</a><a href="/growth-sectors/#data-centres">RECHENZENTREN</a><a href="/growth-sectors/#energy">ENERGIE & STROMNETZE</a><a href="/growth-sectors/#cooling">KÜHLSYSTEME</a><a href="/growth-sectors/#networking">NETZWERKE</a><a href="/growth-sectors/#robotics">ROBOTIK</a><a href="/growth-sectors/#biotechnology">BIOTECHNOLOGIE</a><a href="/growth-sectors/#ai-platforms">KI-PLATTFORMEN</a></div></details>
+<a class="tf-calendar-nav-link" href="/calendar/">KALENDER KAUFEN</a>
 <a class="nav-cta" href="/app/" aria-label="APP HERUNTERLADEN — Technofront.org"><img src="/app/icon.svg" alt="" width="20" height="20" style="width:20px;height:20px;vertical-align:middle;margin-right:6px;border-radius:5px"> APP HERUNTERLADEN</a>
 </div>
 <div aria-label="Sprache wählen" class="language-switch">
@@ -6959,6 +6960,21 @@ html body .topbar .nav-cta {
 }
 html body .topbar .nav-toggle span {background:#18334d !important;}
 
+</style>
+
+<style id="tf-calendar-nav-final-visibility">
+/* Keep the calendar purchase link visible outside the generated hover-menu groups. */
+#primary-navigation#primary-navigation .navlinks>a.tf-calendar-nav-link:not(.nav-cta){
+ display:inline-flex!important;align-items:center;justify-content:center;flex:0 0 auto!important;
+ visibility:visible!important;opacity:1!important;white-space:nowrap!important;
+ padding:9px 12px!important;border:1px solid #78a7ff!important;border-radius:7px!important;
+ background:#173754!important;color:#fff!important;font-size:11px!important;font-weight:900!important;
+ line-height:1.25!important;text-decoration:none!important;
+}
+#primary-navigation#primary-navigation .navlinks>a.tf-calendar-nav-link:not(.nav-cta):hover,
+#primary-navigation#primary-navigation .navlinks>a.tf-calendar-nav-link:not(.nav-cta):focus{
+ background:#205078!important;border-color:#a9d7ff!important;color:#fff!important;
+}
 </style>
 </body>
 </html>
