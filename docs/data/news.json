@@ -1,9 +1,10 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-11-29T08:05:31.511853+00:00",
+  "fetched_at": "2026-11-29T09:16:29.825292+00:00",
   "updated_sections": [
-    "penny"
+    "penny",
+    "crypto"
   ],
   "sections": {
     "markets": [
@@ -103,87 +104,87 @@
     ],
     "crypto": [
       {
-        "title": "Kansas realtor accused of numerous financial crimes",
-        "url": "https://jcpost.com/posts/d8d0c28c-19d5-4dba-a906-c8936bb8e3df",
-        "source": "jcpost.com",
-        "published": "20261129T041500Z",
+        "title": "Binance Sets Out Evolution into Global Financial Platform with Hong Kong Equities , Expanded AI Tools , Wider Payment Reach and a Broader Creator Ecosystem",
+        "url": "https://www.floydct.com/online_features/press_releases/binance-sets-out-evolution-into-global-financial-platform-with-hong-kong-equities-expanded-ai-tools/article_acceedbf-f979-5e7b-a6f0-06d5ccbf5194.html",
+        "source": "floydct.com",
+        "published": "20261129T083000Z",
         "language": "English"
       },
       {
-        "title": "Colombian Man Indicted for Allegedly Posing As Ransomware Fixer While Secretly Paying Hackers",
-        "url": "https://wcbm.com/national-headline/colombian-man-indicted-for-allegedly-posing-as-ransomware-fixer-while-secretly-paying-hackers/",
-        "source": "wcbm.com",
-        "published": "20261129T033000Z",
+        "title": "Bitveau . com and eToro Representatives Meet in New York",
+        "url": "https://www.openpr.com/news/4702731/bitveau-com-and-etoro-representatives-meet-in-new-york",
+        "source": "openpr.com",
+        "published": "20261129T083000Z",
         "language": "English"
       },
       {
-        "title": "Why Does Anyone Give A F ** k What Leopold Aschenbrenner Thinks ?",
-        "url": "http://www.zerohedge.com/news/2026-11-28/why-does-anyone-give-fk-what-leopold-aschenbrenner-thinks",
-        "source": "zerohedge.com",
-        "published": "20261129T033000Z",
+        "title": "How North Korea built the world best army of hackers",
+        "url": "https://abc17news.com/news/national-world/cnn-world/2026/11/28/how-north-korea-built-the-worlds-best-army-of-hackers/",
+        "source": "abc17news.com",
+        "published": "20261129T083000Z",
         "language": "English"
       },
       {
-        "title": "Doron Kleiner charged over biggest cryptocurrency seizure in NSW",
-        "url": "https://www.smh.com.au/national/nsw/the-humble-byron-airbnb-at-the-centre-of-state-s-biggest-crypto-bust-20261129-p61ezt.html",
-        "source": "smh.com.au",
-        "published": "20261129T033000Z",
+        "title": "Sapiovestis Capital Announces Business Scope Clarification",
+        "url": "https://www.openpr.com/news/4702735/sapiovestis-capital-announces-business-scope-clarification",
+        "source": "openpr.com",
+        "published": "20261129T083000Z",
         "language": "English"
       },
       {
-        "title": "Independent Bitcoin Miners Find 41 Blocks So Far in 2026 as November Sets Monthly High",
-        "url": "https://econotimes.com/Independent-Bitcoin-Miners-Find-41-Blocks-So-Far-in-2026-as-November-Sets-Monthly-High-1781430",
-        "source": "econotimes.com",
-        "published": "20261129T014500Z",
+        "title": "A year after Trump sedition accusation , Kelly and other Democrats stand by illegal - orders warning",
+        "url": "https://www.yumasun.com/news/a-year-after-trump-sedition-accusation-kelly-and-other-democrats-stand-by-illegal-orders-warning/article_55e29c47-e775-4b59-9320-4454193479bc.html",
+        "source": "yumasun.com",
+        "published": "20261129T073000Z",
         "language": "English"
       },
       {
-        "title": "Nancy Guthrie : Mother of NBC Today Show host has been missing for 300 days",
-        "url": "https://www.fox10phoenix.com/news/nancy-guthrie-mother-nbc-today-show-host-has-been-missing-300-days",
-        "source": "fox10phoenix.com",
-        "published": "20261128T223000Z",
+        "title": "LatAm Expat & Nomad Daily Guide for Sunday , November 29 , 2026",
+        "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-sunday-november-29-2026/",
+        "source": "riotimesonline.com",
+        "published": "20261129T071500Z",
         "language": "English"
       },
       {
-        "title": "Can Cardano Reach $1 Before XRP Hits $5 ?",
-        "url": "https://247wallst.com/investing/cryptocurrency/2026/11/28/can-cardano-reach-1-before-xrp-hits-5/",
-        "source": "247wallst.com",
-        "published": "20261128T221500Z",
+        "title": "Idle Brazil Wind Power May Feed Data Centres",
+        "url": "https://www.riotimesonline.com/edp-brazil-wasted-wind-solar-data-centres/",
+        "source": "riotimesonline.com",
+        "published": "20261129T071500Z",
         "language": "English"
       },
       {
-        "title": "Where Could Stellar ( XLM ) Be in 10 Years ?",
-        "url": "https://247wallst.com/investing/cryptocurrency/2026/11/28/where-could-stellar-xlm-be-in-10-years/",
-        "source": "247wallst.com",
-        "published": "20261128T221500Z",
+        "title": "Binance widens stock trading in push into traditional finance",
+        "url": "https://www.thehindubusinessline.com/markets/binance-widens-stock-trading-in-push-into-traditional-finance/article71757064.ece",
+        "source": "thehindubusinessline.com",
+        "published": "20261129T071500Z",
         "language": "English"
       },
       {
-        "title": "Iran president admits US economic warfare is more difficult than destruction caused by missiles",
-        "url": "https://fortune.com/2026/11/28/iran-economy-us-blockade-economic-warfare-rationing-food-fuel-subsidies-inflation-oil-revenue/",
-        "source": "fortune.com",
-        "published": "20261128T221500Z",
+        "title": "Nvidia to pay $290 million to settle crypto - mining disclosure lawsuit",
+        "url": "https://techreport.com/news/nvidia-to-pay-290-million-to-settle-crypto-mining-disclosure-lawsuit/",
+        "source": "techreport.com",
+        "published": "20261129T071500Z",
         "language": "English"
       },
       {
-        "title": "30+ No - deposit Gambling casino BetVictor 100 free spins establishment Incentive - Exclusive Offer November 2026 Boxing News - Boxing , UFC and MMA News , Fight Results , Schedule , Rankings , Videos and More",
-        "url": "https://www.15rounds.com/2026/11/28/30-no-deposit-gambling-casino-betvictor-100-free-spins-establishment-incentive-exclusive-offer-november-2026/",
-        "source": "15rounds.com",
-        "published": "20261128T211500Z",
+        "title": "India forex reserves hit 16 - week low : Gold crash accounts for 92 % of weekly decline | What next",
+        "url": "https://www.livemint.com/economy/indias-forex-reserves-hit-16-week-low-gold-crash-accounts-for-92-of-weekly-decline-what-next-11795927659863.html",
+        "source": "livemint.com",
+        "published": "20261129T054500Z",
         "language": "English"
       },
       {
-        "title": "Trump - backed World Liberty crypto token falls around 50 % overnight",
-        "url": "https://wtvbam.com/2026/11/28/trump-backed-world-liberty-crypto-token-falls-around-50-overnight/",
-        "source": "wtvbam.com",
-        "published": "20261128T211500Z",
+        "title": "Tata Sons listing back on the table : Board set to push IPO proposal despite Noel Tata opposition",
+        "url": "https://www.livemint.com/companies/news/tata-sons-listing-back-on-the-table-board-set-to-push-ipo-proposal-despite-noel-tata-opposition-11795924540903.html",
+        "source": "livemint.com",
+        "published": "20261129T054500Z",
         "language": "English"
       },
       {
-        "title": "Best casinos on the internet Canada : big dollar free bet no deposit Top ten safe betting sites",
-        "url": "https://www.15rounds.com/2026/11/28/best-casinos-on-the-internet-canada-big-dollar-free-bet-no-deposit-top-ten-safe-betting-sites/",
-        "source": "15rounds.com",
-        "published": "20261128T211500Z",
+        "title": "Binance to offer trading in over 1 , 000 Hong Kong stocks , ETFs from Dec 1",
+        "url": "https://www.business-standard.com/markets/cryptocurrency/binance-to-offer-trading-in-over-1-000-hong-kong-stocks-etfs-from-dec-1-126112900153_1.html",
+        "source": "business-standard.com",
+        "published": "20261129T054500Z",
         "language": "English"
       }
     ]
