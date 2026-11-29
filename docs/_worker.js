@@ -180,13 +180,21 @@ export default {
       html = html.replace(/<\/body>/i, welcomeMarkup + "\\n</body>");
     }
 
-    // Add the direct calendar checkout link to every page's header navigation.
-    // Existing localized links are corrected; other pages receive the same menu item.
+    // The standalone calendar page has been retired; do not serve a separate product page.
+    if (url.pathname === "/calendar" || url.pathname.startsWith("/calendar/")) {
+      return new Response("This page has been retired.", {
+        status: 410,
+        headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "no-store" }
+      });
+    }
+
+    // Add the direct calendar checkout link to each page's existing header/navigation.
     if (!html.includes("tf-sitewide-calendar-nav-v1")) {
       const calendarNavScript = `<script id="tf-sitewide-calendar-nav-v1">
 (function () {
   var nav = document.querySelector(".navlinks");
-  if (!nav) return;
+  var target = nav || document.querySelector("header, .top, .page-header, .header, .topbar");
+  if (!target) return;
   var lang = (document.documentElement.getAttribute("lang") || "en").toLowerCase();
   var labels = {
     fr: "ACHETEZ VOTRE CALENDRIER",
@@ -195,25 +203,30 @@ export default {
     ar: "اشترِ تقويمك",
     en: "BUY YOUR CALENDAR"
   };
-  var labelKey = lang.indexOf("fr") === 0 ? "fr" :
+  var key = lang.indexOf("fr") === 0 ? "fr" :
     lang.indexOf("es") === 0 ? "es" :
     lang.indexOf("de") === 0 ? "de" :
     lang.indexOf("ar") === 0 ? "ar" : "en";
-  var link = nav.querySelector("a.tf-calendar-nav-link");
+  var link = target.querySelector("a.tf-calendar-nav-link");
   if (!link) {
     link = document.createElement("a");
     link.className = "tf-calendar-nav-link";
-    var appLink = nav.querySelector("a.nav-cta");
-    if (appLink) nav.insertBefore(link, appLink);
-    else nav.appendChild(link);
+    if (nav) {
+      var appLink = nav.querySelector("a.nav-cta");
+      if (appLink) nav.insertBefore(link, appLink);
+      else nav.appendChild(link);
+    } else {
+      target.appendChild(link);
+    }
   }
   link.href = "https://www.paypal.com/ncp/payment/2DJ9HSJEXKXQ8";
-  link.textContent = labels[labelKey];
-  link.setAttribute("aria-label", labels[labelKey]);
-  link.setAttribute("rel", "noopener");
+  link.textContent = labels[key];
+  link.setAttribute("aria-label", labels[key]);
+  link.setAttribute("rel", "noopener noreferrer");
+  link.style.cssText = "display:inline-flex;align-items:center;justify-content:center;margin:6px 8px;padding:7px 11px;border:1px solid #d6ad55;border-radius:7px;color:#d6ad55!important;text-decoration:none;font:800 12px Arial,sans-serif;white-space:nowrap";
 })();
 </script>`;
-      html = html.replace(/<\/body>/i, calendarNavScript + "\n</body>");
+      html = html.replace(/<\\/body>/i, calendarNavScript + "\\n</body>");
     }
 
     // Add Statcounter to every HTML page served by this Pages Worker.
