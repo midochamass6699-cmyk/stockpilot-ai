@@ -1,7 +1,7 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-11-29T09:16:29.825292+00:00",
+  "fetched_at": "2026-11-29T10:18:45.443257+00:00",
   "updated_sections": [
     "penny",
     "crypto"
@@ -104,10 +104,24 @@
     ],
     "crypto": [
       {
-        "title": "Binance Sets Out Evolution into Global Financial Platform with Hong Kong Equities , Expanded AI Tools , Wider Payment Reach and a Broader Creator Ecosystem",
-        "url": "https://www.floydct.com/online_features/press_releases/binance-sets-out-evolution-into-global-financial-platform-with-hong-kong-equities-expanded-ai-tools/article_acceedbf-f979-5e7b-a6f0-06d5ccbf5194.html",
-        "source": "floydct.com",
-        "published": "20261129T083000Z",
+        "title": "How North Korea built the world best army of hackers",
+        "url": "https://krdo.com/news/national-world/cnn-world/2026/11/28/how-north-korea-built-the-worlds-best-army-of-hackers/",
+        "source": "krdo.com",
+        "published": "20261129T094500Z",
+        "language": "English"
+      },
+      {
+        "title": "No rules , no remorse , no real - world consequences : The psychology behind GTA 6 appeal",
+        "url": "https://timesofindia.indiatimes.com/world/rest-of-world/no-rules-no-remorse-no-real-world-consequences-the-psychology-behind-gta-6s-appeal/articleshow/136262979.cms",
+        "source": "timesofindia.indiatimes.com",
+        "published": "20261129T094500Z",
+        "language": "English"
+      },
+      {
+        "title": "Tether buys $10 million of Bitdeer shares , lifting stake to 17 . 9 %",
+        "url": "https://www.valuewalk.com/tether-buys-10-million-bitdeer-shares-stake-17-9/",
+        "source": "valuewalk.com",
+        "published": "20261129T091500Z",
         "language": "English"
       },
       {
@@ -118,31 +132,10 @@
         "language": "English"
       },
       {
-        "title": "How North Korea built the world best army of hackers",
-        "url": "https://abc17news.com/news/national-world/cnn-world/2026/11/28/how-north-korea-built-the-worlds-best-army-of-hackers/",
-        "source": "abc17news.com",
-        "published": "20261129T083000Z",
-        "language": "English"
-      },
-      {
         "title": "Sapiovestis Capital Announces Business Scope Clarification",
         "url": "https://www.openpr.com/news/4702735/sapiovestis-capital-announces-business-scope-clarification",
         "source": "openpr.com",
         "published": "20261129T083000Z",
-        "language": "English"
-      },
-      {
-        "title": "A year after Trump sedition accusation , Kelly and other Democrats stand by illegal - orders warning",
-        "url": "https://www.yumasun.com/news/a-year-after-trump-sedition-accusation-kelly-and-other-democrats-stand-by-illegal-orders-warning/article_55e29c47-e775-4b59-9320-4454193479bc.html",
-        "source": "yumasun.com",
-        "published": "20261129T073000Z",
-        "language": "English"
-      },
-      {
-        "title": "LatAm Expat & Nomad Daily Guide for Sunday , November 29 , 2026",
-        "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-sunday-november-29-2026/",
-        "source": "riotimesonline.com",
-        "published": "20261129T071500Z",
         "language": "English"
       },
       {
@@ -167,24 +160,31 @@
         "language": "English"
       },
       {
-        "title": "India forex reserves hit 16 - week low : Gold crash accounts for 92 % of weekly decline | What next",
-        "url": "https://www.livemint.com/economy/indias-forex-reserves-hit-16-week-low-gold-crash-accounts-for-92-of-weekly-decline-what-next-11795927659863.html",
-        "source": "livemint.com",
-        "published": "20261129T054500Z",
-        "language": "English"
-      },
-      {
-        "title": "Tata Sons listing back on the table : Board set to push IPO proposal despite Noel Tata opposition",
-        "url": "https://www.livemint.com/companies/news/tata-sons-listing-back-on-the-table-board-set-to-push-ipo-proposal-despite-noel-tata-opposition-11795924540903.html",
-        "source": "livemint.com",
-        "published": "20261129T054500Z",
-        "language": "English"
-      },
-      {
         "title": "Binance to offer trading in over 1 , 000 Hong Kong stocks , ETFs from Dec 1",
         "url": "https://www.business-standard.com/markets/cryptocurrency/binance-to-offer-trading-in-over-1-000-hong-kong-stocks-etfs-from-dec-1-126112900153_1.html",
         "source": "business-standard.com",
         "published": "20261129T054500Z",
+        "language": "English"
+      },
+      {
+        "title": "Kansas realtor accused of numerous financial crimes",
+        "url": "https://jcpost.com/posts/d8d0c28c-19d5-4dba-a906-c8936bb8e3df",
+        "source": "jcpost.com",
+        "published": "20261129T041500Z",
+        "language": "English"
+      },
+      {
+        "title": "Colombian Man Indicted for Allegedly Posing As Ransomware Fixer While Secretly Paying Hackers",
+        "url": "https://wcbm.com/national-headline/colombian-man-indicted-for-allegedly-posing-as-ransomware-fixer-while-secretly-paying-hackers/",
+        "source": "wcbm.com",
+        "published": "20261129T033000Z",
+        "language": "English"
+      },
+      {
+        "title": "Why Does Anyone Give A F ** k What Leopold Aschenbrenner Thinks ?",
+        "url": "http://www.zerohedge.com/news/2026-11-28/why-does-anyone-give-fk-what-leopold-aschenbrenner-thinks",
+        "source": "zerohedge.com",
+        "published": "20261129T033000Z",
         "language": "English"
       }
     ]
