@@ -1,7 +1,7 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-11-29T05:49:12.756622+00:00",
+  "fetched_at": "2026-11-29T06:48:25.758324+00:00",
   "updated_sections": [
     "penny"
   ],
@@ -97,13 +97,6 @@
         "title": "4 ETFs Im Holding for the Next 20 Years -- Even If the Market Crashes",
         "url": "https://www.fool.com/investing/2026/11/28/4-etfs-holding-for-next-20-years-even-if-market-crashes/?source=iedfolrf0000001",
         "source": "fool.com",
-        "published": "20261128T191500Z",
-        "language": "English"
-      },
-      {
-        "title": "₹50 , 000 vs ₹1 lakh vs ₹2 lakh monthly salary : How differently should you invest at each income level ? Plan by expert",
-        "url": "https://www.livemint.com/money/personal-finance/50000-vs-1-lakh-vs-2-lakh-monthly-salary-how-differently-should-you-invest-at-each-income-level-plan-by-expert-11795885545895.html",
-        "source": "livemint.com",
         "published": "20261128T191500Z",
         "language": "English"
       }
