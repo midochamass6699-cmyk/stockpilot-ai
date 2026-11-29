@@ -1,9 +1,10 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-11-29T17:36:24.750970+00:00",
+  "fetched_at": "2026-11-29T18:34:11.397816+00:00",
   "updated_sections": [
-    "penny"
+    "penny",
+    "crypto"
   ],
   "sections": {
     "markets": [
@@ -152,87 +153,87 @@
     ],
     "crypto": [
       {
-        "title": "Trump - backed crypto token plunges by more than 50 percent overnight",
-        "url": "https://cedarnews.net/newstasks/1212048/trump-backed-crypto-token-plunges-more-than/",
-        "source": "cedarnews.net",
-        "published": "20261129T144500Z",
+        "title": "CESTAT Kolkata sets aside confiscation of 3 kg gold worth ₹81 . 5 lakh over delayed Customs notice : Here what happened",
+        "url": "https://www.livemint.com/news/india/cestat-kolkata-sets-aside-confiscation-of-3-kg-gold-worth-81-5-lakh-over-delayed-customs-notice-heres-what-happened-11795965756794.html",
+        "source": "livemint.com",
+        "published": "20261129T174500Z",
         "language": "English"
       },
       {
-        "title": "Tokenized Finance Cannot Escape Liquidity Risk",
-        "url": "https://www.fairobserver.com/economics/tokenized-finance-cannot-escape-liquidity-risk/",
-        "source": "fairobserver.com",
-        "published": "20261129T143000Z",
+        "title": "Nancy Guthrie : Mother of NBC Today Show host has been missing for 300 days",
+        "url": "https://www.fox5ny.com/news/nancy-guthrie-mother-nbc-today-show-host-has-been-missing-300-days",
+        "source": "fox5ny.com",
+        "published": "20261129T174500Z",
         "language": "English"
       },
       {
-        "title": "The Maga - lib meet - cute : the DC singles choosing to date across the political aisle",
-        "url": "https://www.theguardian.com/us-news/2026/nov/29/washington-dc-dating-politics-desert-5",
-        "source": "theguardian.com",
-        "published": "20261129T143000Z",
+        "title": "Trump Family - Backed Crypto Token Crashes 50 % Overnight After Investors Already Lost 90 % of Its Value",
+        "url": "https://www.aol.com/articles/trumps-family-backed-crypto-token-150906000.html",
+        "source": "aol.com",
+        "published": "20261129T164500Z",
         "language": "English"
       },
       {
-        "title": "Scams cost Americans 60 and older more than $3 billion in losses",
-        "url": "https://www.koat.com/article/older-americans-lost-3-billion-to-fraud/74456596",
-        "source": "koat.com",
-        "published": "20261129T143000Z",
+        "title": "Kevin OLeary has a new take on Jordan cards , stocks and Bitcoin",
+        "url": "https://www.aol.com/articles/kevin-oleary-jordan-cards-stocks-130700000.html",
+        "source": "aol.com",
+        "published": "20261129T164500Z",
         "language": "English"
       },
       {
-        "title": "Abbreviated Pundit Roundup : Of innocent flowers and subterranean serpents",
-        "url": "https://www.dailykos.com/stories/2026/11/29/800135185/community/abbreviated-pundit-roundup/",
-        "source": "dailykos.com",
-        "published": "20261129T134500Z",
+        "title": "Trump Family Crypto Token Suffers Brutal Overnight Crash",
+        "url": "https://www.thedailybeast.com/trump-familys-crypto-token-suffers-brutal-overnight-crash",
+        "source": "thedailybeast.com",
+        "published": "20261129T164500Z",
         "language": "English"
       },
       {
-        "title": "Crypto ATM kiosks may face deadline in Massachusetts",
-        "url": "https://cointelegraph.com/news/crypto-atm-kiosks-face-potential-january-deadline-in-massachusetts",
-        "source": "cointelegraph.com",
-        "published": "20261129T134500Z",
-        "language": "English"
-      },
-      {
-        "title": "Ethereum Whale Reported $25M Staking Loss Raises Questions",
-        "url": "https://www.newsbtc.com/ethereum-news/ethereum-whale-staking-loss/",
-        "source": "newsbtc.com",
-        "published": "20261129T134500Z",
-        "language": "English"
-      },
-      {
-        "title": "How North Korea built the world best army of hackers",
-        "url": "https://kesq.com/news/national-world/cnn-world/2026/11/28/how-north-korea-built-the-worlds-best-army-of-hackers/",
-        "source": "kesq.com",
-        "published": "20261129T134500Z",
-        "language": "English"
-      },
-      {
-        "title": "Bitcoin mining difficulty rose by 7 . 61 % amid price drop",
-        "url": "https://www.fixygen.ua/news/20261129/bitcoin-mining-difficulty-rose-by-761-amid-price-drop.html",
-        "source": "fixygen.ua",
-        "published": "20261129T133000Z",
-        "language": "English"
-      },
-      {
-        "title": "Bitcoin Posts $46 . 59 Million in Token Outflows as Brazilian Real Leads Fiat Inflows",
-        "url": "https://econotimes.com/Bitcoin-Posts-46-59-Million-in-Token-Outflows-as-Brazilian-Real-Leads-Fiat-Inflows-1781494",
+        "title": "AguilaTrades Adds About 206 . 59 BTC , Taking Its Bitcoin ( BTC ) Long to 1 , 419 . 85 BTC",
+        "url": "https://econotimes.com/AguilaTrades-Adds-About-206-59-BTC-Taking-Its-Bitcoin-BTC-Long-to-1-419-85-BTC-1781508",
         "source": "econotimes.com",
-        "published": "20261129T133000Z",
+        "published": "20261129T164500Z",
         "language": "English"
       },
       {
-        "title": "Investors Withdrew $1 . 93 Bln from Bitcoin and Ethereum ETFs Over Week",
-        "url": "https://www.fixygen.ua/news/20261129/investors-withdrew-193-bln-from-bitcoin-and-ethereum-etfs-over-week.html",
-        "source": "fixygen.ua",
-        "published": "20261129T133000Z",
+        "title": "Golden Knights beat Canadiens 6 - 2 behind Karlsson hat trick",
+        "url": "https://econotimes.com/Golden-Knights-beat-Canadiens-6-2-behind-Karlsson-hat-trick-1781519",
+        "source": "econotimes.com",
+        "published": "20261129T164500Z",
         "language": "English"
       },
       {
-        "title": "ProphetX Referral Code ROTOWIRE : Get $40 Sign Up Bonus from ProphetX",
-        "url": "https://www.rotowire.com/news/prophetx-referral-code-extended-rotowire-gets-40-bonus-today-november-29-149049",
-        "source": "rotowire.com",
-        "published": "20261129T131500Z",
+        "title": "Here what experts say about what to look out for with Cyber Monday deals",
+        "url": "https://www.aol.com/articles/experts-look-cyber-monday-deals-135546000.html",
+        "source": "aol.com",
+        "published": "20261129T164500Z",
+        "language": "English"
+      },
+      {
+        "title": "ERCOT Plan Could Restrict Riot Texas Bitcoin Mine if Group Demand Reaches About 2 , 500 MW",
+        "url": "https://econotimes.com/ERCOT-Plan-Could-Restrict-Riot-s-Texas-Bitcoin-Mine-if-Group-Demand-Reaches-About-2-500-MW-1781515",
+        "source": "econotimes.com",
+        "published": "20261129T164500Z",
+        "language": "English"
+      },
+      {
+        "title": "Trump Family - Backed WLFI Token Plunges 50 % Overnight After Losing More Than 90 % of Its Peak Value",
+        "url": "https://radaronline.com/p/trumps-family-backed-crypto-crashes-overnight-investors-lost-value/",
+        "source": "radaronline.com",
+        "published": "20261129T163000Z",
+        "language": "English"
+      },
+      {
+        "title": "Derby fishmonger sacked after calling police on boss over heavy metal festival ticket row",
+        "url": "https://www.derbytelegraph.co.uk/news/derby-news/derby-fishmonger-sacked-after-calling-11259532",
+        "source": "derbytelegraph.co.uk",
+        "published": "20261129T161500Z",
+        "language": "English"
+      },
+      {
+        "title": "Sam Bankman - Fried tries to blame everyone but himself for FTX crypto - crash in new doc",
+        "url": "https://nypost.com/2026/11/29/business/sam-bankman-fried-tries-to-blame-everyone-but-himself-for-ftx-crypto-crash-in-new-doc/",
+        "source": "nypost.com",
+        "published": "20261129T144500Z",
         "language": "English"
       }
     ]
