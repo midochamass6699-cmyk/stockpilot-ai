@@ -11266,15 +11266,15 @@ if(wrap.children.length)nav.insertBefore(wrap,nav.firstChild);
 
 <!-- TECHNofront HEADER PALETTE + LANGUAGE SELECTOR CONTRAST -->
 <style id="tf-soft-blue-grey-header-v2">
-/* Pale blue header; preserve the existing visitor counter and dark language-selector tabs. */
+/* Restore the original black header palette and keep navigation controls in place. */
 html body header.topbar,
 html body .topbar {
-  background:#EAF3FA !important;
-  background-color:#EAF3FA !important;
-  background-image:linear-gradient(110deg,#F3F8FC 0%,#EAF3FA 58%,#DFECF6 100%) !important;
-  color:#18344B !important;
-  border-bottom:1px solid #C6D9E8 !important;
-  box-shadow:0 3px 14px rgba(31,65,91,.12) !important;
+  background:#05080d !important;
+  background-color:#05080d !important;
+  background-image:linear-gradient(110deg,#05080d 0%,#0b111a 58%,#111a25 100%) !important;
+  color:#f7f9fc !important;
+  border-bottom:1px solid #263444 !important;
+  box-shadow:0 4px 18px rgba(0,0,0,.32) !important;
 }
 html body .topbar::before,
 html body .topbar::after {
@@ -11291,7 +11291,7 @@ html body .topbar .nav-bottom-row {
   background:transparent !important;
   background-color:transparent !important;
   background-image:none !important;
-  color:#18344B !important;
+  color:#f7f9fc !important;
 }
 html body .topbar,
 html body .topbar *:not(img):not(svg):not(path):not(.nav-cta):not(button):not(.language-switch):not(.language-switch *) {
@@ -11310,7 +11310,7 @@ html body .topbar .nav-menu a:not(.nav-cta) {
 }
 html body .topbar .navlinks a:hover,
 html body .topbar .nav-menu a:hover {
-  color:#2B6F9F !important;
+  color:#f2d47e !important;
 }
 html body .topbar .nav-cta,
 html body .topbar .navlinks .nav-cta {
@@ -11321,7 +11321,7 @@ html body .topbar .navlinks .nav-cta {
   text-shadow:none !important;
 }
 html body .topbar .nav-toggle span {
-  background:#18344B !important;
+  background:#f7f9fc !important;
 }
 /* Keep the language selector dark so its existing light labels remain legible. */
 html body .topbar .language-switch {
@@ -11366,6 +11366,16 @@ html body .topbar .language-switch .edition-link:hover {
 html body .topbar .language-switch a:focus-visible {
   outline:2px solid #f2d47e !important;
   outline-offset:2px !important;
+}
+</style>
+<style id="tf-header-subtle-height-reduction">
+/* Desktop only: trim a few pixels of vertical space without changing navigation layout. */
+@media (min-width:761px) {
+  html body header.topbar .nav {
+    min-height:74px !important;
+    padding-top:5px !important;
+    padding-bottom:5px !important;
+  }
 }
 </style>
 
