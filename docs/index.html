@@ -10907,6 +10907,8 @@ var sc_security="58d29d99";
 #primary-navigation .navlinks{align-items:center;gap:clamp(10px,1.15vw,18px);flex-wrap:nowrap}
 #primary-navigation .navlinks>a:not(.nav-cta){display:none!important}
 #primary-navigation .tf-desktop-menus{display:flex;align-items:center;gap:clamp(12px,1.35vw,20px);min-width:0}
+#primary-navigation .tf-desktop-calendar-link{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;padding:9px 11px;border:1px solid #78a7ff;border-radius:7px;background:#173754;color:#fff;text-decoration:none;font-size:11px;font-weight:900;line-height:1.2;white-space:nowrap}
+#primary-navigation .tf-desktop-calendar-link:hover,#primary-navigation .tf-desktop-calendar-link:focus{background:#205078;border-color:#a9d7ff;color:#fff}
 #primary-navigation .tf-desktop-menu{position:relative;display:flex;align-items:center}
 #primary-navigation .tf-desktop-trigger{appearance:none;border:0;background:transparent;color:#fff;font-family:inherit;font-size:12px;font-weight:800;letter-spacing:.025em;padding:12px 2px;cursor:pointer;white-space:nowrap}
 #primary-navigation .tf-desktop-trigger:after{content:"⌄";font-size:12px;margin-left:6px;color:#f2c66d}
@@ -10954,6 +10956,13 @@ item.addEventListener('mouseleave',function(){trigger.setAttribute('aria-expande
 trigger.addEventListener('focus',function(){trigger.setAttribute('aria-expanded','true');});
 trigger.addEventListener('blur',function(){if(!item.contains(document.activeElement))trigger.setAttribute('aria-expanded','false');});
 });
+var calendarOriginal=links.find(function(a){return a.classList.contains('tf-calendar-nav-link');});
+if(calendarOriginal){
+ var calendarLink=calendarOriginal.cloneNode(true);
+ calendarLink.removeAttribute('id');
+ calendarLink.classList.add('tf-desktop-calendar-link');
+ wrap.appendChild(calendarLink);
+}
 if(wrap.children.length)nav.insertBefore(wrap,nav.firstChild);
 })();
 </script>
