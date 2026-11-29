@@ -80,10 +80,12 @@ const ROUTES = ['/us/', '/', '/fr/', '/es/', '/de/', '/ar/'];
         await page.locator('#market-terminal [data-sp-tool="1"]').click();
         const liveScreener = page.locator('#sp-terminal-live-screener');
         await liveScreener.waitFor({ state: 'visible', timeout: 10000 });
-        // Third-party TradingView may not finish creating its iframe in CI.
-        // Verify our page mounted the embed request without making the test
-        // depend on TradingView's external availability.
-        await liveScreener.locator('script[src*="tradingview"]').waitFor({ state: 'attached', timeout: 10000 });
+        // TradingView can remove its loader script after execution, and its
+        // iframe depends on a third-party network. Verify our own embed
+        // container and widget mount point instead of requiring the script tag
+        // to remain in the DOM or the external iframe to load in CI.
+        await liveScreener.locator('.tradingview-widget-container').waitFor({ state: 'attached', timeout: 10000 });
+        await liveScreener.locator('.tradingview-widget-container__widget').waitFor({ state: 'attached', timeout: 10000 });
         await page.locator('#sp-terminal-screen-search').fill('');
         await page.locator('#sp-terminal-screen-results .sp-terminal-tool-card').first().waitFor({ state: 'visible', timeout: 15000 });
         await page.locator('#market-terminal [data-sp-tool="2"]').click();
