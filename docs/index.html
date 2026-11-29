@@ -3249,6 +3249,8 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
 
 <!-- NAVIGATION -->
 <header class="topbar">
+  <div class="tf-header-edge-photo tf-header-edge-photo-left" aria-hidden="true"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=640&q=90" alt=""></div>
+  <div class="tf-header-edge-photo tf-header-edge-photo-right" aria-hidden="true"><img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=640&q=90" alt=""></div>
 <nav class="nav" aria-label="Main navigation">
 <a class="brand" href="/" aria-label="StockPilot AI home">
 <span class="brandmark" aria-hidden="true">↗</span>
@@ -7877,6 +7879,36 @@ html body .topbar .nav-cta {
 }
 html body .topbar .nav-toggle span {background:#18334d !important;}
 
+</style>
+
+<style id="tf-header-edge-photo-layout">
+/* Real image elements in the outer header gutters; independent of header pseudo-elements. */
+@media (min-width:1500px){
+  html body header.topbar{
+    position:sticky!important;top:0!important;z-index:50!important;
+    isolation:isolate!important;overflow:visible!important;
+  }
+  html body header.topbar .tf-header-edge-photo{
+    position:absolute!important;top:0!important;bottom:0!important;
+    width:clamp(110px,calc((100vw - 1200px)/2 - 12px),180px)!important;
+    height:100%!important;display:block!important;overflow:hidden!important;
+    z-index:2!important;pointer-events:none!important;
+    border:1px solid #c5d8e9!important;border-radius:0!important;
+    box-shadow:0 2px 9px rgba(24,51,77,.14)!important;
+    background:#eaf4fc!important;
+  }
+  html body header.topbar .tf-header-edge-photo-left{left:0!important;right:auto!important}
+  html body header.topbar .tf-header-edge-photo-right{right:0!important;left:auto!important}
+  html body header.topbar .tf-header-edge-photo img{
+    display:block!important;width:100%!important;height:100%!important;
+    max-width:none!important;object-fit:cover!important;
+    filter:brightness(1.32) saturate(1.28) contrast(1.04)!important;
+  }
+  html body header.topbar>nav{position:relative!important;z-index:3!important}
+}
+@media (max-width:1499px){
+  html body header.topbar .tf-header-edge-photo{display:none!important}
+}
 </style>
 </body>
 </html>
