@@ -1,9 +1,8 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-11-29T12:14:25.770480+00:00",
+  "fetched_at": "2026-11-29T13:33:20.029309+00:00",
   "updated_sections": [
-    "penny",
     "crypto"
   ],
   "sections": {
@@ -104,6 +103,41 @@
     ],
     "crypto": [
       {
+        "title": "Scams cost Americans 60 and older more than $3 billion in losses",
+        "url": "https://www.wisn.com/article/older-americans-lost-3-billion-to-fraud/74456596",
+        "source": "wisn.com",
+        "published": "20261129T124500Z",
+        "language": "English"
+      },
+      {
+        "title": "wow Archives - Social News Daily",
+        "url": "https://socialnewsdaily.com/wow/",
+        "source": "socialnewsdaily.com",
+        "published": "20261129T124500Z",
+        "language": "English"
+      },
+      {
+        "title": "Bitcoin at $60K Why crowd fear and market positioning tell different stories",
+        "url": "https://sofokleous10.gr/2026/11/29/bitcoin-at-60k-why-crowd-fear-and-market-positioning-tell-different-stories/",
+        "source": "sofokleous10.gr",
+        "published": "20261129T123000Z",
+        "language": "English"
+      },
+      {
+        "title": "How North Korea built the world best army of hackers - LocalNews8 . com",
+        "url": "https://localnews8.com/news/national-world/cnn-world/2026/11/28/how-north-korea-built-the-worlds-best-army-of-hackers/",
+        "source": "localnews8.com",
+        "published": "20261129T123000Z",
+        "language": "English"
+      },
+      {
+        "title": "These VPNs let you sign up anonymously and theyre on sale for Black Friday",
+        "url": "https://www.techradar.com/vpn/vpn-services/these-vpns-let-you-sign-up-anonymously-and-theyre-on-sale-for-black-friday",
+        "source": "techradar.com",
+        "published": "20261129T121500Z",
+        "language": "English"
+      },
+      {
         "title": "Bitcoin Dormant Supply 2026 : Why 68 . 5 % Hasnt Moved",
         "url": "https://memeburn.com/bitcoin-dormant-supply/",
         "source": "memeburn.com",
@@ -149,41 +183,6 @@
         "title": "Binance He Yi Favors Crypto Assets With Deep Order Books and Long - Term Value",
         "url": "https://econotimes.com/Binance-s-He-Yi-Favors-Crypto-Assets-With-Deep-Order-Books-and-Long-Term-Value-1781475",
         "source": "econotimes.com",
-        "published": "20261129T103000Z",
-        "language": "English"
-      },
-      {
-        "title": "Cardano ( ADA ) Drops 3 . 34 % to $0 . 1415 in 24 Hours",
-        "url": "https://econotimes.com/Cardano-ADA-Drops-3-34-to-0-1415-in-24-Hours-1781472",
-        "source": "econotimes.com",
-        "published": "20261129T103000Z",
-        "language": "English"
-      },
-      {
-        "title": "Ignas Says Crypto Pessimism Nears Its Highest Level Since 2018",
-        "url": "https://econotimes.com/Ignas-Says-Crypto-Pessimism-Nears-Its-Highest-Level-Since-2018-1781471",
-        "source": "econotimes.com",
-        "published": "20261129T103000Z",
-        "language": "English"
-      },
-      {
-        "title": "Betting on Everything !! # 1889",
-        "url": "https://geeknewscentral.com/2026/11/29/betting-on-everything-1889/",
-        "source": "geeknewscentral.com",
-        "published": "20261129T103000Z",
-        "language": "English"
-      },
-      {
-        "title": "Inside Hawk Tuah girl dramatic downfall – and where she is now",
-        "url": "https://www.dailystar.co.uk/showbiz/us-showbiz/inside-hawk-tuah-girls-dramatic-37910360",
-        "source": "dailystar.co.uk",
-        "published": "20261129T103000Z",
-        "language": "English"
-      },
-      {
-        "title": "Binance Sets Out Evolution into Global Financial Platform with Hong Kong Equities , Expanded AI Tools , Wider Payment Reach and a Broader Creator Ecosystem",
-        "url": "http://www.vietnamtribune.com/news/279472345/binance-sets-out-evolution-into-global-financial-platform-with-hong-kong-equities-expanded-ai-tools-wider-payment-reach-and-a-broader-creator-ecosystem",
-        "source": "vietnamtribune.com",
         "published": "20261129T103000Z",
         "language": "English"
       }
