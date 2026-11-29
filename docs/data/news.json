@@ -1,8 +1,9 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-11-29T03:50:10.104849+00:00",
+  "fetched_at": "2026-11-29T04:56:25.524806+00:00",
   "updated_sections": [
+    "penny",
     "crypto"
   ],
   "sections": {
@@ -99,20 +100,27 @@
         "source": "fool.com",
         "published": "20261128T191500Z",
         "language": "English"
+      },
+      {
+        "title": "₹50 , 000 vs ₹1 lakh vs ₹2 lakh monthly salary : How differently should you invest at each income level ? Plan by expert",
+        "url": "https://www.livemint.com/money/personal-finance/50000-vs-1-lakh-vs-2-lakh-monthly-salary-how-differently-should-you-invest-at-each-income-level-plan-by-expert-11795885545895.html",
+        "source": "livemint.com",
+        "published": "20261128T191500Z",
+        "language": "English"
       }
     ],
     "crypto": [
       {
-        "title": "Colombian Man Indicted for Allegedly Posing As Ransomware Fixer While Secretly Paying Hackers",
-        "url": "https://wcbm.com/national-headline/colombian-man-indicted-for-allegedly-posing-as-ransomware-fixer-while-secretly-paying-hackers/",
-        "source": "wcbm.com",
-        "published": "20261129T033000Z",
+        "title": "Kansas realtor accused of numerous financial crimes",
+        "url": "https://jcpost.com/posts/d8d0c28c-19d5-4dba-a906-c8936bb8e3df",
+        "source": "jcpost.com",
+        "published": "20261129T041500Z",
         "language": "English"
       },
       {
-        "title": "Kansas realtor accused of numerous financial crimes",
-        "url": "https://littleapplepost.com/posts/d8d0c28c-19d5-4dba-a906-c8936bb8e3df",
-        "source": "littleapplepost.com",
+        "title": "Colombian Man Indicted for Allegedly Posing As Ransomware Fixer While Secretly Paying Hackers",
+        "url": "https://wcbm.com/national-headline/colombian-man-indicted-for-allegedly-posing-as-ransomware-fixer-while-secretly-paying-hackers/",
+        "source": "wcbm.com",
         "published": "20261129T033000Z",
         "language": "English"
       },
