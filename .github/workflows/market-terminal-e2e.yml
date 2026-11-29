@@ -25,8 +25,18 @@ jobs:
           npm init -y
           npm install playwright
           npx playwright install --with-deps chromium
-      - name: Test deployed market terminal
+      - name: Serve the checked-out site
+        run: |
+          python3 -m http.server 4173 --directory docs > /tmp/stockpilot-pages.log 2>&1 &
+          for attempt in $(seq 1 30); do
+            if curl --fail --silent http://127.0.0.1:4173/ > /dev/null; then
+              break
+            fi
+            sleep 1
+          done
+          curl --fail --silent http://127.0.0.1:4173/ > /dev/null
+      - name: Test repository market terminal pages
         env:
           NODE_PATH: /tmp/stockpilot-e2e/node_modules
-          BASE_URL: https://technofront.org
+          BASE_URL: http://127.0.0.1:4173
         run: node tests/market-terminal.e2e.cjs
