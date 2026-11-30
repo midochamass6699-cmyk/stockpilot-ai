@@ -4446,6 +4446,17 @@ l-tool-muted">These are research and learning tools, not investment advice. Scre
   if(market.value==='BINANCE'&&symbol.value==='AAPL')symbol.value='BTCUSDT';
   else if(market.value!=='BINANCE'&&symbol.value==='BTCUSDT')symbol.value='AAPL';
  });
+ // A homepage stock search returns here with a resolved EXCHANGE:TICKER.
+ // Load it directly in this page's Market Terminal, not the separate explorer.
+ const terminalParams=new URLSearchParams(window.location.search);
+ const requestedSymbol=terminalParams.get('symbol');
+ if(requestedSymbol){
+  const parts=requestedSymbol.split(':');
+  if(parts.length>1&&parts.slice(1).join(':')){
+   openWithSymbol(parts.slice(1).join(':'),parts[0]);
+   history.replaceState(null,'',location.pathname+'#market-terminal');
+  }
+ }
 })();
 </script>
 <script id="sp-terminal-tools-script">
