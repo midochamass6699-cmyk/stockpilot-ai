@@ -6874,12 +6874,16 @@ section:empty, article:empty, aside:empty { display:none!important; }
   if(!rawTicker||!exchange){status.textContent=t.missing;return;}
   const ticker=rawTicker.replace(/\.(TO|TSE|V|VN)$/,'');
   const symbol=exchange+':'+ticker;
-  const target=new URL('/stock-explorer.html',location.origin);
+  // Stay on this edition's homepage and hand the resolved listing to
+  // its embedded Market Terminal. Do not open the separate Stock Explorer.
+  const target=new URL(location.pathname,location.origin);
   target.searchParams.set('symbol',symbol);
   target.searchParams.set('name',nameOf(stock));
   target.searchParams.set('lang',lang);
+  target.searchParams.set('region',location.pathname.indexOf('/us/')===0?'us':'ca');
+  target.hash='market-terminal';
   status.textContent=t.direct;
-  window.location.href=target.toString();
+  window.location.assign(target.toString());
  }
  function renderMatches(matches,q){
   const ranked=matches.map(stock=>({stock,score:score(stock,q)})).filter(x=>x.score>0||matches.length===1).sort((a,b)=>b.score-a.score).slice(0,8);
