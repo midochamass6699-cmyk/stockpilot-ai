@@ -9,11 +9,11 @@
   var region = regionParam === 'us' || location.pathname.indexOf('/us/') === 0 ? 'us' : 'ca';
 
   var messages = {
-    en: {label:'Check any stock',placeholder:'Company name or ticker (e.g. Microsoft, MSFT)',button:'CHECK STOCK →',search:'Searching company and exchange listings…',empty:'No matching listing was found. Try the full company name or ticker.',error:'The stock search service is temporarily unavailable. Please try again.',choose:'Choose the correct company and exchange:',direct:'Opening the selected stock…',unknown:'Exchange not confirmed — choose another listing or enter EXCHANGE:TICKER.'},
-    fr: {label:'Vérifier une action',placeholder:'Nom de l’entreprise ou symbole (ex. Microsoft, MSFT)',button:'EXPLORER L’ACTION →',search:'Recherche des entreprises et des bourses…',empty:'Aucune inscription trouvée. Essayez le nom complet ou le symbole.',error:'Le service de recherche est temporairement indisponible. Réessayez.',choose:'Choisissez la bonne entreprise et la bonne bourse :',direct:'Ouverture de l’action sélectionnée…',unknown:'Bourse non confirmée. Choisissez une autre inscription ou saisissez BOURSE:SYMBOLE.'},
-    de: {label:'Aktie prüfen',placeholder:'Unternehmensname oder Ticker (z. B. Microsoft, MSFT)',button:'AKTIE PRÜFEN →',search:'Unternehmen und Börsen werden gesucht…',empty:'Keine passende Notierung gefunden. Bitte vollständigen Firmennamen oder Ticker versuchen.',error:'Die Aktiensuche ist vorübergehend nicht verfügbar. Bitte erneut versuchen.',choose:'Passendes Unternehmen und Börse auswählen:',direct:'Ausgewählte Aktie wird geöffnet…',unknown:'Börse nicht bestätigt. Andere Notierung wählen oder BÖRSE:TICKER eingeben.'},
-    es: {label:'Consultar una acción',placeholder:'Nombre de empresa o ticker (p. ej., Microsoft, MSFT)',button:'CONSULTAR ACCIÓN →',search:'Buscando empresas y bolsas…',empty:'No se encontró una cotización. Prueba el nombre completo o el ticker.',error:'El servicio de búsqueda no está disponible temporalmente. Inténtalo de nuevo.',choose:'Elige la empresa y la bolsa correctas:',direct:'Abriendo la acción seleccionada…',unknown:'Bolsa no confirmada. Elige otra cotización o introduce BOLSA:TICKER.'},
-    ar: {label:'ابحث عن سهم',placeholder:'اسم الشركة أو رمز السهم',button:'ابحث عن السهم ←',search:'جارٍ البحث عن الشركات والبورصات…',empty:'لم يتم العثور على إدراج مطابق. جرّب اسم الشركة الكامل أو رمز السهم.',error:'خدمة البحث غير متاحة مؤقتاً. حاول مرة أخرى.',choose:'اختر الشركة والبورصة الصحيحتين:',direct:'جارٍ فتح السهم المحدد…',unknown:'لم يتم تأكيد البورصة. اختر إدراجاً آخر أو أدخل EXCHANGE:TICKER.'}
+    en: {label:'Check any stock',placeholder:'Company name or ticker (e.g. Microsoft, MSFT)',button:'CHECK STOCK →',search:'Searching company and exchange listings…',empty:'No matching listing was found. Try the full company name or ticker.',error:'The stock search service is temporarily unavailable. Please try again.',choose:'Choose the correct company and exchange:',best:'USE BEST MATCH',selected:'USE SELECTED LISTING',direct:'Opening the selected stock…',unknown:'Exchange not confirmed — choose another listing or enter EXCHANGE:TICKER.'},
+    fr: {label:'Vérifier une action',placeholder:'Nom de l’entreprise ou symbole (ex. Microsoft, MSFT)',button:'EXPLORER L’ACTION →',search:'Recherche des entreprises et des bourses…',empty:'Aucune inscription trouvée. Essayez le nom complet ou le symbole.',error:'Le service de recherche est temporairement indisponible. Réessayez.',choose:'Choisissez la bonne entreprise et la bonne bourse :',best:'UTILISER LA MEILLEURE CORRESPONDANCE',selected:'UTILISER LA COTATION SÉLECTIONNÉE',direct:'Ouverture de l’action sélectionnée…',unknown:'Bourse non confirmée. Choisissez une autre inscription ou saisissez BOURSE:SYMBOLE.'},
+    de: {label:'Aktie prüfen',placeholder:'Unternehmensname oder Ticker (z. B. Microsoft, MSFT)',button:'AKTIE PRÜFEN →',search:'Unternehmen und Börsen werden gesucht…',empty:'Keine passende Notierung gefunden. Bitte vollständigen Firmennamen oder Ticker versuchen.',error:'Die Aktiensuche ist vorübergehend nicht verfügbar. Bitte erneut versuchen.',choose:'Passendes Unternehmen und Börse auswählen:',best:'BESTE ÜBEREINSTIMMUNG VERWENDEN',selected:'AUSGEWÄHLTE NOTIERUNG VERWENDEN',direct:'Ausgewählte Aktie wird geöffnet…',unknown:'Börse nicht bestätigt. Andere Notierung wählen oder BÖRSE:TICKER eingeben.'},
+    es: {label:'Consultar una acción',placeholder:'Nombre de empresa o ticker (p. ej., Microsoft, MSFT)',button:'CONSULTAR ACCIÓN →',search:'Buscando empresas y bolsas…',empty:'No se encontró una cotización. Prueba el nombre completo o el ticker.',error:'El servicio de búsqueda no está disponible temporalmente. Inténtalo de nuevo.',choose:'Elige la empresa y la bolsa correctas:',best:'USAR MEJOR COINCIDENCIA',selected:'USAR COTIZACIÓN SELECCIONADA',direct:'Abriendo la acción seleccionada…',unknown:'Bolsa no confirmada. Elige otra cotización o introduce BOLSA:TICKER.'},
+    ar: {label:'ابحث عن سهم',placeholder:'اسم الشركة أو رمز السهم',button:'ابحث عن السهم ←',search:'جارٍ البحث عن الشركات والبورصات…',empty:'لم يتم العثور على إدراج مطابق. جرّب اسم الشركة الكامل أو رمز السهم.',error:'خدمة البحث غير متاحة مؤقتاً. حاول مرة أخرى.',choose:'اختر الشركة والبورصة الصحيحتين:',best:'استخدم أفضل تطابق',selected:'استخدم الإدراج المحدد',direct:'جارٍ فتح السهم المحدد…',unknown:'لم يتم تأكيد البورصة. اختر إدراجاً آخر أو أدخل EXCHANGE:TICKER.'}
   };
   var t = messages[language] || messages.en;
 
@@ -233,6 +233,35 @@
     return form && form.tagName === 'FORM' ? form : null;
   }
 
+  function prepareFormLayout(form) {
+    if (!form || form.dataset.spSearchLayout === 'ready') return;
+    var status = form.querySelector('[role="status"]');
+    if (!status) {
+      status = document.createElement('div');
+      status.setAttribute('role', 'status');
+      status.setAttribute('aria-live', 'polite');
+    }
+    var inputColumn = document.createElement('div');
+    inputColumn.className = 'sp-stock-search-inputs';
+    var resultsColumn = document.createElement('div');
+    resultsColumn.className = 'sp-stock-search-results';
+    Array.prototype.slice.call(form.children).forEach(function (child) {
+      if (child !== status) inputColumn.appendChild(child);
+    });
+    resultsColumn.appendChild(status);
+    form.appendChild(inputColumn);
+    form.appendChild(resultsColumn);
+    form.classList.add('sp-stock-search-layout');
+    form.dataset.spSearchLayout = 'ready';
+
+    if (!document.getElementById('sp-stock-search-layout-style')) {
+      var style = document.createElement('style');
+      style.id = 'sp-stock-search-layout-style';
+      style.textContent = '.sp-stock-search-layout{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(230px,.95fr)!important;align-items:start!important;gap:12px!important;width:min(760px,100%)!important;max-width:100%!important}.sp-stock-search-inputs{display:grid;gap:9px;min-width:0}.sp-stock-search-results{grid-column:2;grid-row:1;min-width:0;min-height:66px;padding:10px;border:1px solid rgba(130,165,185,.35);border-radius:10px;background:rgba(255,255,255,.07);color:inherit}.sp-stock-search-results [role=status]{display:block;min-height:24px;margin:0;color:inherit;font-size:12px;line-height:1.45}.sp-stock-search-matches{display:grid;gap:7px;text-align:start}.sp-stock-search-choice{display:flex;align-items:flex-start;gap:8px;width:100%;padding:8px 9px;border:1px solid #8ba1b4;border-radius:8px;background:#fff;color:#172333;font:12px/1.35 Arial,sans-serif;cursor:pointer}.sp-stock-search-choice input{flex:0 0 auto;margin:2px 0 0}.sp-stock-search-choice span{min-width:0;overflow-wrap:anywhere}.sp-stock-search-best,.sp-stock-search-use{width:100%;min-height:38px;padding:9px 11px;border:0;border-radius:8px;background:#087f78;color:#fff;font-weight:900;font-size:11px;cursor:pointer}.sp-stock-search-use{background:#173b59}.sp-stock-search-best:disabled,.sp-stock-search-use:disabled{opacity:.55;cursor:wait}@media(max-width:700px){.sp-stock-search-layout{grid-template-columns:minmax(0,1fr)!important;width:100%!important}.sp-stock-search-results{grid-column:1;grid-row:2}.sp-stock-search-inputs{width:100%}}';
+      document.head.appendChild(style);
+    }
+  }
+
   function openListing(item, form, status, button) {
     var symbol = tvSymbol(item);
     if (!symbol) {
@@ -253,21 +282,46 @@
     window.location.assign(target.toString());
   }
 
-  function showMatches(items, form, status) {
+  function showMatches(items, form, status, bestItem) {
     var wrap = document.createElement('div');
-    wrap.style.cssText = 'display:grid;gap:7px;margin-top:9px;width:100%;text-align:start';
+    wrap.className = 'sp-stock-search-matches';
     var heading = document.createElement('strong');
     heading.textContent = t.choose;
     wrap.appendChild(heading);
-    items.slice(0, 10).forEach(function (item) {
-      var f = fields(item), symbol = tvSymbol(item), choice = document.createElement('button');
-      choice.type = 'button';
-      choice.disabled = !symbol;
-      choice.style.cssText = 'display:block;width:100%;min-height:40px;padding:9px 11px;text-align:start;border:1px solid #8ba1b4;border-radius:8px;background:#fff;color:#172333;cursor:pointer;white-space:normal';
-      choice.textContent = (f.name || f.symbol) + ' · ' + f.symbol + ' · ' + (venue(f.exchange, f.symbol, f.country) || t.unknown);
-      choice.addEventListener('click', function () { openListing(item, form, status); });
-      wrap.appendChild(choice);
+    var best = bestItem || items[0];
+    if (best && tvSymbol(best)) {
+      var bestButton = document.createElement('button');
+      bestButton.type = 'button';
+      bestButton.className = 'sp-stock-search-best';
+      bestButton.textContent = t.best;
+      bestButton.addEventListener('click', function () { openListing(best, form, status); });
+      wrap.appendChild(bestButton);
+    }
+    var group = 'sp-stock-match-' + Math.random().toString(36).slice(2);
+    var selected = best;
+    items.slice(0, 10).forEach(function (item, index) {
+      var f = fields(item), symbol = tvSymbol(item), label = document.createElement('label');
+      label.className = 'sp-stock-search-choice';
+      var radio = document.createElement('input');
+      radio.type = 'radio';
+      radio.name = group;
+      radio.value = String(index);
+      radio.disabled = !symbol;
+      radio.checked = !!(best && fields(best).symbol === f.symbol && venue(fields(best).exchange, fields(best).symbol) === venue(f.exchange, f.symbol));
+      if (radio.checked) selected = item;
+      radio.addEventListener('change', function () { selected = item; });
+      var text = document.createElement('span');
+      text.textContent = (f.name || f.symbol) + ' · ' + f.symbol + ' · ' + (venue(f.exchange, f.symbol, f.country) || t.unknown);
+      label.appendChild(radio);
+      label.appendChild(text);
+      wrap.appendChild(label);
     });
+    var use = document.createElement('button');
+    use.type = 'button';
+    use.className = 'sp-stock-search-use';
+    use.textContent = t.selected;
+    use.addEventListener('click', function () { if (selected) openListing(selected, form, status); });
+    wrap.appendChild(use);
     status.replaceChildren(wrap);
   }
 
@@ -280,13 +334,9 @@
     var input = form.querySelector('input[type="search"],input[name="company"],input');
     var button = form.querySelector('button[type="submit"],button');
     var status = form.querySelector('[role="status"]');
-    if (!status) {
-      status = document.createElement('p');
-      status.setAttribute('role', 'status');
-      status.setAttribute('aria-live', 'polite');
-      form.appendChild(status);
-    }
     if (!input) return;
+    prepareFormLayout(form);
+    status = form.querySelector('[role="status"]');
     var query = input.value.trim();
     if (query.length < 1) return;
     if (button) button.disabled = true;
@@ -305,19 +355,13 @@
         var ranked = matches.map(function (item) { return {item:item,score:rank(item,query)}; })
           .filter(function (entry) { return entry.score >= 0; })
           .sort(function (a,b) { return b.score - a.score; });
-        if (!ranked.length) {
-          if (alias.length) { openListing(alias[0], form, status); return; }
+        var rankedItems = ranked.map(function (entry) { return entry.item; });
+        if (alias.length) rankedItems = dedupe(alias.concat(rankedItems));
+        if (!rankedItems.length) {
           status.textContent = t.empty;
           return;
         }
-        var topScore = ranked[0].score;
-        var top = ranked.filter(function (entry) { return entry.score === topScore; });
-        var uniqueTop = dedupe(top.map(function (entry) { return entry.item; }));
-        if (uniqueTop.length === 1 && topScore >= 1100) {
-          openListing(uniqueTop[0], form, status);
-          return;
-        }
-        showMatches(ranked.slice(0, 10).map(function (entry) { return entry.item; }), form, status);
+        showMatches(rankedItems.slice(0, 10), form, status, alias[0] || rankedItems[0]);
       } catch (error) {
         if (alias.length) { openListing(alias[0], form, status); return; }
         status.textContent = (error && error.message) || t.error;
@@ -330,6 +374,7 @@
   document.addEventListener('DOMContentLoaded', function () {
     var forms = document.querySelectorAll('#tf-company-quick-form,#tf-fr-company-form,#stock-check-entry');
     Array.prototype.forEach.call(forms, function (form) {
+      prepareFormLayout(form);
       var input = form.querySelector('input[type="search"],input[name="company"],input');
       var label = form.querySelector('label');
       var button = form.querySelector('button[type="submit"],button');
