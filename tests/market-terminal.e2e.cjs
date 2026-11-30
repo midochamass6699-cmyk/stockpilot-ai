@@ -44,6 +44,19 @@ const ROUTES = ['/us/', '/', '/fr/', '/es/', '/de/', '/ar/'];
 
         const terminal = page.locator('#market-terminal');
         await terminal.waitFor({ state: 'visible', timeout: 15000 });
+        const topExpand = page.locator('#sp-terminal-toggle-top');
+        const bottomExpand = page.locator('#sp-terminal-toggle');
+        const workspace = page.locator('#sp-terminal-workspace');
+        await topExpand.waitFor({ state: 'visible', timeout: 10000 });
+        await topExpand.click();
+        await workspace.waitFor({ state: 'hidden', timeout: 5000 });
+        await topExpand.click();
+        await workspace.waitFor({ state: 'visible', timeout: 5000 });
+        await bottomExpand.click();
+        await workspace.waitFor({ state: 'hidden', timeout: 5000 });
+        await bottomExpand.click();
+        await workspace.waitFor({ state: 'visible', timeout: 5000 });
+
         const symbol = page.locator('#sp-terminal-symbol');
         await symbol.fill('Apple');
         await page.locator('#sp-terminal-load').click();
@@ -121,25 +134,31 @@ const ROUTES = ['/us/', '/', '/fr/', '/es/', '/de/', '/ar/'];
         await quickForm.locator('input').first().fill(route === '/us/' ? 'Broadcom Inc.' : 'Acme Demo');
         const expectedSymbol = route === '/us/' ? 'NASDAQ:AVGO' : 'NASDAQ:ACME';
         const expectedTicker = route === '/us/' ? 'AVGO' : 'ACME';
-        if (route === '/es/') {
-          await Promise.all([
-            page.waitForNavigation({ waitUntil: 'domcontentloaded', timeout: 25000 }),
-            quickForm.locator('button[type="submit"],button').first().click()
-          ]);
-        } else {
-          await quickForm.locator('button[type="submit"],button').first().click();
-          const matchButton = page.locator('#stock-check-entry [role="status"] button').first();
-          await matchButton.waitFor({ state: 'visible', timeout: 20000 });
-          await Promise.all([
-            page.waitForNavigation({ waitUntil: 'domcontentloaded', timeout: 25000 }),
-            matchButton.click()
-          ]);
+        await quickForm.locator('button[type="submit"],button').first().click();
+        const resultPanel = quickForm.locator('.sp-stock-search-results');
+        await resultPanel.waitFor({ state: 'visible', timeout: 10000 });
+        if (await page.evaluate(() => window.innerWidth > 700)) {
+          const positions = await quickForm.evaluate(form => ({
+            input: form.querySelector('.sp-stock-search-inputs').getBoundingClientRect().left,
+            results: form.querySelector('.sp-stock-search-results').getBoundingClientRect().left
+          }));
+          if (positions.results <= positions.input) throw new Error('Company listings did not appear to the right of the search box');
         }
+        const matchButton = quickForm.locator('[role="status"] button').first();
+        await matchButton.waitFor({ state: 'visible', timeout: 20000 });
+        await Promise.all([
+          page.waitForNavigation({ waitUntil: 'domcontentloaded', timeout: 25000 }),
+          matchButton.click()
+        ]);
         const opened = new URL(page.url());
         if (opened.pathname !== route || opened.pathname.includes('stock-explorer.html') || opened.hash !== '#market-terminal') {
           throw new Error('Check Any Stock navigated outside the homepage Market Terminal: ' + opened.href);
         }
         await page.waitForFunction((ticker) => document.querySelector('#sp-terminal-symbol')?.value === ticker, expectedTicker, { timeout: 15000 });
+        await page.waitForFunction(() => {
+          const terminal = document.querySelector('#market-terminal');
+          return terminal && terminal.getBoundingClientRect().top < 140;
+        }, null, { timeout: 10000 });
         await page.locator('#sp-terminal-chart iframe').first().waitFor({ state: 'attached', timeout: 30000 });
         const compareInput = page.locator('#sp-terminal-compare');
         await compareInput.fill('Microsoft');
