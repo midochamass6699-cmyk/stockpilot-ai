@@ -2902,6 +2902,7 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
   line-height:1.4!important;
 }
 </style>
+<script src="/assets/stockpilot-symbol-search.js?v=20261130-search-benchmark-v3"></script>
 </head>
 <body>
 
@@ -3297,13 +3298,13 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
  <div class="sp-terminal-controls">
    <label>Marché<select id="sp-terminal-market"><option value="NASDAQ">Actions américaines</option><option value="NYSE">NYSE</option><option value="TSX">Actions canadiennes</option><option value="BINANCE">Crypto</option></select></label>
    <label>Nom d’entreprise, action ou crypto<input id="sp-terminal-symbol" type="text" value="AAPL" placeholder="Apple, Bombardier, AAPL, SHOP ou BTCUSDT" autocomplete="off"></label>
-   <label>Comparer avec (facultatif)<input id="sp-terminal-compare" type="text" list="sp-terminal-compare-options" placeholder="MSFT, RY ou ETHUSDT" autocomplete="off"><datalist id="sp-terminal-compare-options"></datalist></label>
+   <label>Comparer avec (facultatif)<input id="sp-terminal-compare" type="text" list="sp-terminal-compare-options" placeholder="MSFT, RY ou ETHUSDT" autocomplete="off"><datalist id="sp-terminal-compare-options"></datalist></label><label>Indice de référence<select id="sp-terminal-benchmark"><option value="AUTO">Indice du marché (automatique)</option><option value="SP:SPX">S&amp;P 500</option><option value="NASDAQ:IXIC">Nasdaq Composite</option><option value="TSX:TSX">S&amp;P/TSX Composite</option><option value="NONE">Aucun</option></select></label>
    <button id="sp-terminal-load" type="button">AFFICHER LE GRAPHIQUE</button>
   </div>
  <div class="sp-terminal-actions"><button class="sp-terminal-toggle" id="sp-terminal-toggle" type="button" aria-expanded="true" aria-controls="sp-terminal-workspace" data-open-label="AGRANDIR LE GRAPHIQUE" data-close-label="FERMER LE TERMINAL">FERMER LE TERMINAL <span aria-hidden="true">×</span></button><button class="sp-terminal-toggle" id="sp-terminal-fullscreen" type="button" aria-pressed="false">PLEIN ÉCRAN <span aria-hidden="true">⛶</span></button></div>
  <div class="sp-terminal-workspace" id="sp-terminal-workspace">
   
-  <p class="sp-terminal-tip">Conseil : précisez la bourse, par exemple TSX:SHOP ou NYSE:IBM.</p><div class="sp-terminal-chart" id="sp-terminal-chart"><div class="sp-terminal-chart-placeholder">Chargement du graphique interactif…</div></div>
+  <p class="sp-terminal-tip">Conseil : précisez la bourse, par exemple TSX:SHOP ou NYSE:IBM. L’indice de référence est superposé au graphique; les cours peuvent être différés.</p><div class="sp-terminal-chart" id="sp-terminal-chart"><div class="sp-terminal-chart-placeholder">Chargement du graphique interactif…</div></div>
   <section id="sp-terminal-research-embed" class="sp-terminal-research-embed" hidden aria-live="polite"><iframe id="sp-terminal-research-frame" title="Outil de recherche de l’entreprise" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></section><p class="sp-terminal-disclaimer">TradingView fournit les graphiques et indicateurs intégrés. Le délai dépend de la bourse et des droits d’accès aux données; certains cours sont différés. Vérifiez le statut du widget.</p>
  <div class="sp-terminal-data-status" aria-label="Sources des données et fréquence de mise à jour">
     <div class="sp-terminal-data-status-head"><strong>SOURCES DES DONNÉES ET FRÉQUENCE DE MISE À JOUR</strong><span>Vérifiées selon les connexions actuelles du site</span></div>
@@ -3636,13 +3637,19 @@ toggle.dataset.openLabel="AGRANDIR LE TERMINAL";toggle.dataset.closeLabel="FERME
    try{compareTicker=await normalize(compare.value,market.value);}
    catch(error){chart.replaceChildren();const message=document.createElement('div');message.style.cssText='padding:24px;color:#b91c1c;font:14px/1.5 Arial,sans-serif';message.textContent='Compare symbol: '+(error.message||'Unable to resolve company name.');chart.appendChild(message);return;}
   }
+  const benchmarkControl=document.getElementById('sp-terminal-benchmark');
+  const benchmarkChoice=benchmarkControl?benchmarkControl.value:'AUTO';
+  const benchmarkTicker=benchmarkChoice==='NONE'?'':benchmarkChoice==='AUTO'?(ticker.startsWith('TSX:')?'TSX:TSX':ticker.startsWith('NASDAQ:')?'NASDAQ:IXIC':ticker.startsWith('NYSE:')?'SP:SPX':''):benchmarkChoice;
    chart.innerHTML='<div class="tradingview-widget-container" style="height:100%;width:100%"><div class="tradingview-widget-container__widget" style="height:calc(100% - 32px);width:100%"></div><div style="height:32px;display:flex;align-items:center;justify-content:center"><a href="https://www.tradingview.com/" rel="noopener nofollow" target="_blank" style="font:11px Arial;color:#94a3b8;text-decoration:none">Charting powered by TradingView</a></div></div>';
   const host=chart.querySelector('.tradingview-widget-container__widget');
   const script=document.createElement('script');
   script.type='text/javascript';script.async=true;
   script.src='https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js';
   const config={autosize:true,symbol:ticker,interval:'D',timezone:'America/Toronto',theme:'light',style:'1',locale:"fr",allow_symbol_change:true,calendar:false,hide_side_toolbar:false,withdateranges:true,details:true,hotlist:false,show_popup_button:false,support_host:'https://www.tradingview.com'};
-  if(compareTicker)config.compareSymbols=[{symbol:compareTicker,position:'SameScale'}];
+  const comparisonSymbols=[];
+  if(compareTicker&&compareTicker!==ticker)comparisonSymbols.push({symbol:compareTicker,position:'SameScale'});
+  if(benchmarkTicker&&benchmarkTicker!==ticker&&benchmarkTicker!==compareTicker)comparisonSymbols.push({symbol:benchmarkTicker,position:'SameScale'});
+  if(comparisonSymbols.length)config.compareSymbols=comparisonSymbols;
   script.textContent=JSON.stringify(config);
   host.appendChild(script);
  }
