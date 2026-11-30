@@ -154,6 +154,7 @@
     'META': [{symbol:'META',name:'Meta Platforms, Inc.',exchange:'NASDAQ'}],
     'TESLA': [{symbol:'TSLA',name:'Tesla, Inc.',exchange:'NASDAQ'}],
     'BOMBARDIER': [{symbol:'BBD.B',name:'Bombardier Inc.',exchange:'TSX'}],
+    'BBD.B': [{symbol:'BBD.B',name:'Bombardier Inc.',exchange:'TSX'}],
     'AIR CANADA': [{symbol:'AC',name:'Air Canada',exchange:'TSX'}],
     'DELTA AIR LINES': [{symbol:'DAL',name:'Delta Air Lines, Inc.',exchange:'NYSE'}],
     'TELUS': [{symbol:'T',name:'TELUS Corporation',exchange:'TSX'},{symbol:'TU',name:'TELUS Corporation',exchange:'NYSE'}],
@@ -363,7 +364,7 @@
         }
         showMatches(rankedItems.slice(0, 10), form, status, alias[0] || rankedItems[0]);
       } catch (error) {
-        if (alias.length) { openListing(alias[0], form, status); return; }
+        if (alias.length) { showMatches(alias, form, status, alias[0]); return; }
         status.textContent = (error && error.message) || t.error;
       } finally {
         if (button) button.disabled = false;
