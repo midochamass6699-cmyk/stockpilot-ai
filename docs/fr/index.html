@@ -3283,7 +3283,7 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
  <div class="sp-terminal-controls">
    <label>Marché<select id="sp-terminal-market"><option value="NASDAQ">Actions américaines</option><option value="NYSE">NYSE</option><option value="TSX">Actions canadiennes</option><option value="BINANCE">Crypto</option></select></label>
    <label>Nom d’entreprise, action ou crypto<input id="sp-terminal-symbol" type="text" value="AAPL" placeholder="Apple, Bombardier, AAPL, SHOP ou BTCUSDT" autocomplete="off"></label>
-   <label>Comparer avec (facultatif)<input id="sp-terminal-compare" type="text" placeholder="MSFT, RY ou ETHUSDT" autocomplete="off"></label>
+   <label>Comparer avec (facultatif)<input id="sp-terminal-compare" type="text" list="sp-terminal-compare-options" placeholder="MSFT, RY ou ETHUSDT" autocomplete="off"><datalist id="sp-terminal-compare-options"></datalist></label>
    <button id="sp-terminal-load" type="button">AFFICHER LE GRAPHIQUE</button>
   </div>
  <div class="sp-terminal-actions"><button class="sp-terminal-toggle" id="sp-terminal-toggle" type="button" aria-expanded="true" aria-controls="sp-terminal-workspace" data-open-label="AGRANDIR LE GRAPHIQUE" data-close-label="FERMER LE TERMINAL">FERMER LE TERMINAL <span aria-hidden="true">×</span></button><button class="sp-terminal-toggle" id="sp-terminal-fullscreen" type="button" aria-pressed="false">PLEIN ÉCRAN <span aria-hidden="true">⛶</span></button></div>
@@ -3339,7 +3339,7 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
   </div>
  </div>
 </section>
-<style id="sp-market-terminal-style">
+<style id="sp-market-terminal-style">\n#market-terminal .sp-terminal-title-line{display:flex;align-items:center;gap:12px;flex-wrap:wrap}\n#market-terminal #sp-terminal-fullscreen{margin-left:auto;flex:0 0 auto;white-space:nowrap}\n@media(max-width:760px){#market-terminal #sp-terminal-fullscreen{margin-left:0}}\n
 .sp-terminal-shortcuts{display:flex;gap:9px;flex-wrap:wrap;justify-content:center;margin:8px auto 12px}.sp-terminal-shortcuts a{display:inline-flex;padding:7px 12px;border:1px solid #d9dee8;border-radius:999px;background:#f8fafc;color:#243247;text-decoration:none;font-size:11px;font-weight:850;letter-spacing:.04em}
 .sp-market-terminal{margin:16px auto 24px;padding:clamp(15px,2vw,23px);max-width:1200px;border:1px solid #334155;border-radius:17px;background:linear-gradient(135deg,#0b1220,#111c2e 65%,#17243a);color:#f8fafc;box-shadow:0 12px 32px #0b122022;position:relative;z-index:2}
 .sp-terminal-top{display:flex;align-items:center;justify-content:space-between;gap:18px}.sp-terminal-eyebrow{font-size:10px;letter-spacing:1.5px;font-weight:900;color:#f3c84b;text-transform:uppercase;display:flex;align-items:center;gap:8px}.sp-terminal-eyebrow span{width:8px;height:8px;border-radius:50%;background:#35d39a;box-shadow:0 0 0 4px #35d39a22}
@@ -3478,6 +3478,7 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
  if(!toggle||!workspace||!chart||toggle.dataset.ready)return;
  toggle.dataset.ready='1';
   const fullButton=document.getElementById('sp-terminal-fullscreen'),terminal=document.getElementById('market-terminal');
+  if(fullButton&&terminal){const titleLine=terminal.querySelector('.sp-terminal-title-line');if(titleLine){titleLine.appendChild(fullButton);fullButton.style.marginLeft='auto';fullButton.style.flex='0 0 auto';fullButton.style.whiteSpace='nowrap';}}
   if(fullButton&&terminal){const enterLabel="PLEIN ÉCRAN",exitLabel="QUITTER LE PLEIN ÉCRAN";const syncFull=()=>{const active=document.fullscreenElement===terminal||terminal.classList.contains('is-terminal-fullscreen');fullButton.setAttribute('aria-pressed',String(active));fullButton.innerHTML=(active?exitLabel:enterLabel)+' <span aria-hidden="true">⛶</span>';};fullButton.addEventListener('click',async()=>{try{if(terminal.classList.contains('is-terminal-fullscreen')){terminal.classList.remove('is-terminal-fullscreen');}else if(document.fullscreenElement===terminal){await document.exitFullscreen();}else if(!document.fullscreenElement&&terminal.requestFullscreen){await terminal.requestFullscreen();}else{terminal.classList.add('is-terminal-fullscreen');}}catch(e){terminal.classList.toggle('is-terminal-fullscreen');}syncFull();});document.addEventListener('fullscreenchange',syncFull);}
  toggle.dataset.closeLabel="FERMER LE GRAPHIQUE";
  let loaded=false;
@@ -3630,9 +3631,34 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
   if(candidates.length>1)throw new Error('Several listings match "'+raw+'". Enter its ticker symbol or select the correct exchange.');
   if(matches.length===1){const item=matches[0],ticker=String(item.symbol||'').trim().toUpperCase();if(ticker)return (exchangeKey(item.exchange||item.mic_code)||preferred||'NASDAQ')+':'+ticker;}
   throw new Error('The company name is not an exact match. Enter its ticker symbol to avoid selecting the wrong listing.');
- };
+  };
 
- let picks={main:[],penny:[]};let activeTicker='AAPL';let activeExchange='NASDAQ';
+  (function attachCompareSuggestions(){
+   const input=$('sp-terminal-compare'),list=$('sp-terminal-compare-options');if(!input||!list)return;
+   let timer=0,requestId=0;
+   input.addEventListener('input',()=>{
+    clearTimeout(timer);const query=input.value.trim();list.replaceChildren();if(query.length<2)return;
+    const current=++requestId;
+    timer=setTimeout(async()=>{
+     try{
+      const url=new URL('https://stockpilot-lookup.midochamass6699.workers.dev/');
+      url.searchParams.set('action','search');url.searchParams.set('q',query);
+      const response=await fetch(url.toString());if(!response.ok)return;
+      const payload=await response.json(),matches=Array.isArray(payload.data)?payload.data:Array.isArray(payload.results)?payload.results:Array.isArray(payload.result)?payload.result:[];
+      if(current!==requestId)return;
+      const seen=new Set();
+      matches.slice(0,12).forEach(item=>{
+       const ticker=String(item.symbol||'').trim().toUpperCase();if(!ticker||seen.has(ticker))return;seen.add(ticker);
+       const option=document.createElement('option');option.value=ticker;
+       option.label=String(item.name||item.company_name||item.instrument_name||'Company')+' · '+String(item.exchange||item.mic_code||'');
+       list.appendChild(option);
+      });
+     }catch(error){console.warn('Compare suggestions unavailable:',error);}
+    },220);
+   });
+  })();
+
+  let picks={main:[],penny:[]};let activeTicker='AAPL';let activeExchange='NASDAQ';
  function updateSnapshotStatus(data){const host=$('sp-terminal-snapshot-time');if(!host)return;const dates=[...(Array.isArray(data.main)?data.main:[]),...(Array.isArray(data.penny)?data.penny:[])].map(x=>x.price_date).filter(Boolean).sort();const generated=data.updated_at?new Date(data.updated_at).toLocaleString():'—';host.textContent=labels.snapshotGenerated+': '+generated+' · '+labels.latestSession+': '+(dates.length?dates[dates.length-1]:'—');}
  const fetchPicks=fetch('/data/picks.json').then(r=>r.ok?r.json():Promise.reject()).then(d=>{picks={main:Array.isArray(d.main)?d.main:[],penny:Array.isArray(d.penny)?d.penny:[]};updateSnapshotStatus(d);renderScreener();renderCompany();}).catch(()=>{ $('sp-terminal-screen-results').textContent='Market snapshot is temporarily unavailable.';const status=$('sp-terminal-snapshot-time');if(status)status.textContent=labels.snapshotUnavailable; });
  function currentSymbol(){const raw=(symbol?.value||activeTicker).trim().toUpperCase();if(raw.includes(':'))return raw;const ex=market?.value||activeExchange;return (ex==='BINANCE'?'BINANCE':ex)+':'+raw;}
@@ -3739,7 +3765,10 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
  function loadScreener(){const host=$('sp-terminal-live-screener');if(!host||screenerLoaded)return;screenerLoaded=true;host.replaceChildren();host.dataset.widgetInitialized='true';mountTradingView(host,'https://s3.tradingview.com/external-embedding/embed-widget-screener.js',{width:'100%',height:440,defaultColumn:'overview',defaultScreen:'most_capitalized',showToolbar:true,locale,colorTheme:'dark',market:'us'},440);}
  function loadCompanyWidgets(){const host=$('sp-terminal-company-research');if(!host)return;const raw=($('sp-terminal-symbol')?.value||'AAPL').trim().toUpperCase(),exchange=$('sp-terminal-market')?.value||'NASDAQ',sym=raw.includes(':')?raw:(exchange+':'+raw);if(companyWidgetSymbol===sym)return;companyWidgetSymbol=sym;host.replaceChildren();const profile=document.createElement('div');host.appendChild(profile);mountTradingView(profile,'https://s3.tradingview.com/external-embedding/embed-widget-symbol-profile.js',{width:'100%',height:250,colorTheme:'dark',isTransparent:true,symbol:sym,locale},250);const financials=document.createElement('div');host.appendChild(financials);mountTradingView(financials,'https://s3.tradingview.com/external-embedding/embed-widget-financials.js',{width:'100%',height:360,colorTheme:'dark',isTransparent:true,displayMode:'adaptive',symbol:sym,locale},360);}
 
- function loadETF(){const host=$('sp-terminal-etf-heatmap');if(!host||etfLoaded)return;etfLoaded=true;host.replaceChildren();const widget=document.createElement('tv-heatmap');[['heatmap-type','etf'],['data-source','AllUSEtf'],['grouping','asset_class'],['block-size','volume'],['block-color','change'],['locale',locale],['theme','dark']].forEach(([k,v])=>widget.setAttribute(k,v));widget.style.cssText='display:block;width:100%;height:100%';host.appendChild(widget);if(!document.querySelector('script[data-sp-tv-heatmap]')){const script=document.createElement('script');script.type='module';script.src='https://widgets.tradingview-widget.com/w/en/tv-heatmap.js';script.dataset.spTvHeatmap='1';document.head.appendChild(script);}}
+ function loadETF(){
+  const host=$('sp-terminal-etf-heatmap');if(!host||etfLoaded)return;etfLoaded=true;host.replaceChildren();
+  mountTradingView(host,'https://s3.tradingview.com/external-embedding/embed-widget-etf-heatmap.js',{width:'100%',height:520,colorTheme:'dark',isTransparent:true,dataSource:'AllUSEtf',grouping:'asset_class',blockSize:'volume',blockColor:'change',locale},520);
+ }
  function calculate(){const initial=Number($('sp-terminal-calc-initial')?.value),monthly=Number($('sp-terminal-calc-monthly')?.value),annual=Number($('sp-terminal-calc-rate')?.value),years=Number($('sp-terminal-calc-years')?.value),out=$('sp-terminal-calc-growth-result');if(out){if([initial,monthly,annual,years].every(Number.isFinite)&&initial>=0&&monthly>=0&&years>0&&years<=80&&annual>-120){const r=Math.pow(1+annual/100,1/12)-1,n=Math.round(years*12),factor=r===0?n:(Math.pow(1+r,n)-1)/r;const value=initial*Math.pow(1+r,n)+monthly*factor;const cur=document.documentElement.lang==='en-CA'||locale==='fr'?'CAD':'USD';out.textContent=new Intl.NumberFormat(document.documentElement.lang||'en-US',{style:'currency',currency:cur,maximumFractionDigits:2}).format(value);}else out.textContent='—';}const price=Number($('sp-terminal-calc-price')?.value),dividend=Number($('sp-terminal-calc-dividend')?.value),y=$('sp-terminal-calc-yield-result');if(y)y.textContent=Number.isFinite(price)&&Number.isFinite(dividend)&&price>0&&dividend>=0?(dividend/price*100).toFixed(2)+'%':'—';}
  ['sp-terminal-calc-initial','sp-terminal-calc-monthly','sp-terminal-calc-rate','sp-terminal-calc-years','sp-terminal-calc-price','sp-terminal-calc-dividend'].forEach(id=>$(id)?.addEventListener('input',calculate));root.addEventListener('click',event=>{if(event.target.closest('[data-sp-tool="1"]'))loadScreener();});root.querySelectorAll('[data-sp-tool="3"]').forEach(b=>b.addEventListener('click',loadCompanyWidgets));root.querySelectorAll('[data-sp-tool="5"]').forEach(b=>b.addEventListener('click',loadETF));$('sp-terminal-symbol')?.addEventListener('change',()=>{companyWidgetSymbol='';if(root.querySelector('[data-sp-tool="3"][aria-selected="true"]'))loadCompanyWidgets();});$('sp-terminal-market')?.addEventListener('change',()=>{companyWidgetSymbol='';if(root.querySelector('[data-sp-tool="3"][aria-selected="true"]'))loadCompanyWidgets();});calculate();
 })();
