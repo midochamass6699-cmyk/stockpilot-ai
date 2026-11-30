@@ -2869,7 +2869,7 @@ main p, main li, .section-head p, .updated, .card-meta {
 </style>
 
 <style id="stockpilot-advanced-research-ribbon">
-.sp-advanced-ribbon{width:min(1200px,calc(100% - 36px));height:46px;margin:8px auto 14px;display:flex;align-items:center;overflow:hidden;border:1px solid #27496f;border-radius:10px;background:linear-gradient(100deg,#07182d,#12385c 55%,#07182d);color:#fff;box-shadow:0 5px 16px #07111f18}
+.sp-advanced-ribbon{width:auto;max-width:none;height:46px;margin:8px clamp(134px,calc((100vw - 1200px)/2 + 12px),184px) 14px;display:flex;align-items:center;overflow:hidden;border:1px solid #27496f;border-radius:10px;background:linear-gradient(100deg,#07182d,#12385c 55%,#07182d);color:#fff;box-shadow:0 5px 16px #07111f18}
 .sp-advanced-ribbon-label{flex:0 0 auto;height:100%;display:flex;align-items:center;padding:0 14px;background:#1d4ed8;color:#fff;font-size:12px;font-weight:950;letter-spacing:.07em;white-space:nowrap}
 .sp-advanced-ribbon-window{min-width:0;flex:1;overflow:hidden}
 .sp-advanced-ribbon-track{display:flex;align-items:center;width:max-content;min-width:100%;animation:spResearchRibbon 34s linear infinite}
@@ -2879,7 +2879,7 @@ main p, main li, .section-head p, .updated, .card-meta {
 .sp-advanced-ribbon-run a:hover{color:#fff!important;border-color:#fff}
 .sp-advanced-ribbon-dot{color:#65e0ba;font-size:17px}
 @keyframes spResearchRibbon{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-@media(max-width:700px){.sp-advanced-ribbon{width:calc(100% - 24px);height:43px}.sp-advanced-ribbon-label{padding:0 10px;font-size:10px}.sp-advanced-ribbon-run{gap:16px;padding:0 13px;font-size:12px}}
+@media(max-width:1300px){.sp-advanced-ribbon{margin-left:12px;margin-right:12px}}\n@media(max-width:700px){.sp-advanced-ribbon{width:calc(100% - 24px);height:43px}.sp-advanced-ribbon-label{padding:0 10px;font-size:10px}.sp-advanced-ribbon-run{gap:16px;padding:0 13px;font-size:12px}}
 @media(prefers-reduced-motion:reduce){.sp-advanced-ribbon-track{animation:none}.sp-advanced-ribbon-window{overflow-x:auto}}
 </style>
 
@@ -3271,6 +3271,26 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
 </button>
 </nav>
 </header>
+<div class="sp-advanced-ribbon" role="region" aria-label="Advanced market research resources">
+  <div class="sp-advanced-ribbon-label">ADVANCED RESEARCH</div>
+  <div class="sp-advanced-ribbon-window">
+    <div class="sp-advanced-ribbon-track">
+      <div class="sp-advanced-ribbon-run">
+        <span>Go beyond basic market snapshots</span><span class="sp-advanced-ribbon-dot">✦</span>
+        <a href="/advanced-market-intelligence.html">Advanced Market Intelligence Guide</a><span class="sp-advanced-ribbon-dot">✦</span>
+        <a href="/experts-exchange.html">Experts Exchange</a><span class="sp-advanced-ribbon-dot">✦</span>
+        <span>VPIN · Gamma Exposure (GEX) · Kyle’s Lambda · Vanna &amp; Charm · Hurst Exponent · Carry-to-Risk</span>
+      </div>
+      <div class="sp-advanced-ribbon-run" aria-hidden="true">
+        <span>Go beyond basic market snapshots</span><span class="sp-advanced-ribbon-dot">✦</span>
+        <span>Advanced Market Intelligence Guide</span><span class="sp-advanced-ribbon-dot">✦</span>
+        <span>Experts Exchange</span><span class="sp-advanced-ribbon-dot">✦</span>
+        <span>VPIN · Gamma Exposure (GEX) · Kyle’s Lambda · Vanna &amp; Charm · Hurst Exponent · Carry-to-Risk</span>
+      </div>
+    </div>
+  </div>
+</div>
+
 <style id="tf-advanced-promo-ribbon-style">
 .tf-advanced-promo-ribbon{width:100%;min-height:58px;box-sizing:border-box;display:grid;grid-template-columns:minmax(190px,250px) minmax(0,1fr);align-items:stretch;overflow:hidden;background:linear-gradient(105deg,#0b1728 0%,#10243c 48%,#0b1a2c 100%);border-top:1px solid #294766;border-bottom:1px solid #294766;font-family:Arial,sans-serif;color:#f5f8fc}
 .tf-advanced-promo-label{display:flex;flex-direction:column;justify-content:center;gap:5px;padding:7px 16px;background:linear-gradient(135deg,#142c47,#173b5b);border-right:1px solid #31506d;position:relative;z-index:2}
@@ -3585,25 +3605,7 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
 </form>
 </div>
 
-<div class="sp-advanced-ribbon" role="region" aria-label="Advanced market research resources">
-  <div class="sp-advanced-ribbon-label">ADVANCED RESEARCH</div>
-  <div class="sp-advanced-ribbon-window">
-    <div class="sp-advanced-ribbon-track">
-      <div class="sp-advanced-ribbon-run">
-        <span>Go beyond basic market snapshots</span><span class="sp-advanced-ribbon-dot">✦</span>
-        <a href="/advanced-market-intelligence.html">Advanced Market Intelligence Guide</a><span class="sp-advanced-ribbon-dot">✦</span>
-        <a href="/experts-exchange.html">Experts Exchange</a><span class="sp-advanced-ribbon-dot">✦</span>
-        <span>VPIN · Gamma Exposure (GEX) · Kyle’s Lambda · Vanna &amp; Charm · Hurst Exponent · Carry-to-Risk</span>
-      </div>
-      <div class="sp-advanced-ribbon-run" aria-hidden="true">
-        <span>Go beyond basic market snapshots</span><span class="sp-advanced-ribbon-dot">✦</span>
-        <span>Advanced Market Intelligence Guide</span><span class="sp-advanced-ribbon-dot">✦</span>
-        <span>Experts Exchange</span><span class="sp-advanced-ribbon-dot">✦</span>
-        <span>VPIN · Gamma Exposure (GEX) · Kyle’s Lambda · Vanna &amp; Charm · Hurst Exponent · Carry-to-Risk</span>
-      </div>
-    </div>
-  </div>
-</div>
+
 
 <p class="trading-desk-intro">Hand-Picked Stock Picks · Detailed Analysis · Market Reports · Market Insights</p>
 </div>
@@ -11201,7 +11203,6 @@ if(wrap.children.length)nav.insertBefore(wrap,nav.firstChild);
    var pitstop=desk.querySelector('.trading-desk-tagline');
    var marketGrid=desk.querySelector('.tf-market-collection .trading-desk-grid');
    var welcomeActions=desk.querySelector('.tf-welcome-actions');
-   var advanced=desk.querySelector('.sp-advanced-ribbon');
    var topTools=document.querySelector('.stockpilot-top-tools');
    var kitco=document.querySelector('.kitco-banner-stack');
    var freeToolsBanner=document.getElementById('stockpilot-free-tools');
@@ -11211,7 +11212,6 @@ if(wrap.children.length)nav.insertBefore(wrap,nav.firstChild);
    if(growth)move(growth,actions);
    if(subscribeWelcome)move(subscribeWelcome,actions);
    if(welcomeActions)move(welcomeActions,stack);
-   if(advanced)move(advanced,stack);
    if(start)move(start,stack);
    if(pitstop)move(pitstop,stack);
    if(marketGrid)move(marketGrid,stack);
