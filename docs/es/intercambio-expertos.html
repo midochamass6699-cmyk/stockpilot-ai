@@ -116,6 +116,7 @@ body{background:#f2f6fb!important;color:#17283d!important}
 <div class="chartbox"><div class="panelhead"><h3>Market chart</h3><span class="muted">Interactive chart · TradingView</span></div><div id="tv-chart" class="chart"></div></div>
 <div class="data-panel"><div class="panelhead"><h3>Company financial snapshot</h3><span class="muted">SEC EDGAR · where available</span></div><div id="financial-facts" class="facts"><div class="fact"><span>Financial information</span><strong>Search for a company to load reported facts</strong></div></div><div class="note" id="facts-note">SEC company facts are available for SEC-reporting issuers. Coverage varies, particularly for Canadian issuers and some foreign companies.</div></div>
 <div class="data-panel"><div class="panelhead"><h3>Quantitative research status</h3><span class="muted">Calculated from available history</span></div><div class="note">This first release displays market charts and reported financial facts. Additional quantitative metrics will be activated only when the required historical observations and data inputs are connected. No unavailable metric is presented as a measured result.</div></div>
+<div class="data-panel" id="derived-financial-analysis" hidden><div class="panelhead"><h3>Análisis financiero calculado</h3><span class="muted">Calculado a partir de informes publicados</span></div><p class="note">Calculado a partir de datos financieros anuales publicados por la SEC para el mismo ejercicio. Son ratios contables, no múltiplos de valoración bursátil.</p><div id="derived-analysis-grid" class="facts"></div><p class="note" id="derived-analysis-note">Fuente: datos financieros SEC EDGAR. Las cifras son datos anuales publicados; TechnoFront calcula los ratios. Los datos ausentes se muestran como no disponibles, nunca como cero.</p></div>
 <section class="options-lab" id="options-greeks-lab" aria-labelledby="og-title">
  <div class="og-head"><div><div class="og-kicker" id="og-kicker">QUANTITATIVE DERIVATIVES · EDUCATIONAL MODEL</div><h2 id="og-title">Options &amp; Greeks Research Lab</h2><p id="og-intro">Explore how an option's theoretical value and sensitivity measures respond to changes in the underlying price, time, volatility and interest rates.</p></div><span class="og-status" id="og-status">INPUT-DRIVEN MODEL · NOT LIVE OPTIONS DATA</span></div>
  <div class="og-grid">
@@ -201,6 +202,33 @@ function showFacts(data){
  facts.innerHTML=found.map(m=>{const v=m.values[0];return '<div class="fact"><span>'+esc(map[m.key]||m.label)+' · FY '+esc(v.fiscalYear)+'</span><strong>'+money(v.value)+'</strong></div>'}).join('');
  factsNote.textContent='Source: '+(data.source||'SEC EDGAR Company Facts')+'. Latest available annual reported values shown; USD where specified. Retrieved '+new Date(data.retrievedAt).toLocaleString()+'. Values are not necessarily current market values.';
 }
+
+function renderDerivedAnalysis(data){
+ const box=document.getElementById('derived-financial-analysis'),grid=document.getElementById('derived-analysis-grid'),note=document.getElementById('derived-analysis-note');
+ if(!box||!grid||!data)return;
+ const byKey={};(data.metrics||[]).forEach(m=>{byKey[m.key]=m.values||[]});
+ const keys=['revenue','grossProfit','operatingIncome','netIncome','assets','liabilities','equity','cash','operatingCashFlow','currentDebt','longTermDebt'];
+ const common=keys.map(k=>new Set((byKey[k]||[]).map(v=>v.periodEnd))).reduce((a,s)=>new Set([...a].filter(x=>s.has(x))));
+ const end=[...common].sort().reverse()[0];
+ if(!end){grid.innerHTML='<div class="fact"><span>Ejercicio común</span><strong>No se recibieron datos anuales SEC comparables para este emisor.</strong></div>';note.textContent='Fuente: datos financieros SEC EDGAR. Las cifras son datos anuales publicados; TechnoFront calcula los ratios. Los datos ausentes se muestran como no disponibles, nunca como cero.';box.hidden=false;return}
+ const val=k=>{const x=(byKey[k]||[]).find(v=>v.periodEnd===end);return x&&Number.isFinite(Number(x.value))?Number(x.value):null};
+ const revenue=val('revenue'),gross=val('grossProfit'),operating=val('operatingIncome'),net=val('netIncome'),assets=val('assets'),liabilities=val('liabilities'),equity=val('equity'),cash=val('cash'),ocf=val('operatingCashFlow');
+ const dc=val('currentDebt'),dl=val('longTermDebt'),debt=(dc===null&&dl===null)?null:(dc||0)+(dl||0);
+ const pct=(n,d)=>n!==null&&d!==null&&d!==0?n/d*100:null,ratio=(n,d)=>n!==null&&d!==null&&d!==0?n/d:null;
+ const fmt=(v,suffix='')=>v===null?'No disponible con los datos publicados':new Intl.NumberFormat(document.documentElement.lang||'en',{maximumFractionDigits:2}).format(v)+suffix;
+ const rows=[
+  ['Margen bruto',fmt(pct(gross,revenue),'%'),'Gross profit ÷ revenue'],
+  ['Margen operativo',fmt(pct(operating,revenue),'%'),'Operating income ÷ revenue'],
+  ['Margen neto',fmt(pct(net,revenue),'%'),'Net income ÷ revenue'],
+  ['Pasivos / patrimonio',fmt(ratio(liabilities,equity),'×'),'Total liabilities ÷ shareholders’ equity'],
+  ['Efectivo / activos totales',fmt(pct(cash,assets),'%'),'Cash and equivalents ÷ total assets'],
+  ['Flujo de caja operativo / ingresos',fmt(pct(ocf,revenue),'%'),'Operating cash flow ÷ revenue'],
+  ['Deuda declarada menos efectivo',debt===null||cash===null?'No disponible con los datos publicados':fmt(debt-cash)+' USD','Reported current + long-term debt − cash; debt tags may be incomplete']
+ ];
+ grid.innerHTML=rows.map(r=>'<div class="fact"><span>'+r[0]+'</span><strong>'+r[1]+'</strong><small class="muted">Fórmula: '+r[2]+'</small></div>').join('');
+ note.textContent='Ejercicio común: '+end+'. Fuente: datos financieros SEC EDGAR. Las cifras son datos anuales publicados; TechnoFront calcula los ratios. Los datos ausentes se muestran como no disponibles, nunca como cero.';box.hidden=false;
+}
+
 async function searchListings(q,kind){
  const url=new URL(LOOKUP_API);url.searchParams.set('action','search');url.searchParams.set('q',q);
  const response=await fetch(url);if(!response.ok)throw new Error('Market symbol lookup unavailable.');
@@ -261,7 +289,7 @@ async function runResearch(q,chosen,chosenListing){
    if(!chartSymbol){const raw=q.trim().toUpperCase().replace(/\s+/g,'');chartSymbol=raw.includes(':')?raw:(kind==='CA'?'TSX:':'NASDAQ:')+raw}
   }
   if(!companyData&&!matches.hidden)return;
-  if(companyData&&companyData.company){display=companyData.company.name+' ('+(listing?.symbol||companyData.company.ticker)+')';showFacts(companyData.financial);source.textContent='TRADINGVIEW CHART + SEC EDGAR';subtitle.textContent=(listing?.exchange||companyData.company.exchanges?.join(', ')||'Exchange unavailable')+' · SEC CIK '+companyData.company.cik}
+  if(companyData&&companyData.company){display=companyData.company.name+' ('+(listing?.symbol||companyData.company.ticker)+')';showFacts(companyData.financial);renderDerivedAnalysis(companyData.financial);source.textContent='TRADINGVIEW CHART + SEC EDGAR';subtitle.textContent=(listing?.exchange||companyData.company.exchanges?.join(', ')||'Exchange unavailable')+' · SEC CIK '+companyData.company.cik}
   else{facts.innerHTML='<div class="fact"><span>SEC company facts</span><strong>Not available for this search</strong></div>';factsNote.textContent='SEC coverage is not universal. Canadian-listed issuers and non-U.S. filers may not appear in SEC company facts. The chart is provided separately by TradingView.';source.textContent='TRADINGVIEW CHART';subtitle.textContent=listing?(listing.exchange||listing.country||'Market listing')+' · '+listing.symbol:'Market chart for '+q+' · Company identity not confirmed by SEC';display=listing?.name||q}
   title.textContent=display;const sync=document.getElementById("discipline-symbol");if(sync)sync.textContent=chartSymbol||display;renderChart(chartSymbol);results.classList.add('show');results.scrollIntoView({behavior:'smooth',block:'start'});if(!status.textContent.startsWith('Several'))status.textContent='Research workspace loaded. Verify the listing and source coverage before interpreting results.';
  }catch(e){status.textContent=e.message||'Research lookup failed.'}
