@@ -1,9 +1,10 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-11-30T16:52:03.653758+00:00",
+  "fetched_at": "2026-11-30T17:56:18.376432+00:00",
   "updated_sections": [
-    "penny"
+    "penny",
+    "crypto"
   ],
   "sections": {
     "markets": [
@@ -94,6 +95,62 @@
     ],
     "penny": [
       {
+        "title": "Investors Should Expect Reasonable Returns , Not Outsized Gains In 2027 : JioBlackRock CIO",
+        "url": "https://www.businessworld.in/article/investors-should-expect-reasonable-returns-not-outsized-gains-in-2027-jioblackrock-cio-635755",
+        "source": "businessworld.in",
+        "published": "20261130T054500Z",
+        "language": "English"
+      },
+      {
+        "title": "Small mutual funds outperform bigger rivals as stock picks drive returns",
+        "url": "https://www.business-standard.com/markets/mutual-fund/small-mutual-funds-outperform-bigger-rivals-as-stock-picks-drive-returns-126113000166_1.html",
+        "source": "business-standard.com",
+        "published": "20261130T054500Z",
+        "language": "English"
+      },
+      {
+        "title": "From debt to equity chart - topper in 2 . 5 years : Can TRUST MF high - churn bet hold ? CIO Mihir Vora explains",
+        "url": "https://economictimes.indiatimes.com/wealth/invest/from-debt-to-equity-chart-topper-in-2-5-years-can-trust-mfs-high-churn-bet-hold-cio-mihir-vora-explains/articleshow/136229297.cms",
+        "source": "economictimes.indiatimes.com",
+        "published": "20261130T033000Z",
+        "language": "English"
+      },
+      {
+        "title": "PSU M - cap share falls , money goes to high free - float pvt companies",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/psu-m-cap-share-falls-money-goes-to-high-free-float-pvt-companies/articleshow/136278213.cms",
+        "source": "economictimes.indiatimes.com",
+        "published": "20261130T011500Z",
+        "language": "English"
+      },
+      {
+        "title": "10 Best Electricity Infrastructure Stocks to Buy for 2027",
+        "url": "https://www.insidermonkey.com/news/10-best-electricity-infrastructure-stocks-to-buy-for-2027-1871089/",
+        "source": "insidermonkey.com",
+        "published": "20261129T213000Z",
+        "language": "English"
+      },
+      {
+        "title": "10 Best Data Storage Stocks To Buy for 2027",
+        "url": "https://www.insidermonkey.com/news/10-best-data-storage-stocks-to-buy-for-2027-1871405/",
+        "source": "insidermonkey.com",
+        "published": "20261129T213000Z",
+        "language": "English"
+      },
+      {
+        "title": "10 Stocks That Will Make You Rich in 10 Years",
+        "url": "https://www.insidermonkey.com/news/10-stocks-that-will-make-you-rich-in-10-years-1870994/",
+        "source": "insidermonkey.com",
+        "published": "20261129T213000Z",
+        "language": "English"
+      },
+      {
+        "title": "10 Best Stocks to Buy for 2027 According to Jim Simon Renaissance",
+        "url": "https://www.insidermonkey.com/news/10-best-stocks-to-buy-for-2027-according-to-jim-simons-renaissance-1871003/",
+        "source": "insidermonkey.com",
+        "published": "20261129T213000Z",
+        "language": "English"
+      },
+      {
         "title": "2 Pharmaceutical ETFs Rose Up to 24 . 62 % Over the Past Year , and One Has Gained 75 . 8 % Over Five",
         "url": "https://247wallst.com/investing/etf/2026/11/29/2-pharmaceutical-etfs-rose-up-to-24-62-over-the-past-year-and-one-has-gained-75-8-over-five/",
         "source": "247wallst.com",
@@ -131,6 +188,20 @@
         "language": "English"
       },
       {
+        "title": "Astrobase raises $75 million in Series A to scale rocket manufacturing ; Peak XV leads round",
+        "url": "https://www.livemint.com/companies/start-ups/astrobase-space-technologies-raises-75-million-series-a-rocket-engine-manufacturing-11795928239929.html",
+        "source": "livemint.com",
+        "published": "20261130T064500Z",
+        "language": "English"
+      },
+      {
+        "title": "Binance Sets Out Evolution into Global Financial Platform with Hong Kong Equities , Expanded AI Tools , Wider Payment Reach and a Broader Creator Ecosystem",
+        "url": "http://www.hongkongherald.com/news/279474234/binance-sets-out-evolution-into-global-financial-platform-with-hong-kong-equities-expanded-ai-tools-wider-payment-reach-and-a-broader-creator-ecosystem",
+        "source": "hongkongherald.com",
+        "published": "20261130T064500Z",
+        "language": "English"
+      },
+      {
         "title": "Crypto $2 trillion question : What comes after the hype ?",
         "url": "https://www.thenationalnews.com/future/technology/2026/11/30/cryptos-2-trillion-question-what-comes-after-the-hype/",
         "source": "thenationalnews.com",
@@ -152,6 +223,13 @@
         "language": "English"
       },
       {
+        "title": "Hyperliquid Perpetual Volume Falls 16 . 8 % to $65 . 34 Billion During U . S . Holiday - Shortened Week",
+        "url": "https://econotimes.com/Hyperliquid-Perpetual-Volume-Falls-16-8-to-65-34-Billion-During-U-S-Holiday-Shortened-Week-1781613",
+        "source": "econotimes.com",
+        "published": "20261130T054500Z",
+        "language": "English"
+      },
+      {
         "title": "Blade Runner 2099 review : Michelle Yeoh is magnificent in this gorgeous but brutally slow sequel series",
         "url": "https://www.smh.com.au/culture/tv-and-radio/blade-runner-2099-review-michelle-yeoh-gorgeous-bleak-dystopia-20261125-p61gua.html",
         "source": "smh.com.au",
@@ -163,27 +241,6 @@
         "url": "https://economictimes.indiatimes.com/tech/funding/spacetech-startup-astrobase-raises-75-million-in-funding-round-led-by-peak-xv-partners/articleshow/136280902.cms",
         "source": "economictimes.indiatimes.com",
         "published": "20261130T051500Z",
-        "language": "English"
-      },
-      {
-        "title": "Cyberattack exposes personal data of 190 , 000 crypto exchange users in 3 countries",
-        "url": "https://timesofindia.indiatimes.com/technology/tech-news/cyberattack-exposes-personal-data-of-190000-crypto-exchange-users-in-3-countries/articleshow/136281269.cms",
-        "source": "timesofindia.indiatimes.com",
-        "published": "20261130T051500Z",
-        "language": "English"
-      },
-      {
-        "title": "Binance to expand into mainstream financial markets Over 1 , 000 Hong Kong - listed equities , ETFs on offer ; check details",
-        "url": "https://www.livemint.com/money/binance-to-expand-crypto-mainstream-financial-markets-1000-hong-kong-equities-etfs-trade-investors-buy-direct-1-december-11796007647615.html",
-        "source": "livemint.com",
-        "published": "20261130T041500Z",
-        "language": "English"
-      },
-      {
-        "title": "MSCI Drops Strategy and Metaplanet From Its Global Index",
-        "url": "https://bravenewcoin.com/insights/msci-drops-strategy-and-metaplanet-from-its-global-index",
-        "source": "bravenewcoin.com",
-        "published": "20261130T041500Z",
         "language": "English"
       }
     ]
