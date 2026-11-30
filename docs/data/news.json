@@ -1,9 +1,9 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-11-30T03:33:57.165351+00:00",
+  "fetched_at": "2026-11-30T04:50:09.547485+00:00",
   "updated_sections": [
-    "crypto"
+    "penny"
   ],
   "sections": {
     "markets": [
@@ -94,73 +94,10 @@
     ],
     "penny": [
       {
-        "title": "10 Stocks That Will Make You Rich in 10 Years",
-        "url": "https://www.insidermonkey.com/news/10-stocks-that-will-make-you-rich-in-10-years-1870994/",
-        "source": "insidermonkey.com",
-        "published": "20261129T213000Z",
-        "language": "English"
-      },
-      {
-        "title": "10 Best Stocks to Buy for 2027 According to Jim Simon Renaissance",
-        "url": "https://www.insidermonkey.com/news/10-best-stocks-to-buy-for-2027-according-to-jim-simons-renaissance-1871003/",
-        "source": "insidermonkey.com",
-        "published": "20261129T213000Z",
-        "language": "English"
-      },
-      {
-        "title": "10 Best Electricity Infrastructure Stocks to Buy for 2027",
-        "url": "https://www.insidermonkey.com/news/10-best-electricity-infrastructure-stocks-to-buy-for-2027-1871089/",
-        "source": "insidermonkey.com",
-        "published": "20261129T213000Z",
-        "language": "English"
-      },
-      {
-        "title": "10 Best Data Storage Stocks To Buy for 2027",
-        "url": "https://www.insidermonkey.com/news/10-best-data-storage-stocks-to-buy-for-2027-1871405/",
-        "source": "insidermonkey.com",
-        "published": "20261129T213000Z",
-        "language": "English"
-      },
-      {
         "title": "2 Pharmaceutical ETFs Rose Up to 24 . 62 % Over the Past Year , and One Has Gained 75 . 8 % Over Five",
         "url": "https://247wallst.com/investing/etf/2026/11/29/2-pharmaceutical-etfs-rose-up-to-24-62-over-the-past-year-and-one-has-gained-75-8-over-five/",
         "source": "247wallst.com",
         "published": "20261129T203000Z",
-        "language": "English"
-      },
-      {
-        "title": "Billionaire Steve Cohen 10 Biggest New Buys for 2027",
-        "url": "https://www.insidermonkey.com/news/billionaire-steve-cohens-10-biggest-new-buys-for-2027-1871371/",
-        "source": "insidermonkey.com",
-        "published": "20261129T163000Z",
-        "language": "English"
-      },
-      {
-        "title": "10 Energy Stocks Jim Cramer Likes - Insider Monkey",
-        "url": "https://www.insidermonkey.com/news/10-energy-stocks-jim-cramer-likes-1871491/",
-        "source": "insidermonkey.com",
-        "published": "20261129T163000Z",
-        "language": "English"
-      },
-      {
-        "title": "10 Best Nuclear Power Stocks to Buy for 2027",
-        "url": "https://www.insidermonkey.com/news/10-best-nuclear-power-stocks-to-buy-for-2027-1871153/",
-        "source": "insidermonkey.com",
-        "published": "20261129T163000Z",
-        "language": "English"
-      },
-      {
-        "title": "10 Best Nancy Pelosi Stocks to Buy for 2027",
-        "url": "https://www.insidermonkey.com/news/10-best-nancy-pelosi-stocks-to-buy-for-2027-1871457/",
-        "source": "insidermonkey.com",
-        "published": "20261129T163000Z",
-        "language": "English"
-      },
-      {
-        "title": "10 Safest Stocks to Buy for 2027 According to Bill Gate Portfolio",
-        "url": "https://www.insidermonkey.com/news/10-safest-stocks-to-buy-for-2027-according-to-bill-gates-portfolio-1871205/",
-        "source": "insidermonkey.com",
-        "published": "20261129T163000Z",
         "language": "English"
       },
       {
