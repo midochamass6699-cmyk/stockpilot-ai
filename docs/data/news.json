@@ -1,8 +1,11 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-11-30T21:47:37.249144+00:00",
-  "updated_sections": [],
+  "fetched_at": "2026-11-30T23:49:25.776473+00:00",
+  "updated_sections": [
+    "penny",
+    "crypto"
+  ],
   "sections": {
     "markets": [
       {
@@ -92,96 +95,131 @@
     ],
     "penny": [
       {
-        "title": "2 Pharmaceutical ETFs Rose Up to 24 . 62 % Over the Past Year , and One Has Gained 75 . 8 % Over Five",
-        "url": "https://247wallst.com/investing/etf/2026/11/29/2-pharmaceutical-etfs-rose-up-to-24-62-over-the-past-year-and-one-has-gained-75-8-over-five/",
-        "source": "247wallst.com",
-        "published": "20261129T203000Z",
+        "title": "CACI International ( CACI ) Benefits From Defense Demand and a Growing Funded Backlog",
+        "url": "https://www.insidermonkey.com/news/caci-international-caci-benefits-from-defense-demand-and-a-growing-funded-backlog-1870181/",
+        "source": "insidermonkey.com",
+        "published": "20261130T213000Z",
+        "language": "English"
+      },
+      {
+        "title": "Advanced Energy Industries ( AEIS ) Raises Guidance but Faces AI Sentiment Headwinds",
+        "url": "https://www.insidermonkey.com/news/advanced-energy-industries-aeis-raises-guidance-but-faces-ai-sentiment-headwinds-1872110/",
+        "source": "insidermonkey.com",
+        "published": "20261130T213000Z",
+        "language": "English"
+      },
+      {
+        "title": "Investors Should Expect Reasonable Returns , Not Outsized Gains In 2027 : JioBlackRock CIO",
+        "url": "https://www.businessworld.in/article/investors-should-expect-reasonable-returns-not-outsized-gains-in-2027-jioblackrock-cio-635755",
+        "source": "businessworld.in",
+        "published": "20261130T054500Z",
+        "language": "English"
+      },
+      {
+        "title": "Small mutual funds outperform bigger rivals as stock picks drive returns",
+        "url": "https://www.business-standard.com/markets/mutual-fund/small-mutual-funds-outperform-bigger-rivals-as-stock-picks-drive-returns-126113000166_1.html",
+        "source": "business-standard.com",
+        "published": "20261130T054500Z",
+        "language": "English"
+      },
+      {
+        "title": "From debt to equity chart - topper in 2 . 5 years : Can TRUST MF high - churn bet hold ? CIO Mihir Vora explains",
+        "url": "https://economictimes.indiatimes.com/wealth/invest/from-debt-to-equity-chart-topper-in-2-5-years-can-trust-mfs-high-churn-bet-hold-cio-mihir-vora-explains/articleshow/136229297.cms",
+        "source": "economictimes.indiatimes.com",
+        "published": "20261130T033000Z",
+        "language": "English"
+      },
+      {
+        "title": "PSU M - cap share falls , money goes to high free - float pvt companies",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/psu-m-cap-share-falls-money-goes-to-high-free-float-pvt-companies/articleshow/136278213.cms",
+        "source": "economictimes.indiatimes.com",
+        "published": "20261130T011500Z",
         "language": "English"
       }
     ],
     "crypto": [
       {
-        "title": "News in brief for November 30 | Hawaii Tribune - Herald",
-        "url": "https://www.hawaiitribune-herald.com/2026/11/30/nation-world-news/news-in-brief-for-november-30/",
-        "source": "hawaiitribune-herald.com",
-        "published": "20261130T113000Z",
+        "title": "Anthropic Plans Post - Quantum Encryption Announcement : Reuters",
+        "url": "https://cointelegraph.com/news/anthropic-plans-announcement-post-quantum-encryption-security-reuters",
+        "source": "cointelegraph.com",
+        "published": "20261130T223000Z",
         "language": "English"
       },
       {
-        "title": "Bitcoin remains under pressure near yearly lows as the fundamental backdrop remains unfavourable",
-        "url": "https://investinglive.com/cryptocurrency/bitcoin-remains-under-pressure-near-yearly-lows-as-the-fundamental-backdrop-remains-unfavourable/",
-        "source": "investinglive.com",
-        "published": "20261130T113000Z",
+        "title": "CMI Financial Group Secures $100M for FlexPath Mortgages",
+        "url": "https://ventureburn.com/cmi-financial-group-100m-flexpath-mortgage-program/",
+        "source": "ventureburn.com",
+        "published": "20261130T223000Z",
         "language": "English"
       },
       {
-        "title": "Bank holidays in December : SBI , HDFC , ICICI branches to be closed on 17 days this month ; Check full RBI calendar here",
-        "url": "https://www.livemint.com/money/bank-holidays-in-december-2026-sbi-hdfc-icici-yes-branch-closed-17-days-month-check-full-rbi-calendar-christmas-namsoong-11796014254112.html",
-        "source": "livemint.com",
-        "published": "20261130T064500Z",
+        "title": "Best Online Pokies Australia for Real Money - Top Fast Payout Casinos Ranked",
+        "url": "https://www.houstonpress.com/sponsored/best-online-pokies-australia-for-real-money-top-fast-payout-casinos-ranked/",
+        "source": "houstonpress.com",
+        "published": "20261130T223000Z",
         "language": "English"
       },
       {
-        "title": "EUR / USD Could Turn Lower Again as the Dollar Regains Ground",
-        "url": "https://www.actionforex.com/contributors/technical-analysis/662465-eur-usd-could-turn-lower-again-as-the-dollar-regains-ground/",
-        "source": "actionforex.com",
-        "published": "20261130T064500Z",
+        "title": "Stock Market Today , Nov . 30 : Iren Jumps 9 . 4 % on Sector - Wide AI Infrastructure Bid and Rising Compute Rental Rates",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-iren-jumps-9-4-on-sector-wide-ai-infrastructure-bid-and-rising-compute-rental-rates/?source=iedfolrf0000001",
+        "source": "fool.com",
+        "published": "20261130T223000Z",
         "language": "English"
       },
       {
-        "title": "Astrobase raises $75 million in Series A to scale rocket manufacturing ; Peak XV leads round",
-        "url": "https://www.livemint.com/companies/start-ups/astrobase-space-technologies-raises-75-million-series-a-rocket-engine-manufacturing-11795928239929.html",
-        "source": "livemint.com",
-        "published": "20261130T064500Z",
+        "title": "FBI Boston issues scam warning for holiday shopping season",
+        "url": "https://www.lowellsun.com/2026/11/29/fbi-boston-issues-scam-warning-for-holiday-shopping-season/",
+        "source": "lowellsun.com",
+        "published": "20261130T223000Z",
         "language": "English"
       },
       {
-        "title": "Binance Sets Out Evolution into Global Financial Platform with Hong Kong Equities , Expanded AI Tools , Wider Payment Reach and a Broader Creator Ecosystem",
-        "url": "http://www.hongkongherald.com/news/279474234/binance-sets-out-evolution-into-global-financial-platform-with-hong-kong-equities-expanded-ai-tools-wider-payment-reach-and-a-broader-creator-ecosystem",
-        "source": "hongkongherald.com",
-        "published": "20261130T064500Z",
+        "title": "Jona Jaupi , Staff Writer",
+        "url": "https://cointelegraph.com/authors/jona-jaupi",
+        "source": "cointelegraph.com",
+        "published": "20261130T223000Z",
         "language": "English"
       },
       {
-        "title": "Crypto $2 trillion question : What comes after the hype ?",
-        "url": "https://www.thenationalnews.com/future/technology/2026/11/30/cryptos-2-trillion-question-what-comes-after-the-hype/",
-        "source": "thenationalnews.com",
-        "published": "20261130T054500Z",
+        "title": "More gains for tech stocks send Wall Street to its first 2 - day winning streak in 3 weeks",
+        "url": "http://www.goskagit.com/news/world/more-gains-for-tech-stocks-send-wall-street-to-its-first-2-day-winning-streak/article_1f3ccd86-8152-5795-bfb2-c3c9543d27c6.html",
+        "source": "goskagit.com",
+        "published": "20261130T223000Z",
         "language": "English"
       },
       {
-        "title": "Losing $50 , 000 at 25 was financial  tuition  for this business development director",
-        "url": "https://www.asiaone.com:443/lifestyle/losing-50000-25-was-financial-tuition-business-development-director",
-        "source": "asiaone.com",
-        "published": "20261130T054500Z",
+        "title": "Top 5 Platforms with Fast KYC to Buy Bitcoin in 2026",
+        "url": "https://ventureburn.com/where-to-buy-bitcoin-with-kyc-top-5-platforms-in-2026/",
+        "source": "ventureburn.com",
+        "published": "20261130T223000Z",
         "language": "English"
       },
       {
-        "title": "Fidelity Adds Three Tokens to U . S . Retail Crypto Offering",
-        "url": "https://econotimes.com/Fidelity-Adds-Three-Tokens-to-U-S-Retail-Crypto-Offering-1781600",
-        "source": "econotimes.com",
-        "published": "20261130T054500Z",
+        "title": "Cango Inc . Reports Third Quarter 2026 Unaudited Financial Results",
+        "url": "https://www.prnewswire.com/news-releases/cango-inc-reports-third-quarter-2026-unaudited-financial-results-302952535.html",
+        "source": "prnewswire.com",
+        "published": "20261130T223000Z",
         "language": "English"
       },
       {
-        "title": "Hyperliquid Perpetual Volume Falls 16 . 8 % to $65 . 34 Billion During U . S . Holiday - Shortened Week",
-        "url": "https://econotimes.com/Hyperliquid-Perpetual-Volume-Falls-16-8-to-65-34-Billion-During-U-S-Holiday-Shortened-Week-1781613",
-        "source": "econotimes.com",
-        "published": "20261130T054500Z",
+        "title": "Astrobase Raises $75M for Reusable Rocket Development",
+        "url": "https://ventureburn.com/astrobase-raises-75m-reusable-rockets/",
+        "source": "ventureburn.com",
+        "published": "20261130T223000Z",
         "language": "English"
       },
       {
-        "title": "Blade Runner 2099 review : Michelle Yeoh is magnificent in this gorgeous but brutally slow sequel series",
-        "url": "https://www.smh.com.au/culture/tv-and-radio/blade-runner-2099-review-michelle-yeoh-gorgeous-bleak-dystopia-20261125-p61gua.html",
-        "source": "smh.com.au",
-        "published": "20261130T051500Z",
+        "title": "Lotte E & C Raises $822M to Fund Construction Projects",
+        "url": "https://ventureburn.com/lotte-ec-raises-822m-construction-projects/",
+        "source": "ventureburn.com",
+        "published": "20261130T223000Z",
         "language": "English"
       },
       {
-        "title": "Astrobase : Spacetech startup Astrobase raises $75 million in funding round led by Peak XV Partners",
-        "url": "https://economictimes.indiatimes.com/tech/funding/spacetech-startup-astrobase-raises-75-million-in-funding-round-led-by-peak-xv-partners/articleshow/136280902.cms",
-        "source": "economictimes.indiatimes.com",
-        "published": "20261130T051500Z",
+        "title": "AllinkBio Raises $70M to Advance Cancer Drug Development",
+        "url": "https://ventureburn.com/allinkbio-raises-70m-series-b-adc-development/",
+        "source": "ventureburn.com",
+        "published": "20261130T223000Z",
         "language": "English"
       }
     ]
