@@ -211,7 +211,7 @@ function renderDerivedAnalysis(data){
  const end=[...years].sort().reverse()[0];
  if(!end){grid.innerHTML='<div class="fact"><span>Common fiscal period</span><strong>No comparable annual SEC facts were returned for this issuer.</strong></div>';note.textContent='Source: SEC EDGAR company facts. Values are reported annual figures; ratios are calculated by TechnoFront. Missing inputs are shown as unavailable, never as zero.';box.hidden=false;return}
  const val=k=>{const x=(byKey[k]||[]).find(v=>v.periodEnd===end);return x&&Number.isFinite(Number(x.value))?Number(x.value):null};
- const revenue=val('revenue'),gross=val('grossProfit'),operating=val('operatingIncome'),net=val('netIncome'),assets=val('assets'),liabilities=val('liabilities'),equity=val('equity'),cash=val('cash'),ocf=val('operatingCashFlow'),debt=(val('currentDebt')||0)+(val('longTermDebt')||0);
+ const revenue=val('revenue'),gross=val('grossProfit'),operating=val('operatingIncome'),net=val('netIncome'),assets=val('assets'),liabilities=val('liabilities'),equity=val('equity'),cash=val('cash'),ocf=val('operatingCashFlow'),debtCurrent=val('currentDebt'),debtLong=val('longTermDebt'),debt=(debtCurrent===null&&debtLong===null)?null:(debtCurrent||0)+(debtLong||0);
  const pct=(n,d)=>n!==null&&d!==null&&d!==0?(n/d*100):null,ratio=(n,d)=>n!==null&&d!==null&&d!==0?n/d:null;
  const fmt=(v,suffix='')=>v===null?'Not available from the reported inputs':new Intl.NumberFormat(document.documentElement.lang||'en',{maximumFractionDigits:2}).format(v)+suffix;
  const rows=[
@@ -221,7 +221,7 @@ function renderDerivedAnalysis(data){
   ['Liabilities / equity',fmt(ratio(liabilities,equity),'×'),'Total liabilities ÷ shareholders’ equity'],
   ['Cash / total assets',fmt(pct(cash,assets),'%'),'Cash and equivalents ÷ total assets'],
   ['Operating cash flow / revenue',fmt(pct(ocf,revenue),'%'),'Operating cash flow ÷ revenue'],
-  ['Reported debt less cash',debt>0||cash!==null?fmt(debt-(cash||0))+' USD':'Not available from the reported inputs','Reported current + long-term debt − cash (partial debt measure)']
+  ['Reported debt less cash',debt===null||cash===null?'Not available from the reported inputs':fmt(debt-cash)+' USD','Reported current + long-term debt − cash (partial debt measure)']
  ];
  grid.innerHTML=rows.map(r=>'<div class="fact"><span>'+r[0]+'</span><strong>'+r[1]+'</strong><small class="muted">Formula: '+r[2]+'</small></div>').join('');
  note.textContent='Common fiscal period: '+end+'. Source: SEC EDGAR company facts. Values are reported annual figures; ratios are calculated by TechnoFront. Missing inputs are shown as unavailable, never as zero.';box.hidden=false;
