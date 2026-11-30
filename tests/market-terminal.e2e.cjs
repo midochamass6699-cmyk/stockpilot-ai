@@ -189,6 +189,55 @@ const ROUTES = ['/us/', '/', '/fr/', '/es/', '/de/', '/ar/'];
       }
     }
 
+    // Microsoft search must show only the supported NASDAQ listing, never unrelated exchange matches.
+    const filterPage = await browser.newPage();
+    try {
+      await filterPage.route('https://stockpilot-lookup.midochamass6699.workers.dev/**', async route => {
+        const url = new URL(route.request().url());
+        if (url.searchParams.get('action') === 'search' && url.searchParams.get('q') === 'Microsoft') {
+          await route.fulfill({
+            status: 200,
+            contentType: 'application/json',
+            body: JSON.stringify({data:[
+              {symbol:'MSFT',name:'Microsoft Corporation',exchange:'NASDAQ',country:'United States'},
+              {symbol:'MSOL',name:'Microsoft Solutions',exchange:'NASDAQ',country:'United States'},
+              {symbol:'MSH',name:'Microsoft Holdings',exchange:'NYSE',country:'United States'},
+              {symbol:'MSFTX',name:'Microsoft Test Listing',exchange:'OTC',country:'United States'}
+            ]})
+          });
+        } else {
+          await route.continue();
+        }
+      });
+      await filterPage.goto(BASE + '/us/', {waitUntil:'domcontentloaded',timeout:45000});
+      const form = filterPage.locator('#tf-company-quick-form').first();
+      await form.locator('input').first().fill('Microsoft');
+      await form.locator('button[type="submit"],button').first().click();
+      const resultPanel = form.locator('.sp-stock-search-results');
+      await resultPanel.locator('.sp-stock-search-choice').first().waitFor({state:'visible',timeout:15000});
+      const choices = await resultPanel.locator('.sp-stock-search-choice').allTextContents();
+      if (choices.length !== 1 || !choices[0].includes('MSFT') || !choices[0].includes('NASDAQ')) {
+        throw new Error('Microsoft results were not filtered to the single valid NASDAQ listing: ' + JSON.stringify(choices));
+      }
+      if (await resultPanel.getByText(/BEST MATCH|USE BEST MATCH/i).count()) {
+        throw new Error('Best Match action should not be displayed');
+      }
+      await Promise.all([
+        filterPage.waitForNavigation({waitUntil:'domcontentloaded',timeout:25000}),
+        resultPanel.locator('.sp-stock-search-choice').first().click()
+      ]);
+      const selectedUrl = new URL(filterPage.url());
+      if (selectedUrl.searchParams.get('symbol') !== 'NASDAQ:MSFT') {
+        throw new Error('Microsoft selected an unexpected symbol: ' + selectedUrl.href);
+      }
+      console.log('PASS filtered Microsoft lookup: only NASDAQ:MSFT is selectable');
+    } catch (error) {
+      failures.push('filtered Microsoft lookup: ' + (error && error.stack || error));
+      console.error('FAIL filtered Microsoft lookup: ' + (error && error.message || error));
+    } finally {
+      await filterPage.close();
+    }
+
     // A non-hard-coded company name exercises the live symbol-search service.
     const page = await browser.newPage();
     try {
