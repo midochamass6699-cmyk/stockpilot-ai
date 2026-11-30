@@ -3093,6 +3093,9 @@ body{background:#052a20 url('/assets/green-digital-globe.webp') center center / 
 .sp-terminal-data-card small{display:block;margin-top:7px;color:#f2c94c;font-size:10px;line-height:1.4}
 @media(max-width:700px){.sp-terminal-data-status{grid-template-columns:1fr}.sp-terminal-data-status-head{align-items:flex-start;flex-direction:column}}
 
+
+/* Keep the collapse control outside the workspace and ensure hidden content is truly hidden. */
+#market-terminal #sp-terminal-workspace[hidden]{display:none!important}
 </style>
 <script id="sp-market-terminal-script">
 (function(){
