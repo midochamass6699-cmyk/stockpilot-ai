@@ -186,4 +186,19 @@ async function runResearch(q,chosen,chosenListing){
 form.addEventListener('submit',e=>{e.preventDefault();const q=query.value.trim();if(q.length<2)return;runResearch(q)});
 })();
 </script>
+<script>
+(function(){
+  var params=new URLSearchParams(window.location.search);
+  var asset=params.get('asset');
+  var marketValue=params.get('market');
+  if(!asset)return;
+  var query=document.getElementById('asset-query');
+  var market=document.getElementById('asset-market');
+  var form=document.getElementById('research-form');
+  if(!query||!form)return;
+  query.value=asset;
+  if(market&&marketValue&&Array.from(market.options).some(function(option){return option.value===marketValue;}))market.value=marketValue;
+  form.requestSubmit();
+})();
+</script>
 </body></html>
