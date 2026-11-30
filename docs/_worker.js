@@ -57,7 +57,7 @@ export default {
     // Load one shared stock-name and ticker resolver before page-level scripts.
     // This keeps Check Any Stock and the terminal on the same search logic in every locale.
     if (!html.includes("/assets/stockpilot-symbol-search.js")) {
-      html = html.replace(/<\/head>/i, '<script src="/assets/stockpilot-symbol-search.js?v=20261130-filtered-tsx-nasdaq"></script>\n</head>');
+      html = html.replace(/<\/head>/i, '<script src="/assets/stockpilot-symbol-search.js?v=20261130-search-results-right-v2"></script>\n</head>');
     }
 
     if (!html.includes("/assets/privacy-consent.js")) {
