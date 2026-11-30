@@ -9150,6 +9150,8 @@ header{margin-bottom:0!important}
  fetch('/data/picks.json?t=' + Date.now(), {cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Market data unavailable');return r.json();}).then(d=>{
   const p=(d.stock_of_day&&d.stock_of_day.US)||((Array.isArray(d.main)?d.main:[]).find(x=>x.market==='US'))||((Array.isArray(d.penny)?d.penny:[]).find(x=>x.market==='US'))||null;if(!p||!p.ticker)throw Error('No featured stock');
   const symbol=String(p.ticker).toUpperCase(),currency=p.currency|| (p.market==='Canada'?'CAD':'USD');
+  const eyebrow=host.querySelector('.sp-day-eyebrow');
+  if(eyebrow) eyebrow.textContent=p.selection_stale?'◷ LAST VERIFIED PICK':(p.selection_status==='preferred'?'★ MUST BUY CANDIDATE':'◉ WATCHLIST PICK');
   name.textContent=p.company||symbol;
   ticker.textContent=symbol+' · '+String(p.exchange||'').toUpperCase()+' · '+(p.market==='Canada'?"CANADIAN MARKET":"U.S. MARKET");
   const move=Number(p.change_percent),five=Number(p.return_5d),rel=Number(p.volume_ratio),price=Number(p.price),volume=Number(p.volume);
