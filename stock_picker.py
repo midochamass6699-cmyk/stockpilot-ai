@@ -594,6 +594,14 @@ def choose_diversified(ranked, count=3):
 
 
 def main():
+    # Preserve the last known valid featured stock so a temporary upstream outage
+    # never leaves a homepage card empty. Reused values remain explicitly dated.
+    try:
+        previous_output = json.loads(OUTPUT.read_text(encoding="utf-8")) if OUTPUT.exists() else {}
+    except Exception:
+        previous_output = {}
+    previous_stock_of_day = previous_output.get("stock_of_day", {}) or {}
+
     print("StockPilot Multi-Factor Research v5 — US + Canada candidate screeners")
     universe, universe_errors, screeners_ok = build_universe()
     all_meta = universe.get("US", []) + universe.get("Canada", [])
@@ -664,18 +672,42 @@ def main():
     # Exclude every selected main ticker from the detailed penny watchlist too.
     penny_ranked = [x for x in penny_ranked if x["ticker"] not in selected_main_tickers]
 
-    # One independent Stock of the Day per market. Prefer a main-list eligible
-    # company; if that market has none, use its highest-ranked qualifying penny
-    # stock and label the fallback so the page never silently shows the other
-    # market's pick.
+    # One featured candidate per market. Use a graduated fallback:
+    # (1) best liquid main stock, (2) best qualifying penny stock,
+    # (3) best remaining stock with valid real price history, and
+    # (4) last known valid selection if the market feed returned no usable history.
+    # The page can therefore remain populated without presenting a weak fallback
+    # as a high-conviction signal or fabricating prices.
     stock_of_day = {}
     for market in ("US", "Canada"):
         market_main = [x for x in main_ranked if x["market"] == market]
         market_penny = [x for x in penny_ranked if x["market"] == market]
-        chosen_day = (market_main or market_penny)
-        if chosen_day:
-            featured = dict(chosen_day[0])
-            featured["selection_type"] = "main stock" if market_main else "penny stock fallback"
+        market_all = sorted(
+            [x for x in results if x.get("market") == market and x.get("price", 0) > 0],
+            key=lambda x: x.get("score", 0),
+            reverse=True,
+        )
+        if market_main:
+            featured = dict(market_main[0])
+            featured["selection_type"] = "main stock"
+        elif market_penny:
+            featured = dict(market_penny[0])
+            featured["selection_type"] = "penny stock fallback"
+        elif market_all:
+            featured = dict(market_all[0])
+            featured["selection_type"] = "broad market-data fallback"
+        else:
+            previous = previous_stock_of_day.get(market)
+            if previous and previous.get("ticker") and previous.get("price"):
+                featured = dict(previous)
+                featured["selection_type"] = "last verified selection"
+                featured["selection_stale"] = True
+            else:
+                featured = None
+        if featured:
+            score = float(featured.get("score") or 0)
+            featured["selection_status"] = "preferred" if score >= 65 and not featured.get("selection_stale") else "watchlist"
+            featured.setdefault("selection_stale", False)
             stock_of_day[market] = featured
 
     for market in ("US", "Canada"):
