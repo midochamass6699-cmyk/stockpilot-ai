@@ -207,9 +207,9 @@ function renderDerivedAnalysis(data){
  const box=document.getElementById('derived-financial-analysis'),grid=document.getElementById('derived-analysis-grid'),note=document.getElementById('derived-analysis-note');
  if(!box||!grid||!data)return;
  const byKey={};(data.metrics||[]).forEach(m=>{byKey[m.key]=m.values||[]});
- const keys=['revenue','grossProfit','operatingIncome','netIncome','assets','liabilities','equity','cash','operatingCashFlow','currentDebt','longTermDebt'];
- const common=keys.map(k=>new Set((byKey[k]||[]).map(v=>v.periodEnd))).reduce((a,s)=>new Set([...a].filter(x=>s.has(x))));
- const end=[...common].sort().reverse()[0];
+ const revenueEnds=(byKey.revenue||[]).map(v=>v.periodEnd).filter(Boolean);
+ const allEnds=Object.values(byKey).flat().map(v=>v.periodEnd).filter(Boolean);
+ const end=revenueEnds.sort().reverse()[0]||allEnds.sort().reverse()[0];
  if(!end){grid.innerHTML='<div class="fact"><span>Gemeinsames Geschäftsjahr</span><strong>Für diesen Emittenten wurden keine vergleichbaren jährlichen SEC-Daten zurückgegeben.</strong></div>';note.textContent='Quelle: SEC-EDGAR-Unternehmensdaten. Beträge sind veröffentlichte Jahreswerte; TechnoFront berechnet die Kennzahlen. Fehlende Eingaben werden als nicht verfügbar angezeigt, niemals als null.';box.hidden=false;return}
  const val=k=>{const x=(byKey[k]||[]).find(v=>v.periodEnd===end);return x&&Number.isFinite(Number(x.value))?Number(x.value):null};
  const revenue=val('revenue'),gross=val('grossProfit'),operating=val('operatingIncome'),net=val('netIncome'),assets=val('assets'),liabilities=val('liabilities'),equity=val('equity'),cash=val('cash'),ocf=val('operatingCashFlow');
