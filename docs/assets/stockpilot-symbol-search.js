@@ -240,11 +240,14 @@
       return;
     }
     var f = fields(item);
-    var target = new URL('/stock-explorer.html', location.origin);
+    // Return to the visitor's current language/market homepage and load
+    // the selected listing directly inside its embedded Market Terminal.
+    var target = new URL(location.pathname || '/', location.origin);
     target.searchParams.set('symbol', symbol);
     if (f.name) target.searchParams.set('name', f.name);
     target.searchParams.set('lang', language);
     target.searchParams.set('region', region);
+    target.hash = 'market-terminal';
     status.textContent = t.direct;
     window.location.assign(target.toString());
   }
