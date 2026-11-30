@@ -3054,6 +3054,57 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
   </div>
 </div>
 
+<style id="sp-fr-advanced-research-ribbon-style">
+.sp-fr-advanced-ribbon{position:relative;z-index:20;box-sizing:border-box;width:min(1200px,calc(100% - 36px));min-height:48px;margin:8px auto 15px;display:flex;align-items:center;overflow:visible;border:1px solid #27496f;border-radius:10px;background:linear-gradient(100deg,#07182d,#12385c 55%,#07182d);color:#fff;box-shadow:0 5px 16px #07111f18;font-family:Arial,sans-serif}
+.sp-fr-advanced-ribbon-label{flex:0 0 auto;align-self:stretch;display:flex;align-items:center;padding:0 14px;background:#1d4ed8;color:#fff;font-size:12px;font-weight:950;letter-spacing:.07em;white-space:nowrap}
+.sp-fr-advanced-ribbon-window{min-width:0;flex:1;overflow:hidden}
+.sp-fr-advanced-ribbon-track{display:flex;align-items:center;width:max-content;min-width:100%;animation:spFrResearchRibbon 34s linear infinite}
+.sp-fr-advanced-ribbon:hover .sp-fr-advanced-ribbon-track{animation-play-state:paused}
+.sp-fr-advanced-ribbon-run{display:flex;align-items:center;gap:22px;padding:0 18px;white-space:nowrap;color:#f7fbff;font-size:13px;font-weight:900}
+.sp-fr-advanced-ribbon-run a{color:#9dd7ff!important;font-weight:950;text-decoration:none;border-bottom:1px solid #9dd7ff80}
+.sp-fr-advanced-ribbon-run a:hover{color:#fff!important;border-color:#fff}
+.sp-fr-advanced-ribbon-dot{color:#65e0ba;font-size:17px}
+@keyframes spFrResearchRibbon{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.sp-fr-advanced-ribbon-search{position:relative;z-index:30;box-sizing:border-box;flex:0 0 275px;min-width:0;display:flex;align-items:center;gap:6px;padding:0 8px 0 0}
+.sp-fr-advanced-ribbon-search input{width:100%;min-width:0;height:33px;padding:0 9px;border:1px solid #7590ad;border-radius:6px;background:#fff;color:#15243a;font:600 12px Arial,sans-serif}
+.sp-fr-advanced-ribbon-search input::placeholder{color:#64748b}
+.sp-fr-advanced-ribbon-search button{flex:0 0 auto;height:33px;padding:0 10px;border:1px solid #70b6e8;border-radius:6px;background:#164b78;color:#fff;font:900 10px Arial,sans-serif;cursor:pointer}
+.sp-fr-advanced-ribbon-search button:hover{background:#21689e}
+.sp-fr-ribbon-options{position:absolute;left:0;right:0;top:calc(100% + 4px);max-height:280px;overflow-y:auto;background:#fff;border:1px solid #9aacc0;border-radius:8px;box-shadow:0 10px 28px rgba(4,18,35,.28);z-index:9999;padding:4px}
+.sp-fr-ribbon-options[hidden]{display:none}
+.sp-fr-ribbon-option{display:block;width:100%;padding:9px 10px;border:0;border-radius:5px;background:#fff;color:#15243a;text-align:left;cursor:pointer;font:600 12px/1.35 Arial,sans-serif}
+.sp-fr-ribbon-option:hover,.sp-fr-ribbon-option:focus{background:#eaf3fb;outline:2px solid #7bb5e4}
+.sp-fr-ribbon-option strong{display:block;color:#102a45;font-size:13px}
+.sp-fr-ribbon-option span{display:block;color:#53677d;font-size:11px;font-weight:500}
+@media(max-width:760px){.sp-fr-advanced-ribbon{width:calc(100% - 24px);flex-wrap:wrap}.sp-fr-advanced-ribbon-label{min-height:42px;padding:0 11px;font-size:10px}.sp-fr-advanced-ribbon-window{height:42px;flex:1 1 calc(100% - 155px)}.sp-fr-advanced-ribbon-run{gap:15px;padding:0 12px;font-size:11px}.sp-fr-advanced-ribbon-search{flex:1 1 100%;padding:0 8px 8px}.sp-fr-advanced-ribbon-search input{flex:1}}
+@media(prefers-reduced-motion:reduce){.sp-fr-advanced-ribbon-track{animation:none}}
+</style>
+<div class="sp-fr-advanced-ribbon" role="region" aria-label="Ressources de recherche avancée">
+  <div class="sp-fr-advanced-ribbon-label">RECHERCHE AVANCÉE</div>
+  <div class="sp-fr-advanced-ribbon-window">
+    <div class="sp-fr-advanced-ribbon-track">
+      <div class="sp-fr-advanced-ribbon-run">
+        <span>Allez au-delà des simples aperçus du marché</span><span class="sp-fr-advanced-ribbon-dot">✦</span>
+        <a href="/fr/echange-experts.html">Échange d’experts</a><span class="sp-fr-advanced-ribbon-dot">✦</span>
+        <span>Microstructure du marché · Dérivés quantitatifs · Valorisation · Liquidité macroéconomique · Mécanique des actifs</span><span class="sp-fr-advanced-ribbon-dot">✦</span>
+        <span>VPIN · Exposition gamma (GEX) · Lambda de Kyle · Vanna et Charm · Exposant de Hurst · Carry-to-risk</span>
+      </div>
+      <div class="sp-fr-advanced-ribbon-run" aria-hidden="true">
+        <span>Allez au-delà des simples aperçus du marché</span><span class="sp-fr-advanced-ribbon-dot">✦</span>
+        <span>Échange d’experts</span><span class="sp-fr-advanced-ribbon-dot">✦</span>
+        <span>Microstructure du marché · Dérivés quantitatifs · Valorisation · Liquidité macroéconomique · Mécanique des actifs</span><span class="sp-fr-advanced-ribbon-dot">✦</span>
+        <span>VPIN · Exposition gamma (GEX) · Lambda de Kyle · Vanna et Charm · Exposant de Hurst · Carry-to-risk</span>
+      </div>
+    </div>
+  </div>
+  <form class="sp-fr-advanced-ribbon-search" action="/fr/echange-experts.html" method="get" aria-label="Rechercher une entreprise ou un symbole boursier">
+    <input type="hidden" name="market" value="CA">
+    <input type="search" name="asset" minlength="2" required autocomplete="off" placeholder="Entreprise ou symbole…" aria-label="Nom de l’entreprise ou symbole boursier" aria-autocomplete="list" aria-controls="sp-fr-ribbon-options">
+    <div class="sp-fr-ribbon-options" id="sp-fr-ribbon-options" role="listbox" aria-label="Suggestions de recherche" hidden></div>
+    <button type="submit">RECHERCHER ↗</button>
+  </form>
+</div>
+
 <details class="fx-converter" id="stockpilot-fx-converter">
   <summary>Convertisseur USD ⇄ CAD</summary>
   <div class="fx-panel">
@@ -10123,3 +10174,39 @@ html body .topbar .language-switch a:focus-visible {
  .tf-fr-opening-row,.tf-fr-day-relocated{width:calc(100% - 32px)!important}
 }
 </style>
+
+<script id="sp-fr-ribbon-company-autocomplete">
+(function(){
+ const form=document.querySelector('.sp-fr-advanced-ribbon > .sp-fr-advanced-ribbon-search');
+ if(!form)return;
+ const input=form.querySelector('input[name="asset"]'),options=form.querySelector('.sp-fr-ribbon-options'),button=form.querySelector('button[type="submit"]');
+ const api='https://stockpilot-lookup.midochamass6699.workers.dev/';
+ let timer=0,requestId=0,selected=false,lastItems=[];
+ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ function close(){options.hidden=true;options.replaceChildren();lastItems=[];input.setAttribute('aria-expanded','false');}
+ function choose(item){const symbol=String(item.symbol||'').trim().toUpperCase();if(!symbol)return;input.value=symbol;selected=true;input.dataset.selectedSymbol=symbol;close();button.focus();}
+ function render(items){
+  lastItems=items.slice(0,8);if(!lastItems.length){close();return;}
+  options.innerHTML=lastItems.map((item,i)=>{
+   const symbol=String(item.symbol||'').trim().toUpperCase(),name=String(item.name||item.company_name||item.instrument_name||'Entreprise'),exchange=String(item.exchange||item.mic_code||'Bourse non précisée');
+   return '<button type="button" role="option" aria-selected="false" class="sp-fr-ribbon-option" data-index="'+i+'"><strong>'+esc(name)+' · '+esc(symbol)+'</strong><span>'+esc(exchange)+(item.country?' · '+esc(item.country):'')+'</span></button>';
+  }).join('');
+  options.hidden=false;input.setAttribute('aria-expanded','true');
+ }
+ async function search(q,id){
+  const url=new URL(api);url.searchParams.set('action','search');url.searchParams.set('q',q);
+  const response=await fetch(url.toString(),{headers:{Accept:'application/json'}});if(!response.ok)throw new Error('Recherche d’entreprise indisponible');
+  const payload=await response.json();let items=Array.isArray(payload.data)?payload.data:[];
+  const canada=x=>{const c=String(x.country||'').toUpperCase(),e=String(x.exchange||'').toUpperCase(),m=String(x.mic_code||'').toUpperCase();return c==='CA'||c.includes('CANADA')||e.includes('TORONTO')||e.includes('TSX')||m==='XTSE'||m==='XTSX'};
+  items=items.filter(canada);const normalized=q.trim().toLowerCase(),ticker=q.trim().toUpperCase();
+  items.sort((a,b)=>{const rank=x=>String(x.symbol||'').toUpperCase()===ticker?0:String(x.name||x.company_name||'').trim().toLowerCase()===normalized?1:2;return rank(a)-rank(b);});
+  if(id===requestId)render(items);
+ }
+ input.addEventListener('input',function(){selected=false;delete input.dataset.selectedSymbol;const q=input.value.trim(),id=++requestId;clearTimeout(timer);close();if(q.length<2)return;timer=setTimeout(()=>search(q,id).catch(error=>{if(id===requestId){close();console.warn('Suggestions de recherche avancée indisponibles:',error);}}),220);});
+ options.addEventListener('click',function(event){const option=event.target.closest('[data-index]');if(!option)return;const item=lastItems[Number(option.dataset.index)];if(item)choose(item);});
+ form.addEventListener('submit',function(event){if(selected&&input.dataset.selectedSymbol===input.value.trim().toUpperCase())return;event.preventDefault();const q=input.value.trim();if(q.length<2)return;const id=++requestId;clearTimeout(timer);search(q,id).then(()=>{if(!options.hidden)options.querySelector('.sp-fr-ribbon-option')?.focus();}).catch(error=>console.warn('Recherche avancée indisponible:',error));});
+ input.addEventListener('keydown',function(event){if(event.key==='ArrowDown'&&!options.hidden){event.preventDefault();options.querySelector('.sp-fr-ribbon-option')?.focus();}if(event.key==='Escape')close();});
+ options.addEventListener('keydown',function(event){const items=Array.from(options.querySelectorAll('.sp-fr-ribbon-option')),index=items.indexOf(document.activeElement);if(event.key==='ArrowDown'){event.preventDefault();items[Math.min(index+1,items.length-1)]?.focus();}if(event.key==='ArrowUp'){event.preventDefault();if(index<=0)input.focus();else items[index-1].focus();}if(event.key==='Escape'){close();input.focus();}if(event.key==='Enter'){event.preventDefault();document.activeElement.click();}});
+ document.addEventListener('click',event=>{if(!form.contains(event.target))close();});
+})();
+</script>
