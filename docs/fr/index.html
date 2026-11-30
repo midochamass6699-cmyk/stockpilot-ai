@@ -3546,8 +3546,29 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
     if(notice)notice.textContent=error.message||'Unable to resolve this stock.';
    }
   }));
-toggle.dataset.closeLabel="FERMER LE GRAPHIQUE";
- let loaded=false;
+toggle.dataset.openLabel="AGRANDIR LE TERMINAL";toggle.dataset.closeLabel="FERMER LE TERMINAL";
+ const topToggle=toggle.cloneNode(true);
+  topToggle.id='sp-terminal-toggle-top';
+  topToggle.dataset.ready='1';
+  topToggle.classList.add('sp-terminal-top-toggle');
+  topToggle.style.cssText='display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:8px 12px;margin:0 8px 0 0;border:1px solid #d5b74b;border-radius:8px;background:#f2c94c;color:#111827;font-size:11px;font-weight:900;cursor:pointer;white-space:nowrap';
+  const titleLine=terminal.querySelector('.sp-terminal-title-line');
+  if(titleLine)titleLine.insertBefore(topToggle,fullButton||null);
+  const terminalToggles=[toggle,topToggle];
+  const syncWorkspace=(open)=>{
+   workspace.hidden=!open;
+   terminalToggles.forEach(button=>{
+    button.setAttribute('aria-expanded',String(open));
+    button.textContent=(open?button.dataset.closeLabel:button.dataset.openLabel)+' '+(open?'×':'↗');
+   });
+  };
+  terminalToggles.forEach(button=>button.addEventListener('click',()=>{
+   const opening=workspace.hidden;
+   syncWorkspace(opening);
+   if(opening&&!loaded){draw();loaded=true;}
+  }));
+  syncWorkspace(!workspace.hidden);
+  let loaded=false;
  let picksExchangeMap = Object.create(null);
  let picksCompanyMap = Object.create(null);
  const picksExchangeReady = fetch('/data/picks.json')
@@ -3629,23 +3650,14 @@ toggle.dataset.closeLabel="FERMER LE GRAPHIQUE";
   if(!ticker)return;
   market.value=tvExchange(exchange,market.value||'NASDAQ');
   symbol.value=ticker;
-  workspace.hidden=false;
-  toggle.setAttribute('aria-expanded','true');
-  toggle.innerHTML=toggle.dataset.closeLabel+' <span aria-hidden="true">×</span>';
-  loaded=true;
-  draw();
-  workspace.scrollIntoView({behavior:'smooth',block:'start'});
+  syncWorkspace(true);
+   loaded=true;
+   draw();
+   terminal.scrollIntoView({behavior:'smooth',block:'start'});
  }
- toggle.addEventListener('click',function(){
-  const opening=workspace.hidden;
-  workspace.hidden=!opening;
-  toggle.setAttribute('aria-expanded',String(opening));
-  toggle.innerHTML=(opening?toggle.dataset.closeLabel:toggle.dataset.openLabel)+' <span aria-hidden="true">'+(opening?'×':'↗')+'</span>';
-  if(opening&&!loaded){draw();loaded=true;}
- });
  draw();loaded=true;
- load.addEventListener('click',function(){if(workspace.hidden){workspace.hidden=false;toggle.setAttribute('aria-expanded','true');toggle.innerHTML=toggle.dataset.closeLabel+' <span aria-hidden="true">×</span>';if(!loaded){loaded=true;}}draw();});
- // Market list rows use their own same-page research anchors; do not hijack clicks for the chart tool.
+  load.addEventListener('click',function(){if(workspace.hidden){syncWorkspace(true);if(!loaded){loaded=true;}}draw();});
+  // Market list rows use their own same-page research anchors; do not hijack clicks for the chart tool.
 
  symbol.addEventListener('keydown',e=>{if(e.key==='Enter')draw();});
  compare.addEventListener('keydown',e=>{if(e.key==='Enter')draw();});
