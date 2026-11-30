@@ -116,6 +116,7 @@ body{background:#f2f6fb!important;color:#17283d!important}
 <div class="chartbox"><div class="panelhead"><h3>Graphique du marché</h3><span class="muted">Graphique interactif · TradingView</span></div><div id="tv-chart" class="chart"></div></div>
 <div class="data-panel"><div class="panelhead"><h3>Aperçu financier de l’entreprise</h3><span class="muted">SEC EDGAR · selon disponibilité</span></div><div id="financial-facts" class="facts"><div class="fact"><span>Données financières</span><strong>Recherchez une entreprise pour afficher les données publiées</strong></div></div><div class="note" id="facts-note">Les données financières de la SEC sont disponibles pour les entreprises qui y déposent leurs rapports. La couverture varie, notamment pour les émetteurs canadiens et certaines entreprises étrangères.</div></div>
 <div class="data-panel"><div class="panelhead"><h3>État de l’analyse quantitative</h3><span class="muted">Calculé à partir de l’historique disponible</span></div><div class="note">Cette première version affiche les graphiques de marché et les données financières publiées. Les autres indicateurs quantitatifs seront activés uniquement lorsque les historiques et les données nécessaires seront disponibles. Aucun indicateur indisponible ne sera présenté comme un résultat mesuré.</div></div>
+<div class="data-panel" id="derived-financial-analysis" hidden><div class="panelhead"><h3>Analyse financière calculée</h3><span class="muted">Calculé à partir des déclarations publiées</span></div><p class="note">Calculée à partir des données financières annuelles SEC publiées pour un même exercice. Il s’agit de ratios comptables, pas de multiples de valorisation boursière.</p><div id="derived-analysis-grid" class="facts"></div><p class="note" id="derived-analysis-note">Source : données financières SEC EDGAR. Les montants sont des données annuelles publiées; les ratios sont calculés par TechnoFront. Les données manquantes sont indiquées comme indisponibles, jamais comme zéro.</p></div>
 <section class="options-lab" id="options-greeks-lab" aria-labelledby="og-title">
  <div class="og-head"><div><div class="og-kicker" id="og-kicker">QUANTITATIVE DERIVATIVES · EDUCATIONAL MODEL</div><h2 id="og-title">Options &amp; Greeks Research Lab</h2><p id="og-intro">Explore how an option's theoretical value and sensitivity measures respond to changes in the underlying price, time, volatility and interest rates.</p></div><span class="og-status" id="og-status">INPUT-DRIVEN MODEL · NOT LIVE OPTIONS DATA</span></div>
  <div class="og-grid">
@@ -200,6 +201,33 @@ if(!found.length){facts.innerHTML='<div class="fact"><span>SEC financial facts</
 facts.innerHTML=found.map(m=>{const v=m.values[0];return '<div class="fact"><span>'+esc(map[m.key]||m.label)+' · FY '+esc(v.fiscalYear)+'</span><strong>'+money(v.value)+'</strong></div>'}).join('');
 factsNote.textContent='Source: '+(data.source||'SEC EDGAR Company Facts')+'. Dernières données annuelles publiées disponibles; montants en USD lorsque précisé. Récupérées le '+new Date(data.retrievedAt).toLocaleString()+'. Values are not necessarily current market values.';
 }
+
+function renderDerivedAnalysis(data){
+ const box=document.getElementById('derived-financial-analysis'),grid=document.getElementById('derived-analysis-grid'),note=document.getElementById('derived-analysis-note');
+ if(!box||!grid||!data)return;
+ const byKey={};(data.metrics||[]).forEach(m=>{byKey[m.key]=m.values||[]});
+ const keys=['revenue','grossProfit','operatingIncome','netIncome','assets','liabilities','equity','cash','operatingCashFlow','currentDebt','longTermDebt'];
+ const common=keys.map(k=>new Set((byKey[k]||[]).map(v=>v.periodEnd))).reduce((a,s)=>new Set([...a].filter(x=>s.has(x))));
+ const end=[...common].sort().reverse()[0];
+ if(!end){grid.innerHTML='<div class="fact"><span>Exercice commun</span><strong>Aucune donnée annuelle SEC comparable n’a été retournée pour cet émetteur.</strong></div>';note.textContent='Source : données financières SEC EDGAR. Les montants sont des données annuelles publiées; les ratios sont calculés par TechnoFront. Les données manquantes sont indiquées comme indisponibles, jamais comme zéro.';box.hidden=false;return}
+ const val=k=>{const x=(byKey[k]||[]).find(v=>v.periodEnd===end);return x&&Number.isFinite(Number(x.value))?Number(x.value):null};
+ const revenue=val('revenue'),gross=val('grossProfit'),operating=val('operatingIncome'),net=val('netIncome'),assets=val('assets'),liabilities=val('liabilities'),equity=val('equity'),cash=val('cash'),ocf=val('operatingCashFlow');
+ const dc=val('currentDebt'),dl=val('longTermDebt'),debt=(dc===null&&dl===null)?null:(dc||0)+(dl||0);
+ const pct=(n,d)=>n!==null&&d!==null&&d!==0?n/d*100:null,ratio=(n,d)=>n!==null&&d!==null&&d!==0?n/d:null;
+ const fmt=(v,suffix='')=>v===null?'Indisponible avec les données publiées':new Intl.NumberFormat(document.documentElement.lang||'en',{maximumFractionDigits:2}).format(v)+suffix;
+ const rows=[
+  ['Marge brute',fmt(pct(gross,revenue),'%'),'Gross profit ÷ revenue'],
+  ['Marge opérationnelle',fmt(pct(operating,revenue),'%'),'Operating income ÷ revenue'],
+  ['Marge nette',fmt(pct(net,revenue),'%'),'Net income ÷ revenue'],
+  ['Passifs / capitaux propres',fmt(ratio(liabilities,equity),'×'),'Total liabilities ÷ shareholders’ equity'],
+  ['Trésorerie / actifs totaux',fmt(pct(cash,assets),'%'),'Cash and equivalents ÷ total assets'],
+  ['Flux de trésorerie opérationnels / chiffre d’affaires',fmt(pct(ocf,revenue),'%'),'Operating cash flow ÷ revenue'],
+  ['Dette déclarée moins trésorerie',debt===null||cash===null?'Indisponible avec les données publiées':fmt(debt-cash)+' USD','Reported current + long-term debt − cash; debt tags may be incomplete']
+ ];
+ grid.innerHTML=rows.map(r=>'<div class="fact"><span>'+r[0]+'</span><strong>'+r[1]+'</strong><small class="muted">Formule: '+r[2]+'</small></div>').join('');
+ note.textContent='Exercice commun: '+end+'. Source : données financières SEC EDGAR. Les montants sont des données annuelles publiées; les ratios sont calculés par TechnoFront. Les données manquantes sont indiquées comme indisponibles, jamais comme zéro.';box.hidden=false;
+}
+
 async function loadCompany(q, chosen){
 status.textContent='Recherche des fiches d’entreprise…';
 const response=await fetch('https://api.technofront.org/api/search?q='+encodeURIComponent(q),{headers:{Accept:'application/json'}});
@@ -224,7 +252,7 @@ if(kind==='CA')chartSymbol='TSX:'+symbol.replace(/\.TO$/,'');
 try{companyData=await loadCompany(q,chosen)}catch(e){status.textContent=e.message||'Company lookup failed.'}
 }
 if(!companyData&& !matches.hidden){return;}
-if(companyData&&companyData.company){display=companyData.company.name+' ('+companyData.company.ticker+')';showFacts(companyData.financial);source.textContent='TRADINGVIEW CHART + SEC EDGAR';subtitle.textContent=(companyData.company.exchanges||[]).join(', ')+' · SEC CIK '+companyData.company.cik}
+if(companyData&&companyData.company){display=companyData.company.name+' ('+companyData.company.ticker+')';showFacts(companyData.financial);renderDerivedAnalysis(companyData.financial);source.textContent='TRADINGVIEW CHART + SEC EDGAR';subtitle.textContent=(companyData.company.exchanges||[]).join(', ')+' · SEC CIK '+companyData.company.cik}
 else{facts.innerHTML='<div class="fact"><span>Données financières de la SEC</span><strong>Non disponibles pour cette recherche</strong></div>';factsNote.textContent='SEC coverage is not universal. Canadian-listed issuers and non-U.S. filers may not appear in Données financières de la SEC. The chart is provided separately by TradingView.';source.textContent='TRADINGVIEW CHART';subtitle.textContent=kind==='CRYPTO'?'Cryptomonnaies chart symbol: '+chartSymbol:'Graphique du marché for '+q+' · Identité de l’entreprise non confirmée par la SEC'}
 title.textContent=display;const sync=document.getElementById("discipline-symbol");if(sync)sync.textContent=chartSymbol||display;renderChart(chartSymbol);results.classList.add('show');results.scrollIntoView({behavior:'smooth',block:'start'});if(!status.textContent.startsWith('Plusieurs'))status.textContent='Espace d’analyse chargé. Vérifiez le symbole du graphique et la couverture des sources avant d’interpréter les résultats.';
 }
