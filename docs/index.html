@@ -8039,9 +8039,10 @@ html body header.topbar::after{
 /* Canada edition only: preserve the existing card footprint while splitting it into two balanced panels. */
 #live-trading-desk #sp-stock-of-day{
  display:grid!important;
- grid-template-columns:58px minmax(0,1fr) minmax(170px,1fr)!important;
- grid-template-areas:"logo copy dashboard"!important;
+ grid-template-columns:58px minmax(0,1fr)!important;
+ grid-template-areas:"logo copy" "dashboard dashboard"!important;
  align-items:center!important;
+ align-content:center!important;
  gap:10px 12px!important;
  min-height:275px!important;
  height:100%!important;
@@ -8053,8 +8054,8 @@ html body header.topbar::after{
 #live-trading-desk #sp-stock-of-day .sp-day-price-line strong{color:#122b45!important;font-size:clamp(17px,1.7vw,23px)!important;font-weight:950!important;letter-spacing:-.03em!important}
 #live-trading-desk #sp-stock-of-day .sp-day-meta{font-size:9px!important;line-height:1.35!important}
 #live-trading-desk #sp-stock-of-day .sp-day-analysis{font-size:9px!important;line-height:1.35!important;max-height:3.9em!important;overflow:hidden!important}
-#live-trading-desk #sp-stock-of-day .sp-day-dashboard{grid-area:dashboard!important;display:flex!important;flex-direction:column!important;justify-content:center!important;gap:8px!important;min-width:0!important;padding:10px!important;border:1px solid #d6e1eb!important;border-radius:12px!important;background:linear-gradient(160deg,#fff 0%,#f3f8fc 100%)!important}
-#live-trading-desk #sp-stock-of-day .sp-day-compass{display:flex!important;flex-direction:column!important;align-items:center!important;min-width:0!important}
+#live-trading-desk #sp-stock-of-day .sp-day-dashboard{grid-area:dashboard!important;display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;grid-template-areas:"compass stats" "source source"!important;align-items:center!important;gap:7px 12px!important;min-width:0!important;padding:9px 12px!important;border:1px solid #d6e1eb!important;border-radius:12px!important;background:linear-gradient(160deg,#fff 0%,#f3f8fc 100%)!important}
+#live-trading-desk #sp-stock-of-day .sp-day-compass{grid-area:compass!important;display:flex!important;flex-direction:column!important;align-items:center!important;min-width:0!important}
 #live-trading-desk #sp-stock-of-day .sp-day-compass-head{display:flex!important;flex-direction:column!important;align-items:center!important;gap:4px!important;width:100%!important;text-align:center!important}
 #live-trading-desk #sp-stock-of-day .sp-day-compass-head>span{color:#64788b!important;font-size:8px!important;font-weight:950!important;letter-spacing:.15em!important}
 #live-trading-desk #sp-stock-of-day .sp-day-compass-head>strong{display:inline-flex!important;align-items:center!important;justify-content:center!important;padding:4px 7px!important;border-radius:999px!important;background:#dff7ed!important;color:#087a52!important;font-size:8px!important;line-height:1.2!important;letter-spacing:.045em!important;text-align:center!important}
@@ -8068,14 +8069,14 @@ html body header.topbar::after{
 #live-trading-desk #sp-stock-of-day .sp-day-gauge-value.down{color:#bd3434!important}
 #live-trading-desk #sp-stock-of-day .sp-day-gauge-scale{display:flex!important;justify-content:space-between!important;width:min(100%,138px)!important;margin-top:-2px!important;color:#718399!important;font-size:8px!important;font-weight:800!important}
 #live-trading-desk #sp-stock-of-day .sp-day-gauge-caption{margin-top:4px!important;color:#718399!important;font-size:7px!important;text-align:center!important;line-height:1.25!important}
-#live-trading-desk #sp-stock-of-day .sp-day-stats{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:5px!important;padding:7px!important;border:1px solid #e1e9f0!important;border-radius:9px!important;background:#fff!important}
+#live-trading-desk #sp-stock-of-day .sp-day-stats{grid-area:stats!important;display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:5px!important;padding:7px!important;border:1px solid #e1e9f0!important;border-radius:9px!important;background:#fff!important}
 #live-trading-desk #sp-stock-of-day .sp-day-stat{padding:3px!important;gap:3px!important;border:0!important}
 #live-trading-desk #sp-stock-of-day .sp-day-stat-label{font-size:7px!important;white-space:normal!important}
 #live-trading-desk #sp-stock-of-day .sp-day-stat-value{font-size:11px!important}
-#live-trading-desk #sp-stock-of-day .sp-day-source{grid-area:auto!important;margin:0!important;font-size:7px!important;text-align:center!important}
+#live-trading-desk #sp-stock-of-day .sp-day-source{grid-area:source!important;margin:0!important;font-size:7px!important;text-align:center!important}
 @media(max-width:760px){
- #live-trading-desk #sp-stock-of-day{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;grid-template-areas:"copy dashboard"!important;min-height:0!important;height:auto!important;padding:12px!important;gap:9px!important}
- #live-trading-desk #sp-stock-of-day .sp-day-logo{display:none!important}
+ #live-trading-desk #sp-stock-of-day{grid-template-columns:48px minmax(0,1fr)!important;grid-template-areas:"logo copy" "dashboard dashboard"!important;min-height:0!important;height:auto!important;padding:12px!important;gap:9px!important}
+ #live-trading-desk #sp-stock-of-day .sp-day-logo{display:grid!important;width:44px!important;height:44px!important;min-width:44px!important;flex-basis:44px!important}
  #live-trading-desk #sp-stock-of-day .sp-day-name{font-size:15px!important}
  #live-trading-desk #sp-stock-of-day .sp-day-eyebrow{font-size:9px!important;padding:4px 6px!important}
  #live-trading-desk #sp-stock-of-day .sp-day-price-line strong{font-size:17px!important}
