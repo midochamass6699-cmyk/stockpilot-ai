@@ -13,6 +13,8 @@ const ROUTES = ['/us/', '/', '/fr/', '/es/', '/de/', '/ar/'];
         localStorage.removeItem('stockpilot-terminal-watchlist-v1');
         localStorage.removeItem('stockpilot-terminal-practice-v1');
       });
+      // Keep third-party TradingView embeds deterministic in CI; verify TechnoFront mounts them.
+      await page.route('https://s3.tradingview.com/**', route => route.abort());
       // Exercise the real quote provider once in the primary English terminal.
       // Other locale passes verify the UI's graceful unavailable state without
       // sending repeated identical quote requests that can trigger provider throttling.
@@ -80,11 +82,9 @@ const ROUTES = ['/us/', '/', '/fr/', '/es/', '/de/', '/ar/'];
         await page.locator('#market-terminal [data-sp-tool="1"]').click();
         const liveScreener = page.locator('#sp-terminal-live-screener');
         await liveScreener.waitFor({ state: 'visible', timeout: 10000 });
-        // TradingView can remove its loader script after execution, and its
-        // iframe depends on a third-party network. Verify our own embed
-        // container and widget mount point instead of requiring the script tag
-        // to remain in the DOM or the external iframe to load in CI.
-        await liveScreener.locator('.tradingview-widget-container').waitFor({ state: 'attached', timeout: 10000 });
+        // Verify TechnoFront invoked its screener mount. The third-party script
+        // is intentionally blocked above so CI does not depend on TradingView uptime.
+        await page.waitForFunction(() => document.querySelector('#sp-terminal-live-screener')?.dataset.widgetInitialized === 'true', null, { timeout: 10000 });
         await liveScreener.locator('.tradingview-widget-container__widget').waitFor({ state: 'attached', timeout: 10000 });
         await page.locator('#sp-terminal-screen-search').fill('');
         await page.locator('#sp-terminal-screen-results .sp-terminal-tool-card').first().waitFor({ state: 'visible', timeout: 15000 });
@@ -134,6 +134,17 @@ const ROUTES = ['/us/', '/', '/fr/', '/es/', '/de/', '/ar/'];
         await compareInput.fill('Microsoft');
         await page.locator('#compare-button').click();
         await page.waitForFunction(() => (document.querySelector('#compare-status')?.textContent || '').includes('Comparison ready') || (document.querySelector('#compare-status')?.textContent || '').includes('Comparaison prête') || (document.querySelector('#compare-status')?.textContent || '').includes('Vergleich bereit') || (document.querySelector('#compare-status')?.textContent || '').includes('Comparación lista') || (document.querySelector('#compare-status')?.textContent || '').includes('المقارنة جاهزة'), null, { timeout: 15000 });
+
+        // French edition must resolve both a company name and its ticker.
+        if (route === '/fr/') {
+          for (const query of ['NVIDIA', 'NVDA']) {
+            await compareInput.fill(query);
+            await page.locator('#compare-button').click();
+            await page.waitForFunction(() => (document.querySelector('#compare-status')?.textContent || '').includes('Comparaison prête'), null, { timeout: 15000 });
+            const status = await page.locator('#compare-status').textContent();
+            if (!status.includes('NASDAQ:NVDA')) throw new Error('French comparison did not resolve ' + query + ': ' + status);
+          }
+        }
 
         console.log('PASS ' + route + ' terminal tabs, unified stock search, comparison, chart embed injection, watchlist and practice entry');
       } catch (error) {
