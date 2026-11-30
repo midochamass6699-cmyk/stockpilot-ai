@@ -1,9 +1,8 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-11-30T00:42:32.524966+00:00",
+  "fetched_at": "2026-11-30T03:33:57.165351+00:00",
   "updated_sections": [
-    "penny",
     "crypto"
   ],
   "sections": {
@@ -174,87 +173,87 @@
     ],
     "crypto": [
       {
-        "title": "Tiny Caribbean island turns to Bitcoin tycoon to help save its economy as citizenship program ends",
-        "url": "http://www.sitkasentinel.com/stories/tiny-caribbean-island-turns-to-bitcoin-tycoon-to-help-save-its-economy-as-citizenship-program-ends,189680",
-        "source": "sitkasentinel.com",
-        "published": "20261129T214500Z",
+        "title": "Soax Review : Pinpoint Proxy Targeting",
+        "url": "https://www.pcmag.com/reviews/soax",
+        "source": "pcmag.com",
+        "published": "20261130T024500Z",
         "language": "English"
       },
       {
-        "title": "Six Georgia Inmates Indicted in Alleged Jury - Duty Scam",
-        "url": "https://townhall.com/news/scott-mcclallen/2026/11/29/six-georgia-inmates-indicted-in-alleged-jury-duty-scam-n2687172",
-        "source": "townhall.com",
-        "published": "20261129T214500Z",
+        "title": "The liquidity squeeze isnt over . One green week doesnt mean the danger has passed . Dollar hits 20 - month high . Fed rate hike nearly certain .",
+        "url": "https://www.investmentwatchblog.com/the-liquidity-squeeze-isnt-over-one-green-week-doesnt-mean-the-danger-has-passed-dollar-hits-20-month-high-fed-rate-hike-nearly-certain/",
+        "source": "investmentwatchblog.com",
+        "published": "20261130T024500Z",
         "language": "English"
       },
       {
-        "title": "Cant decide on a VPN ? Private Internet Access and Surfshark are both at record - low prices right now",
-        "url": "https://www.tomsguide.com/computing/vpns/cant-decide-on-a-vpn-private-internet-access-and-surfshark-are-both-at-record-low-prices-right-now",
-        "source": "tomsguide.com",
-        "published": "20261129T213000Z",
-        "language": "English"
-      },
-      {
-        "title": "Iran Weighs Force to Break Blockade , Rial Hits Record Low",
-        "url": "https://www.hngn.com/articles/273992/20261129/iran-weighs-force-break-blockade-rial-hits-record-low.htm",
-        "source": "hngn.com",
-        "published": "20261129T211500Z",
-        "language": "English"
-      },
-      {
-        "title": "States , cities move to ban cryptocurrency kiosks as scams mount",
-        "url": "https://froggyweb.com/2026/11/29/states-cities-move-to-ban-cryptocurrency-kiosks-as-scams-mount/",
-        "source": "froggyweb.com",
-        "published": "20261129T211500Z",
-        "language": "English"
-      },
-      {
-        "title": "Nearly two billion login credentials exposed in unsecured database , raising new cybersecurity concerns",
-        "url": "https://www.digitaljournal.com/article/nearly-two-billion-login-credentials-exposed-in-unsecured-database-raising-new-cybersecurity-concerns/",
-        "source": "digitaljournal.com",
-        "published": "20261129T211500Z",
-        "language": "English"
-      },
-      {
-        "title": "2 Billion Credentials Exposed in Massive Database Leak",
-        "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-        "source": "expressvpn.com",
-        "published": "20261129T211500Z",
-        "language": "English"
-      },
-      {
-        "title": "Tackling an AI - powered era of crime on the Web",
-        "url": "https://www.taipeitimes.com/News/editorials/archives/2026/11/30/2003868607",
-        "source": "taipeitimes.com",
-        "published": "20261129T211500Z",
-        "language": "English"
-      },
-      {
-        "title": "[ Editorial ] The breach habit",
-        "url": "https://www.koreaherald.com/article/10953000",
+        "title": "Toss Bank , Zodia Markets complete cross - border stablecoin transfer trial",
+        "url": "https://www.koreaherald.com/article/10953776",
         "source": "koreaherald.com",
-        "published": "20261129T211500Z",
+        "published": "20261130T024500Z",
         "language": "English"
       },
       {
-        "title": "Prediction : Can XRP Reach $10 by 2030 ?",
-        "url": "https://247wallst.com/investing/cryptocurrency/2026/11/29/prediction-can-xrp-reach-10-by-2030/",
-        "source": "247wallst.com",
-        "published": "20261129T203000Z",
+        "title": "2 , 274 Bitcoin ( BTC ) Exits Liquid Network as Bitfinex Receives 1 , 283 BTC",
+        "url": "https://econotimes.com/2-274-Bitcoin-BTC-Exits-Liquid-Network-as-Bitfinex-Receives-1-283-BTC-1781583",
+        "source": "econotimes.com",
+        "published": "20261130T023000Z",
         "language": "English"
       },
       {
-        "title": "Can You Write Off Crypto Losses on Your 2026 Taxes ?",
-        "url": "https://247wallst.com/investing/cryptocurrency/2026/11/29/can-you-write-off-crypto-losses-on-your-2026-taxes/",
-        "source": "247wallst.com",
-        "published": "20261129T203000Z",
+        "title": "Evening Shade Resistance Rising Sunday , November 29 , 2026",
+        "url": "https://www.dailykos.com/stories/2026/11/29/800133606/community/evening-shade-resistance-rising-sunday-november-29-2026/",
+        "source": "dailykos.com",
+        "published": "20261130T023000Z",
         "language": "English"
       },
       {
-        "title": "Rial plummets to unprecedented low as Iranians struggle for necessities",
-        "url": "https://www.jpost.com/middle-east/iran-news/article-916465",
-        "source": "jpost.com",
-        "published": "20261129T193000Z",
+        "title": "Franklin Crypto Index ETF to Add Hyperliquid and Reach Eight Assets",
+        "url": "https://econotimes.com/Franklin-Crypto-Index-ETF-to-Add-Hyperliquid-and-Reach-Eight-Assets-1781582",
+        "source": "econotimes.com",
+        "published": "20261130T023000Z",
+        "language": "English"
+      },
+      {
+        "title": "Firms are saying  no  to ransom demands . Here is what Singapore businesses must learn from that",
+        "url": "https://itbrief.co.nz/story/firms-are-saying-no-to-ransom-demands-here-is-what-singapore-s-businesses-must-learn-from-that",
+        "source": "itbrief.co.nz",
+        "published": "20261130T023000Z",
+        "language": "English"
+      },
+      {
+        "title": "Proton best Black Friday deals are ending soon – here every plan on sale",
+        "url": "https://www.tomsguide.com/computing/vpns/protons-best-black-friday-deals-are-ending-soon-heres-every-plan-on-sale",
+        "source": "tomsguide.com",
+        "published": "20261130T023000Z",
+        "language": "English"
+      },
+      {
+        "title": "Trump crypto wipeout costs investors billions",
+        "url": "https://www.brisbanetimes.com.au/business/markets/trump-has-made-billions-from-crypto-his-followers-have-just-been-wiped-out-20261130-p61ib9.html",
+        "source": "brisbanetimes.com.au",
+        "published": "20261130T014500Z",
+        "language": "English"
+      },
+      {
+        "title": "Losing $50 , 000 at 25 was financial  tuition  for this business development director",
+        "url": "https://www.asiaone.com/lifestyle/losing-50000-25-was-financial-tuition-business-development-director",
+        "source": "asiaone.com",
+        "published": "20261130T014500Z",
+        "language": "English"
+      },
+      {
+        "title": "Why Alex and Kristen Foxen Arent Bringing Cash to WSOP Paradise",
+        "url": "https://www.pokernews.com/news/2026/11/alex-and-kristen-foxen-cashless-at-wsop-paradise-52916.htm",
+        "source": "pokernews.com",
+        "published": "20261130T014500Z",
+        "language": "English"
+      },
+      {
+        "title": "TradeFlow Capital launches 100 % capital - protected US$100m programme with US$10m debut",
+        "url": "https://www.prnewswire.com/news-releases/tradeflow-capital-launches-100-capital-protected-us100m-programme-with-us10m-debut-302951803.html",
+        "source": "prnewswire.com",
+        "published": "20261130T013000Z",
         "language": "English"
       }
     ]
