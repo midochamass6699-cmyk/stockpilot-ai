@@ -240,9 +240,9 @@
       return;
     }
     var f = fields(item);
-    // Return to the visitor's current language/market homepage and load
-    // the selected listing directly inside its embedded Market Terminal.
-    var standaloneCheckPage = location.pathname.replace(/\\/+$/, '') === '/check-any-stock';
+    // Open the dedicated Stock Explorer from its standalone lookup page;
+    // keep the homepage lookup connected to the Market Terminal.
+    var standaloneCheckPage = location.pathname.replace(/\/+$/, '') === '/check-any-stock';
     var target = new URL(standaloneCheckPage ? '/stock-explorer.html' : (location.pathname || '/'), location.origin);
     target.searchParams.set('symbol', symbol);
     if (f.name) target.searchParams.set('name', f.name);
