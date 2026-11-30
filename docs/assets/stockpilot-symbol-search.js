@@ -263,7 +263,7 @@
     if (!document.getElementById('sp-stock-search-layout-style')) {
       var style = document.createElement('style');
       style.id = 'sp-stock-search-layout-style';
-      style.textContent = '.sp-stock-search-layout{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(230px,.95fr)!important;align-items:start!important;gap:12px!important;width:min(760px,100%)!important;max-width:100%!important}.sp-stock-search-inputs{display:grid;gap:9px;min-width:0}.sp-stock-search-results{grid-column:2;grid-row:1;min-width:0;min-height:66px;padding:10px;border:1px solid rgba(130,165,185,.35);border-radius:10px;background:rgba(255,255,255,.07);color:inherit}.sp-stock-search-results [role=status]{display:block;min-height:24px;margin:0;color:inherit;font-size:12px;line-height:1.45}.sp-stock-search-matches{display:grid;gap:7px;text-align:start}.sp-stock-search-choice{display:flex;align-items:flex-start;gap:8px;width:100%;padding:8px 9px;border:1px solid #8ba1b4;border-radius:8px;background:#fff;color:#172333;font:12px/1.35 Arial,sans-serif;cursor:pointer}.sp-stock-search-choice input{flex:0 0 auto;margin:2px 0 0}.sp-stock-search-choice span{min-width:0;overflow-wrap:anywhere}.sp-stock-search-best,.sp-stock-search-use{width:100%;min-height:38px;padding:9px 11px;border:0;border-radius:8px;background:#087f78;color:#fff;font-weight:900;font-size:11px;cursor:pointer}.sp-stock-search-use{background:#173b59}.sp-stock-search-best:disabled,.sp-stock-search-use:disabled{opacity:.55;cursor:wait}@media(max-width:700px){.sp-stock-search-layout{grid-template-columns:minmax(0,1fr)!important;width:100%!important}.sp-stock-search-results{grid-column:1;grid-row:2}.sp-stock-search-inputs{width:100%}}';
+      style.textContent = '.sp-stock-search-layout{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(230px,.95fr)!important;align-items:start!important;gap:12px!important;flex:1 1 100%!important;width:100%!important;max-width:760px!important;min-width:0!important;box-sizing:border-box!important}.tf-welcome-actions{width:100%!important}.sp-stock-search-inputs{display:grid;gap:9px;min-width:0}.sp-stock-search-results{grid-column:2;grid-row:1;min-width:0;min-height:66px;padding:10px;border:1px solid rgba(130,165,185,.35);border-radius:10px;background:rgba(255,255,255,.07);color:inherit;box-sizing:border-box}.sp-stock-search-results [role=status]{display:block;min-height:24px;margin:0;color:inherit;font-size:12px;line-height:1.45}.sp-stock-search-matches{display:grid;gap:7px;text-align:start}.sp-stock-search-choice{display:flex;align-items:flex-start;gap:8px;width:100%;padding:8px 9px;border:1px solid #8ba1b4;border-radius:8px;background:#fff;color:#172333;font:12px/1.35 Arial,sans-serif;cursor:pointer}.sp-stock-search-choice input{flex:0 0 auto;margin:2px 0 0}.sp-stock-search-choice span{min-width:0;overflow-wrap:anywhere}.sp-stock-search-best,.sp-stock-search-use{width:100%;min-height:38px;padding:9px 11px;border:0;border-radius:8px;background:#087f78;color:#fff;font-weight:900;font-size:11px;cursor:pointer}.sp-stock-search-use{background:#173b59}.sp-stock-search-best:disabled,.sp-stock-search-use:disabled{opacity:.55;cursor:wait}@media(max-width:700px){.sp-stock-search-layout{grid-template-columns:minmax(0,1fr)!important;width:100%!important;max-width:100%!important;flex-basis:100%!important}.sp-stock-search-results{grid-column:1;grid-row:2}.sp-stock-search-inputs{width:100%}}';
       document.head.appendChild(style);
     }
   }
@@ -348,7 +348,7 @@
     })();
   }, true);
 
-  document.addEventListener('DOMContentLoaded', function () {
+  function initializeSearchForms() {
     var forms = document.querySelectorAll('#tf-company-quick-form,#tf-fr-company-form,#stock-check-entry');
     Array.prototype.forEach.call(forms, function (form) {
       prepareFormLayout(form);
@@ -359,5 +359,7 @@
       if (input && !input.placeholder) input.placeholder = t.placeholder;
       if (button && !button.textContent.trim()) button.textContent = t.button;
     });
-  });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initializeSearchForms, { once: true });
+  else initializeSearchForms();
 })();
