@@ -3280,6 +3280,17 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
     <button type="button" role="tab" aria-selected="false" aria-controls="sp-terminal-tool-panel-4" data-sp-tool="4"><span class="sp-terminal-tool-icon" aria-hidden="true">◎</span><span>SIMULATION</span></button><button type="button" role="tab" aria-selected="false" aria-controls="sp-terminal-tool-panel-5" data-sp-tool="5"><span class="sp-terminal-tool-icon" aria-hidden="true">▦</span><span>EXPLORATEUR FNB</span></button><button type="button" role="tab" aria-selected="false" aria-controls="sp-terminal-tool-panel-6" data-sp-tool="6"><span class="sp-terminal-tool-icon" aria-hidden="true">∑</span><span>CALCULATRICES</span></button>
    </div></div><p>Recherchez des actions américaines et canadiennes ou des cryptomonnaies, consultez les graphiques et comparez les symboles.</p></div>
  </div>
+
+ <nav id="sp-terminal-research-menu" class="sp-terminal-research-menu" aria-label="Outils de recherche">
+ <button type="button" class="sp-terminal-research-button" data-sp-research="chart">Graphique boursier interactif</button>
+<button type="button" class="sp-terminal-research-button" data-sp-research="technicals">Analyse technique</button>
+<button type="button" class="sp-terminal-research-button" data-sp-research="news">Actualités de l’entreprise</button>
+<button type="button" class="sp-terminal-research-button" data-sp-research="fundamentals">Fondamentaux de l’entreprise</button>
+<button type="button" class="sp-terminal-research-button" data-sp-research="activity">Activité de négociation</button>
+<button type="button" class="sp-terminal-research-button" data-sp-research="compare">Comparer des actions</button>
+<button type="button" class="sp-terminal-research-button" data-sp-research="report">Rapport complet de l’entreprise</button>
+<button type="button" class="sp-terminal-research-button" data-sp-research="search">Recherche par entreprise et symbole</button>
+ </nav>
  <div class="sp-terminal-controls">
    <label>Marché<select id="sp-terminal-market"><option value="NASDAQ">Actions américaines</option><option value="NYSE">NYSE</option><option value="TSX">Actions canadiennes</option><option value="BINANCE">Crypto</option></select></label>
    <label>Nom d’entreprise, action ou crypto<input id="sp-terminal-symbol" type="text" value="AAPL" placeholder="Apple, Bombardier, AAPL, SHOP ou BTCUSDT" autocomplete="off"></label>
@@ -3289,7 +3300,8 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
  <div class="sp-terminal-actions"><button class="sp-terminal-toggle" id="sp-terminal-toggle" type="button" aria-expanded="true" aria-controls="sp-terminal-workspace" data-open-label="AGRANDIR LE GRAPHIQUE" data-close-label="FERMER LE TERMINAL">FERMER LE TERMINAL <span aria-hidden="true">×</span></button><button class="sp-terminal-toggle" id="sp-terminal-fullscreen" type="button" aria-pressed="false">PLEIN ÉCRAN <span aria-hidden="true">⛶</span></button></div>
  <div class="sp-terminal-workspace" id="sp-terminal-workspace">
   
-  <p class="sp-terminal-tip">Conseil : précisez la bourse, par exemple TSX:SHOP ou NYSE:IBM.</p><div class="sp-terminal-chart" id="sp-terminal-chart"><div class="sp-terminal-chart-placeholder">Chargement du graphique interactif…</div></div><p class="sp-terminal-disclaimer">TradingView fournit les graphiques et indicateurs intégrés. Le délai dépend de la bourse et des droits d’accès aux données; certains cours sont différés. Vérifiez le statut du widget.</p>
+  <p class="sp-terminal-tip">Conseil : précisez la bourse, par exemple TSX:SHOP ou NYSE:IBM.</p><div class="sp-terminal-chart" id="sp-terminal-chart"><div class="sp-terminal-chart-placeholder">Chargement du graphique interactif…</div></div>
+  <section id="sp-terminal-research-embed" class="sp-terminal-research-embed" hidden aria-live="polite"><iframe id="sp-terminal-research-frame" title="Outil de recherche de l’entreprise" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></section><p class="sp-terminal-disclaimer">TradingView fournit les graphiques et indicateurs intégrés. Le délai dépend de la bourse et des droits d’accès aux données; certains cours sont différés. Vérifiez le statut du widget.</p>
  <div class="sp-terminal-data-status" aria-label="Sources des données et fréquence de mise à jour">
     <div class="sp-terminal-data-status-head"><strong>SOURCES DES DONNÉES ET FRÉQUENCE DE MISE À JOUR</strong><span>Vérifiées selon les connexions actuelles du site</span></div>
     <div class="sp-terminal-data-card"><strong>Graphiques et indicateurs techniques</strong><p>Widgets intégrés TradingView. Le délai des cours varie selon la bourse et les droits d’accès aux données; certains marchés sont différés. Les données en temps réel ne sont pas garanties. Vérifiez l’indicateur de statut du widget.</p></div>
@@ -3339,6 +3351,15 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
   </div>
  </div>
 </section>
+<style id="sp-terminal-research-menu-style">
+#market-terminal .sp-terminal-research-menu{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0 14px;padding:10px 0;border-top:1px solid rgba(150,180,205,.25);border-bottom:1px solid rgba(150,180,205,.25)}
+#market-terminal .sp-terminal-research-button{border:1px solid #718ba5;border-radius:8px;padding:9px 12px;background:#203a56;color:#f1f6fd;font-size:12px;font-weight:750;cursor:pointer}
+#market-terminal .sp-terminal-research-button:hover,#market-terminal .sp-terminal-research-button[aria-pressed="true"]{background:#315b7c;border-color:#9fc6e6}
+#market-terminal .sp-terminal-research-embed{width:100%;min-height:440px;border:1px solid rgba(150,180,205,.35);border-radius:12px;overflow:hidden;background:#0b1b2d}
+#market-terminal .sp-terminal-research-embed iframe{display:block;width:100%;height:560px;border:0;background:#0b1b2d}
+#market-terminal.sp-terminal-research-mode #sp-terminal-chart,#market-terminal.sp-terminal-research-mode .sp-terminal-disclaimer,#market-terminal.sp-terminal-research-mode .sp-terminal-data-status,#market-terminal.sp-terminal-research-mode .sp-terminal-tools{display:none!important}
+@media(max-width:700px){#market-terminal .sp-terminal-research-button{flex:1 1 calc(50% - 7px);font-size:11px;padding:9px 7px}#market-terminal .sp-terminal-research-embed iframe{height:620px}}
+</style>
 <style id="sp-market-terminal-style">\n#market-terminal .sp-terminal-title-line{display:flex;align-items:center;gap:12px;flex-wrap:wrap}\n#market-terminal #sp-terminal-fullscreen{margin-left:auto;flex:0 0 auto;white-space:nowrap}\n@media(max-width:760px){#market-terminal #sp-terminal-fullscreen{margin-left:0}}\n
 .sp-terminal-shortcuts{display:flex;gap:9px;flex-wrap:wrap;justify-content:center;margin:8px auto 12px}.sp-terminal-shortcuts a{display:inline-flex;padding:7px 12px;border:1px solid #d9dee8;border-radius:999px;background:#f8fafc;color:#243247;text-decoration:none;font-size:11px;font-weight:850;letter-spacing:.04em}
 .sp-market-terminal{margin:16px auto 24px;padding:clamp(15px,2vw,23px);max-width:1200px;border:1px solid #334155;border-radius:17px;background:linear-gradient(135deg,#0b1220,#111c2e 65%,#17243a);color:#f8fafc;box-shadow:0 12px 32px #0b122022;position:relative;z-index:2}
@@ -3480,7 +3501,32 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
   const fullButton=document.getElementById('sp-terminal-fullscreen'),terminal=document.getElementById('market-terminal');
   if(fullButton&&terminal){const titleLine=terminal.querySelector('.sp-terminal-title-line');if(titleLine){titleLine.appendChild(fullButton);fullButton.style.marginLeft='auto';fullButton.style.flex='0 0 auto';fullButton.style.whiteSpace='nowrap';}}
   if(fullButton&&terminal){const enterLabel="PLEIN ÉCRAN",exitLabel="QUITTER LE PLEIN ÉCRAN";const syncFull=()=>{const active=document.fullscreenElement===terminal||terminal.classList.contains('is-terminal-fullscreen');fullButton.setAttribute('aria-pressed',String(active));fullButton.innerHTML=(active?exitLabel:enterLabel)+' <span aria-hidden="true">⛶</span>';};fullButton.addEventListener('click',async()=>{try{if(terminal.classList.contains('is-terminal-fullscreen')){terminal.classList.remove('is-terminal-fullscreen');}else if(document.fullscreenElement===terminal){await document.exitFullscreen();}else if(!document.fullscreenElement&&terminal.requestFullscreen){await terminal.requestFullscreen();}else{terminal.classList.add('is-terminal-fullscreen');}}catch(e){terminal.classList.toggle('is-terminal-fullscreen');}syncFull();});document.addEventListener('fullscreenchange',syncFull);}
- toggle.dataset.closeLabel="FERMER LE GRAPHIQUE";
+ 
+  const researchMenu=document.getElementById('sp-terminal-research-menu');
+  const researchFrame=document.getElementById('sp-terminal-research-frame');
+  const researchEmbed=document.getElementById('sp-terminal-research-embed');
+  const researchButtons=researchMenu?Array.from(researchMenu.querySelectorAll('[data-sp-research]')):[];
+  const clearResearchMode=()=>{terminal.classList.remove('sp-terminal-research-mode');if(researchEmbed)researchEmbed.hidden=true;researchButtons.forEach(b=>b.setAttribute('aria-pressed','false'));};
+  const openEmbeddedResearch=(tool)=>{
+   if(!researchEmbed||!researchFrame)return;
+   const current=String(symbol?.value||'AAPL').trim();
+   const query=new URLSearchParams({embed:'1',tool,symbol:current,lang:document.documentElement.lang==='fr'?'fr':'en',region:location.pathname.startsWith('/us/')?'us':'ca'});
+   researchFrame.src='/stock-explorer.html?'+query.toString();
+   terminal.classList.add('sp-terminal-research-mode');researchEmbed.hidden=false;
+   researchButtons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.spResearch===tool)));
+   researchEmbed.scrollIntoView({behavior:'smooth',block:'nearest'});
+  };
+  researchButtons.forEach(button=>button.addEventListener('click',()=>{
+   const tool=button.dataset.spResearch;
+   if(['news','activity','report'].includes(tool)){openEmbeddedResearch(tool);return;}
+   clearResearchMode();
+   if(tool==='chart'){load.click();chart.scrollIntoView({behavior:'smooth',block:'start'});}
+   else if(tool==='technicals'){document.querySelector('[data-sp-tool="2"]')?.click();}
+   else if(tool==='fundamentals'){document.querySelector('[data-sp-tool="3"]')?.click();}
+   else if(tool==='compare'){compare.focus();compare.scrollIntoView({behavior:'smooth',block:'center'});}
+   else if(tool==='search'){symbol.focus();symbol.scrollIntoView({behavior:'smooth',block:'center'});}
+  }));
+toggle.dataset.closeLabel="FERMER LE GRAPHIQUE";
  let loaded=false;
  let picksExchangeMap = Object.create(null);
  let picksCompanyMap = Object.create(null);
