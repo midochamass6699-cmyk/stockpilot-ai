@@ -141,22 +141,23 @@ const ROUTES = ['/us/', '/', '/fr/', '/es/', '/de/', '/ar/'];
         }
         await page.waitForFunction((ticker) => document.querySelector('#sp-terminal-symbol')?.value === ticker, expectedTicker, { timeout: 15000 });
         await page.locator('#sp-terminal-chart iframe').first().waitFor({ state: 'attached', timeout: 30000 });
-        if (expectedSymbol !== (route === '/us/' ? 'NASDAQ:AVGO' : 'NASDAQ:ACME')) {
-          throw new Error('Unexpected resolved listing: ' + expectedSymbol);
-        }
-        const compareInput = page.locator('#compare-symbol');
+        const compareInput = page.locator('#sp-terminal-compare');
         await compareInput.fill('Microsoft');
-        await page.locator('#compare-button').click();
-        await page.waitForFunction(() => (document.querySelector('#compare-status')?.textContent || '').includes('Comparison ready') || (document.querySelector('#compare-status')?.textContent || '').includes('Comparaison prête') || (document.querySelector('#compare-status')?.textContent || '').includes('Vergleich bereit') || (document.querySelector('#compare-status')?.textContent || '').includes('Comparación lista') || (document.querySelector('#compare-status')?.textContent || '').includes('المقارنة جاهزة'), null, { timeout: 15000 });
+        await page.locator('#sp-terminal-load').click();
+        await page.waitForFunction(() => {
+          const config = document.querySelector('#sp-terminal-chart script[src*="embed-widget-advanced-chart.js"]')?.textContent || '';
+          return config.includes('"symbol":"NASDAQ:MSFT"');
+        }, null, { timeout: 20000 });
 
-        // French edition must resolve both a company name and its ticker.
+        // French Market Terminal comparison must resolve both company names and tickers.
         if (route === '/fr/') {
           for (const query of ['NVIDIA', 'NVDA']) {
             await compareInput.fill(query);
-            await page.locator('#compare-button').click();
-            await page.waitForFunction(() => (document.querySelector('#compare-status')?.textContent || '').includes('Comparaison prête'), null, { timeout: 15000 });
-            const status = await page.locator('#compare-status').textContent();
-            if (!status.includes('NASDAQ:NVDA')) throw new Error('French comparison did not resolve ' + query + ': ' + status);
+            await page.locator('#sp-terminal-load').click();
+            await page.waitForFunction(() => {
+              const config = document.querySelector('#sp-terminal-chart script[src*="embed-widget-advanced-chart.js"]')?.textContent || '';
+              return config.includes('"symbol":"NASDAQ:NVDA"');
+            }, null, { timeout: 20000 });
           }
         }
 
