@@ -9,11 +9,11 @@
   var region = regionParam === 'us' || location.pathname.indexOf('/us/') === 0 ? 'us' : 'ca';
 
   var messages = {
-    en: {label:'Check any stock',placeholder:'Company name or ticker (e.g. Microsoft, MSFT)',button:'CHECK STOCK →',search:'Searching company and exchange listings…',empty:'No matching listing was found. Try the full company name or ticker.',error:'The stock search service is temporarily unavailable. Please try again.',choose:'Choose the correct company and exchange:',best:'USE BEST MATCH',selected:'USE SELECTED LISTING',direct:'Opening the selected stock…',unknown:'Exchange not confirmed — choose another listing or enter EXCHANGE:TICKER.'},
-    fr: {label:'Vérifier une action',placeholder:'Nom de l’entreprise ou symbole (ex. Microsoft, MSFT)',button:'EXPLORER L’ACTION →',search:'Recherche des entreprises et des bourses…',empty:'Aucune inscription trouvée. Essayez le nom complet ou le symbole.',error:'Le service de recherche est temporairement indisponible. Réessayez.',choose:'Choisissez la bonne entreprise et la bonne bourse :',best:'UTILISER LA MEILLEURE CORRESPONDANCE',selected:'UTILISER LA COTATION SÉLECTIONNÉE',direct:'Ouverture de l’action sélectionnée…',unknown:'Bourse non confirmée. Choisissez une autre inscription ou saisissez BOURSE:SYMBOLE.'},
-    de: {label:'Aktie prüfen',placeholder:'Unternehmensname oder Ticker (z. B. Microsoft, MSFT)',button:'AKTIE PRÜFEN →',search:'Unternehmen und Börsen werden gesucht…',empty:'Keine passende Notierung gefunden. Bitte vollständigen Firmennamen oder Ticker versuchen.',error:'Die Aktiensuche ist vorübergehend nicht verfügbar. Bitte erneut versuchen.',choose:'Passendes Unternehmen und Börse auswählen:',best:'BESTE ÜBEREINSTIMMUNG VERWENDEN',selected:'AUSGEWÄHLTE NOTIERUNG VERWENDEN',direct:'Ausgewählte Aktie wird geöffnet…',unknown:'Börse nicht bestätigt. Andere Notierung wählen oder BÖRSE:TICKER eingeben.'},
-    es: {label:'Consultar una acción',placeholder:'Nombre de empresa o ticker (p. ej., Microsoft, MSFT)',button:'CONSULTAR ACCIÓN →',search:'Buscando empresas y bolsas…',empty:'No se encontró una cotización. Prueba el nombre completo o el ticker.',error:'El servicio de búsqueda no está disponible temporalmente. Inténtalo de nuevo.',choose:'Elige la empresa y la bolsa correctas:',best:'USAR MEJOR COINCIDENCIA',selected:'USAR COTIZACIÓN SELECCIONADA',direct:'Abriendo la acción seleccionada…',unknown:'Bolsa no confirmada. Elige otra cotización o introduce BOLSA:TICKER.'},
-    ar: {label:'ابحث عن سهم',placeholder:'اسم الشركة أو رمز السهم',button:'ابحث عن السهم ←',search:'جارٍ البحث عن الشركات والبورصات…',empty:'لم يتم العثور على إدراج مطابق. جرّب اسم الشركة الكامل أو رمز السهم.',error:'خدمة البحث غير متاحة مؤقتاً. حاول مرة أخرى.',choose:'اختر الشركة والبورصة الصحيحتين:',best:'استخدم أفضل تطابق',selected:'استخدم الإدراج المحدد',direct:'جارٍ فتح السهم المحدد…',unknown:'لم يتم تأكيد البورصة. اختر إدراجاً آخر أو أدخل EXCHANGE:TICKER.'}
+    en: {label:'Check any stock',placeholder:'Company name or ticker (e.g. Microsoft, MSFT)',button:'CHECK STOCK →',search:'Searching company and exchange listings…',empty:'No matching listing was found. Try the full company name or ticker.',error:'The stock search service is temporarily unavailable. Please try again.',choose:'Choose the correct company and exchange:',direct:'Opening the selected stock…',unknown:'Exchange not confirmed — choose another listing or enter EXCHANGE:TICKER.'},
+    fr: {label:'Vérifier une action',placeholder:'Nom de l’entreprise ou symbole (ex. Microsoft, MSFT)',button:'EXPLORER L’ACTION →',search:'Recherche des entreprises et des bourses…',empty:'Aucune inscription trouvée. Essayez le nom complet ou le symbole.',error:'Le service de recherche est temporairement indisponible. Réessayez.',choose:'Choisissez la bonne entreprise et la bonne bourse :',direct:'Ouverture de l’action sélectionnée…',unknown:'Bourse non confirmée. Choisissez une autre inscription ou saisissez BOURSE:SYMBOLE.'},
+    de: {label:'Aktie prüfen',placeholder:'Unternehmensname oder Ticker (z. B. Microsoft, MSFT)',button:'AKTIE PRÜFEN →',search:'Unternehmen und Börsen werden gesucht…',empty:'Keine passende Notierung gefunden. Bitte vollständigen Firmennamen oder Ticker versuchen.',error:'Die Aktiensuche ist vorübergehend nicht verfügbar. Bitte erneut versuchen.',choose:'Passendes Unternehmen und Börse auswählen:',direct:'Ausgewählte Aktie wird geöffnet…',unknown:'Börse nicht bestätigt. Andere Notierung wählen oder BÖRSE:TICKER eingeben.'},
+    es: {label:'Consultar una acción',placeholder:'Nombre de empresa o ticker (p. ej., Microsoft, MSFT)',button:'CONSULTAR ACCIÓN →',search:'Buscando empresas y bolsas…',empty:'No se encontró una cotización. Prueba el nombre completo o el ticker.',error:'El servicio de búsqueda no está disponible temporalmente. Inténtalo de nuevo.',choose:'Elige la empresa y la bolsa correctas:',direct:'Abriendo la acción seleccionada…',unknown:'Bolsa no confirmada. Elige otra cotización o introduce BOLSA:TICKER.'},
+    ar: {label:'ابحث عن سهم',placeholder:'اسم الشركة أو رمز السهم',button:'ابحث عن السهم ←',search:'جارٍ البحث عن الشركات والبورصات…',empty:'لم يتم العثور على إدراج مطابق. جرّب اسم الشركة الكامل أو رمز السهم.',error:'خدمة البحث غير متاحة مؤقتاً. حاول مرة أخرى.',choose:'اختر الشركة والبورصة الصحيحتين:',direct:'جارٍ فتح السهم المحدد…',unknown:'لم يتم تأكيد البورصة. اختر إدراجاً آخر أو أدخل EXCHANGE:TICKER.'}
   };
   var t = messages[language] || messages.en;
 
@@ -110,6 +110,22 @@
       return true;
     });
   }
+  function supportedMatches(items, query, aliasItems) {
+    var candidates = dedupe((aliasItems || []).concat(items || []));
+    var ranked = candidates.map(function (item) {
+      var f = fields(item);
+      return {item:item, score:rank(item, query), exchange:venue(f.exchange, f.symbol, f.country)};
+    }).filter(function (entry) {
+      return entry.score >= 700 && ['TSX','NASDAQ'].indexOf(entry.exchange) >= 0 && !!tvSymbol(entry.item);
+    }).sort(function (a,b) { return b.score - a.score; });
+    var byExchange = Object.create(null);
+    ranked.forEach(function (entry) {
+      var current = byExchange[entry.exchange];
+      if (!current || entry.score > current.score) byExchange[entry.exchange] = entry;
+    });
+    return ['TSX','NASDAQ'].filter(function (exchange) { return !!byExchange[exchange]; })
+      .map(function (exchange) { return byExchange[exchange].item; });
+  }
 
   function searchListings(query) {
     var q = String(query || '').trim();
@@ -194,33 +210,22 @@
       return Promise.resolve((map[prefix] || prefix) + ':' + ticker.replace(/\s+/g, ''));
     }
     var aliased = aliasMatches(raw);
-    if (aliased.length === 1) return Promise.resolve(tvSymbol(aliased[0]));
+    if (aliased.length === 1 && ['TSX','NASDAQ'].indexOf(venue(fields(aliased[0]).exchange, fields(aliased[0]).symbol)) >= 0) {
+      return Promise.resolve(tvSymbol(aliased[0]));
+    }
     return searchListings(raw).then(function (matches) {
-      var ranked = matches.map(function (item) { return {item:item, score:rank(item, raw)}; })
-        .filter(function (entry) { return entry.score >= 0; })
-        .sort(function (a,b) { return b.score - a.score; });
-      if (!ranked.length) {
-        if (aliased.length) return tvSymbol(aliased[0]);
-        throw new Error(t.empty);
-      }
+      var supported = supportedMatches(matches, raw, aliased);
       var preferred = String(preferredExchange || '').toUpperCase();
-      if (preferred) {
-        var preferredHits = ranked.filter(function (entry) {
-          return venue(entry.item.exchange, entry.item.symbol, entry.item.country) === preferred;
+      if (preferred === 'TSX' || preferred === 'NASDAQ') {
+        var preferredHits = supported.filter(function (item) {
+          var f = fields(item);
+          return venue(f.exchange, f.symbol, f.country) === preferred;
         });
-        if (preferredHits.length) ranked = preferredHits;
+        if (preferredHits.length === 1) return tvSymbol(preferredHits[0]);
       }
-      var top = ranked[0], tied = ranked.filter(function (entry) { return entry.score === top.score; });
-      var unique = dedupe(tied.map(function (entry) { return entry.item; }));
-      if (unique.length === 1) {
-        var symbol = tvSymbol(unique[0]);
-        if (symbol) return symbol;
-      }
-      if (aliased.length) {
-        var aliasSymbol = tvSymbol(aliased[0]);
-        if (aliasSymbol) return aliasSymbol;
-      }
-      throw new Error('Several listings match "' + raw + '". Include the exchange, for example NASDAQ:AAPL.');
+      if (supported.length === 1) return tvSymbol(supported[0]);
+      if (!supported.length) throw new Error(t.empty);
+      throw new Error('More than one supported listing matches "' + raw + '". Choose TSX or NASDAQ from the search results.');
     });
   }
 
@@ -283,46 +288,21 @@
     window.location.assign(target.toString());
   }
 
-  function showMatches(items, form, status, bestItem) {
+  function showMatches(items, form, status) {
     var wrap = document.createElement('div');
     wrap.className = 'sp-stock-search-matches';
     var heading = document.createElement('strong');
     heading.textContent = t.choose;
     wrap.appendChild(heading);
-    var best = bestItem || items[0];
-    if (best && tvSymbol(best)) {
-      var bestButton = document.createElement('button');
-      bestButton.type = 'button';
-      bestButton.className = 'sp-stock-search-best';
-      bestButton.textContent = t.best;
-      bestButton.addEventListener('click', function () { openListing(best, form, status); });
-      wrap.appendChild(bestButton);
-    }
-    var group = 'sp-stock-match-' + Math.random().toString(36).slice(2);
-    var selected = best;
-    items.slice(0, 10).forEach(function (item, index) {
-      var f = fields(item), symbol = tvSymbol(item), label = document.createElement('label');
-      label.className = 'sp-stock-search-choice';
-      var radio = document.createElement('input');
-      radio.type = 'radio';
-      radio.name = group;
-      radio.value = String(index);
-      radio.disabled = !symbol;
-      radio.checked = !!(best && fields(best).symbol === f.symbol && venue(fields(best).exchange, fields(best).symbol) === venue(f.exchange, f.symbol));
-      if (radio.checked) selected = item;
-      radio.addEventListener('change', function () { selected = item; });
-      var text = document.createElement('span');
-      text.textContent = (f.name || f.symbol) + ' · ' + f.symbol + ' · ' + (venue(f.exchange, f.symbol, f.country) || t.unknown);
-      label.appendChild(radio);
-      label.appendChild(text);
-      wrap.appendChild(label);
+    items.forEach(function (item) {
+      var f = fields(item), exchange = venue(f.exchange, f.symbol, f.country);
+      var choice = document.createElement('button');
+      choice.type = 'button';
+      choice.className = 'sp-stock-search-choice';
+      choice.textContent = (f.name || f.symbol) + ' · ' + f.symbol + ' · ' + exchange;
+      choice.addEventListener('click', function () { openListing(item, form, status); });
+      wrap.appendChild(choice);
     });
-    var use = document.createElement('button');
-    use.type = 'button';
-    use.className = 'sp-stock-search-use';
-    use.textContent = t.selected;
-    use.addEventListener('click', function () { if (selected) openListing(selected, form, status); });
-    wrap.appendChild(use);
     status.replaceChildren(wrap);
   }
 
@@ -353,18 +333,14 @@
           return;
         }
         var matches = await searchListings(query);
-        var ranked = matches.map(function (item) { return {item:item,score:rank(item,query)}; })
-          .filter(function (entry) { return entry.score >= 0; })
-          .sort(function (a,b) { return b.score - a.score; });
-        var rankedItems = ranked.map(function (entry) { return entry.item; });
-        if (alias.length) rankedItems = dedupe(alias.concat(rankedItems));
+        var rankedItems = supportedMatches(matches, query, alias);
         if (!rankedItems.length) {
           status.textContent = t.empty;
           return;
         }
-        showMatches(rankedItems.slice(0, 10), form, status, alias[0] || rankedItems[0]);
+        showMatches(rankedItems, form, status);
       } catch (error) {
-        if (alias.length) { showMatches(alias, form, status, alias[0]); return; }
+        if (alias.length) { var fallback = supportedMatches([], query, alias); if (fallback.length) { showMatches(fallback, form, status); return; } }
         status.textContent = (error && error.message) || t.error;
       } finally {
         if (button) button.disabled = false;
