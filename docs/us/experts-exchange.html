@@ -206,9 +206,9 @@ function renderDerivedAnalysis(data){
  const box=document.getElementById('derived-financial-analysis'),grid=document.getElementById('derived-analysis-grid'),note=document.getElementById('derived-analysis-note');
  if(!box||!grid||!data)return;
  const byKey={};(data.metrics||[]).forEach(m=>{byKey[m.key]=m.values||[]});
- const keys=['revenue','grossProfit','operatingIncome','netIncome','assets','liabilities','equity','cash','operatingCashFlow','currentDebt','longTermDebt'];
- const years=keys.map(k=>new Set((byKey[k]||[]).map(v=>v.periodEnd))).reduce((a,s)=>new Set([...a].filter(x=>s.has(x))));
- const end=[...years].sort().reverse()[0];
+ const revenueEnds=(byKey.revenue||[]).map(v=>v.periodEnd).filter(Boolean);
+ const allEnds=Object.values(byKey).flat().map(v=>v.periodEnd).filter(Boolean);
+ const end=revenueEnds.sort().reverse()[0]||allEnds.sort().reverse()[0];
  if(!end){grid.innerHTML='<div class="fact"><span>Common fiscal period</span><strong>No comparable annual SEC facts were returned for this issuer.</strong></div>';note.textContent='Source: SEC EDGAR company facts. Values are reported annual figures; ratios are calculated by TechnoFront. Missing inputs are shown as unavailable, never as zero.';box.hidden=false;return}
  const val=k=>{const x=(byKey[k]||[]).find(v=>v.periodEnd===end);return x&&Number.isFinite(Number(x.value))?Number(x.value):null};
  const revenue=val('revenue'),gross=val('grossProfit'),operating=val('operatingIncome'),net=val('netIncome'),assets=val('assets'),liabilities=val('liabilities'),equity=val('equity'),cash=val('cash'),ocf=val('operatingCashFlow'),debtCurrent=val('currentDebt'),debtLong=val('longTermDebt'),debt=(debtCurrent===null&&debtLong===null)?null:(debtCurrent||0)+(debtLong||0);
