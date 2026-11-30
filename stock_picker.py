@@ -723,7 +723,10 @@ def main():
                 f"({counts['penny_eligible']} passed the penny-stock filters)."
             )
     if len(main_picks) < 3:
-        sys.exit("ERROR: Fewer than 3 main stocks across both markets passed the filters; existing picks.json left unchanged.")
+        print(
+            f"WARNING: Only {len(main_picks)} main stocks passed the strict filters. "
+            "Publishing available verified candidates and per-market featured-stock fallbacks."
+        )
     for stock in penny_picks:
         stock["risk"] = "HIGH RISK — penny-stock volatility. " + stock["risk"]
 
