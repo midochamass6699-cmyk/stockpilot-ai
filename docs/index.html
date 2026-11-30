@@ -8035,6 +8035,58 @@ html body header.topbar::after{
 <style id="tf-calendar-nav-single-desktop">
 @media (min-width:761px){#primary-navigation .navlinks>a.tf-calendar-nav-link{display:none!important;}}
 </style>
+<style id="canada-must-buy-compass-dashboard">
+/* Canada edition only: preserve the existing card footprint while splitting it into two balanced panels. */
+#live-trading-desk #sp-stock-of-day{
+ display:grid!important;
+ grid-template-columns:58px minmax(0,1fr) minmax(170px,1fr)!important;
+ grid-template-areas:"logo copy dashboard"!important;
+ align-items:center!important;
+ gap:10px 12px!important;
+ min-height:275px!important;
+ height:100%!important;
+ padding:16px!important;
+}
+#live-trading-desk #sp-stock-of-day .sp-day-logo{grid-area:logo!important;width:52px!important;height:52px!important;min-width:52px!important;flex-basis:52px!important}
+#live-trading-desk #sp-stock-of-day .sp-day-copy{grid-area:copy!important;align-self:center!important;min-width:0!important;gap:5px!important}
+#live-trading-desk #sp-stock-of-day .sp-day-price-line{display:flex!important;flex-direction:column!important;gap:2px!important;margin-top:3px!important;color:#657b90!important;font-size:8px!important;font-weight:850!important;letter-spacing:.08em!important}
+#live-trading-desk #sp-stock-of-day .sp-day-price-line strong{color:#122b45!important;font-size:clamp(17px,1.7vw,23px)!important;font-weight:950!important;letter-spacing:-.03em!important}
+#live-trading-desk #sp-stock-of-day .sp-day-meta{font-size:9px!important;line-height:1.35!important}
+#live-trading-desk #sp-stock-of-day .sp-day-analysis{font-size:9px!important;line-height:1.35!important;max-height:3.9em!important;overflow:hidden!important}
+#live-trading-desk #sp-stock-of-day .sp-day-dashboard{grid-area:dashboard!important;display:flex!important;flex-direction:column!important;justify-content:center!important;gap:8px!important;min-width:0!important;padding:10px!important;border:1px solid #d6e1eb!important;border-radius:12px!important;background:linear-gradient(160deg,#fff 0%,#f3f8fc 100%)!important}
+#live-trading-desk #sp-stock-of-day .sp-day-compass{display:flex!important;flex-direction:column!important;align-items:center!important;min-width:0!important}
+#live-trading-desk #sp-stock-of-day .sp-day-compass-head{display:flex!important;flex-direction:column!important;align-items:center!important;gap:4px!important;width:100%!important;text-align:center!important}
+#live-trading-desk #sp-stock-of-day .sp-day-compass-head>span{color:#64788b!important;font-size:8px!important;font-weight:950!important;letter-spacing:.15em!important}
+#live-trading-desk #sp-stock-of-day .sp-day-compass-head>strong{display:inline-flex!important;align-items:center!important;justify-content:center!important;padding:4px 7px!important;border-radius:999px!important;background:#dff7ed!important;color:#087a52!important;font-size:8px!important;line-height:1.2!important;letter-spacing:.045em!important;text-align:center!important}
+#live-trading-desk #sp-stock-of-day .sp-day-compass-head>strong.is-watch{background:#fff1d6!important;color:#98620b!important}
+#live-trading-desk #sp-stock-of-day .sp-day-gauge{position:relative!important;width:min(100%,148px)!important;height:76px!important;overflow:hidden!important;margin-top:4px!important}
+#live-trading-desk #sp-stock-of-day .sp-day-gauge-arc{position:absolute!important;left:50%!important;top:0!important;width:138px!important;height:138px!important;transform:translateX(-50%)!important;border-radius:50%!important;background:conic-gradient(from 270deg at 50% 50%,#e05252 0deg 55deg,#e7a83e 55deg 90deg,#42b987 90deg 125deg,#e7a83e 125deg 160deg,#e05252 160deg 180deg,transparent 180deg 360deg)!important;mask:radial-gradient(circle,transparent 57%,#000 59% 70%,transparent 72%)!important;-webkit-mask:radial-gradient(circle,transparent 57%,#000 59% 70%,transparent 72%)!important}
+#live-trading-desk #sp-stock-of-day .sp-day-gauge-needle{position:absolute!important;left:50%!important;bottom:3px!important;width:3px!important;height:58px!important;border-radius:3px!important;background:#183b5b!important;transform-origin:50% 100%!important;transform:rotate(0deg);z-index:2!important;box-shadow:0 0 0 2px #183b5b18!important}
+#live-trading-desk #sp-stock-of-day .sp-day-gauge-hub{position:absolute!important;left:calc(50% - 6px)!important;bottom:0!important;width:12px!important;height:12px!important;border:2px solid #fff!important;border-radius:50%!important;background:#183b5b!important;z-index:3!important}
+#live-trading-desk #sp-stock-of-day .sp-day-gauge-value{position:absolute!important;left:0!important;right:0!important;bottom:2px!important;z-index:4!important;text-align:center!important;color:#183b5b!important;font-size:14px!important;font-weight:950!important;font-variant-numeric:tabular-nums!important}
+#live-trading-desk #sp-stock-of-day .sp-day-gauge-value.up{color:#087a52!important}
+#live-trading-desk #sp-stock-of-day .sp-day-gauge-value.down{color:#bd3434!important}
+#live-trading-desk #sp-stock-of-day .sp-day-gauge-scale{display:flex!important;justify-content:space-between!important;width:min(100%,138px)!important;margin-top:-2px!important;color:#718399!important;font-size:8px!important;font-weight:800!important}
+#live-trading-desk #sp-stock-of-day .sp-day-gauge-caption{margin-top:4px!important;color:#718399!important;font-size:7px!important;text-align:center!important;line-height:1.25!important}
+#live-trading-desk #sp-stock-of-day .sp-day-stats{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:5px!important;padding:7px!important;border:1px solid #e1e9f0!important;border-radius:9px!important;background:#fff!important}
+#live-trading-desk #sp-stock-of-day .sp-day-stat{padding:3px!important;gap:3px!important;border:0!important}
+#live-trading-desk #sp-stock-of-day .sp-day-stat-label{font-size:7px!important;white-space:normal!important}
+#live-trading-desk #sp-stock-of-day .sp-day-stat-value{font-size:11px!important}
+#live-trading-desk #sp-stock-of-day .sp-day-source{grid-area:auto!important;margin:0!important;font-size:7px!important;text-align:center!important}
+@media(max-width:760px){
+ #live-trading-desk #sp-stock-of-day{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;grid-template-areas:"copy dashboard"!important;min-height:0!important;height:auto!important;padding:12px!important;gap:9px!important}
+ #live-trading-desk #sp-stock-of-day .sp-day-logo{display:none!important}
+ #live-trading-desk #sp-stock-of-day .sp-day-name{font-size:15px!important}
+ #live-trading-desk #sp-stock-of-day .sp-day-eyebrow{font-size:9px!important;padding:4px 6px!important}
+ #live-trading-desk #sp-stock-of-day .sp-day-price-line strong{font-size:17px!important}
+ #live-trading-desk #sp-stock-of-day .sp-day-dashboard{padding:7px!important}
+ #live-trading-desk #sp-stock-of-day .sp-day-gauge{transform:scale(.88);transform-origin:top center;margin-bottom:-8px!important}
+ #live-trading-desk #sp-stock-of-day .sp-day-stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ #live-trading-desk #sp-stock-of-day .sp-day-stat:nth-child(2){display:none!important}
+}
+@media(prefers-reduced-motion:reduce){#live-trading-desk #sp-stock-of-day .sp-day-gauge-needle{transition:none!important}}
+</style>
+
 </body>
 </html>
 )?'TSX':'NASDAQ');
@@ -10124,15 +10176,25 @@ header{margin-bottom:0!important}
 </style>
 <div id="sp-stock-of-day" role="region" aria-label="StockPilot AI stock of the day">
  <span class="sp-day-logo" id="spDayLogo" aria-hidden="true">SP</span>
- <span class="sp-day-copy"><span class="sp-day-eyebrow">★ MUST BUY</span><strong class="sp-day-name" id="spDayName">Loading today's stock…</strong><span class="sp-day-ticker" id="spDayTicker">STOCKPILOT AI</span><span class="sp-day-meta" id="spDayMeta"></span><span class="sp-day-analysis" id="spDayAnalysis" aria-live="polite"></span></span>
- <span class="sp-day-stats" id="sp-day-stats" aria-label="Stock market data">
-  <span class="sp-day-stat"><span class="sp-day-stat-label">LAST PRICE</span><strong class="sp-day-stat-value" id="spDayPrice">—</strong><small class="sp-day-updated">UPDATED DAILY</small></span>
-  <span class="sp-day-stat"><span class="sp-day-stat-label">DAY MOVE</span><strong class="sp-day-stat-value" id="spDayMove">—</strong></span>
-  <span class="sp-day-stat"><span class="sp-day-stat-label">VOLUME</span><strong class="sp-day-stat-value" id="spDayVolume">—</strong></span>
-  <span class="sp-day-stat"><span class="sp-day-stat-label">5-DAY MOVE</span><strong class="sp-day-stat-value" id="spDayFiveDay">—</strong></span>
-  <span class="sp-day-stat"><span class="sp-day-stat-label">REL. VOLUME</span><strong class="sp-day-stat-value" id="spDayRelVolume">—</strong></span>
- </span>
- <span class="sp-day-source" id="spDaySource">Closing data · —</span>
+ <span class="sp-day-copy"><span class="sp-day-eyebrow">★ MUST BUY</span><strong class="sp-day-name" id="spDayName">Loading today's stock…</strong><span class="sp-day-ticker" id="spDayTicker">STOCKPILOT AI</span><span class="sp-day-price-line">LAST PRICE <strong id="spDayPrice">—</strong></span><span class="sp-day-meta" id="spDayMeta"></span><span class="sp-day-analysis" id="spDayAnalysis" aria-live="polite"></span></span>
+ <div class="sp-day-dashboard" aria-label="Stock performance dashboard">
+  <div class="sp-day-compass">
+   <div class="sp-day-compass-head"><span>PERFORMANCE</span><strong id="spDaySignal">MUST BUY CANDIDATE</strong></div>
+   <div class="sp-day-gauge" role="img" aria-label="Daily performance gauge from minus five to plus five percent">
+    <div class="sp-day-gauge-arc"></div><div class="sp-day-gauge-needle" id="spDayGaugeNeedle"></div><div class="sp-day-gauge-hub"></div>
+    <div class="sp-day-gauge-value" id="spDayGaugeValue">—</div>
+   </div>
+   <div class="sp-day-gauge-scale"><span>−5%</span><span>0%</span><span>+5%</span></div>
+   <div class="sp-day-gauge-caption" id="spDayGaugeCaption">Daily price change · latest available data</div>
+  </div>
+  <span class="sp-day-stats" id="sp-day-stats" aria-label="Additional stock market data">
+   <span class="sp-day-stat"><span class="sp-day-stat-label">DAY MOVE</span><strong class="sp-day-stat-value" id="spDayMove">—</strong></span>
+   <span class="sp-day-stat"><span class="sp-day-stat-label">VOLUME</span><strong class="sp-day-stat-value" id="spDayVolume">—</strong></span>
+   <span class="sp-day-stat"><span class="sp-day-stat-label">5-DAY MOVE</span><strong class="sp-day-stat-value" id="spDayFiveDay">—</strong></span>
+   <span class="sp-day-stat"><span class="sp-day-stat-label">REL. VOLUME</span><strong class="sp-day-stat-value" id="spDayRelVolume">—</strong></span>
+  </span>
+  <span class="sp-day-source" id="spDaySource">Closing data · —</span>
+ </div>
  <a class="sp-day-cta" href="#main-picks">VIEW STOCK →</a>
 <span class="sp-day-terminal-copy"><strong>MARKET TERMINAL</strong><small>WATCHLISTS · STOCK SCREENER · TECHNICAL ANALYSIS</small></span><a class="sp-day-terminal-link" href="#market-terminal">OPEN TERMINAL →</a>
 </div>
@@ -10155,7 +10217,7 @@ header{margin-bottom:0!important}
   ticker.textContent=symbol+' · '+String(p.exchange||'').toUpperCase()+' · '+(p.market==='Canada'?"CANADIAN MARKET":"U.S. MARKET");
   const move=Number(p.change_percent),five=Number(p.return_5d),rel=Number(p.volume_ratio),price=Number(p.price),volume=Number(p.volume);
   if(Number.isFinite(price)&&price>0)priceEl.textContent=new Intl.NumberFormat(locale,{style:'currency',currency,maximumFractionDigits:2}).format(price);
-  if(Number.isFinite(move)){moveEl.textContent=signed(move);color(moveEl,move);}
+  if(Number.isFinite(move)){moveEl.textContent=signed(move);color(moveEl,move);const bounded=Math.max(-5,Math.min(5,move));const angle=(bounded/5)*90;const needle=document.getElementById('spDayGaugeNeedle');const gaugeValue=document.getElementById('spDayGaugeValue');const signal=document.getElementById('spDaySignal');const caption=document.getElementById('spDayGaugeCaption');if(needle)needle.style.transform='rotate('+angle+'deg)';if(gaugeValue){gaugeValue.textContent=signed(move);gaugeValue.classList.toggle('up',move>0);gaugeValue.classList.toggle('down',move<0);}if(signal){signal.textContent=p.selection_stale?'LAST VERIFIED PICK':(p.selection_status==='preferred'?'MUST BUY CANDIDATE':'WATCHLIST PICK');signal.classList.toggle('is-watch',p.selection_status!=='preferred'||p.selection_stale);}if(caption)caption.textContent='Daily price change · scale capped at ±5%';}
   if(Number.isFinite(volume)&&volume>=0)volumeEl.textContent=compact(volume);
   if(Number.isFinite(five)){fiveEl.textContent=signed(five);color(fiveEl,five);}
   if(Number.isFinite(rel)&&rel>0)relEl.textContent=rel.toLocaleString(locale,{maximumFractionDigits:2})+'×';
