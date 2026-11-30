@@ -111,7 +111,22 @@ async function resolveComparisonSymbol(query){
  const q=String(query||'').trim();
  if(!q)throw new Error(L.emptyCompare);
  if(typeof window.StockPilotResolveSymbol==='function'){
-  try{return await window.StockPilotResolveSymbol(q);}catch(_){}
+  try{return await window.StockPilotResolveSymbol(q,exchange);}catch(_){}
+ }
+ // If a ticker or company has multiple listings, prefer the same exchange
+ // as the primary chart, then the edition's home market.
+ if(typeof window.StockPilotSearchListings==='function'){
+  try{
+   const matches=await window.StockPilotSearchListings(q);
+   const clean=v=>String(v||'').toUpperCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/&/g,' AND ').replace(/[.,'’]/g,' ').replace(/\\b(THE|INCORPORATED|INC|CORPORATION|CORP|LIMITED|LTD|PLC|HOLDINGS|HOLDING|COMPANY|CO)\\b/g,' ').replace(/[^A-Z0-9. _-]/g,' ').replace(/\\s+/g,' ').trim();
+   const key=clean(q);
+   const exact=matches.filter(item=>clean(item.symbol||item.ticker)===key||clean(item.name||item.company_name||item.instrument_name||item.description)===key);
+   const venueOf=item=>{try{return getTradingViewSymbol(item).split(':')[0];}catch(_){return '';}};
+   const preferred=exact.find(item=>venueOf(item)===exchange);
+   const home=exact.find(item=>regionParam==='us'?['NASDAQ','NYSE','AMEX','OTC'].includes(venueOf(item)):['TSX','TSXV','CSE','NEO'].includes(venueOf(item)));
+   const selected=preferred||home||exact[0];
+   if(selected)return getTradingViewSymbol(selected);
+  }catch(_){}
  }
  if(q.includes(':')){
   const parts=q.split(':');if(parts.length===2&&/^[A-Z0-9.^-]+$/i.test(parts[1]))return parts[0].toUpperCase()+':'+parts[1].toUpperCase();
