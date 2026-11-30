@@ -3699,6 +3699,7 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
    <button id="sp-terminal-load" type="button">LOAD CHART</button>
   </div>
  
+ <div class="sp-terminal-actions"><button class="sp-terminal-toggle" id="sp-terminal-toggle" type="button" aria-expanded="true" aria-controls="sp-terminal-workspace" data-open-label="EXPAND CHART" data-close-label="COLLAPSE TERMINAL">COLLAPSE TERMINAL <span aria-hidden="true">×</span></button><button class="sp-terminal-toggle" id="sp-terminal-fullscreen" type="button" aria-pressed="false">FULL SCREEN <span aria-hidden="true">⛶</span></button></div>
  <div class="sp-terminal-workspace" id="sp-terminal-workspace">
   
   <p class="sp-terminal-tip">Tip: enter an exchange prefix for precise results, e.g. TSX:SHOP or NYSE:IBM.</p>
@@ -3757,7 +3758,7 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
 l-tool-muted">These are research and learning tools, not investment advice. Screener values use the latest available daily snapshot.</p>
   </div>
  </div>
- <div class="sp-terminal-actions"><button class="sp-terminal-toggle" id="sp-terminal-toggle" type="button" aria-expanded="true" aria-controls="sp-terminal-workspace" data-open-label="EXPAND CHART" data-close-label="COLLAPSE TERMINAL">COLLAPSE TERMINAL <span aria-hidden="true">×</span></button><button class="sp-terminal-toggle" id="sp-terminal-fullscreen" type="button" aria-pressed="false">FULL SCREEN <span aria-hidden="true">⛶</span></button></div>
+ 
 </section>
 </div>
 </div>
@@ -4356,6 +4357,9 @@ l-tool-muted">These are research and learning tools, not investment advice. Scre
   #market-terminal .sp-terminal-title-line .sp-terminal-tool-tabs button {font-size:12px!important;padding:9px 11px!important}
 }
 
+
+/* Keep the collapse control outside the workspace and ensure hidden content is truly hidden. */
+#market-terminal #sp-terminal-workspace[hidden]{display:none!important}
 </style>
 <script id="sp-market-terminal-script">
 (function(){
