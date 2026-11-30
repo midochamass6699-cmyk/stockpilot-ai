@@ -147,4 +147,19 @@ title.textContent=display;const sync=document.getElementById("discipline-symbol"
 form.addEventListener('submit',e=>{e.preventDefault();const q=query.value.trim();if(!q)return;runResearch(q).finally(()=>button.disabled=false)});
 })();
 </script>
+<script>
+(function(){
+  var params=new URLSearchParams(window.location.search);
+  var asset=params.get('asset');
+  var marketValue=params.get('market');
+  if(!asset)return;
+  var query=document.getElementById('asset-query');
+  var market=document.getElementById('asset-market');
+  var form=document.getElementById('research-form');
+  if(!query||!form)return;
+  query.value=asset;
+  if(market&&marketValue&&Array.from(market.options).some(function(option){return option.value===marketValue;}))market.value=marketValue;
+  form.requestSubmit();
+})();
+</script>
 </body></html>
