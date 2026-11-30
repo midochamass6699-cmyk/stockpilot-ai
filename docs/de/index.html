@@ -2999,6 +2999,7 @@ body{background:#052a20 url('/assets/green-digital-globe.webp') center center / 
    <button id="sp-terminal-load" type="button">CHART LADEN</button>
   </div>
  
+ <div class="sp-terminal-actions"><button class="sp-terminal-toggle" id="sp-terminal-toggle" type="button" aria-expanded="true" aria-controls="sp-terminal-workspace" data-open-label="CHART ERWEITERN" data-close-label="TERMINAL EINKLAPPEN">TERMINAL EINKLAPPEN <span aria-hidden="true">×</span></button><button class="sp-terminal-toggle" id="sp-terminal-fullscreen" type="button" aria-pressed="false">VOLLBILD <span aria-hidden="true">⛶</span></button></div>
  <div class="sp-terminal-workspace" id="sp-terminal-workspace">
   
   <p class="sp-terminal-tip">Tipp: Geben Sie für genaue Ergebnisse die Börse an, z. B. TSX:SHOP oder NYSE:IBM.</p><div class="sp-terminal-chart" id="sp-terminal-chart"><div class="sp-terminal-chart-placeholder">Interaktiver Chart wird geladen…</div></div><p class="sp-terminal-disclaimer">TradingView stellt die eingebetteten Charts und technischen Indikatoren bereit. Die Verzögerung hängt von Börse und Datenberechtigung ab; einige Kurse sind verzögert. Prüfen Sie die Statusanzeige im Widget.</p>
@@ -3050,7 +3051,7 @@ body{background:#052a20 url('/assets/green-digital-globe.webp') center center / 
    <p class="sp-terminal-tool-muted">Recherche- und Lernwerkzeuge, keine Anlageberatung. Filterwerte basieren auf dem neuesten verfügbaren Tages-Snapshot.</p>
   </div>
  </div>
- <div class="sp-terminal-actions"><button class="sp-terminal-toggle" id="sp-terminal-toggle" type="button" aria-expanded="true" aria-controls="sp-terminal-workspace" data-open-label="CHART ERWEITERN" data-close-label="TERMINAL EINKLAPPEN">TERMINAL EINKLAPPEN <span aria-hidden="true">×</span></button><button class="sp-terminal-toggle" id="sp-terminal-fullscreen" type="button" aria-pressed="false">VOLLBILD <span aria-hidden="true">⛶</span></button></div>
+ 
 </section>
 
 <button
@@ -3622,6 +3623,9 @@ body{background:#052a20 url('/assets/green-digital-globe.webp') center center / 
   #market-terminal .sp-terminal-title-line .sp-terminal-tool-tabs button {font-size:12px!important;padding:9px 11px!important}
 }
 
+
+/* Keep the collapse control outside the workspace and ensure hidden content is truly hidden. */
+#market-terminal #sp-terminal-workspace[hidden]{display:none!important}
 </style>
 <script id="sp-market-terminal-script">
 (function(){
