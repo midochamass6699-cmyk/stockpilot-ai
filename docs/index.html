@@ -3223,50 +3223,7 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
   <img src="https://k65ftpmjsgqpup6r105oxn.edgecompute.app/badge.gif" alt="Technofront">
 </noscript>
   
-<style id="canada-must-buy-identity-visibility">
-/* Hard reset for the stock identity row: visible stock details above performance. */
-html body #sp-stock-of-day > section.sp-day-identity{
- display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:flex-start!important;
- position:relative!important;visibility:visible!important;opacity:1!important;transform:none!important;
- box-sizing:border-box!important;order:0!important;flex:0 0 auto!important;align-self:stretch!important;
- width:100%!important;min-width:0!important;min-height:116px!important;height:auto!important;
- margin:0!important;padding:13px 14px!important;gap:14px!important;
- background:rgba(255,255,255,.075)!important;border:1px solid rgba(255,255,255,.18)!important;border-radius:10px!important;
-}
-html body #sp-stock-of-day > section.sp-day-identity > .sp-day-logo{
- display:grid!important;visibility:visible!important;opacity:1!important;position:relative!important;
- flex:0 0 64px!important;width:64px!important;height:64px!important;min-width:64px!important;
- place-items:center!important;overflow:hidden!important;border-radius:10px!important;
- background:#fff!important;color:#173754!important;font-size:19px!important;font-weight:950!important;
-}
-html body #sp-stock-of-day > section.sp-day-identity > .sp-day-copy{
- display:flex!important;visibility:visible!important;opacity:1!important;position:relative!important;
- flex:1 1 auto!important;flex-direction:column!important;align-items:flex-start!important;justify-content:center!important;
- gap:4px!important;width:auto!important;max-width:none!important;min-width:0!important;height:auto!important;
- overflow:visible!important;margin:0!important;padding:0!important;
-}
-html body #sp-stock-of-day .sp-day-eyebrow,
-html body #sp-stock-of-day .sp-day-name,
-html body #sp-stock-of-day .sp-day-ticker,
-html body #sp-stock-of-day .sp-day-price-line,
-html body #sp-stock-of-day .sp-day-meta,
-html body #sp-stock-of-day .sp-day-analysis{
- display:block!important;visibility:visible!important;opacity:1!important;position:static!important;
- width:auto!important;height:auto!important;max-width:100%!important;overflow:visible!important;
- color:#fff!important;text-align:left!important;white-space:normal!important;transform:none!important;
-}
-html body #sp-stock-of-day .sp-day-name{font-size:clamp(18px,2vw,24px)!important;line-height:1.15!important;font-weight:900!important}
-html body #sp-stock-of-day .sp-day-ticker{color:#c4d6e8!important;font-size:10px!important;font-weight:800!important;letter-spacing:.08em!important}
-html body #sp-stock-of-day .sp-day-price-line{color:#c4d6e8!important;font-size:9px!important}
-html body #sp-stock-of-day .sp-day-price-line strong{color:#fff!important;font-size:17px!important}
-html body #sp-stock-of-day .sp-day-analysis{color:#e2ebf4!important;font-size:10px!important;line-height:1.35!important}
-html body #sp-stock-of-day > .sp-day-dashboard{order:1!important;position:relative!important;inset:auto!important;transform:none!important;float:none!important;flex:0 0 auto!important;width:100%!important;margin:0!important}
-html body #sp-stock-of-day > .sp-day-actions{order:2!important;position:relative!important;inset:auto!important;transform:none!important;float:none!important;flex:0 0 auto!important;width:100%!important;margin:0!important}
-@media(max-width:600px){
- html body #sp-stock-of-day > section.sp-day-identity{min-height:108px!important;padding:10px!important;gap:10px!important}
- html body #sp-stock-of-day > section.sp-day-identity > .sp-day-logo{flex-basis:54px!important;width:54px!important;height:54px!important;min-width:54px!important}
-}
-</style></head>
+</head>
 <body>
 <a class="sp-skip-link" href="#main-content">Skip to main content</a>
 
@@ -10204,17 +10161,8 @@ header{margin-bottom:0!important}
 @media(max-width:600px){#sp-stock-of-day .sp-day-updated{font-size:6px}#sp-stock-of-day .sp-day-bell{width:28px;height:28px;flex-basis:28px;font-size:14px}}
 </style>
 <div id="sp-stock-of-day" role="region" aria-label="StockPilot AI stock of the day">
- <section class="sp-day-identity" aria-label="Featured stock">
-  <div class="sp-day-logo" id="spDayLogo" aria-hidden="true">TF</div>
-  <div class="sp-day-copy">
-   <span class="sp-day-eyebrow">★ MUST BUY</span>
-   <strong class="sp-day-name" id="spDayName">Loading today's stock…</strong>
-   <span class="sp-day-ticker" id="spDayTicker">STOCKPILOT AI</span>
-   <span class="sp-day-price-line">LAST PRICE <strong id="spDayPrice">—</strong></span>
-   <span class="sp-day-meta" id="spDayMeta"></span>
-   <span class="sp-day-analysis" id="spDayAnalysis" aria-live="polite"></span>
-  </div>
- </section>
+ <span class="sp-day-logo" id="spDayLogo" aria-hidden="true">SP</span>
+ <span class="sp-day-copy"><span class="sp-day-eyebrow">★ MUST BUY</span><strong class="sp-day-name" id="spDayName">Loading today's stock…</strong><span class="sp-day-ticker" id="spDayTicker">STOCKPILOT AI</span><span class="sp-day-price-line">LAST PRICE <strong id="spDayPrice">—</strong></span><span class="sp-day-meta" id="spDayMeta"></span><span class="sp-day-analysis" id="spDayAnalysis" aria-live="polite"></span></span>
  <div class="sp-day-dashboard" aria-label="Stock performance dashboard">
   <div class="sp-day-compass">
    <div class="sp-day-compass-head"><span>PERFORMANCE</span><strong id="spDaySignal">MUST BUY CANDIDATE</strong></div>
@@ -10233,7 +10181,8 @@ header{margin-bottom:0!important}
   </span>
   <span class="sp-day-source" id="spDaySource">Closing data · —</span>
  </div>
- <div class="sp-day-actions"><a class="sp-day-cta" href="#main-picks">VIEW STOCK →</a><span class="sp-day-terminal-copy"><strong>MARKET TERMINAL</strong><small>WATCHLISTS · STOCK SCREENER · TECHNICAL ANALYSIS</small></span><a class="sp-day-terminal-link" href="#market-terminal">OPEN TERMINAL →</a></div>
+ <a class="sp-day-cta" href="#main-picks">VIEW STOCK →</a>
+<span class="sp-day-terminal-copy"><strong>MARKET TERMINAL</strong><small>WATCHLISTS · STOCK SCREENER · TECHNICAL ANALYSIS</small></span><a class="sp-day-terminal-link" href="#market-terminal">OPEN TERMINAL →</a>
 </div>
 <script id="sp-stock-of-day-data">
 (function(){
@@ -11628,107 +11577,7 @@ html body .topbar .language-switch a:focus-visible {
 </style>
 
 
-<style id="canada-must-buy-simple-stack-final">
-/* Final Canada-only layout: keep the existing banner as one column, never a side panel. */
-#sp-stock-of-day{
-  box-sizing:border-box!important;
-  display:flex!important;
-  flex-direction:column!important;
-  align-items:stretch!important;
-  justify-content:flex-start!important;
-  gap:10px!important;
-  position:relative!important;
-  inset:auto!important;
-  float:none!important;
-  width:calc(100% - 32px)!important;
-  max-width:1180px!important;
-  min-width:0!important;
-  min-height:0!important;
-  height:auto!important;
-  margin:12px auto 16px!important;
-  padding:14px 18px!important;
-  overflow:visible!important;
-}
-#sp-stock-of-day > .sp-day-identity,
-#sp-stock-of-day > .sp-day-dashboard,
-#sp-stock-of-day > .sp-day-actions{
-  box-sizing:border-box!important;
-  position:relative!important;
-  inset:auto!important;
-  float:none!important;
-  transform:none!important;
-  order:initial!important;
-  flex:0 0 auto!important;
-  align-self:stretch!important;
-  width:100%!important;
-  max-width:none!important;
-  min-width:0!important;
-  margin:0!important;
-}
-#sp-stock-of-day > .sp-day-identity{
-  display:flex!important;
-  flex-direction:row!important;
-  align-items:center!important;
-  justify-content:flex-start!important;
-  gap:13px!important;
-}
-#sp-stock-of-day .sp-day-copy{
-  display:flex!important;
-  position:static!important;
-  flex:1 1 auto!important;
-  flex-direction:column!important;
-  align-items:flex-start!important;
-  justify-content:center!important;
-  min-width:0!important;
-  margin:0!important;
-}
-#sp-stock-of-day > .sp-day-dashboard{
-  display:grid!important;
-  grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;
-  grid-template-areas:"compass stats" "source source"!important;
-  align-items:center!important;
-  justify-items:stretch!important;
-  gap:8px 12px!important;
-  padding:10px 12px!important;
-}
-#sp-stock-of-day .sp-day-compass{
-  position:static!important;
-  grid-area:compass!important;
-  display:flex!important;
-  flex-direction:column!important;
-  align-items:center!important;
-  justify-content:flex-start!important;
-  min-width:0!important;
-  width:100%!important;
-  margin:0!important;
-}
-#sp-stock-of-day .sp-day-compass-head{
-  position:static!important;
-  display:flex!important;
-  flex-direction:column!important;
-  align-items:center!important;
-  justify-content:center!important;
-  width:100%!important;
-  height:auto!important;
-  margin:0!important;
-  transform:none!important;
-}
-#sp-stock-of-day .sp-day-stats{grid-area:stats!important;min-width:0!important;width:100%!important;margin:0!important}
-#sp-stock-of-day .sp-day-source{grid-area:source!important;margin:0!important}
-#sp-stock-of-day > .sp-day-actions{
-  display:flex!important;
-  flex-direction:row!important;
-  align-items:center!important;
-  justify-content:space-between!important;
-  flex-wrap:wrap!important;
-  gap:8px 14px!important;
-}
-@media(max-width:600px){
-  #sp-stock-of-day{width:calc(100% - 24px)!important;padding:11px 12px!important}
-  #sp-stock-of-day > .sp-day-dashboard{grid-template-columns:minmax(0,1fr)!important;grid-template-areas:"compass" "stats" "source"!important}
-  #sp-stock-of-day .sp-day-stats{grid-template-columns:repeat(2,minmax(0,1fr))!important}
-}
-</style>
+
 </body>
 </html>
 
