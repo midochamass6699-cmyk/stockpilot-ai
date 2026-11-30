@@ -205,6 +205,13 @@ const ROUTES = ['/us/', '/', '/fr/', '/es/', '/de/', '/ar/'];
               {symbol:'MSFTX',name:'Microsoft Test Listing',exchange:'OTC',country:'United States'}
             ]})
           });
+        } else if (url.searchParams.get('action') === 'search' && url.searchParams.get('q') === 'Shopify') {
+          await route.fulfill({status:200,contentType:'application/json',body:JSON.stringify({data:[
+            {symbol:'SHOP',name:'Shopify Inc.',exchange:'TSX',country:'Canada'},
+            {symbol:'SHOP',name:'Shopify Inc.',exchange:'NASDAQ',country:'United States'},
+            {symbol:'SHOP',name:'Shopify Inc.',exchange:'NYSE',country:'United States'},
+            {symbol:'SHOPX',name:'Shopify Test Listing',exchange:'OTC',country:'United States'}
+          ]})});
         } else {
           await route.continue();
         }
@@ -230,7 +237,13 @@ const ROUTES = ['/us/', '/', '/fr/', '/es/', '/de/', '/ar/'];
       if (selectedUrl.searchParams.get('symbol') !== 'NASDAQ:MSFT') {
         throw new Error('Microsoft selected an unexpected symbol: ' + selectedUrl.href);
       }
-      console.log('PASS filtered Microsoft lookup: only NASDAQ:MSFT is selectable');
+      await form.locator('input').first().fill('Shopify');
+      await form.locator('button[type="submit"],button').first().click();
+      await resultPanel.locator('.sp-stock-search-choice').nth(1).waitFor({state:'visible',timeout:15000});
+      const dualChoices=await resultPanel.locator('.sp-stock-search-choice').allTextContents();
+      if(dualChoices.length!==2||!dualChoices.some(x=>x.includes('TSX'))||!dualChoices.some(x=>x.includes('NASDAQ'))||dualChoices.some(x=>/NYSE|OTC/.test(x))) throw new Error('Dual-listed Shopify did not show exactly TSX and NASDAQ choices: '+JSON.stringify(dualChoices));
+      if(!(await filterPage.locator('#sp-terminal-benchmark').count())) throw new Error('Market benchmark selector is missing from the terminal');
+      console.log('PASS filtered Microsoft lookup and separate TSX/NASDAQ Shopify choices; benchmark selector present');
     } catch (error) {
       failures.push('filtered Microsoft lookup: ' + (error && error.stack || error));
       console.error('FAIL filtered Microsoft lookup: ' + (error && error.message || error));
