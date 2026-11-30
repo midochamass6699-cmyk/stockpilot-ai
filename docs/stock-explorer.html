@@ -118,7 +118,7 @@ async function resolveComparisonSymbol(query){
  if(typeof window.StockPilotSearchListings==='function'){
   try{
    const matches=await window.StockPilotSearchListings(q);
-   const clean=v=>String(v||'').toUpperCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').replace(/&/g,' AND ').replace(/[.,'’]/g,' ').replace(/\\b(THE|INCORPORATED|INC|CORPORATION|CORP|LIMITED|LTD|PLC|HOLDINGS|HOLDING|COMPANY|CO)\\b/g,' ').replace(/[^A-Z0-9. _-]/g,' ').replace(/\\s+/g,' ').trim();
+   const clean=v=>String(v||'').toUpperCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/&/g,' AND ').replace(/[.,'’]/g,' ').replace(/\b(THE|INCORPORATED|INC|CORPORATION|CORP|LIMITED|LTD|PLC|HOLDINGS|HOLDING|COMPANY|CO)\b/g,' ').replace(/[^A-Z0-9. _-]/g,' ').replace(/\s+/g,' ').trim();
    const key=clean(q);
    const exact=matches.filter(item=>clean(item.symbol||item.ticker)===key||clean(item.name||item.company_name||item.instrument_name||item.description)===key);
    const venueOf=item=>{try{return getTradingViewSymbol(item).split(':')[0];}catch(_){return '';}};
