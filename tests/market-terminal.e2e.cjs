@@ -14,7 +14,7 @@ const ROUTES = ['/us/', '/', '/fr/', '/es/', '/de/', '/ar/'];
         localStorage.removeItem('stockpilot-terminal-practice-v1');
       });
       // Keep third-party TradingView embeds deterministic in CI; verify TechnoFront mounts them.
-      await page.route('https://s3.tradingview.com/**', route => route.abort());
+      await page.route('https://s3.tradingview.com/external-embedding/embed-widget-screener.js', route => route.abort());
       // Exercise the real quote provider once in the primary English terminal.
       // Other locale passes verify the UI's graceful unavailable state without
       // sending repeated identical quote requests that can trigger provider throttling.
@@ -80,12 +80,17 @@ const ROUTES = ['/us/', '/', '/fr/', '/es/', '/de/', '/ar/'];
         await page.locator('#sp-terminal-watch-list').getByText('AAPL', { exact: true }).waitFor({ timeout: 10000 });
 
         await page.locator('#market-terminal [data-sp-tool="1"]').click();
-        const liveScreener = page.locator('#sp-terminal-live-screener');
-        await liveScreener.waitFor({ state: 'visible', timeout: 10000 });
-        // Verify TechnoFront invoked its screener mount. The third-party script
-        // is intentionally blocked above so CI does not depend on TradingView uptime.
-        await page.waitForFunction(() => document.querySelector('#sp-terminal-live-screener')?.dataset.widgetInitialized === 'true', null, { timeout: 10000 });
-        await liveScreener.locator('.tradingview-widget-container__widget').waitFor({ state: 'attached', timeout: 10000 });
+        if (route !== '/ar/') {
+          const liveScreener = page.locator('#sp-terminal-live-screener');
+          await liveScreener.waitFor({ state: 'visible', timeout: 10000 });
+          // Verify TechnoFront invoked its screener mount. The third-party script
+          // is intentionally blocked above so CI does not depend on TradingView uptime.
+          await page.waitForFunction(() => document.querySelector('#sp-terminal-live-screener')?.dataset.widgetInitialized === 'true', null, { timeout: 10000 });
+          await liveScreener.locator('.tradingview-widget-container__widget').waitFor({ state: 'attached', timeout: 10000 });
+        } else {
+          // Arabic edition has a five-tab terminal without the full-market embed.
+          await page.locator('#sp-terminal-screen-results').waitFor({ state: 'visible', timeout: 10000 });
+        }
         await page.locator('#sp-terminal-screen-search').fill('');
         await page.locator('#sp-terminal-screen-results .sp-terminal-tool-card').first().waitFor({ state: 'visible', timeout: 15000 });
         await page.locator('#market-terminal [data-sp-tool="2"]').click();
