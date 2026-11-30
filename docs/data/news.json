@@ -1,9 +1,10 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-11-30T12:56:20.850128+00:00",
+  "fetched_at": "2026-11-30T14:20:23.583049+00:00",
   "updated_sections": [
-    "penny"
+    "penny",
+    "crypto"
   ],
   "sections": {
     "markets": [
@@ -94,87 +95,10 @@
     ],
     "penny": [
       {
-        "title": "Investors Should Expect Reasonable Returns , Not Outsized Gains In 2027 : JioBlackRock CIO",
-        "url": "https://www.businessworld.in/article/investors-should-expect-reasonable-returns-not-outsized-gains-in-2027-jioblackrock-cio-635755",
-        "source": "businessworld.in",
-        "published": "20261130T054500Z",
-        "language": "English"
-      },
-      {
-        "title": "Small mutual funds outperform bigger rivals as stock picks drive returns",
-        "url": "https://www.business-standard.com/markets/mutual-fund/small-mutual-funds-outperform-bigger-rivals-as-stock-picks-drive-returns-126113000166_1.html",
-        "source": "business-standard.com",
-        "published": "20261130T054500Z",
-        "language": "English"
-      },
-      {
-        "title": "From debt to equity chart - topper in 2 . 5 years : Can TRUST MF high - churn bet hold ? CIO Mihir Vora explains",
-        "url": "https://economictimes.indiatimes.com/wealth/invest/from-debt-to-equity-chart-topper-in-2-5-years-can-trust-mfs-high-churn-bet-hold-cio-mihir-vora-explains/articleshow/136229297.cms",
-        "source": "economictimes.indiatimes.com",
-        "published": "20261130T033000Z",
-        "language": "English"
-      },
-      {
-        "title": "PSU M - cap share falls , money goes to high free - float pvt companies",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/psu-m-cap-share-falls-money-goes-to-high-free-float-pvt-companies/articleshow/136278213.cms",
-        "source": "economictimes.indiatimes.com",
-        "published": "20261130T011500Z",
-        "language": "English"
-      },
-      {
-        "title": "10 Best Electricity Infrastructure Stocks to Buy for 2027",
-        "url": "https://www.insidermonkey.com/news/10-best-electricity-infrastructure-stocks-to-buy-for-2027-1871089/",
-        "source": "insidermonkey.com",
-        "published": "20261129T213000Z",
-        "language": "English"
-      },
-      {
-        "title": "10 Best Data Storage Stocks To Buy for 2027",
-        "url": "https://www.insidermonkey.com/news/10-best-data-storage-stocks-to-buy-for-2027-1871405/",
-        "source": "insidermonkey.com",
-        "published": "20261129T213000Z",
-        "language": "English"
-      },
-      {
-        "title": "10 Stocks That Will Make You Rich in 10 Years",
-        "url": "https://www.insidermonkey.com/news/10-stocks-that-will-make-you-rich-in-10-years-1870994/",
-        "source": "insidermonkey.com",
-        "published": "20261129T213000Z",
-        "language": "English"
-      },
-      {
-        "title": "10 Best Stocks to Buy for 2027 According to Jim Simon Renaissance",
-        "url": "https://www.insidermonkey.com/news/10-best-stocks-to-buy-for-2027-according-to-jim-simons-renaissance-1871003/",
-        "source": "insidermonkey.com",
-        "published": "20261129T213000Z",
-        "language": "English"
-      },
-      {
         "title": "2 Pharmaceutical ETFs Rose Up to 24 . 62 % Over the Past Year , and One Has Gained 75 . 8 % Over Five",
         "url": "https://247wallst.com/investing/etf/2026/11/29/2-pharmaceutical-etfs-rose-up-to-24-62-over-the-past-year-and-one-has-gained-75-8-over-five/",
         "source": "247wallst.com",
         "published": "20261129T203000Z",
-        "language": "English"
-      },
-      {
-        "title": "Billionaire Steve Cohen 10 Biggest New Buys for 2027",
-        "url": "https://www.insidermonkey.com/news/billionaire-steve-cohens-10-biggest-new-buys-for-2027-1871371/",
-        "source": "insidermonkey.com",
-        "published": "20261129T163000Z",
-        "language": "English"
-      },
-      {
-        "title": "10 Energy Stocks Jim Cramer Likes - Insider Monkey",
-        "url": "https://www.insidermonkey.com/news/10-energy-stocks-jim-cramer-likes-1871491/",
-        "source": "insidermonkey.com",
-        "published": "20261129T163000Z",
-        "language": "English"
-      },
-      {
-        "title": "10 Best Nuclear Power Stocks to Buy for 2027",
-        "url": "https://www.insidermonkey.com/news/10-best-nuclear-power-stocks-to-buy-for-2027-1871153/",
-        "source": "insidermonkey.com",
-        "published": "20261129T163000Z",
         "language": "English"
       }
     ],
