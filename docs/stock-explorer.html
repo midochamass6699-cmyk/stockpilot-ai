@@ -148,7 +148,6 @@ async function resolveComparisonSymbol(query){
   const choices=aliases[key];
   return choices.find(x=>regionParam==='us'?/^(NASDAQ|NYSE|AMEX):/.test(x):/^TSX:/.test(x))||choices[0];
  }
- if(/^[A-Z0-9.^-]{1,15}$/i.test(q))return (regionParam==='us'?'NASDAQ:':'TSX:')+q.toUpperCase();
  const url=new URL('https://stockpilot-lookup.midochamass6699.workers.dev/');
  url.searchParams.set('action','search');url.searchParams.set('q',q);
  const response=await fetch(url.toString(),{headers:{Accept:'application/json'},cache:'no-store'});
