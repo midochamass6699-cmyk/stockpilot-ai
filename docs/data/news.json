@@ -1,8 +1,9 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-01T15:43:49.224572+00:00",
+  "fetched_at": "2026-12-01T17:41:21.951240+00:00",
   "updated_sections": [
+    "penny",
     "crypto"
   ],
   "sections": {
@@ -103,6 +104,27 @@
     ],
     "crypto": [
       {
+        "title": "Arab News | North Korea Kim meets Xi on China state visit",
+        "url": "https://www.arabnews.com/world/north-koreas-kim-meets-xi-on-china-state-visit-3014690",
+        "source": "arabnews.com",
+        "published": "20261201T113000Z",
+        "language": "English"
+      },
+      {
+        "title": "Binance Launches Revamped SIP Product for Indian Investors",
+        "url": "http://www.iraqsun.com/news/279476897/binance-launches-revamped-sip-product-for-indian-investors",
+        "source": "iraqsun.com",
+        "published": "20261201T113000Z",
+        "language": "English"
+      },
+      {
+        "title": "An Open Letter to Donald Trump From a Democrat",
+        "url": "https://www.thenation.com/article/politics/trump-2026-midterms-populist-economic-agenda/",
+        "source": "thenation.com",
+        "published": "20261201T113000Z",
+        "language": "English"
+      },
+      {
         "title": "Global shares rise , dollar eases ahead of Fed rates bet",
         "url": "https://www.dailyliberal.com.au/story/9401437/global-shares-rise-dollar-eases-ahead-of-fed-rates-bet/",
         "source": "dailyliberal.com.au",
@@ -124,10 +146,24 @@
         "language": "English"
       },
       {
+        "title": "Axi strengthens its presence in Argentina through growing investor community partnership",
+        "url": "https://www.elliotlakestandard.ca/press-releases/globe-newswire/axi-strengthens-its-presence-in-argentina-through-growing-investor-community-partnership/",
+        "source": "elliotlakestandard.ca",
+        "published": "20261201T113000Z",
+        "language": "English"
+      },
+      {
         "title": "Ethereum rebound lacks fundamental backing as macro headwinds persist . What next ?",
         "url": "https://investinglive.com/cryptocurrency/ethereum-s-rebound-lacks-fundamental-backing-as-macro-headwinds-persist-what-s-next/",
         "source": "investinglive.com",
         "published": "20261201T113000Z",
+        "language": "English"
+      },
+      {
+        "title": "World Liberty crypto token plummets , investor losses hit $1 . 8 billion",
+        "url": "https://www.jamestownsun.com/news/national/world-liberty-crypto-token-plummets-investor-losses-hit-1-8-billion",
+        "source": "jamestownsun.com",
+        "published": "20261201T063000Z",
         "language": "English"
       },
       {
@@ -138,52 +174,17 @@
         "language": "English"
       },
       {
-        "title": "Sen . Chuck Schumer demands answers on Nvidia - Trump ties and chip probe ahead of Huang congressional testimony",
-        "url": "http://www.russiaherald.com/news/279476336/sen-chuck-schumer-demands-answers-on-nvidia-trump-ties-and-chip-probe-ahead-of-huang-congressional-testimony",
-        "source": "russiaherald.com",
-        "published": "20261201T043000Z",
+        "title": "Trump - linked crypto investors lose big as price sinks",
+        "url": "https://www.northerndailyleader.com.au/story/9401546/trump-linked-crypto-investors-lose-big-as-price-sinks/",
+        "source": "northerndailyleader.com.au",
+        "published": "20261201T063000Z",
         "language": "English"
       },
       {
-        "title": "newsroomamerica . com",
-        "url": "https://newsroomamerica.com/?before=125976",
-        "source": "newsroomamerica.com",
+        "title": "Protect Your Data With KXCO Post - Quantum Cryptography : What Is Free , and What KXCO Adds",
+        "url": "https://www.livetradingnews.com/protect-your-data-with-kxco-post-quantum-cryptography",
+        "source": "livetradingnews.com",
         "published": "20261201T043000Z",
-        "language": "English"
-      },
-      {
-        "title": "What if a Client Pays in Bitcoin , and Then the Value Drops ? Crypto Concerns for Small Firms",
-        "url": "https://www.cpapracticeadvisor.com/2026/11/30/what-if-a-client-pays-in-bitcoin-and-then-the-value-drops-crypto-concerns-for-small-firms/194911/",
-        "source": "cpapracticeadvisor.com",
-        "published": "20261201T043000Z",
-        "language": "English"
-      },
-      {
-        "title": "Bitcoin Remains Vulnerable as Bears Threaten to Regain Control",
-        "url": "https://www.actionforex.com/contributors/technical-analysis/662582-bitcoin-remains-vulnerable-as-bears-threaten-to-regain-control/",
-        "source": "actionforex.com",
-        "published": "20261201T043000Z",
-        "language": "English"
-      },
-      {
-        "title": "Block Earner secures Visa Principal Membership to issue credit cards across Australia crypto and financial services markets",
-        "url": "http://www.philippinetimes.com/news/279476355/block-earner-secures-visa-principal-membership-to-issue-credit-cards-across-australia-crypto-and-financial-services-markets",
-        "source": "philippinetimes.com",
-        "published": "20261201T043000Z",
-        "language": "English"
-      },
-      {
-        "title": "Angel Zhen CPA Archives",
-        "url": "https://www.cpapracticeadvisor.com/contributor/angel-zhen-cpa/",
-        "source": "cpapracticeadvisor.com",
-        "published": "20261201T043000Z",
-        "language": "English"
-      },
-      {
-        "title": "Why Is Bitcoin Dropping ? November 24 % Sell - Off",
-        "url": "https://www.newsbtc.com/bitcoin-news/why-is-bitcoin-dropping-november-etf-outflows/",
-        "source": "newsbtc.com",
-        "published": "20261201T033000Z",
         "language": "English"
       }
     ]
