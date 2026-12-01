@@ -1,9 +1,8 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-01T21:47:24.461531+00:00",
+  "fetched_at": "2026-12-01T23:33:30.134499+00:00",
   "updated_sections": [
-    "penny",
     "crypto"
   ],
   "sections": {
@@ -111,87 +110,87 @@
     ],
     "crypto": [
       {
-        "title": "newsroomamerica . com",
-        "url": "https://newsroomamerica.com/?before=126217",
-        "source": "newsroomamerica.com",
-        "published": "20261201T203000Z",
+        "title": "Binance plans cross - border transfers in select African markets – Ghanamma . com",
+        "url": "https://www.ghanamma.com/2026/12/01/binance-plans-cross-border-transfers-in-select-african-markets/",
+        "source": "ghanamma.com",
+        "published": "20261201T223000Z",
         "language": "English"
       },
       {
-        "title": "Malaysia First Spot Bitcoin ETF Lists Wednesday With Shariah Certification and a BitGo Vault – IslamicFinance . de",
-        "url": "https://islamicfinance.de/news-item/malaysias-first-spot-bitcoin-etf-lists-wednesday-with-shariah-certification-and-a-bitgo-vault/",
-        "source": "islamicfinance.de",
-        "published": "20261201T203000Z",
+        "title": "Chip stocks shine Tuesday , 10 - year Treasuries move above 5 %",
+        "url": "http://www.asiabulletin.com/news/279478004/chip-stocks-shine-tuesday-10-year-treasuries-move-above-5",
+        "source": "asiabulletin.com",
+        "published": "20261201T223000Z",
         "language": "English"
       },
       {
-        "title": "Fireblocks Seeks OCC Approval to Become a National Trust Bank",
-        "url": "https://econotimes.com/Fireblocks-Seeks-OCC-Approval-to-Become-a-National-Trust-Bank-1782308",
-        "source": "econotimes.com",
-        "published": "20261201T203000Z",
+        "title": "Police warn about impersonation scam",
+        "url": "https://www.chathamdailynews.ca/news/police-warn-about-impersonation-scam/",
+        "source": "chathamdailynews.ca",
+        "published": "20261201T223000Z",
         "language": "English"
       },
       {
-        "title": "Government Compromised in AI Hack",
-        "url": "https://730ckdm.com/news-now/34956-government-compromised-in-ai-hack",
-        "source": "730ckdm.com",
-        "published": "20261201T203000Z",
-        "language": "English"
-      },
-      {
-        "title": "Arab News | North Korea Kim meets Xi on China state visit",
-        "url": "https://www.arabnews.com/world/north-koreas-kim-meets-xi-on-china-state-visit-3014690",
-        "source": "arabnews.com",
-        "published": "20261201T113000Z",
-        "language": "English"
-      },
-      {
-        "title": "Binance Launches Revamped SIP Product for Indian Investors",
-        "url": "http://www.iraqsun.com/news/279476897/binance-launches-revamped-sip-product-for-indian-investors",
-        "source": "iraqsun.com",
-        "published": "20261201T113000Z",
-        "language": "English"
-      },
-      {
-        "title": "An Open Letter to Donald Trump From a Democrat",
-        "url": "https://www.thenation.com/article/politics/trump-2026-midterms-populist-economic-agenda/",
-        "source": "thenation.com",
-        "published": "20261201T113000Z",
-        "language": "English"
-      },
-      {
-        "title": "Global shares rise , dollar eases ahead of Fed rates bet",
-        "url": "https://www.dailyliberal.com.au/story/9401437/global-shares-rise-dollar-eases-ahead-of-fed-rates-bet/",
-        "source": "dailyliberal.com.au",
-        "published": "20261201T113000Z",
-        "language": "English"
-      },
-      {
-        "title": "AG Office launches annual  Scampaign  program",
-        "url": "https://www.cadillacnews.com/news/ags-office-launches-annual-scampaign-program/article_1f08d217-f25f-4941-8711-bab151e971de.html",
-        "source": "cadillacnews.com",
-        "published": "20261201T113000Z",
-        "language": "English"
-      },
-      {
-        "title": "From Cross - Border Payments to U . S . and Hong Kong Stock Trading , BiyaPay Builds a One - Stop Asset Allocation Platform",
-        "url": "https://www.prnewswire.com/news-releases/from-cross-border-payments-to-us-and-hong-kong-stock-trading-biyapay-builds-a-one-stop-asset-allocation-platform-302953844.html",
+        "title": "BingX VIP Launches Exclusive 2026 Year - End Gift Initiative",
+        "url": "https://www.prnewswire.com/news-releases/bingx-vip-launches-exclusive-2026-year-end-gift-initiative-302954574.html",
         "source": "prnewswire.com",
-        "published": "20261201T113000Z",
+        "published": "20261201T223000Z",
         "language": "English"
       },
       {
-        "title": "Axi strengthens its presence in Argentina through growing investor community partnership",
-        "url": "https://www.elliotlakestandard.ca/press-releases/globe-newswire/axi-strengthens-its-presence-in-argentina-through-growing-investor-community-partnership/",
-        "source": "elliotlakestandard.ca",
-        "published": "20261201T113000Z",
+        "title": "Quebec court clears the way for class action against Google over Carney  deepfake  ads",
+        "url": "https://www.cbc.ca/news/canada/montreal/class-action-lawsuit-google-carney-deepfakes-cryptocurrency-9.7443779",
+        "source": "cbc.ca",
+        "published": "20261201T223000Z",
         "language": "English"
       },
       {
-        "title": "Ethereum rebound lacks fundamental backing as macro headwinds persist . What next ?",
-        "url": "https://investinglive.com/cryptocurrency/ethereum-s-rebound-lacks-fundamental-backing-as-macro-headwinds-persist-what-s-next/",
-        "source": "investinglive.com",
-        "published": "20261201T113000Z",
+        "title": "Reason Annual Webathon",
+        "url": "https://reason.com/webathon/?ip_creative_slot=ad&ip_creative_name=top_banner&ip_promotion_name=webathon_2026&ip_item_name=donation&ip_promotion_id=d0001&rfr=d0001",
+        "source": "reason.com",
+        "published": "20261201T223000Z",
+        "language": "English"
+      },
+      {
+        "title": "Wall Street ends higher as bruised AI trade steadies",
+        "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/wall-street-ends-higher-bruised-ai-trade-steadies",
+        "source": "businesstimes.com.sg",
+        "published": "20261201T223000Z",
+        "language": "English"
+      },
+      {
+        "title": "How New CFTC Leadership Could Shape US Crypto Policy",
+        "url": "https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation",
+        "source": "cointelegraph.com",
+        "published": "20261201T223000Z",
+        "language": "English"
+      },
+      {
+        "title": "Cypherpunk Acquires Tennessee Zcash Mining Facility",
+        "url": "https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal",
+        "source": "cointelegraph.com",
+        "published": "20261201T223000Z",
+        "language": "English"
+      },
+      {
+        "title": "U . S . stocks kick off December with solid gains , Nasdaq jumps 321 points",
+        "url": "http://www.calcuttanews.net/news/279478004/u-s-stocks-kick-off-december-with-solid-gains-nasdaq-jumps-321-points",
+        "source": "calcuttanews.net",
+        "published": "20261201T223000Z",
+        "language": "English"
+      },
+      {
+        "title": "S & P 500 , Nasdaq hit two - week highs as Nvidia - led AI rebound extends",
+        "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sp-500-nasdaq-hit-two-week-highs-as-nvidia-led-ai-rebound-extends/articleshow/136347950.cms",
+        "source": "economictimes.indiatimes.com",
+        "published": "20261201T213000Z",
+        "language": "English"
+      },
+      {
+        "title": "What the USD index invalidated breakout means for gold",
+        "url": "http://www.kitco.com/opinion/2026-12-01/what-usd-indexs-invalidated-breakout-means-gold",
+        "source": "kitco.com",
+        "published": "20261201T213000Z",
         "language": "English"
       }
     ]
