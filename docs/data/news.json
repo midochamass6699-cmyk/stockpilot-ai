@@ -1,9 +1,9 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-01T01:02:50.545906+00:00",
+  "fetched_at": "2026-12-01T03:13:57.005352+00:00",
   "updated_sections": [
-    "crypto"
+    "penny"
   ],
   "sections": {
     "markets": [
@@ -126,13 +126,6 @@
         "url": "https://economictimes.indiatimes.com/wealth/invest/from-debt-to-equity-chart-topper-in-2-5-years-can-trust-mfs-high-churn-bet-hold-cio-mihir-vora-explains/articleshow/136229297.cms",
         "source": "economictimes.indiatimes.com",
         "published": "20261130T033000Z",
-        "language": "English"
-      },
-      {
-        "title": "PSU M - cap share falls , money goes to high free - float pvt companies",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/psu-m-cap-share-falls-money-goes-to-high-free-float-pvt-companies/articleshow/136278213.cms",
-        "source": "economictimes.indiatimes.com",
-        "published": "20261130T011500Z",
         "language": "English"
       }
     ],
