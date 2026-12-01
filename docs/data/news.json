@@ -1,7 +1,7 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-01T05:37:44.525658+00:00",
+  "fetched_at": "2026-12-01T08:02:31.483755+00:00",
   "updated_sections": [
     "penny",
     "crypto"
@@ -107,23 +107,37 @@
         "source": "insidermonkey.com",
         "published": "20261130T213000Z",
         "language": "English"
-      },
-      {
-        "title": "Investors Should Expect Reasonable Returns , Not Outsized Gains In 2027 : JioBlackRock CIO",
-        "url": "https://www.businessworld.in/article/investors-should-expect-reasonable-returns-not-outsized-gains-in-2027-jioblackrock-cio-635755",
-        "source": "businessworld.in",
-        "published": "20261130T054500Z",
-        "language": "English"
-      },
-      {
-        "title": "Small mutual funds outperform bigger rivals as stock picks drive returns",
-        "url": "https://www.business-standard.com/markets/mutual-fund/small-mutual-funds-outperform-bigger-rivals-as-stock-picks-drive-returns-126113000166_1.html",
-        "source": "business-standard.com",
-        "published": "20261130T054500Z",
-        "language": "English"
       }
     ],
     "crypto": [
+      {
+        "title": "World Liberty crypto token plummets , investor losses hit $1 . 8 billion",
+        "url": "https://www.jamestownsun.com/news/national/world-liberty-crypto-token-plummets-investor-losses-hit-1-8-billion",
+        "source": "jamestownsun.com",
+        "published": "20261201T063000Z",
+        "language": "English"
+      },
+      {
+        "title": "investingLive Asia - Pacific session wrap : Stocks find a spring in their step to start December",
+        "url": "https://investinglive.com/news/investinglive-asia-pacific-session-wrap-stocks-find-a-spring-in-their-step-to-start-december/",
+        "source": "investinglive.com",
+        "published": "20261201T063000Z",
+        "language": "English"
+      },
+      {
+        "title": "Trump - linked crypto investors lose big as price sinks",
+        "url": "https://www.northerndailyleader.com.au/story/9401546/trump-linked-crypto-investors-lose-big-as-price-sinks/",
+        "source": "northerndailyleader.com.au",
+        "published": "20261201T063000Z",
+        "language": "English"
+      },
+      {
+        "title": "Protect Your Data With KXCO Post - Quantum Cryptography : What Is Free , and What KXCO Adds",
+        "url": "https://www.livetradingnews.com/protect-your-data-with-kxco-post-quantum-cryptography",
+        "source": "livetradingnews.com",
+        "published": "20261201T043000Z",
+        "language": "English"
+      },
       {
         "title": "Sen . Chuck Schumer demands answers on Nvidia - Trump ties and chip probe ahead of Huang congressional testimony",
         "url": "http://www.russiaherald.com/news/279476336/sen-chuck-schumer-demands-answers-on-nvidia-trump-ties-and-chip-probe-ahead-of-huang-congressional-testimony",
@@ -153,6 +167,13 @@
         "language": "English"
       },
       {
+        "title": "Tate Brothers Try and Fail to Get Themselves Out on Bail",
+        "url": "https://hotair.com/john-s-2/2026/11/30/tate-brothers-try-and-fail-to-get-themselves-out-on-bail-n3821478",
+        "source": "hotair.com",
+        "published": "20261201T043000Z",
+        "language": "English"
+      },
+      {
         "title": "Block Earner secures Visa Principal Membership to issue credit cards across Australia crypto and financial services markets",
         "url": "http://www.philippinetimes.com/news/279476355/block-earner-secures-visa-principal-membership-to-issue-credit-cards-across-australia-crypto-and-financial-services-markets",
         "source": "philippinetimes.com",
@@ -170,41 +191,6 @@
         "title": "Why Is Bitcoin Dropping ? November 24 % Sell - Off",
         "url": "https://www.newsbtc.com/bitcoin-news/why-is-bitcoin-dropping-november-etf-outflows/",
         "source": "newsbtc.com",
-        "published": "20261201T033000Z",
-        "language": "English"
-      },
-      {
-        "title": "US President Donald Trump family - owned media group sells bitcoins to repay $1 billion debt | Details",
-        "url": "https://www.livemint.com/companies/news/us-president-donald-trump-s-family-owned-media-group-sells-bitcoins-to-repay-1-billion-debt-details-11796092341003.html",
-        "source": "livemint.com",
-        "published": "20261201T033000Z",
-        "language": "English"
-      },
-      {
-        "title": "Federal government says it has detected suspected AI - assisted cyberattack , may take some services offline",
-        "url": "https://www.cbc.ca/news/canada/federal-government-suspected-ai-cyberattack-9.7442795",
-        "source": "cbc.ca",
-        "published": "20261201T033000Z",
-        "language": "English"
-      },
-      {
-        "title": "How to protect yourself from scams on Giving Tuesday",
-        "url": "https://www.weau.com/2026/11/30/how-protect-yourself-scams-giving-tuesday/",
-        "source": "weau.com",
-        "published": "20261201T033000Z",
-        "language": "English"
-      },
-      {
-        "title": "Tiny Caribbean island turns to Bitcoin tycoon to help save its economy as citizenship program ends",
-        "url": "https://www.fortmorgantimes.com/2026/11/30/nevis-land-deal-2/",
-        "source": "fortmorgantimes.com",
-        "published": "20261201T033000Z",
-        "language": "English"
-      },
-      {
-        "title": "Bitcoin Hit $58K On  AI Broke Encryption  Panic ; Then Anthropic Released The Papers : Nothing Was Broken",
-        "url": "http://www.zerohedge.com/crypto/bitcoin-hit-58k-ai-broke-encryption-panic-then-anthropic-released-papers-nothing-was-broken",
-        "source": "zerohedge.com",
         "published": "20261201T033000Z",
         "language": "English"
       }
