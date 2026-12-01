@@ -1,9 +1,10 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-01T03:13:57.005352+00:00",
+  "fetched_at": "2026-12-01T05:37:44.525658+00:00",
   "updated_sections": [
-    "penny"
+    "penny",
+    "crypto"
   ],
   "sections": {
     "markets": [
@@ -120,98 +121,91 @@
         "source": "business-standard.com",
         "published": "20261130T054500Z",
         "language": "English"
-      },
-      {
-        "title": "From debt to equity chart - topper in 2 . 5 years : Can TRUST MF high - churn bet hold ? CIO Mihir Vora explains",
-        "url": "https://economictimes.indiatimes.com/wealth/invest/from-debt-to-equity-chart-topper-in-2-5-years-can-trust-mfs-high-churn-bet-hold-cio-mihir-vora-explains/articleshow/136229297.cms",
-        "source": "economictimes.indiatimes.com",
-        "published": "20261130T033000Z",
-        "language": "English"
       }
     ],
     "crypto": [
       {
-        "title": "Planning a Brand Website Redesign - Wired PR News",
-        "url": "https://www.wiredprnews.com/planning-a-brand-website-redesign/",
-        "source": "wiredprnews.com",
-        "published": "20261201T003000Z",
+        "title": "Sen . Chuck Schumer demands answers on Nvidia - Trump ties and chip probe ahead of Huang congressional testimony",
+        "url": "http://www.russiaherald.com/news/279476336/sen-chuck-schumer-demands-answers-on-nvidia-trump-ties-and-chip-probe-ahead-of-huang-congressional-testimony",
+        "source": "russiaherald.com",
+        "published": "20261201T043000Z",
         "language": "English"
       },
       {
-        "title": "Anthropic Plans Post - Quantum Encryption Announcement : Reuters",
-        "url": "https://cointelegraph.com/news/anthropic-plans-announcement-post-quantum-encryption-security-reuters",
-        "source": "cointelegraph.com",
-        "published": "20261130T223000Z",
+        "title": "newsroomamerica . com",
+        "url": "https://newsroomamerica.com/?before=125976",
+        "source": "newsroomamerica.com",
+        "published": "20261201T043000Z",
         "language": "English"
       },
       {
-        "title": "CMI Financial Group Secures $100M for FlexPath Mortgages",
-        "url": "https://ventureburn.com/cmi-financial-group-100m-flexpath-mortgage-program/",
-        "source": "ventureburn.com",
-        "published": "20261130T223000Z",
+        "title": "What if a Client Pays in Bitcoin , and Then the Value Drops ? Crypto Concerns for Small Firms",
+        "url": "https://www.cpapracticeadvisor.com/2026/11/30/what-if-a-client-pays-in-bitcoin-and-then-the-value-drops-crypto-concerns-for-small-firms/194911/",
+        "source": "cpapracticeadvisor.com",
+        "published": "20261201T043000Z",
         "language": "English"
       },
       {
-        "title": "Best Online Pokies Australia for Real Money - Top Fast Payout Casinos Ranked",
-        "url": "https://www.houstonpress.com/sponsored/best-online-pokies-australia-for-real-money-top-fast-payout-casinos-ranked/",
-        "source": "houstonpress.com",
-        "published": "20261130T223000Z",
+        "title": "Bitcoin Remains Vulnerable as Bears Threaten to Regain Control",
+        "url": "https://www.actionforex.com/contributors/technical-analysis/662582-bitcoin-remains-vulnerable-as-bears-threaten-to-regain-control/",
+        "source": "actionforex.com",
+        "published": "20261201T043000Z",
         "language": "English"
       },
       {
-        "title": "Stock Market Today , Nov . 30 : Iren Jumps 9 . 4 % on Sector - Wide AI Infrastructure Bid and Rising Compute Rental Rates",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-iren-jumps-9-4-on-sector-wide-ai-infrastructure-bid-and-rising-compute-rental-rates/?source=iedfolrf0000001",
-        "source": "fool.com",
-        "published": "20261130T223000Z",
+        "title": "Block Earner secures Visa Principal Membership to issue credit cards across Australia crypto and financial services markets",
+        "url": "http://www.philippinetimes.com/news/279476355/block-earner-secures-visa-principal-membership-to-issue-credit-cards-across-australia-crypto-and-financial-services-markets",
+        "source": "philippinetimes.com",
+        "published": "20261201T043000Z",
         "language": "English"
       },
       {
-        "title": "FBI Boston issues scam warning for holiday shopping season",
-        "url": "https://www.lowellsun.com/2026/11/29/fbi-boston-issues-scam-warning-for-holiday-shopping-season/",
-        "source": "lowellsun.com",
-        "published": "20261130T223000Z",
+        "title": "Angel Zhen CPA Archives",
+        "url": "https://www.cpapracticeadvisor.com/contributor/angel-zhen-cpa/",
+        "source": "cpapracticeadvisor.com",
+        "published": "20261201T043000Z",
         "language": "English"
       },
       {
-        "title": "Jona Jaupi , Staff Writer",
-        "url": "https://cointelegraph.com/authors/jona-jaupi",
-        "source": "cointelegraph.com",
-        "published": "20261130T223000Z",
+        "title": "Why Is Bitcoin Dropping ? November 24 % Sell - Off",
+        "url": "https://www.newsbtc.com/bitcoin-news/why-is-bitcoin-dropping-november-etf-outflows/",
+        "source": "newsbtc.com",
+        "published": "20261201T033000Z",
         "language": "English"
       },
       {
-        "title": "More gains for tech stocks send Wall Street to its first 2 - day winning streak in 3 weeks",
-        "url": "http://www.goskagit.com/news/world/more-gains-for-tech-stocks-send-wall-street-to-its-first-2-day-winning-streak/article_1f3ccd86-8152-5795-bfb2-c3c9543d27c6.html",
-        "source": "goskagit.com",
-        "published": "20261130T223000Z",
+        "title": "US President Donald Trump family - owned media group sells bitcoins to repay $1 billion debt | Details",
+        "url": "https://www.livemint.com/companies/news/us-president-donald-trump-s-family-owned-media-group-sells-bitcoins-to-repay-1-billion-debt-details-11796092341003.html",
+        "source": "livemint.com",
+        "published": "20261201T033000Z",
         "language": "English"
       },
       {
-        "title": "Top 5 Platforms with Fast KYC to Buy Bitcoin in 2026",
-        "url": "https://ventureburn.com/where-to-buy-bitcoin-with-kyc-top-5-platforms-in-2026/",
-        "source": "ventureburn.com",
-        "published": "20261130T223000Z",
+        "title": "Federal government says it has detected suspected AI - assisted cyberattack , may take some services offline",
+        "url": "https://www.cbc.ca/news/canada/federal-government-suspected-ai-cyberattack-9.7442795",
+        "source": "cbc.ca",
+        "published": "20261201T033000Z",
         "language": "English"
       },
       {
-        "title": "Cango Inc . Reports Third Quarter 2026 Unaudited Financial Results",
-        "url": "https://www.prnewswire.com/news-releases/cango-inc-reports-third-quarter-2026-unaudited-financial-results-302952535.html",
-        "source": "prnewswire.com",
-        "published": "20261130T223000Z",
+        "title": "How to protect yourself from scams on Giving Tuesday",
+        "url": "https://www.weau.com/2026/11/30/how-protect-yourself-scams-giving-tuesday/",
+        "source": "weau.com",
+        "published": "20261201T033000Z",
         "language": "English"
       },
       {
-        "title": "Astrobase Raises $75M for Reusable Rocket Development",
-        "url": "https://ventureburn.com/astrobase-raises-75m-reusable-rockets/",
-        "source": "ventureburn.com",
-        "published": "20261130T223000Z",
+        "title": "Tiny Caribbean island turns to Bitcoin tycoon to help save its economy as citizenship program ends",
+        "url": "https://www.fortmorgantimes.com/2026/11/30/nevis-land-deal-2/",
+        "source": "fortmorgantimes.com",
+        "published": "20261201T033000Z",
         "language": "English"
       },
       {
-        "title": "Lotte E & C Raises $822M to Fund Construction Projects",
-        "url": "https://ventureburn.com/lotte-ec-raises-822m-construction-projects/",
-        "source": "ventureburn.com",
-        "published": "20261130T223000Z",
+        "title": "Bitcoin Hit $58K On  AI Broke Encryption  Panic ; Then Anthropic Released The Papers : Nothing Was Broken",
+        "url": "http://www.zerohedge.com/crypto/bitcoin-hit-58k-ai-broke-encryption-panic-then-anthropic-released-papers-nothing-was-broken",
+        "source": "zerohedge.com",
+        "published": "20261201T033000Z",
         "language": "English"
       }
     ]
