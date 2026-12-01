@@ -1,8 +1,9 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-01T19:42:29.239362+00:00",
+  "fetched_at": "2026-12-01T21:47:24.461531+00:00",
   "updated_sections": [
+    "penny",
     "crypto"
   ],
   "sections": {
@@ -94,6 +95,13 @@
     ],
     "penny": [
       {
+        "title": "Join Coya Therapeutic Live Investor Webinar : Advancing a Novel Combination Therapy for ALS Ahead of Phase 2 / 3 Clinical Readout",
+        "url": "http://www.newjerseytelegraph.com/news/279477648/join-coya-therapeutics-live-investor-webinar-advancing-a-novel-combination-therapy-for-als-ahead-of-phase-23-clinical-readout",
+        "source": "newjerseytelegraph.com",
+        "published": "20261201T203000Z",
+        "language": "English"
+      },
+      {
         "title": "Top Small - Cap Manager Shares His Stock - Picking Playbook",
         "url": "https://www.businessinsider.com/small-cap-manager-aaron-monroe-diamond-hill-interview-2026-11",
         "source": "businessinsider.com",
@@ -102,6 +110,34 @@
       }
     ],
     "crypto": [
+      {
+        "title": "newsroomamerica . com",
+        "url": "https://newsroomamerica.com/?before=126217",
+        "source": "newsroomamerica.com",
+        "published": "20261201T203000Z",
+        "language": "English"
+      },
+      {
+        "title": "Malaysia First Spot Bitcoin ETF Lists Wednesday With Shariah Certification and a BitGo Vault – IslamicFinance . de",
+        "url": "https://islamicfinance.de/news-item/malaysias-first-spot-bitcoin-etf-lists-wednesday-with-shariah-certification-and-a-bitgo-vault/",
+        "source": "islamicfinance.de",
+        "published": "20261201T203000Z",
+        "language": "English"
+      },
+      {
+        "title": "Fireblocks Seeks OCC Approval to Become a National Trust Bank",
+        "url": "https://econotimes.com/Fireblocks-Seeks-OCC-Approval-to-Become-a-National-Trust-Bank-1782308",
+        "source": "econotimes.com",
+        "published": "20261201T203000Z",
+        "language": "English"
+      },
+      {
+        "title": "Government Compromised in AI Hack",
+        "url": "https://730ckdm.com/news-now/34956-government-compromised-in-ai-hack",
+        "source": "730ckdm.com",
+        "published": "20261201T203000Z",
+        "language": "English"
+      },
       {
         "title": "Arab News | North Korea Kim meets Xi on China state visit",
         "url": "https://www.arabnews.com/world/north-koreas-kim-meets-xi-on-china-state-visit-3014690",
@@ -156,34 +192,6 @@
         "url": "https://investinglive.com/cryptocurrency/ethereum-s-rebound-lacks-fundamental-backing-as-macro-headwinds-persist-what-s-next/",
         "source": "investinglive.com",
         "published": "20261201T113000Z",
-        "language": "English"
-      },
-      {
-        "title": "World Liberty crypto token plummets , investor losses hit $1 . 8 billion",
-        "url": "https://www.jamestownsun.com/news/national/world-liberty-crypto-token-plummets-investor-losses-hit-1-8-billion",
-        "source": "jamestownsun.com",
-        "published": "20261201T063000Z",
-        "language": "English"
-      },
-      {
-        "title": "investingLive Asia - Pacific session wrap : Stocks find a spring in their step to start December",
-        "url": "https://investinglive.com/news/investinglive-asia-pacific-session-wrap-stocks-find-a-spring-in-their-step-to-start-december/",
-        "source": "investinglive.com",
-        "published": "20261201T063000Z",
-        "language": "English"
-      },
-      {
-        "title": "Trump - linked crypto investors lose big as price sinks",
-        "url": "https://www.northerndailyleader.com.au/story/9401546/trump-linked-crypto-investors-lose-big-as-price-sinks/",
-        "source": "northerndailyleader.com.au",
-        "published": "20261201T063000Z",
-        "language": "English"
-      },
-      {
-        "title": "Protect Your Data With KXCO Post - Quantum Cryptography : What Is Free , and What KXCO Adds",
-        "url": "https://www.livetradingnews.com/protect-your-data-with-kxco-post-quantum-cryptography",
-        "source": "livetradingnews.com",
-        "published": "20261201T043000Z",
         "language": "English"
       }
     ]
