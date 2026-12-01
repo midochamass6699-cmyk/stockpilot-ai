@@ -167,6 +167,10 @@ const ROUTES = ['/us/', '/', '/fr/', '/es/', '/de/', '/ar/'];
           const config = document.querySelector('#sp-terminal-chart script[src*="embed-widget-advanced-chart.js"]')?.textContent || '';
           return config.includes('"symbol":"NASDAQ:MSFT"');
         }, null, { timeout: 20000 });
+        await page.waitForFunction(() => {
+          const config = document.querySelector('#sp-terminal-chart script[src*="embed-widget-advanced-chart.js"]')?.textContent || '';
+          return config.includes('"symbol":"NASDAQ:IXIC"') && config.includes('"compareSymbols"');
+        }, null, { timeout: 10000 });
 
         // French Market Terminal comparison must resolve both company names and tickers.
         if (route === '/fr/') {
