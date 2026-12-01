@@ -1,8 +1,11 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-01T13:05:20.806355+00:00",
-  "updated_sections": [],
+  "fetched_at": "2026-12-01T15:39:36.934071+00:00",
+  "updated_sections": [
+    "penny",
+    "crypto"
+  ],
   "sections": {
     "markets": [
       {
@@ -92,26 +95,40 @@
     ],
     "penny": [
       {
-        "title": "CACI International ( CACI ) Benefits From Defense Demand and a Growing Funded Backlog",
-        "url": "https://www.insidermonkey.com/news/caci-international-caci-benefits-from-defense-demand-and-a-growing-funded-backlog-1870181/",
-        "source": "insidermonkey.com",
-        "published": "20261130T213000Z",
-        "language": "English"
-      },
-      {
-        "title": "Advanced Energy Industries ( AEIS ) Raises Guidance but Faces AI Sentiment Headwinds",
-        "url": "https://www.insidermonkey.com/news/advanced-energy-industries-aeis-raises-guidance-but-faces-ai-sentiment-headwinds-1872110/",
-        "source": "insidermonkey.com",
-        "published": "20261130T213000Z",
+        "title": "Top Small - Cap Manager Shares His Stock - Picking Playbook",
+        "url": "https://www.businessinsider.com/small-cap-manager-aaron-monroe-diamond-hill-interview-2026-11",
+        "source": "businessinsider.com",
+        "published": "20261201T113000Z",
         "language": "English"
       }
     ],
     "crypto": [
       {
-        "title": "World Liberty crypto token plummets , investor losses hit $1 . 8 billion",
-        "url": "https://www.jamestownsun.com/news/national/world-liberty-crypto-token-plummets-investor-losses-hit-1-8-billion",
-        "source": "jamestownsun.com",
-        "published": "20261201T063000Z",
+        "title": "Global shares rise , dollar eases ahead of Fed rates bet",
+        "url": "https://www.dailyliberal.com.au/story/9401437/global-shares-rise-dollar-eases-ahead-of-fed-rates-bet/",
+        "source": "dailyliberal.com.au",
+        "published": "20261201T113000Z",
+        "language": "English"
+      },
+      {
+        "title": "AG Office launches annual  Scampaign  program",
+        "url": "https://www.cadillacnews.com/news/ags-office-launches-annual-scampaign-program/article_1f08d217-f25f-4941-8711-bab151e971de.html",
+        "source": "cadillacnews.com",
+        "published": "20261201T113000Z",
+        "language": "English"
+      },
+      {
+        "title": "From Cross - Border Payments to U . S . and Hong Kong Stock Trading , BiyaPay Builds a One - Stop Asset Allocation Platform",
+        "url": "https://www.prnewswire.com/news-releases/from-cross-border-payments-to-us-and-hong-kong-stock-trading-biyapay-builds-a-one-stop-asset-allocation-platform-302953844.html",
+        "source": "prnewswire.com",
+        "published": "20261201T113000Z",
+        "language": "English"
+      },
+      {
+        "title": "Ethereum rebound lacks fundamental backing as macro headwinds persist . What next ?",
+        "url": "https://investinglive.com/cryptocurrency/ethereum-s-rebound-lacks-fundamental-backing-as-macro-headwinds-persist-what-s-next/",
+        "source": "investinglive.com",
+        "published": "20261201T113000Z",
         "language": "English"
       },
       {
@@ -119,20 +136,6 @@
         "url": "https://investinglive.com/news/investinglive-asia-pacific-session-wrap-stocks-find-a-spring-in-their-step-to-start-december/",
         "source": "investinglive.com",
         "published": "20261201T063000Z",
-        "language": "English"
-      },
-      {
-        "title": "Trump - linked crypto investors lose big as price sinks",
-        "url": "https://www.northerndailyleader.com.au/story/9401546/trump-linked-crypto-investors-lose-big-as-price-sinks/",
-        "source": "northerndailyleader.com.au",
-        "published": "20261201T063000Z",
-        "language": "English"
-      },
-      {
-        "title": "Protect Your Data With KXCO Post - Quantum Cryptography : What Is Free , and What KXCO Adds",
-        "url": "https://www.livetradingnews.com/protect-your-data-with-kxco-post-quantum-cryptography",
-        "source": "livetradingnews.com",
-        "published": "20261201T043000Z",
         "language": "English"
       },
       {
@@ -160,13 +163,6 @@
         "title": "Bitcoin Remains Vulnerable as Bears Threaten to Regain Control",
         "url": "https://www.actionforex.com/contributors/technical-analysis/662582-bitcoin-remains-vulnerable-as-bears-threaten-to-regain-control/",
         "source": "actionforex.com",
-        "published": "20261201T043000Z",
-        "language": "English"
-      },
-      {
-        "title": "Tate Brothers Try and Fail to Get Themselves Out on Bail",
-        "url": "https://hotair.com/john-s-2/2026/11/30/tate-brothers-try-and-fail-to-get-themselves-out-on-bail-n3821478",
-        "source": "hotair.com",
         "published": "20261201T043000Z",
         "language": "English"
       },
