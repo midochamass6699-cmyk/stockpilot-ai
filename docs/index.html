@@ -12088,28 +12088,42 @@ html body .topbar .language-switch a:focus-visible {
 })();
 </script>
 
-<!-- Canada terminal expand-button safeguard -->
+<!-- Canada terminal expand-button visibility and recovery safeguard -->
+<style id="tf-canada-terminal-expand-visibility">
+#market-terminal .sp-terminal-title-line{display:flex!important;align-items:center!important;flex-wrap:wrap!important;gap:10px!important}
+#market-terminal #sp-terminal-toggle-top{display:inline-flex!important;visibility:visible!important;opacity:1!important;position:relative!important;z-index:20!important;align-items:center!important;justify-content:center!important;min-height:38px!important;padding:9px 13px!important;margin:0 8px 0 0!important;border:1px solid #d5b74b!important;border-radius:8px!important;background:#f2c94c!important;color:#111827!important;font-size:11px!important;font-weight:900!important;cursor:pointer!important;white-space:nowrap!important;flex:0 0 auto!important}
+</style>
 <script id="tf-canada-terminal-expand-fallback">
 (function(){
  function ensureCanadaTerminalExpand(){
   var terminal=document.getElementById('market-terminal');
   var workspace=document.getElementById('sp-terminal-workspace');
   var original=document.getElementById('sp-terminal-toggle');
-  if(!terminal||!workspace||!original||document.getElementById('sp-terminal-toggle-top'))return;
+  if(!terminal||!workspace||!original)return;
   var titleLine=terminal.querySelector('.sp-terminal-title-line');
   if(!titleLine)return;
-  var button=document.createElement('button');
-  button.type='button';
-  button.id='sp-terminal-toggle-top';
-  button.className='sp-terminal-toggle sp-terminal-top-toggle';
-  button.style.cssText='display:inline-flex!important;align-items:center;justify-content:center;min-height:36px;padding:8px 12px;margin:0 8px 0 0;border:1px solid #d5b74b;border-radius:8px;background:#f2c94c;color:#111827;font-size:11px;font-weight:900;cursor:pointer;white-space:nowrap';
+  var button=document.getElementById('sp-terminal-toggle-top');
+  if(!button){
+   button=document.createElement('button');
+   button.type='button';button.id='sp-terminal-toggle-top';
+   button.className='sp-terminal-toggle sp-terminal-top-toggle';
+   button.addEventListener('click',function(){original.click();});
+   titleLine.insertBefore(button,document.getElementById('sp-terminal-fullscreen')||null);
+  }
+  button.style.setProperty('display','inline-flex','important');
+  button.style.setProperty('visibility','visible','important');
+  button.style.setProperty('opacity','1','important');
+  button.style.setProperty('z-index','20','important');
   function sync(){var open=!workspace.hidden;button.textContent=(open?'COLLAPSE TERMINAL ×':'EXPAND TERMINAL ↗');button.setAttribute('aria-expanded',String(open));}
-  button.addEventListener('click',function(){original.click();setTimeout(sync,0);});
-  titleLine.insertBefore(button,document.getElementById('sp-terminal-fullscreen')||null);
   sync();
+  if(!button.dataset.tfSyncBound){
+   button.dataset.tfSyncBound='1';
+   original.addEventListener('click',function(){setTimeout(sync,0);});
+  }
  }
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',ensureCanadaTerminalExpand,{once:true});
  else ensureCanadaTerminalExpand();
- setTimeout(ensureCanadaTerminalExpand,500);
+ setTimeout(ensureCanadaTerminalExpand,300);
+ setTimeout(ensureCanadaTerminalExpand,1200);
 })();
 </script>
