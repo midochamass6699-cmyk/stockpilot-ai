@@ -9,11 +9,11 @@
   var region = regionParam === 'us' || location.pathname.indexOf('/us/') === 0 ? 'us' : 'ca';
 
   var messages = {
-    en: {label:'Check any stock',placeholder:'Company name or ticker (e.g. Microsoft, MSFT)',button:'CHECK STOCK →',search:'Searching company and exchange listings…',empty:'No matching listing was found. Try the full company name or ticker.',error:'The stock search service is temporarily unavailable. Please try again.',choose:'Choose the correct company and exchange:',direct:'Opening the selected stock…',unknown:'Exchange not confirmed — choose another listing or enter EXCHANGE:TICKER.'},
-    fr: {label:'Vérifier une action',placeholder:'Nom de l’entreprise ou symbole (ex. Microsoft, MSFT)',button:'EXPLORER L’ACTION →',search:'Recherche des entreprises et des bourses…',empty:'Aucune inscription trouvée. Essayez le nom complet ou le symbole.',error:'Le service de recherche est temporairement indisponible. Réessayez.',choose:'Choisissez la bonne entreprise et la bonne bourse :',direct:'Ouverture de l’action sélectionnée…',unknown:'Bourse non confirmée. Choisissez une autre inscription ou saisissez BOURSE:SYMBOLE.'},
-    de: {label:'Aktie prüfen',placeholder:'Unternehmensname oder Ticker (z. B. Microsoft, MSFT)',button:'AKTIE PRÜFEN →',search:'Unternehmen und Börsen werden gesucht…',empty:'Keine passende Notierung gefunden. Bitte vollständigen Firmennamen oder Ticker versuchen.',error:'Die Aktiensuche ist vorübergehend nicht verfügbar. Bitte erneut versuchen.',choose:'Passendes Unternehmen und Börse auswählen:',direct:'Ausgewählte Aktie wird geöffnet…',unknown:'Börse nicht bestätigt. Andere Notierung wählen oder BÖRSE:TICKER eingeben.'},
-    es: {label:'Consultar una acción',placeholder:'Nombre de empresa o ticker (p. ej., Microsoft, MSFT)',button:'CONSULTAR ACCIÓN →',search:'Buscando empresas y bolsas…',empty:'No se encontró una cotización. Prueba el nombre completo o el ticker.',error:'El servicio de búsqueda no está disponible temporalmente. Inténtalo de nuevo.',choose:'Elige la empresa y la bolsa correctas:',direct:'Abriendo la acción seleccionada…',unknown:'Bolsa no confirmada. Elige otra cotización o introduce BOLSA:TICKER.'},
-    ar: {label:'ابحث عن سهم',placeholder:'اسم الشركة أو رمز السهم',button:'ابحث عن السهم ←',search:'جارٍ البحث عن الشركات والبورصات…',empty:'لم يتم العثور على إدراج مطابق. جرّب اسم الشركة الكامل أو رمز السهم.',error:'خدمة البحث غير متاحة مؤقتاً. حاول مرة أخرى.',choose:'اختر الشركة والبورصة الصحيحتين:',direct:'جارٍ فتح السهم المحدد…',unknown:'لم يتم تأكيد البورصة. اختر إدراجاً آخر أو أدخل EXCHANGE:TICKER.'}
+    en: {edit:'CHANGE SEARCH',label:'Check any stock',placeholder:'Company name or ticker (e.g. Microsoft, MSFT)',button:'CHECK STOCK →',search:'Searching company and exchange listings…',empty:'No matching listing was found. Try the full company name or ticker.',error:'The stock search service is temporarily unavailable. Please try again.',choose:'Choose the correct company and exchange:',direct:'Opening the selected stock…',unknown:'Exchange not confirmed — choose another listing or enter EXCHANGE:TICKER.'},
+    fr: {edit:'MODIFIER LA RECHERCHE',label:'Vérifier une action',placeholder:'Nom de l’entreprise ou symbole (ex. Microsoft, MSFT)',button:'EXPLORER L’ACTION →',search:'Recherche des entreprises et des bourses…',empty:'Aucune inscription trouvée. Essayez le nom complet ou le symbole.',error:'Le service de recherche est temporairement indisponible. Réessayez.',choose:'Choisissez la bonne entreprise et la bonne bourse :',direct:'Ouverture de l’action sélectionnée…',unknown:'Bourse non confirmée. Choisissez une autre inscription ou saisissez BOURSE:SYMBOLE.'},
+    de: {edit:'SUCHE ÄNDERN',label:'Aktie prüfen',placeholder:'Unternehmensname oder Ticker (z. B. Microsoft, MSFT)',button:'AKTIE PRÜFEN →',search:'Unternehmen und Börsen werden gesucht…',empty:'Keine passende Notierung gefunden. Bitte vollständigen Firmennamen oder Ticker versuchen.',error:'Die Aktiensuche ist vorübergehend nicht verfügbar. Bitte erneut versuchen.',choose:'Passendes Unternehmen und Börse auswählen:',direct:'Ausgewählte Aktie wird geöffnet…',unknown:'Börse nicht bestätigt. Andere Notierung wählen oder BÖRSE:TICKER eingeben.'},
+    es: {edit:'CAMBIAR BÚSQUEDA',label:'Consultar una acción',placeholder:'Nombre de empresa o ticker (p. ej., Microsoft, MSFT)',button:'CONSULTAR ACCIÓN →',search:'Buscando empresas y bolsas…',empty:'No se encontró una cotización. Prueba el nombre completo o el ticker.',error:'El servicio de búsqueda no está disponible temporalmente. Inténtalo de nuevo.',choose:'Elige la empresa y la bolsa correctas:',direct:'Abriendo la acción seleccionada…',unknown:'Bolsa no confirmada. Elige otra cotización o introduce BOLSA:TICKER.'},
+    ar: {edit:'تغيير البحث',label:'ابحث عن سهم',placeholder:'اسم الشركة أو رمز السهم',button:'ابحث عن السهم ←',search:'جارٍ البحث عن الشركات والبورصات…',empty:'لم يتم العثور على إدراج مطابق. جرّب اسم الشركة الكامل أو رمز السهم.',error:'خدمة البحث غير متاحة مؤقتاً. حاول مرة أخرى.',choose:'اختر الشركة والبورصة الصحيحتين:',direct:'جارٍ فتح السهم المحدد…',unknown:'لم يتم تأكيد البورصة. اختر إدراجاً آخر أو أدخل EXCHANGE:TICKER.'}
   };
   var t = messages[language] || messages.en;
 
@@ -289,6 +289,21 @@
     window.location.assign(target.toString());
   }
 
+  function addChangeSearch(form, status) {
+    if (!status || status.querySelector('.sp-stock-search-edit')) return;
+    var input = form.querySelector('input[type="search"],input[name="company"],input');
+    var edit = document.createElement('button');
+    edit.type = 'button';
+    edit.className = 'sp-stock-search-edit';
+    edit.textContent = t.edit || 'CHANGE SEARCH';
+    edit.style.cssText = 'display:inline-flex;align-items:center;justify-content:center;min-height:34px;margin-top:8px;padding:7px 11px;border:1px solid currentColor;border-radius:7px;background:transparent;color:inherit;font:800 11px Arial,sans-serif;cursor:pointer';
+    edit.addEventListener('click', function () {
+      status.replaceChildren();
+      if (input) { input.focus(); input.select(); }
+    });
+    status.appendChild(edit);
+  }
+
   function showMatches(items, form, status) {
     var wrap = document.createElement('div');
     wrap.className = 'sp-stock-search-matches';
@@ -305,6 +320,7 @@
       wrap.appendChild(choice);
     });
     status.replaceChildren(wrap);
+    addChangeSearch(form, status);
   }
 
   document.addEventListener('submit', function (event) {
@@ -320,7 +336,9 @@
     prepareFormLayout(form);
     status = form.querySelector('[role="status"]');
     var query = input.value.trim();
-    if (query.length < 1) return;
+    if (query.length < 1) { input.focus(); return; }
+    if (form.dataset.spSearchPending === 'true') return;
+    form.dataset.spSearchPending = 'true';
     if (button) button.disabled = true;
     status.textContent = t.search;
     var explicit = query.indexOf(':') > 0;
@@ -337,16 +355,29 @@
         var rankedItems = supportedMatches(matches, query, alias);
         if (!rankedItems.length) {
           status.textContent = t.empty;
+          addChangeSearch(form, status);
           return;
         }
         showMatches(rankedItems, form, status);
       } catch (error) {
         if (alias.length) { var fallback = supportedMatches([], query, alias); if (fallback.length) { showMatches(fallback, form, status); return; } }
         status.textContent = (error && error.message) || t.error;
+        addChangeSearch(form, status);
       } finally {
+        form.dataset.spSearchPending = 'false';
         if (button) button.disabled = false;
       }
     })();
+  }, true);
+
+  document.addEventListener('keydown', function (event) {
+    if (event.key !== 'Escape') return;
+    var form = formFor(event.target);
+    if (!form) return;
+    var input = form.querySelector('input[type="search"],input[name="company"],input');
+    var status = form.querySelector('[role="status"]');
+    if (status) status.replaceChildren();
+    if (input) { input.focus(); input.select(); }
   }, true);
 
   function initializeSearchForms() {
