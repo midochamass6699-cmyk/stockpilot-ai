@@ -5731,6 +5731,44 @@ html body .topbar .language-switch a:focus-visible {
 </style>
 
 <div style="max-width:1180px;margin:24px auto;padding:12px 18px;text-align:center"><a href="/es/intercambio-expertos.html" style="font-weight:800;text-decoration:none">Intercambio de Expertos ↗</a></div>
+<script src="/assets/stockpilot-symbol-search.js?v=20261201-search-layout-v6"></script>
+
+<script id="stockpilot-search-keyboard-recovery">
+(function(){
+ var lang=(document.documentElement.lang||'en').toLowerCase().slice(0,2);
+ var editLabel={fr:'MODIFIER LA RECHERCHE',es:'CAMBIAR BÚSQUEDA',de:'SUCHE ÄNDERN'}[lang]||'CHANGE SEARCH';
+ document.addEventListener('keydown',function(event){
+  var target=event.target;
+  if(!target||!target.matches)return;
+  if(event.key==='Enter'&&target.matches('#sp-terminal-symbol,#sp-terminal-compare')){
+   // Keep Enter from submitting any surrounding form or navigating away.
+   // The terminal's existing handler still loads the requested chart.
+   event.preventDefault();
+   return;
+  }
+  if(event.key==='Escape'&&target.matches('#sp-terminal-symbol,#sp-terminal-compare')){
+   event.preventDefault();
+   var symbol=document.getElementById('sp-terminal-symbol');
+   var compare=document.getElementById('sp-terminal-compare');
+   if(target===compare&&compare)compare.value='';
+   if(symbol){symbol.focus();symbol.select();}
+  }
+ },true);
+ // Keep the stock query easy to recover after a typo or an accidental Enter.
+ document.querySelectorAll('#tf-company-quick-form input[type="search"],#tf-fr-company-form input[type="search"],#stock-check-entry input[type="search"]').forEach(function(input){
+  input.setAttribute('enterkeyhint','search');
+  input.addEventListener('keydown',function(event){
+   if(event.key==='Escape'){
+    var form=input.closest('form');
+    var status=form&&form.querySelector('[role="status"]');
+    if(status)status.replaceChildren();
+    input.focus();input.select();
+   }
+  });
+ });
+})();
+</script>
+
 </body>
 </html>
 
