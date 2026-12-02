@@ -8125,6 +8125,39 @@ html body header.topbar::after{
  #sp-stock-of-day .sp-ca-market-chart iframe{height:210px!important;min-height:210px!important}
 }
 </style>
+
+<style id="tf-ca-market-glance-wide-rectangle-v1">
+/* Canada English: remove the extra Growth Sectors button and give Market at a Glance a wider right-hand footprint. */
+@media (min-width: 1051px) {
+  #live-trading-desk .trading-desk-header{
+    display:grid!important;
+    grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr)!important;
+    align-items:stretch!important;
+    gap:22px!important;
+  }
+  #live-trading-desk .trading-desk-header>div:first-child{
+    width:100%!important;max-width:none!important;min-width:0!important;flex:none!important;
+  }
+  #live-trading-desk .trading-desk-side-stack{
+    display:flex!important;flex-direction:column!important;
+    width:100%!important;max-width:none!important;min-width:0!important;
+    flex:none!important;align-self:stretch!important;box-sizing:border-box!important;
+  }
+  #live-trading-desk .tf-ca-header-market-card{
+    width:100%!important;max-width:none!important;min-width:0!important;
+    min-height:340px!important;margin:0!important;
+    grid-template-columns:minmax(0,.62fr) minmax(0,1.38fr)!important;
+  }
+  #live-trading-desk .tf-ca-header-market-chart{min-height:300px!important}
+}
+#live-trading-desk .tf-company-quick-form>.tf-check-growth,
+#live-trading-desk .tf-company-quick-form .tf-check-growth{display:none!important}
+@media (min-width:761px) and (max-width:1050px){
+  #live-trading-desk .trading-desk-header{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:16px!important}
+  #live-trading-desk .trading-desk-side-stack{width:100%!important;max-width:none!important;min-width:0!important}
+  #live-trading-desk .tf-ca-header-market-card{width:100%!important;max-width:none!important}
+}
+</style>
 </body>
 </html>
 )?'TSX':'NASDAQ');
