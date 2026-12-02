@@ -10235,24 +10235,6 @@ header{margin-bottom:0!important}
  #sp-stock-of-day .sp-ca-market-chart iframe{min-height:190px!important}
 }
 </style>
-<div id="sp-stock-of-day" role="region" aria-label="Canadian market overview">
- <div class="sp-ca-market-intro">
-  <span class="sp-ca-market-kicker">CANADIAN MARKET OVERVIEW</span>
-  <h2 class="sp-ca-market-title">Market at a Glance</h2>
-  <p class="sp-ca-market-desc"><strong>S&amp;P/TSX Composite Index</strong> — a broad benchmark representing more than 200 companies listed in Canada.</p>
-  <p class="sp-ca-market-companies">Major constituents include RBC, TD, Shopify, BMO, Enbridge and Canadian Natural Resources.</p>
-  <div class="sp-ca-market-links">
-   <a href="https://www.spglobal.com/spdji/en/indices/equity/sp-tsx-composite-index/" target="_blank" rel="noopener noreferrer">Index details &amp; constituents</a>
-   <a href="https://www.tradingview.com/symbols/TSX-TSX/" target="_blank" rel="noopener noreferrer">Open full chart</a>
-  </div>
-  <span style="color:#a9bfd5;font-size:9px;line-height:1.35">Chart supplied by TradingView. Quote availability and delay depend on exchange data permissions.</span>
- </div>
- <div class="sp-ca-market-chart" aria-label="Interactive S&amp;P/TSX Composite Index chart">
-  <iframe title="Interactive S&amp;P/TSX Composite Index chart by TradingView" src="https://www.tradingview.com/widgetembed/?frameElementId=sp_tsx_composite&amp;symbol=TSX%3ATSX&amp;interval=D&amp;hidesidetoolbar=1&amp;symboledit=0&amp;saveimage=0&amp;toolbarbg=07182b&amp;studies=%5B%5D&amp;theme=dark&amp;style=1&amp;timezone=America%2FToronto&amp;withdateranges=1&amp;hideideas=1&amp;hidevolume=1&amp;locale=en" loading="lazy" allowtransparency="true" allowfullscreen></iframe>
- </div>
-</div>
-
-
 <style id="sp-global-readability-update">
 /* Global readability pass: keep the compact design, make important copy easier to read. */
 body{font-size:16px}
@@ -10603,7 +10585,6 @@ var sc_security="58d29d99";
  const arrangeMarketSquares=()=>{
   const desk=document.getElementById('live-trading-desk');
   const header=desk&&desk.querySelector('.trading-desk-header');
-  const stock=document.getElementById('sp-stock-of-day');
   const terminal=document.getElementById('market-terminal');
   const grid=desk&&desk.querySelector('.tf-two-panel-grid');
   const marketLists=grid&&grid.querySelector('.tf-market-collection');
@@ -10615,9 +10596,6 @@ var sc_security="58d29d99";
    target.innerHTML='<strong>YOUR MARKET PIT STOP</strong><span>Your Market Pit Stop — Where Real Data Fuels Better Insights.</span>';
    header.appendChild(target);
   }
-  const actions=desk&&desk.querySelector('.tf-welcome-actions');
-  const checkForm=actions&&actions.querySelector('.tf-company-quick-form');
-  if(stock&&actions&&checkForm&&!actions.contains(stock)){stock.classList.add('in-market-tagline');checkForm.insertAdjacentElement('afterend',stock);}
   /* Keep two equal side-by-side squares: stacked stock lists on the left, terminal inside the right column. */
   if(grid&&marketLists&&terminal&&terminalColumn){
    if(marketLists.parentNode!==grid)grid.insertBefore(marketLists,grid.firstChild);
@@ -11769,7 +11747,7 @@ html body .topbar .language-switch a:focus-visible {
 /* Restore the original two-column welcome composition: Check Any Stock left, Pit Stop + market overview right. */
 #live-trading-desk .trading-desk-header{
  display:grid!important;
- grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr)!important;
+ grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr)!important;
  align-items:start!important;justify-content:stretch!important;gap:22px!important;
 }
 #live-trading-desk .trading-desk-header>div:first-child{
@@ -11819,6 +11797,13 @@ html body .topbar .language-switch a:focus-visible {
  #live-trading-desk .tf-ca-header-market-card{grid-template-columns:minmax(0,1fr)!important;grid-template-areas:"copy" "chart"!important;min-height:0!important;padding:13px!important}
  #live-trading-desk .tf-ca-header-market-chart{height:220px!important;min-height:220px!important}
 }
+
+/* Keep the overview aligned with Check Any Stock and restore comfortable card spacing. */
+#live-trading-desk .tf-ca-header-market-card{width:100%!important;max-width:none!important;margin:0!important}
+#live-trading-desk .tf-market-collection .trading-desk-grid{gap:14px!important}
+#live-trading-desk .tf-market-collection .trading-panel{margin:0!important}
+#live-trading-desk .tf-two-panel-grid{column-gap:18px!important;row-gap:18px!important}
+#main-picks,#penny-picks,#crypto-picks{margin-top:26px!important;margin-bottom:26px!important}
 </style>
 
 </body>
