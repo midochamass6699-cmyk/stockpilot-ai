@@ -3620,23 +3620,19 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
 <p class="trading-desk-intro">Hand-Picked Stock Picks · Detailed Analysis · Market Reports · Market Insights</p>
 </div>
 <div class="trading-desk-side-stack">
-<div class="trading-desk-tagline"><strong>YOUR MARKET PIT STOP</strong>Your Market Pit Stop — Where Real Data Fuels Better Insights.</div>
-<aside class="tf-growth-feature-card" aria-label="Growth sectors and themes">
-  <div class="tf-growth-feature-kicker">THE NEXT WAVES OF INNOVATION</div>
-  <a class="tf-growth-feature-heading" href="/growth-sectors/">Explore Growth Sectors <span aria-hidden="true">↗</span></a>
-  <p>Discover the industries building tomorrow’s economy and the technologies driving their expansion.</p>
-  <div class="tf-growth-feature-grid">
-    <a href="/growth-sectors/#ai-chips"><strong>AI &amp; Semiconductors</strong><small>AI chips, GPUs and advanced computing</small></a>
-    <a href="/growth-sectors/#data-centres"><strong>Data Centres</strong><small>Cloud infrastructure and digital capacity</small></a>
-    <a href="/growth-sectors/#energy"><strong>Energy &amp; Power Grids</strong><small>Electricity demand and grid modernization</small></a>
-    <a href="/growth-sectors/#cooling"><strong>Cooling Systems</strong><small>Thermal management for high-density computing</small></a>
-    <a href="/growth-sectors/#networking"><strong>Networking</strong><small>Connectivity, optical links and network hardware</small></a>
-    <a href="/growth-sectors/#robotics"><strong>Robotics &amp; Automation</strong><small>Industrial automation and intelligent machines</small></a>
-    <a href="/growth-sectors/#biotechnology"><strong>Biotechnology</strong><small>Life-science research and new therapies</small></a>
-    <a href="/growth-sectors/#ai-platforms"><strong>AI Platforms</strong><small>Software, models and AI applications</small></a>
-  </div>
-  <a class="tf-growth-feature-footer" href="/growth-sectors/">VIEW ALL 8 GROWTH THEMES →</a>
-</aside>
+<section class="tf-ca-header-market-card" aria-label="Canadian market overview">
+ <div class="tf-ca-header-market-copy">
+  <span class="tf-ca-header-market-kicker">CANADIAN MARKET OVERVIEW</span>
+  <h2>Market at a Glance</h2>
+  <p><strong>S&amp;P/TSX Composite Index</strong> — a broad benchmark of the Canadian equity market, representing companies across major industries.</p>
+  <p class="tf-ca-header-market-note">Banks · Energy · Materials · Industrials · Technology</p>
+  <a href="https://www.spglobal.com/spdji/en/indices/equity/sp-tsx-composite-index/" target="_blank" rel="noopener noreferrer">Index details &amp; constituents ↗</a>
+  <small>Interactive chart by TradingView. Quotes may be delayed depending on exchange data permissions.</small>
+ </div>
+ <div class="tf-ca-header-market-chart" aria-label="Interactive S&amp;P/TSX Composite chart">
+  <iframe title="S&amp;P/TSX Composite interactive chart" src="https://www.tradingview.com/widgetembed/?symbol=TSX%3ATSX&amp;interval=D&amp;theme=dark&amp;style=1&amp;timezone=America%2FToronto&amp;hide_top_toolbar=1&amp;hide_side_toolbar=1&amp;hide_legend=0&amp;hide_volume=1&amp;allow_symbol_change=0&amp;saveimage=0&amp;withdateranges=0&amp;hideideas=1&amp;locale=en" loading="lazy" referrerpolicy="origin" allowtransparency="true" allowfullscreen></iframe>
+ </div>
+</section>
 </div>
   </div>
 
@@ -11764,6 +11760,44 @@ html body .topbar .language-switch a:focus-visible {
   #live-trading-desk .tf-welcome-actions > #sp-stock-of-day.in-market-tagline .sp-ca-market-chart iframe{
     position:absolute!important;height:155px!important;min-height:155px!important;
   }
+}
+</style>
+
+
+<style id="tf-canada-header-market-overview-expanded-v1">
+/* Replace the Market Pit Stop + Growth Sectors sidebar card with a larger TSX overview in that same header slot. */
+#live-trading-desk .trading-desk-header{align-items:stretch!important;gap:22px!important}
+#live-trading-desk .trading-desk-header>div:first-child{flex:1 1 48%!important;min-width:0!important}
+#live-trading-desk .trading-desk-side-stack{
+ display:flex!important;flex:1 1 52%!important;width:auto!important;max-width:none!important;min-width:0!important;
+ flex-direction:column!important;align-self:stretch!important;gap:0!important;
+}
+#live-trading-desk .tf-ca-header-market-card{
+ display:grid!important;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr)!important;
+ grid-template-areas:"copy chart"!important;align-items:stretch!important;gap:13px!important;
+ width:100%!important;min-width:0!important;min-height:330px!important;height:100%!important;
+ box-sizing:border-box!important;padding:15px!important;overflow:hidden!important;
+ border:1px solid #294664!important;border-top:4px solid #4b9de5!important;border-radius:15px!important;
+ background:linear-gradient(145deg,#07182b 0%,#102b49 65%,#143b5b 100%)!important;
+ color:#f4f8fc!important;box-shadow:0 10px 24px rgba(7,24,43,.16)!important;
+}
+#live-trading-desk .tf-ca-header-market-copy{grid-area:copy;display:flex!important;flex-direction:column!important;justify-content:center!important;align-items:flex-start!important;gap:9px!important;min-width:0!important}
+#live-trading-desk .tf-ca-header-market-kicker{color:#9fc8eb!important;font-size:9px!important;font-weight:900!important;letter-spacing:.12em!important}
+#live-trading-desk .tf-ca-header-market-copy h2{margin:0!important;color:#fff!important;font-size:clamp(18px,1.7vw,25px)!important;line-height:1.15!important}
+#live-trading-desk .tf-ca-header-market-copy p{margin:0!important;color:#e1ebf5!important;font-size:12px!important;line-height:1.45!important}
+#live-trading-desk .tf-ca-header-market-copy .tf-ca-header-market-note{color:#b9cde0!important;font-size:11px!important}
+#live-trading-desk .tf-ca-header-market-copy a{color:#9ed5ff!important;font-size:11px!important;font-weight:850!important;text-decoration:underline!important}
+#live-trading-desk .tf-ca-header-market-copy small{color:#a9bfd5!important;font-size:9px!important;line-height:1.35!important}
+#live-trading-desk .tf-ca-header-market-chart{grid-area:chart;position:relative!important;display:block!important;width:100%!important;height:100%!important;min-width:0!important;min-height:290px!important;overflow:hidden!important;border:1px solid #ffffff2b!important;border-radius:10px!important;background:#07182b!important}
+#live-trading-desk .tf-ca-header-market-chart iframe{position:absolute!important;inset:0!important;display:block!important;width:100%!important;height:100%!important;min-width:0!important;min-height:0!important;border:0!important}
+@media(max-width:900px){
+ #live-trading-desk .trading-desk-header{display:flex!important;flex-direction:column!important;align-items:stretch!important}
+ #live-trading-desk .trading-desk-header>div:first-child,#live-trading-desk .trading-desk-side-stack{width:100%!important;max-width:none!important;min-width:0!important;flex:1 1 auto!important}
+ #live-trading-desk .tf-ca-header-market-card{min-height:300px!important}
+}
+@media(max-width:600px){
+ #live-trading-desk .tf-ca-header-market-card{grid-template-columns:minmax(0,1fr)!important;grid-template-areas:"copy" "chart"!important;height:auto!important;min-height:0!important;padding:13px!important}
+ #live-trading-desk .tf-ca-header-market-chart{height:220px!important;min-height:220px!important}
 }
 </style>
 
