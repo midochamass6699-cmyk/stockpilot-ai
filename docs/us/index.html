@@ -3186,7 +3186,34 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
    <a class="tf-us-market-link" href="https://www.spglobal.com/spdji/en/indices/equity/sp-500/" target="_blank" rel="noopener noreferrer">Official index details &amp; constituents ↗</a>
   </div>
   <div class="tf-us-market-chart" aria-label="Interactive S&amp;P 500 index chart">
-   <iframe title="Interactive S&amp;P 500 index chart by TradingView" src="https://www.tradingview.com/widgetembed/?frameElementId=tf_us_sp500&amp;symbol=SP%3ASPX&amp;interval=D&amp;hidesidetoolbar=1&amp;symboledit=0&amp;saveimage=0&amp;toolbarbg=07182b&amp;studies=%5B%5D&amp;theme=dark&amp;style=1&amp;timezone=America%2FNew_York&amp;withdateranges=1&amp;hideideas=1&amp;hidevolume=1&amp;locale=en" loading="lazy" allowtransparency="true" allowfullscreen></iframe>
+   <div class="tradingview-widget-container" style="height:100%;width:100%">
+    <div class="tradingview-widget-container__widget" style="height:100%;width:100%"></div>
+    <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
+    {
+      "autosize": true,
+      "symbol": "SP:SPX",
+      "interval": "D",
+      "timezone": "America/New_York",
+      "theme": "dark",
+      "style": "1",
+      "locale": "en",
+      "backgroundColor": "#07182b",
+      "gridColor": "rgba(255,255,255,0.06)",
+      "hide_top_toolbar": false,
+      "hide_side_toolbar": true,
+      "hide_legend": false,
+      "hide_volume": true,
+      "allow_symbol_change": false,
+      "withdateranges": true,
+      "details": false,
+      "hotlist": false,
+      "calendar": false,
+      "save_image": false,
+      "compareSymbols": [],
+      "studies": []
+    }
+    </script>
+   </div>
   </div>
   <span class="tf-us-market-disclaimer">Chart by TradingView. Data availability and any quote delay depend on the exchange and data permissions.</span>
  </section>
@@ -10097,7 +10124,9 @@ html body .topbar .language-switch a:focus-visible {
 #live-trading-desk .tf-us-market-note{margin:0!important;color:#b9cde0!important;font-size:9px!important;line-height:1.35!important}
 #live-trading-desk .tf-us-market-link{display:inline-block!important;color:#9ed5ff!important;font-size:9px!important;font-weight:850!important;text-decoration:underline!important}
 #live-trading-desk .tf-us-market-chart{flex:1 1 auto!important;min-width:0!important;min-height:180px!important;height:190px!important;border:1px solid #ffffff2b!important;border-radius:9px!important;overflow:hidden!important;background:#07182b!important}
-#live-trading-desk .tf-us-market-chart iframe{display:block!important;width:100%!important;height:100%!important;min-height:180px!important;border:0!important}
+#live-trading-desk .tf-us-market-chart .tradingview-widget-container,
+#live-trading-desk .tf-us-market-chart .tradingview-widget-container__widget{display:block!important;width:100%!important;height:100%!important;min-height:180px!important}
+#live-trading-desk .tf-us-market-chart .tradingview-widget-container iframe{display:block!important;width:100%!important;height:100%!important;min-height:180px!important;border:0!important}
 #live-trading-desk .tf-us-market-disclaimer{display:block!important;color:#a9bfd5!important;font-size:8px!important;line-height:1.3!important}
 @media(min-width:761px) and (max-width:1250px){
  #live-trading-desk .tf-us-market-card{min-height:300px!important}
@@ -10107,7 +10136,9 @@ html body .topbar .language-switch a:focus-visible {
  #live-trading-desk .tf-us-growth-panel{width:100%!important}
  #live-trading-desk .tf-us-market-card{height:auto!important;min-height:0!important;padding:14px!important}
  #live-trading-desk .tf-us-market-chart{flex:none!important;height:205px!important;min-height:205px!important}
- #live-trading-desk .tf-us-market-chart iframe{height:205px!important;min-height:205px!important}
+ #live-trading-desk .tf-us-market-chart .tradingview-widget-container,
+ #live-trading-desk .tf-us-market-chart .tradingview-widget-container__widget,
+ #live-trading-desk .tf-us-market-chart .tradingview-widget-container iframe{height:205px!important;min-height:205px!important}
 }
 </style>
 </body>
