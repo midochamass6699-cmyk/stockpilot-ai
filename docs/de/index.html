@@ -9842,6 +9842,40 @@ html body .topbar .language-switch a:focus-visible {
 })();
 </script>
 
+<style id="tf-germany-market-focus-style">
+ #tf-germany-market-focus{box-sizing:border-box;width:100%;margin:10px 0 0;padding:13px;border:1px solid #294664;border-top:3px solid #D6AD55;border-radius:10px;background:linear-gradient(145deg,#07182B,#102B49);color:#F1F5FB;box-shadow:0 8px 22px rgba(0,0,0,.16)}
+ #tf-germany-market-focus .tf-gmf-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:7px}
+ #tf-germany-market-focus h2{margin:0;color:#fff;font-size:15px;line-height:1.25;font-weight:900}
+ #tf-germany-market-focus .tf-gmf-kicker{color:#F2C94C;font-size:9px;font-weight:900;letter-spacing:.12em;text-transform:uppercase}
+ #tf-germany-market-focus p{margin:5px 0 9px;color:#C4D2E1;font-size:11px;line-height:1.45}
+ #tf-germany-market-focus .tf-gmf-chart{display:block;width:100%;height:150px;border:0;border-radius:7px;background:#071426}
+ #tf-germany-market-focus .tf-gmf-links{display:flex;flex-wrap:wrap;gap:7px;margin-top:9px}
+ #tf-germany-market-focus .tf-gmf-links a{display:inline-flex;align-items:center;justify-content:center;padding:7px 9px;border:1px solid #49627e;border-radius:7px;color:#F5D77C;background:#102943;font-size:10px;font-weight:850;text-decoration:none}
+ #tf-germany-market-focus .tf-gmf-note{display:block;margin-top:7px;color:#9FB4CA;font-size:9px;line-height:1.4}
+ @media(max-width:760px){#tf-germany-market-focus{margin-top:9px;padding:12px}#tf-germany-market-focus h2{font-size:14px}#tf-germany-market-focus .tf-gmf-chart{height:135px}}
+</style>
+<script id="tf-germany-market-focus-placement">
+(function(){
+ const addGermanyFocus=()=>{
+  const stock=document.getElementById('sp-stock-of-day');
+  if(!stock)return;
+  const host=stock.parentElement;
+  if(!host || host.classList.contains('tf-mobile-priority-stack'))return;
+  let panel=document.getElementById('tf-germany-market-focus');
+  if(!panel){
+   panel=document.createElement('section');
+   panel.id='tf-germany-market-focus';
+   panel.setAttribute('aria-labelledby','tf-gmf-title');
+   panel.innerHTML='<div class="tf-gmf-head"><span class="tf-gmf-kicker">DEUTSCHER AKTIENMARKT</span><span aria-hidden="true">🇩🇪</span></div><h2 id="tf-gmf-title">Deutschland im Fokus</h2><p>Verfolgen Sie den DAX 40 mit einem interaktiven Chart und entdecken Sie die Unternehmen des deutschen Leitindex.</p><iframe class="tf-gmf-chart" title="DAX 40 Indexchart von TradingView" loading="lazy" referrerpolicy="origin" src="https://www.tradingview.com/widgetembed/?symbol=XETR%3ADAX&interval=D&hidesidetoolbar=1&symboledit=0&saveimage=0&toolbarbg=07182B&theme=dark&style=1&timezone=Europe%2FBerlin&withdateranges=0&hideideas=1&locale=de_DE"></iframe><div class="tf-gmf-links"><a href="https://www.tradingview.com/symbols/XETR-DAX/components/" target="_blank" rel="noopener noreferrer">DAX-40-Unternehmen ansehen ↗</a><a href="https://live.deutsche-boerse.com/en/indices" target="_blank" rel="noopener noreferrer">Deutsche Börse ↗</a></div><small class="tf-gmf-note">Chartdaten von TradingView; Kurse können je nach Börse und Datenberechtigung verzögert sein. Indexinformationen: Deutsche Börse.</small>';
+  }
+  if(stock.nextElementSibling!==panel)stock.insertAdjacentElement('afterend',panel);
+ };
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',addGermanyFocus,{once:true});else addGermanyFocus();
+ window.addEventListener('load',addGermanyFocus,{once:true});
+ setTimeout(addGermanyFocus,350);
+})();
+</script>
+
 <style id="technofront-stacked-market-categories-v3">
 /* One market-list column: stocks first, penny stocks second, crypto third. */
 .live-trading-desk .trading-desk-grid,
