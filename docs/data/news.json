@@ -1,8 +1,10 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-02T03:50:04.059092+00:00",
-  "updated_sections": [],
+  "fetched_at": "2026-12-02T05:59:26.280988+00:00",
+  "updated_sections": [
+    "crypto"
+  ],
   "sections": {
     "markets": [
       {
@@ -108,87 +110,87 @@
     ],
     "crypto": [
       {
-        "title": "Binance plans cross - border transfers in select African markets – Ghanamma . com",
-        "url": "https://www.ghanamma.com/2026/12/01/binance-plans-cross-border-transfers-in-select-african-markets/",
-        "source": "ghanamma.com",
-        "published": "20261201T223000Z",
+        "title": "Nevis Weighs $1 Billion Development Deal Amid Debate – NaturalNews . com",
+        "url": "https://www.naturalnews.com/2026-12-01-nevis-island-weighs-development-amid-debate.html",
+        "source": "naturalnews.com",
+        "published": "20261202T053000Z",
         "language": "English"
       },
       {
-        "title": "Chip stocks shine Tuesday , 10 - year Treasuries move above 5 %",
-        "url": "http://www.asiabulletin.com/news/279478004/chip-stocks-shine-tuesday-10-year-treasuries-move-above-5",
-        "source": "asiabulletin.com",
-        "published": "20261201T223000Z",
+        "title": "World Liberty - Linked Dolomite Pool Drained as WLFI Tumbles , USD1 Briefly Loses Peg – NaturalNews . com",
+        "url": "https://www.naturalnews.com/2026-12-01-world-liberty-linked-dolomite-pool-drained-wlfi-tumbles.html",
+        "source": "naturalnews.com",
+        "published": "20261202T053000Z",
         "language": "English"
       },
       {
-        "title": "Police warn about impersonation scam",
-        "url": "https://www.chathamdailynews.ca/news/police-warn-about-impersonation-scam/",
-        "source": "chathamdailynews.ca",
-        "published": "20261201T223000Z",
+        "title": "CZR Exchange Plans Full Website and Mobile App Redesign for 2027 After Expanding Beyond Trading in 2026",
+        "url": "http://www.singaporestar.com/news/279478300/czr-exchange-plans-full-website-and-mobile-app-redesign-for-2027-after-expanding-beyond-trading-in-2026",
+        "source": "singaporestar.com",
+        "published": "20261202T043000Z",
         "language": "English"
       },
       {
-        "title": "BingX VIP Launches Exclusive 2026 Year - End Gift Initiative",
-        "url": "https://www.prnewswire.com/news-releases/bingx-vip-launches-exclusive-2026-year-end-gift-initiative-302954574.html",
-        "source": "prnewswire.com",
-        "published": "20261201T223000Z",
+        "title": "Legendary investor Warren Buffett dies",
+        "url": "https://www.kedm.org/npr-news/2026-12-01/legendary-investor-warren-buffett-dies",
+        "source": "kedm.org",
+        "published": "20261202T043000Z",
         "language": "English"
       },
       {
-        "title": "Quebec court clears the way for class action against Google over Carney  deepfake  ads",
-        "url": "https://www.cbc.ca/news/canada/montreal/class-action-lawsuit-google-carney-deepfakes-cryptocurrency-9.7443779",
-        "source": "cbc.ca",
-        "published": "20261201T223000Z",
+        "title": "From crypto scams to benami accounts , Adilabad trail of financial fraud",
+        "url": "https://www.thehindu.com/news/cities/Hyderabad/from-crypto-scams-to-benami-accounts-adilabads-trail-of-financial-fraud/article71767694.ece",
+        "source": "thehindu.com",
+        "published": "20261202T040000Z",
         "language": "English"
       },
       {
-        "title": "Reason Annual Webathon",
-        "url": "https://reason.com/webathon/?ip_creative_slot=ad&ip_creative_name=top_banner&ip_promotion_name=webathon_2026&ip_item_name=donation&ip_promotion_id=d0001&rfr=d0001",
-        "source": "reason.com",
-        "published": "20261201T223000Z",
+        "title": "Wilson calls for cryptocurrency kiosk ban « The VW independent",
+        "url": "https://thevwindependent.com/news/2026/12/01/wilson-calls-for-cryptocurrency-kiosk-ban/",
+        "source": "thevwindependent.com",
+        "published": "20261202T040000Z",
         "language": "English"
       },
       {
-        "title": "Wall Street ends higher as bruised AI trade steadies",
-        "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/wall-street-ends-higher-bruised-ai-trade-steadies",
-        "source": "businesstimes.com.sg",
-        "published": "20261201T223000Z",
-        "language": "English"
-      },
-      {
-        "title": "How New CFTC Leadership Could Shape US Crypto Policy",
-        "url": "https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation",
+        "title": "Legendary Investor Warren Buffett Dies at 96",
+        "url": "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96",
         "source": "cointelegraph.com",
-        "published": "20261201T223000Z",
+        "published": "20261202T033000Z",
         "language": "English"
       },
       {
-        "title": "Cypherpunk Acquires Tennessee Zcash Mining Facility",
-        "url": "https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal",
-        "source": "cointelegraph.com",
-        "published": "20261201T223000Z",
+        "title": "Plan to strike Trump where he lives unveiled to Dems",
+        "url": "https://www.alternet.org/trump-corruption-2678589823/",
+        "source": "alternet.org",
+        "published": "20261202T033000Z",
         "language": "English"
       },
       {
-        "title": "U . S . stocks kick off December with solid gains , Nasdaq jumps 321 points",
-        "url": "http://www.calcuttanews.net/news/279478004/u-s-stocks-kick-off-december-with-solid-gains-nasdaq-jumps-321-points",
-        "source": "calcuttanews.net",
-        "published": "20261201T223000Z",
+        "title": "Bitcoin Rebound Has Yet to Confirm a Broader Trend Reversal , Cloud Says",
+        "url": "https://econotimes.com/Bitcoin-Rebound-Has-Yet-to-Confirm-a-Broader-Trend-Reversal-Cloud-Says-1782420",
+        "source": "econotimes.com",
+        "published": "20261202T033000Z",
         "language": "English"
       },
       {
-        "title": "S & P 500 , Nasdaq hit two - week highs as Nvidia - led AI rebound extends",
-        "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sp-500-nasdaq-hit-two-week-highs-as-nvidia-led-ai-rebound-extends/articleshow/136347950.cms",
-        "source": "economictimes.indiatimes.com",
-        "published": "20261201T213000Z",
+        "title": "Global Affairs breach : 125K files hacked in cyberattack",
+        "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/01/more-than-125000-files-compromised-in-global-affairs-cyberattack-anand/",
+        "source": "bnnbloomberg.ca",
+        "published": "20261202T030000Z",
         "language": "English"
       },
       {
-        "title": "What the USD index invalidated breakout means for gold",
-        "url": "http://www.kitco.com/opinion/2026-12-01/what-usd-indexs-invalidated-breakout-means-gold",
-        "source": "kitco.com",
-        "published": "20261201T213000Z",
+        "title": "Trump Media & Technology ( DJT ) Just Soared 15 % After This Multi - Million - Dollar Move",
+        "url": "https://www.insidermonkey.com/news/trump-media-technology-djt-just-soared-15-after-this-multi-million-dollar-move-1872947/",
+        "source": "insidermonkey.com",
+        "published": "20261202T030000Z",
+        "language": "English"
+      },
+      {
+        "title": "Johnson City new planning director to take new approach to data center rules",
+        "url": "https://wcyb.com/news/local/johnson-citys-new-planning-director-to-take-new-approach-to-data-center-rules",
+        "source": "wcyb.com",
+        "published": "20261202T030000Z",
         "language": "English"
       }
     ]
