@@ -11666,6 +11666,56 @@ html body .topbar .language-switch a:focus-visible {
  #sp-stock-of-day.in-market-tagline .sp-ca-market-chart iframe{height:160px!important;min-height:160px!important}
 }
 </style>
+<style id="sp-canada-market-card-compact-slot-final">
+/* Keep Market at a Glance in the original Stock of the Day second-column slot. */
+#live-trading-desk .tf-welcome-actions{
+ display:grid!important;
+ grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr)!important;
+ align-items:stretch!important;
+}
+#live-trading-desk .tf-welcome-actions>#sp-stock-of-day.in-market-tagline{
+ grid-column:2!important;grid-row:1!important;order:2!important;
+ display:grid!important;
+ grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr)!important;
+ grid-template-areas:"intro chart"!important;
+ align-self:stretch!important;justify-self:stretch!important;
+ width:100%!important;max-width:100%!important;min-width:0!important;
+ height:205px!important;min-height:205px!important;max-height:205px!important;
+ margin:0!important;padding:9px!important;gap:8px!important;
+ box-sizing:border-box!important;overflow:hidden!important;
+ border-radius:12px!important;
+}
+#live-trading-desk .tf-welcome-actions>#sp-stock-of-day.in-market-tagline .sp-ca-market-intro{
+ grid-area:intro!important;display:flex!important;flex-direction:column!important;
+ justify-content:center!important;align-items:flex-start!important;
+ min-width:0!important;gap:4px!important;overflow:hidden!important;
+}
+#live-trading-desk .tf-welcome-actions>#sp-stock-of-day.in-market-tagline .sp-ca-market-kicker{font-size:7px!important;line-height:1.15!important}
+#live-trading-desk .tf-welcome-actions>#sp-stock-of-day.in-market-tagline .sp-ca-market-title{font-size:14px!important;line-height:1.1!important;margin:0!important}
+#live-trading-desk .tf-welcome-actions>#sp-stock-of-day.in-market-tagline .sp-ca-market-desc{font-size:9px!important;line-height:1.25!important;margin:0!important}
+#live-trading-desk .tf-welcome-actions>#sp-stock-of-day.in-market-tagline .sp-ca-market-companies{font-size:8px!important;line-height:1.2!important;margin:0!important}
+#live-trading-desk .tf-welcome-actions>#sp-stock-of-day.in-market-tagline .sp-ca-market-links{display:flex!important;flex-direction:column!important;gap:3px!important}
+#live-trading-desk .tf-welcome-actions>#sp-stock-of-day.in-market-tagline .sp-ca-market-links a{font-size:8px!important;line-height:1.15!important}
+#live-trading-desk .tf-welcome-actions>#sp-stock-of-day.in-market-tagline .sp-ca-market-intro>span:last-child{font-size:7px!important;line-height:1.15!important}
+#live-trading-desk .tf-welcome-actions>#sp-stock-of-day.in-market-tagline .sp-ca-market-chart{
+ grid-area:chart!important;display:block!important;position:relative!important;
+ width:100%!important;height:100%!important;min-width:0!important;min-height:0!important;overflow:hidden!important;
+}
+#live-trading-desk .tf-welcome-actions>#sp-stock-of-day.in-market-tagline .sp-ca-market-chart iframe{
+ display:block!important;position:absolute!important;inset:0!important;
+ width:100%!important;height:100%!important;min-height:0!important;border:0!important;
+}
+@media(max-width:760px){
+ #live-trading-desk .tf-welcome-actions{display:flex!important;flex-direction:column!important;align-items:stretch!important}
+ #live-trading-desk .tf-welcome-actions>#sp-stock-of-day.in-market-tagline{
+  order:2!important;width:100%!important;height:auto!important;min-height:0!important;max-height:none!important;
+  grid-template-columns:minmax(0,1fr)!important;grid-template-areas:"intro" "chart"!important;
+  padding:11px!important;gap:8px!important;
+ }
+ #live-trading-desk .tf-welcome-actions>#sp-stock-of-day.in-market-tagline .sp-ca-market-chart{height:150px!important;min-height:150px!important}
+ #live-trading-desk .tf-welcome-actions>#sp-stock-of-day.in-market-tagline .sp-ca-market-chart iframe{height:150px!important;min-height:150px!important}
+}
+</style>
 </body>
 </html>
 
@@ -12184,44 +12234,3 @@ html body .topbar .language-switch a:focus-visible {
 })();
 </script>
 
-<style id="sp-canada-market-card-full-width-final">
-/* Final correction: this card is moved beside Check Any Stock by the page script.
-   Give the market overview its own full-width row without moving other page sections. */
-#live-trading-desk .tf-welcome-actions>#sp-stock-of-day.in-market-tagline{
- display:grid!important;
- grid-column:1 / -1!important;
- grid-row:2!important;
- grid-template-columns:minmax(240px,.72fr) minmax(0,1.28fr)!important;
- grid-template-areas:"intro chart"!important;
- width:100%!important;max-width:100%!important;min-width:0!important;
- height:300px!important;min-height:300px!important;max-height:300px!important;
- margin:0!important;padding:16px!important;gap:16px!important;
- box-sizing:border-box!important;overflow:hidden!important;align-items:stretch!important;
-}
-#live-trading-desk .tf-welcome-actions>#sp-stock-of-day.in-market-tagline .sp-ca-market-intro{
- grid-area:intro!important;display:flex!important;flex-direction:column!important;
- justify-content:center!important;align-items:flex-start!important;min-width:0!important;gap:8px!important;
-}
-#live-trading-desk .tf-welcome-actions>#sp-stock-of-day.in-market-tagline .sp-ca-market-chart{
- grid-area:chart!important;display:block!important;position:relative!important;
- width:100%!important;height:100%!important;min-width:0!important;min-height:0!important;
- overflow:hidden!important;
-}
-#live-trading-desk .tf-welcome-actions>#sp-stock-of-day.in-market-tagline .sp-ca-market-chart iframe{
- display:block!important;position:absolute!important;inset:0!important;
- width:100%!important;height:100%!important;min-height:0!important;border:0!important;
-}
-@media(max-width:760px){
- #live-trading-desk .tf-welcome-actions>#sp-stock-of-day.in-market-tagline{
-  grid-column:1!important;grid-row:2!important;
-  grid-template-columns:minmax(0,1fr)!important;grid-template-areas:"intro" "chart"!important;
-  height:auto!important;min-height:0!important;max-height:none!important;padding:14px!important;gap:12px!important;
- }
- #live-trading-desk .tf-welcome-actions>#sp-stock-of-day.in-market-tagline .sp-ca-market-chart{
-  height:210px!important;min-height:210px!important;
- }
- #live-trading-desk .tf-welcome-actions>#sp-stock-of-day.in-market-tagline .sp-ca-market-chart iframe{
-  height:210px!important;min-height:210px!important;
- }
-}
-</style>
