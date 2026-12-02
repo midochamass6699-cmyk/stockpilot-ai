@@ -1,8 +1,9 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-02T15:09:30.789785+00:00",
+  "fetched_at": "2026-12-02T17:26:51.160176+00:00",
   "updated_sections": [
+    "penny",
     "crypto"
   ],
   "sections": {
@@ -94,6 +95,27 @@
     ],
     "penny": [
       {
+        "title": "Eternal , Adani Ports , ICICI Bank lead Nifty pack with up to 33 % gains . Will 2027 be bigger and better for bluechip companies ?",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/eternal-adani-ports-icici-bank-lead-nifty-pack-with-up-to-33-gains-will-2027-be-bigger-and-better-for-bluechip-companies/articleshow/136359800.cms",
+        "source": "economictimes.indiatimes.com",
+        "published": "20261202T063000Z",
+        "language": "English"
+      },
+      {
+        "title": "Swara Baby Products IPO : Dates , anchor investors and brokerage review",
+        "url": "https://www.thehindubusinessline.com/markets/swara-baby-products-ipo-should-investors-subscribe-heres-what-brokerages-recommend/article71767700.ece",
+        "source": "thehindubusinessline.com",
+        "published": "20261202T040000Z",
+        "language": "English"
+      },
+      {
+        "title": "ETMarkets Smart Talk | Financials first , capex next , consumption last : Dheeraj Gaur on India next market leaders",
+        "url": "https://economictimes.indiatimes.com/markets/expert-view/etmarkets-smart-talk-financials-first-capex-next-consumption-last-dheeraj-gaur-on-indias-next-market-leaders/articleshow/136356008.cms",
+        "source": "economictimes.indiatimes.com",
+        "published": "20261202T033000Z",
+        "language": "English"
+      },
+      {
         "title": "Join BioVie Live Investor Webinar : Advancing a First - in - Class Therapeutic Across Parkinson Disease , Long COVID , and Alzheimer Disease",
         "url": "https://www.rutlandherald.com/ap/state/join-biovies-live-investor-webinar-advancing-a-first-in-class-therapeutic-across-parkinsons-disease-long/article_e0d6f37c-29c2-5e97-8d09-ef0207004a9e.html",
         "source": "rutlandherald.com",
@@ -101,9 +123,37 @@
         "language": "English"
       },
       {
+        "title": "10 Best Alcohol Stocks to Buy for 2027 - Insider Monkey",
+        "url": "https://www.insidermonkey.com/news/10-best-alcohol-stocks-to-buy-for-2027-1872890/",
+        "source": "insidermonkey.com",
+        "published": "20261202T033000Z",
+        "language": "English"
+      },
+      {
+        "title": "Sangoma Technologies Corporation Files Management Information Circular Supplement",
+        "url": "https://financialpost.com/press-releases/business-wire/sangoma-technologies-corporation-files-management-information-circular-supplement/",
+        "source": "financialpost.com",
+        "published": "20261202T024500Z",
+        "language": "English"
+      },
+      {
+        "title": "IT growth to be better in FY28 with AI boost , says Nomura",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/it-growth-to-be-better-in-fy28-with-ai-boost-says-nomura/articleshow/136354178.cms",
+        "source": "economictimes.indiatimes.com",
+        "published": "20261202T024500Z",
+        "language": "English"
+      },
+      {
         "title": "RedChip to Host Virtual Investor Conference Showcasing Companies Powering America Defense and Industrial Renaissance on December 9 - 10",
         "url": "http://www.newjerseytelegraph.com/news/279478167/redchip-to-host-virtual-investor-conference-showcasing-companies-powering-america-defense-and-industrial-renaissance-on-december-9-10",
         "source": "newjerseytelegraph.com",
+        "published": "20261202T003000Z",
+        "language": "English"
+      },
+      {
+        "title": "Stock market today : Live updates",
+        "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
+        "source": "cnbc.com",
         "published": "20261202T003000Z",
         "language": "English"
       },
@@ -124,30 +174,9 @@
         "language": "English"
       },
       {
-        "title": "Busy bridge traffic shows importance of Chinese trade to North Korea",
-        "url": "https://www.asiaone.com:443/asia/busy-bridge-traffic-shows-importance-chinese-trade-north-korea",
-        "source": "asiaone.com",
-        "published": "20261202T063000Z",
-        "language": "English"
-      },
-      {
         "title": "BlackRock iShares Bitcoin Trust Leads 10th Straight U . S . Spot Bitcoin ETF Outflow Session",
         "url": "https://econotimes.com/BlackRock-s-iShares-Bitcoin-Trust-Leads-10th-Straight-U-S-Spot-Bitcoin-ETF-Outflow-Session-1782449",
         "source": "econotimes.com",
-        "published": "20261202T063000Z",
-        "language": "English"
-      },
-      {
-        "title": "JPEG Trading Targets $50 Million in Crypto Venture Investments for 2027",
-        "url": "https://econotimes.com/JPEG-Trading-Targets-50-Million-in-Crypto-Venture-Investments-for-2027-1782453",
-        "source": "econotimes.com",
-        "published": "20261202T063000Z",
-        "language": "English"
-      },
-      {
-        "title": "3 Growth Stocks That Will Benefit From Anthropic IPO",
-        "url": "https://www.fool.com/investing/2026/12/02/3-growth-stocks-that-will-benefit-from-anthropic-s-ipo/",
-        "source": "fool.com",
         "published": "20261202T063000Z",
         "language": "English"
       },
@@ -173,13 +202,6 @@
         "language": "English"
       },
       {
-        "title": "KuCoin Deepens Its Commitment to Australia , Bringing Its Community Together Through Music at CryptoCon Sydney",
-        "url": "http://www.sydneysun.com/news/279478488/kucoin-deepens-its-commitment-to-australia-bringing-its-community-together-through-music-at-cryptocon-sydney",
-        "source": "sydneysun.com",
-        "published": "20261202T053000Z",
-        "language": "English"
-      },
-      {
         "title": "CZR Exchange Plans Full Website and Mobile App Redesign for 2027 After Expanding Beyond Trading in 2026",
         "url": "http://www.singaporestar.com/news/279478300/czr-exchange-plans-full-website-and-mobile-app-redesign-for-2027-after-expanding-beyond-trading-in-2026",
         "source": "singaporestar.com",
@@ -194,10 +216,38 @@
         "language": "English"
       },
       {
-        "title": "LAA projects compensation costs of up to £180m after cyberattack",
-        "url": "https://www.publictechnology.net/2026/12/02/public-order-justice-and-rights/laa-projects-compensation-costs-of-up-to-180m-after-cyberattack/",
-        "source": "publictechnology.net",
-        "published": "20261202T043000Z",
+        "title": "From crypto scams to benami accounts , Adilabad trail of financial fraud",
+        "url": "https://www.thehindu.com/news/cities/Hyderabad/from-crypto-scams-to-benami-accounts-adilabads-trail-of-financial-fraud/article71767694.ece",
+        "source": "thehindu.com",
+        "published": "20261202T040000Z",
+        "language": "English"
+      },
+      {
+        "title": "Wilson calls for cryptocurrency kiosk ban « The VW independent",
+        "url": "https://thevwindependent.com/news/2026/12/01/wilson-calls-for-cryptocurrency-kiosk-ban/",
+        "source": "thevwindependent.com",
+        "published": "20261202T040000Z",
+        "language": "English"
+      },
+      {
+        "title": "Legendary Investor Warren Buffett Dies at 96",
+        "url": "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96",
+        "source": "cointelegraph.com",
+        "published": "20261202T033000Z",
+        "language": "English"
+      },
+      {
+        "title": "Plan to strike Trump where he lives unveiled to Dems",
+        "url": "https://www.alternet.org/trump-corruption-2678589823/",
+        "source": "alternet.org",
+        "published": "20261202T033000Z",
+        "language": "English"
+      },
+      {
+        "title": "Bitcoin Rebound Has Yet to Confirm a Broader Trend Reversal , Cloud Says",
+        "url": "https://econotimes.com/Bitcoin-Rebound-Has-Yet-to-Confirm-a-Broader-Trend-Reversal-Cloud-Says-1782420",
+        "source": "econotimes.com",
+        "published": "20261202T033000Z",
         "language": "English"
       }
     ]
