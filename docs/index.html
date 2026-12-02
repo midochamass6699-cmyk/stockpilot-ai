@@ -11603,6 +11603,33 @@ html body .topbar .language-switch a:focus-visible {
 })();
 </script>
 
+<style id="sp-canada-market-card-slot-fit">
+/* Keep the replacement inside the exact existing Stock of the Day slot. */
+#sp-stock-of-day.in-market-tagline{
+ display:grid!important;grid-template-columns:minmax(150px,.82fr) minmax(0,1.35fr)!important;
+ grid-template-areas:"intro chart"!important;align-items:stretch!important;gap:10px!important;
+ width:100%!important;max-width:none!important;height:168px!important;min-height:168px!important;max-height:168px!important;
+ box-sizing:border-box!important;margin:10px 0 0!important;padding:9px!important;
+ border:1px solid #294664!important;border-left:3px solid #E4B83F!important;border-radius:9px!important;
+ background:linear-gradient(110deg,#07182B,#102B49)!important;overflow:hidden!important
+}
+#sp-stock-of-day.in-market-tagline:before{display:none!important}
+#sp-stock-of-day.in-market-tagline .sp-ca-market-intro{gap:5px!important}
+#sp-stock-of-day.in-market-tagline .sp-ca-market-kicker{font-size:8px!important}
+#sp-stock-of-day.in-market-tagline .sp-ca-market-title{font-size:17px!important}
+#sp-stock-of-day.in-market-tagline .sp-ca-market-desc{font-size:10px!important;line-height:1.3!important}
+#sp-stock-of-day.in-market-tagline .sp-ca-market-companies{font-size:9px!important;line-height:1.3!important}
+#sp-stock-of-day.in-market-tagline .sp-ca-market-links{gap:7px!important}
+#sp-stock-of-day.in-market-tagline .sp-ca-market-links a{font-size:9px!important}
+#sp-stock-of-day.in-market-tagline .sp-ca-market-chart{height:100%!important;min-height:0!important}
+#sp-stock-of-day.in-market-tagline .sp-ca-market-chart iframe{height:100%!important;min-height:145px!important}
+@media(max-width:760px){
+ #sp-stock-of-day.in-market-tagline{grid-template-columns:minmax(0,1fr)!important;grid-template-areas:"intro" "chart"!important;height:auto!important;min-height:0!important;max-height:none!important;padding:11px!important}
+ #sp-stock-of-day.in-market-tagline .sp-ca-market-intro{gap:5px!important}
+ #sp-stock-of-day.in-market-tagline .sp-ca-market-chart{height:160px!important;min-height:160px!important}
+ #sp-stock-of-day.in-market-tagline .sp-ca-market-chart iframe{height:160px!important;min-height:160px!important}
+}
+</style>
 </body>
 </html>
 
