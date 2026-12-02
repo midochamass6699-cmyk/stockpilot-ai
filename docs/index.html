@@ -10179,66 +10179,45 @@ header{margin-bottom:0!important}
 @media(prefers-reduced-motion:reduce){#sp-stock-of-day .sp-day-bell{animation:none}}
 @media(max-width:600px){#sp-stock-of-day .sp-day-updated{font-size:6px}#sp-stock-of-day .sp-day-bell{width:28px;height:28px;flex-basis:28px;font-size:14px}}
 </style>
-<div id="sp-stock-of-day" role="region" aria-label="StockPilot AI stock of the day">
- <span class="sp-day-logo" id="spDayLogo" aria-hidden="true">SP</span>
- <span class="sp-day-copy"><span class="sp-day-eyebrow">★ MUST BUY</span><strong class="sp-day-name" id="spDayName">Loading today's stock…</strong><span class="sp-day-ticker" id="spDayTicker">STOCKPILOT AI</span><span class="sp-day-meta" id="spDayMeta"></span><span class="sp-day-analysis" id="spDayAnalysis" aria-live="polite"></span></span>
- <span class="sp-day-stats" id="sp-day-stats" aria-label="Stock market data">
-  <span class="sp-day-stat"><span class="sp-day-stat-label">LAST PRICE</span><strong class="sp-day-stat-value" id="spDayPrice">—</strong><small class="sp-day-updated">UPDATED DAILY</small></span>
-  <span class="sp-day-stat"><span class="sp-day-stat-label">DAY MOVE</span><strong class="sp-day-stat-value" id="spDayMove">—</strong></span>
-  <span class="sp-day-stat"><span class="sp-day-stat-label">VOLUME</span><strong class="sp-day-stat-value" id="spDayVolume">—</strong></span>
-  <span class="sp-day-stat"><span class="sp-day-stat-label">5-DAY MOVE</span><strong class="sp-day-stat-value" id="spDayFiveDay">—</strong></span>
-  <span class="sp-day-stat"><span class="sp-day-stat-label">REL. VOLUME</span><strong class="sp-day-stat-value" id="spDayRelVolume">—</strong></span>
- </span>
- <span class="sp-day-source" id="spDaySource">Closing data · —</span>
- <a class="sp-day-cta" href="#main-picks">VIEW STOCK →</a>
-<span class="sp-day-terminal-copy"><strong>MARKET TERMINAL</strong><small>WATCHLISTS · STOCK SCREENER · TECHNICAL ANALYSIS</small></span><a class="sp-day-terminal-link" href="#market-terminal">OPEN TERMINAL →</a>
+<style id="sp-canada-market-card-replacement">
+#sp-stock-of-day{
+ display:grid!important;grid-template-columns:minmax(220px,.78fr) minmax(0,1.55fr)!important;
+ grid-template-areas:"intro chart"!important;align-items:stretch!important;gap:18px!important;
+ min-height:260px!important;height:260px!important;max-height:260px!important;
+ box-sizing:border-box!important;padding:18px 22px!important;overflow:hidden!important
+}
+#sp-stock-of-day .sp-ca-market-intro{grid-area:intro!important;display:flex!important;flex-direction:column!important;justify-content:center!important;align-items:flex-start!important;gap:8px!important;min-width:0!important}
+#sp-stock-of-day .sp-ca-market-kicker{font-size:10px!important;font-weight:900!important;letter-spacing:.13em!important;color:#b7cce1!important}
+#sp-stock-of-day .sp-ca-market-title{margin:0!important;color:#fff!important;font-size:clamp(21px,2.3vw,29px)!important;line-height:1.08!important;font-weight:950!important}
+#sp-stock-of-day .sp-ca-market-desc{margin:0!important;color:#d5e2ef!important;font-size:12px!important;line-height:1.45!important}
+#sp-stock-of-day .sp-ca-market-companies{color:#d5e2ef!important;font-size:11px!important;line-height:1.5!important}
+#sp-stock-of-day .sp-ca-market-links{display:flex!important;flex-wrap:wrap!important;gap:10px!important;margin-top:3px!important}
+#sp-stock-of-day .sp-ca-market-links a{color:#9ed5ff!important;font-size:11px!important;font-weight:800!important;text-decoration:underline!important}
+#sp-stock-of-day .sp-ca-market-chart{grid-area:chart!important;min-width:0!important;min-height:0!important;height:100%!important;border:1px solid #ffffff2b!important;border-radius:12px!important;overflow:hidden!important;background:#07182b!important}
+#sp-stock-of-day .sp-ca-market-chart iframe{display:block!important;width:100%!important;height:100%!important;min-height:210px!important;border:0!important}
+@media(max-width:760px){
+ #sp-stock-of-day{height:auto!important;max-height:none!important;min-height:0!important;grid-template-columns:minmax(0,1fr)!important;grid-template-areas:"intro" "chart"!important;gap:12px!important;padding:17px!important}
+ #sp-stock-of-day .sp-ca-market-intro{gap:6px!important}
+ #sp-stock-of-day .sp-ca-market-chart{height:190px!important;min-height:190px!important}
+ #sp-stock-of-day .sp-ca-market-chart iframe{min-height:190px!important}
+}
+</style>
+<div id="sp-stock-of-day" role="region" aria-label="Canadian market overview">
+ <div class="sp-ca-market-intro">
+  <span class="sp-ca-market-kicker">CANADIAN MARKET OVERVIEW</span>
+  <h2 class="sp-ca-market-title">Market at a Glance</h2>
+  <p class="sp-ca-market-desc"><strong>S&amp;P/TSX Composite Index</strong> — a broad benchmark representing more than 200 companies listed in Canada.</p>
+  <p class="sp-ca-market-companies">Major constituents include RBC, TD, Shopify, BMO, Enbridge and Canadian Natural Resources.</p>
+  <div class="sp-ca-market-links">
+   <a href="https://www.spglobal.com/spdji/en/indices/equity/sp-tsx-composite-index/" target="_blank" rel="noopener noreferrer">Index details &amp; constituents</a>
+   <a href="https://www.tradingview.com/symbols/TSX-TSX/" target="_blank" rel="noopener noreferrer">Open full chart</a>
+  </div>
+  <span style="color:#a9bfd5;font-size:9px;line-height:1.35">Chart supplied by TradingView. Quote availability and delay depend on exchange data permissions.</span>
+ </div>
+ <div class="sp-ca-market-chart" aria-label="Interactive S&amp;P/TSX Composite Index chart">
+  <iframe title="Interactive S&amp;P/TSX Composite Index chart by TradingView" src="https://www.tradingview.com/widgetembed/?frameElementId=sp_tsx_composite&amp;symbol=TSX%3ATSX&amp;interval=D&amp;hidesidetoolbar=1&amp;symboledit=0&amp;saveimage=0&amp;toolbarbg=07182b&amp;studies=%5B%5D&amp;theme=dark&amp;style=1&amp;timezone=America%2FToronto&amp;withdateranges=1&amp;hideideas=1&amp;hidevolume=1&amp;locale=en" loading="lazy" allowtransparency="true" allowfullscreen></iframe>
+ </div>
 </div>
-<script id="sp-stock-of-day-data">
-(function(){
- const host=document.getElementById('sp-stock-of-day');if(!host)return;
-
- const name=document.getElementById('spDayName'),ticker=document.getElementById('spDayTicker'),meta=document.getElementById('spDayMeta'),analysis=document.getElementById('spDayAnalysis'),logo=document.getElementById('spDayLogo');
- const priceEl=document.getElementById('spDayPrice'),moveEl=document.getElementById('spDayMove'),volumeEl=document.getElementById('spDayVolume'),fiveEl=document.getElementById('spDayFiveDay'),relEl=document.getElementById('spDayRelVolume'),sourceEl=document.getElementById('spDaySource');
- const locale="en-US";
- const compact=n=>new Intl.NumberFormat(locale,{notation:'compact',maximumFractionDigits:2}).format(n);
- const signed=n=>(n>0?'+':'')+n.toLocaleString(locale,{minimumFractionDigits:2,maximumFractionDigits:2})+'%';
- const color=(el,n)=>{el.classList.toggle('up',n>0);el.classList.toggle('down',n<0);};
- fetch('/data/picks.json?t=' + Date.now(), {cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Market data unavailable');return r.json();}).then(d=>{
-  const p=(d.stock_of_day&&d.stock_of_day.Canada)||((Array.isArray(d.main)?d.main:[]).find(x=>x.market==='Canada'))||((Array.isArray(d.penny)?d.penny:[]).find(x=>x.market==='Canada'))||null;if(!p||!p.ticker)throw Error('No featured stock');
-  const symbol=String(p.ticker).toUpperCase(),currency=p.currency|| (p.market==='Canada'?'CAD':'USD');
-  const eyebrow=host.querySelector('.sp-day-eyebrow');
-  if(eyebrow) eyebrow.textContent=p.selection_stale?'◷ LAST VERIFIED PICK':(p.selection_status==='preferred'?'★ MUST BUY CANDIDATE':'◉ WATCHLIST PICK');
-  name.textContent=p.company||symbol;
-  ticker.textContent=symbol+' · '+String(p.exchange||'').toUpperCase()+' · '+(p.market==='Canada'?"CANADIAN MARKET":"U.S. MARKET");
-  const move=Number(p.change_percent),five=Number(p.return_5d),rel=Number(p.volume_ratio),price=Number(p.price),volume=Number(p.volume);
-  if(Number.isFinite(price)&&price>0)priceEl.textContent=new Intl.NumberFormat(locale,{style:'currency',currency,maximumFractionDigits:2}).format(price);
-  if(Number.isFinite(move)){moveEl.textContent=signed(move);color(moveEl,move);}
-  if(Number.isFinite(volume)&&volume>=0)volumeEl.textContent=compact(volume);
-  if(Number.isFinite(five)){fiveEl.textContent=signed(five);color(fiveEl,five);}
-  if(Number.isFinite(rel)&&rel>0)relEl.textContent=rel.toLocaleString(locale,{maximumFractionDigits:2})+'×';
-  const date=p.price_date||p.quote_time||d.snapshot_time||'';
-  sourceEl.textContent="Closing data · "+date+' · '+currency;
-  const reason=p.reason||'';
-  const volumeMatch=reason.match(/relative volume\s+([\d.]+)x/i);
-  const parts=[];
-  if(Number.isFinite(move))parts.push(signed(move)+' '+"DAILY MOVE");
-  if(volumeMatch)parts.push(Number(volumeMatch[1]).toLocaleString(locale,{maximumFractionDigits:1})+'× '+"RELATIVE VOLUME");
-  meta.textContent=parts.join(' · ');
-  const context=[];
-  if(p.reason) context.push(String(p.reason).trim().replace(/[.\\s]+$/,'')+'.');
-  const trend=[];
-  if(Number.isFinite(move)) trend.push('The latest session '+(move>0?'finished higher':move<0?'finished lower':'was unchanged')+' by '+signed(move)+'.');
-  if(Number.isFinite(five)) trend.push('Over five trading days, the reported move is '+signed(five)+'.');
-  if(Number.isFinite(rel)&&rel>0) trend.push('Trading volume is '+rel.toLocaleString(locale,{maximumFractionDigits:2})+' times its recent average.');
-  if(Number.isFinite(volume)&&volume>=0) trend.push('Reported session volume: '+compact(volume)+' shares.');
-  analysis.textContent=[...context,...trend].join(' '); 
-  host.href='#main-picks';
-  const img=document.createElement('img');img.alt='';img.loading='lazy';img.src='https://financialmodelingprep.com/image-stock/'+encodeURIComponent(symbol)+'.png';img.onerror=()=>{img.remove();logo.textContent=symbol.slice(0,2);};logo.textContent=symbol.slice(0,2);logo.replaceChildren(img);
- }).catch(()=>{name.textContent="Today's selection unavailable";ticker.textContent='StockPilot AI';meta.textContent='';});
- const place=()=>{const feed=document.querySelector('.tf-market-pulse-livefeed');const region=feed&&(feed.closest('[role="region"]')||feed.parentElement);if(region&&region.parentNode)region.parentNode.insertBefore(host,region.nextSibling);else{const target=document.getElementById('live-trading-desk')||document.getElementById('main-picks');if(target&&target.parentNode)target.parentNode.insertBefore(host,target);}};
- place();
-})();
-</script>
 
 
 <style id="sp-global-readability-update">
