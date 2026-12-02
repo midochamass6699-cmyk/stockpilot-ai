@@ -12357,3 +12357,68 @@ html body .topbar .language-switch a:focus-visible {
 })();
 </script>
 
+
+<style id="tf-ca-market-glance-full-width-final-v2">
+/* Desktop: keep Check Any Stock and the Pit Stop heading side by side,
+   then let Market at a Glance span the full content width below them. */
+@media (min-width:1051px){
+ #live-trading-desk .trading-desk-header{
+  display:grid!important;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;
+  grid-template-rows:auto auto!important;
+  align-items:start!important;
+  justify-content:stretch!important;
+  column-gap:22px!important;
+  row-gap:18px!important;
+ }
+ #live-trading-desk .trading-desk-header>div:first-child{
+  grid-column:1!important;grid-row:1!important;
+  width:100%!important;max-width:none!important;min-width:0!important;
+ }
+ #live-trading-desk .trading-desk-side-stack{display:contents!important}
+ #live-trading-desk .trading-desk-header>.trading-desk-side-stack>.trading-desk-tagline{
+  grid-column:2!important;grid-row:1!important;
+  display:flex!important;flex-direction:column!important;
+  align-self:start!important;width:100%!important;max-width:none!important;
+  box-sizing:border-box!important;margin:0!important;text-align:left!important;
+ }
+ #live-trading-desk .trading-desk-header>.trading-desk-side-stack>.tf-ca-header-market-card{
+  grid-column:1 / -1!important;grid-row:2!important;
+  display:grid!important;
+  grid-template-columns:minmax(0,.42fr) minmax(0,1.58fr)!important;
+  grid-template-areas:"copy chart"!important;
+  width:100%!important;max-width:none!important;min-width:0!important;
+  min-height:320px!important;height:auto!important;margin:0!important;
+  box-sizing:border-box!important;gap:16px!important;padding:16px!important;
+ }
+ #live-trading-desk .tf-ca-header-market-chart{height:100%!important;min-height:280px!important}
+}
+@media (min-width:761px) and (max-width:1050px){
+ #live-trading-desk .trading-desk-header{
+  display:grid!important;grid-template-columns:minmax(0,1fr)!important;
+  grid-template-rows:auto!important;gap:16px!important;
+ }
+ #live-trading-desk .trading-desk-side-stack{
+  display:flex!important;flex-direction:column!important;
+  width:100%!important;max-width:none!important;min-width:0!important;
+ }
+ #live-trading-desk .tf-ca-header-market-card{
+  width:100%!important;max-width:none!important;min-height:300px!important;
+  grid-template-columns:minmax(0,.5fr) minmax(0,1.5fr)!important;
+ }
+}
+@media (max-width:760px){
+ #live-trading-desk .trading-desk-header{display:block!important}
+ #live-trading-desk .trading-desk-side-stack{
+  display:flex!important;flex-direction:column!important;
+  width:100%!important;max-width:none!important;min-width:0!important;gap:12px!important;
+ }
+ #live-trading-desk .tf-ca-header-market-card{
+  display:grid!important;grid-template-columns:minmax(0,1fr)!important;
+  grid-template-areas:"copy" "chart"!important;
+  width:100%!important;min-height:0!important;height:auto!important;
+  margin:0!important;padding:13px!important;
+ }
+ #live-trading-desk .tf-ca-header-market-chart{height:220px!important;min-height:220px!important}
+}
+</style>
