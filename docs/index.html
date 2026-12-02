@@ -3675,7 +3675,7 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
 <div class="tf-terminal-column">
  <section class="sp-market-terminal" id="market-terminal" aria-label="Market Data and Analysis Tools">
  <div class="sp-terminal-top">
-  <div><div class="sp-terminal-eyebrow"><span></span>TECHNOFRONT · INTERACTIVE MARKET WORKSPACE</div><div class="sp-terminal-title-line"><h2>Market Data &amp; Analysis Tools</h2><div class="sp-terminal-tool-tabs" role="tablist" aria-label="Terminal tools">
+  <div><div class="sp-terminal-eyebrow"><span></span>TECHNOFRONT · INTERACTIVE MARKET WORKSPACE</div><div class="sp-terminal-title-line"><h2>Market Data &amp; Analysis Tools</h2><button class="sp-terminal-toggle sp-terminal-top-toggle" id="sp-terminal-toggle-top" type="button" aria-expanded="true" aria-controls="sp-terminal-workspace" data-open-label="EXPAND TERMINAL" data-close-label="COLLAPSE TERMINAL">COLLAPSE TERMINAL ×</button><div class="sp-terminal-tool-tabs" role="tablist" aria-label="Terminal tools">
     <button type="button" role="tab" aria-selected="false" aria-controls="sp-terminal-tool-panel-0" data-sp-tool="0"><span class="sp-terminal-tool-icon" aria-hidden="true">▤</span><span>WATCHLIST</span></button>
     <button type="button" role="tab" aria-selected="false" aria-controls="sp-terminal-tool-panel-1" data-sp-tool="1"><span class="sp-terminal-tool-icon" aria-hidden="true">⌕</span><span>SCREENER</span></button>
     <button type="button" role="tab" aria-selected="false" aria-controls="sp-terminal-tool-panel-2" data-sp-tool="2"><span class="sp-terminal-tool-icon" aria-hidden="true">⌁</span><span>TECHNICALS</span></button>
@@ -4417,13 +4417,19 @@ l-tool-muted">These are research and learning tools, not investment advice. Scre
    }
   }));
 toggle.dataset.openLabel="EXPAND TERMINAL";toggle.dataset.closeLabel="COLLAPSE TERMINAL";
- const topToggle=toggle.cloneNode(true);
-  topToggle.id='sp-terminal-toggle-top';
+ const titleLine=terminal.querySelector('.sp-terminal-title-line');
+  let topToggle=document.getElementById('sp-terminal-toggle-top');
+  if(!topToggle){
+   topToggle=toggle.cloneNode(true);
+   topToggle.id='sp-terminal-toggle-top';
+   topToggle.classList.add('sp-terminal-top-toggle');
+   if(titleLine)titleLine.insertBefore(topToggle,fullButton||null);
+  }
+  topToggle.type='button';
   topToggle.dataset.ready='1';
-  topToggle.classList.add('sp-terminal-top-toggle');
+  topToggle.dataset.openLabel=toggle.dataset.openLabel;
+  topToggle.dataset.closeLabel=toggle.dataset.closeLabel;
   topToggle.style.cssText='display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:8px 12px;margin:0 8px 0 0;border:1px solid #d5b74b;border-radius:8px;background:#f2c94c;color:#111827;font-size:11px;font-weight:900;cursor:pointer;white-space:nowrap';
-  const titleLine=terminal.querySelector('.sp-terminal-title-line');
-  if(titleLine)titleLine.insertBefore(topToggle,fullButton||null);
   const terminalToggles=[toggle,topToggle];
   const syncWorkspace=(open)=>{
    workspace.hidden=!open;
