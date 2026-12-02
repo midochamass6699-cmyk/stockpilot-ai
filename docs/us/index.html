@@ -3188,29 +3188,20 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
   <div class="tf-us-market-chart" aria-label="Interactive S&amp;P 500 index chart">
    <div class="tradingview-widget-container" style="width:100%;height:100%;min-height:180px">
     <div class="tradingview-widget-container__widget" style="width:100%;height:100%;min-height:180px"></div>
-    <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
+    <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-mini-symbol-overview.js" async>
     {
-      "autosize": true,
       "symbol": "SP:SPX",
-      "interval": "D",
-      "timezone": "America/New_York",
-      "theme": "dark",
-      "style": "1",
+      "width": "100%",
+      "height": "100%",
       "locale": "en",
-      "allow_symbol_change": false,
-      "calendar": false,
-      "details": false,
-      "hotlist": false,
-      "hide_side_toolbar": true,
-      "hide_top_toolbar": true,
-      "hide_legend": false,
-      "hide_volume": true,
-      "save_image": false,
-      "withdateranges": false
+      "dateRange": "12M",
+      "colorTheme": "dark",
+      "isTransparent": false,
+      "autosize": true,
+      "largeChartUrl": ""
     }
     </script>
-   </div>
-  </div>
+   </div>  </div>
   <span class="tf-us-market-disclaimer">Chart by TradingView. Data availability and any quote delay depend on the exchange and data permissions.</span>
  </section>
 </div>
@@ -3260,8 +3251,8 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
 <button type="button" class="sp-terminal-research-button" data-sp-research="search">Company & Ticker Search</button>
  </nav>
  <div class="sp-terminal-controls">
-   <label>Market<select id="sp-terminal-market"><option value="NASDAQ">U.S. stocks</option><option value="NYSE">NYSE</option><option value="TSX">Canadian stocks</option><option value="BINANCE">Crypto</option></select></label>
-   <label>Company name, stock or crypto<input id="sp-terminal-symbol" type="text" value="SP:SPX" placeholder="S&amp;P 500, Apple, AAPL, SHOP or BTCUSDT" autocomplete="off"></label>
+   <label>Market<select id="sp-terminal-market"><option value="SP" selected>U.S. indices</option><option value="NASDAQ">U.S. stocks</option><option value="NYSE">NYSE</option><option value="TSX">Canadian stocks</option><option value="BINANCE">Crypto</option></select></label>
+   <label>Company name, stock or crypto<input id="sp-terminal-symbol" type="text" value="SPX" placeholder="S&amp;P 500 (SPX), Apple, AAPL, SHOP or BTCUSDT" autocomplete="off"></label>
    <label>Compare with (optional)<input id="sp-terminal-compare" type="text" list="sp-terminal-compare-options" placeholder="MSFT, RY or ETHUSDT" autocomplete="off"><datalist id="sp-terminal-compare-options"></datalist></label><label>Benchmark index<select id="sp-terminal-benchmark"><option value="AUTO">Automatic market benchmark</option><option value="SP:SPX">S&amp;P 500</option><option value="NASDAQ:IXIC">Nasdaq Composite</option><option value="TSX:TSX">S&amp;P/TSX Composite</option><option value="NONE">None</option></select></label>
    <button id="sp-terminal-load" type="button">LOAD CHART</button>
   </div>
@@ -4031,10 +4022,11 @@ toggle.dataset.openLabel="EXPAND TERMINAL";toggle.dataset.closeLabel="COLLAPSE T
   return fallback||'NASDAQ';
  }
  async function normalize(value,exchange){
-  if(window.StockPilotResolveSymbol)return await window.StockPilotResolveSymbol(value,exchange);
   const raw=(value||'').trim();
   if(!raw)return '';
+  if(/^SPX$/i.test(raw)&&String(exchange||'').toUpperCase()==='SP')return 'SP:SPX';
   if(raw.includes(':'))return raw.toUpperCase().replace(/\s+/g,'');
+  if(window.StockPilotResolveSymbol)return await window.StockPilotResolveSymbol(raw,exchange);
   const cleanName=raw.toUpperCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[.,]/g,' ').replace(/\s+/g,' ').trim();
   const aliases={'APPLE':'AAPL','APPLE INC':'AAPL','APPLE INCORPORATED':'AAPL','BOMBARDIER':'BBD.B','BOMBARDIER INC':'BBD.B','BOMBARDIER INCORPORATED':'BBD.B','BBD':'BBD.B'};
   await picksExchangeReady;
