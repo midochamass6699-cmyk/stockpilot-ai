@@ -10033,6 +10033,16 @@ html body .topbar .language-switch a:focus-visible {
 #stockpilot-subscribe-btn{cursor:pointer}
 </style>
 
+<script id="tf-us-notification-disabled-feedback">
+(function(){
+ const button=document.getElementById("stockpilot-subscribe-btn");
+ const status=document.getElementById("stockpilot-subscribe-status");
+ if(!button||!status)return;
+ button.addEventListener("click",function(){
+  status.textContent="Browser notifications are temporarily unavailable on this page. The market charts and research tools work without enabling notifications.";
+ });
+})();
+</script>
 </body>
 </html>
 <style id="sp-terminal-promo-style">
