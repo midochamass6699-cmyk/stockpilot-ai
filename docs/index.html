@@ -8283,6 +8283,45 @@ html body header.topbar::after{
 }
 </style>
 
+
+<style id="tf-ca-header-balanced-two-column-layout-v3">
+/* Canada: align Market at a Glance below Check Any Stock, with Stock of the Day directly below Market Pit Stop. */
+@media (min-width:1051px){
+ #live-trading-desk .trading-desk-header{
+  display:grid!important;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;
+  grid-template-rows:auto auto!important;
+  column-gap:16px!important;
+  row-gap:12px!important;
+  align-items:start!important;
+ }
+ #live-trading-desk .trading-desk-header>div:first-child{
+  grid-column:1!important;grid-row:1!important;
+  min-width:0!important;width:100%!important;
+ }
+ #live-trading-desk .trading-desk-header>.trading-desk-side-stack>.trading-desk-tagline{
+  grid-column:2!important;grid-row:1!important;
+  width:100%!important;margin:0!important;
+ }
+ #live-trading-desk .trading-desk-header>.trading-desk-side-stack>#sp-stock-of-day{
+  grid-column:2!important;grid-row:2!important;
+  align-self:start!important;width:100%!important;margin:0!important;
+ }
+ #live-trading-desk .trading-desk-header>.trading-desk-side-stack>.tf-ca-header-market-card{
+  grid-column:1!important;grid-row:2!important;
+  align-self:start!important;width:100%!important;max-width:100%!important;
+  min-width:0!important;min-height:0!important;height:auto!important;
+  margin:0!important;padding:14px!important;
+  grid-template-columns:minmax(0,1fr)!important;
+  grid-template-areas:"copy" "chart"!important;
+  gap:10px!important;
+ }
+ #live-trading-desk .tf-ca-header-market-chart{
+  min-height:190px!important;height:190px!important;
+ }
+}
+</style>
+
 </body>
 </html>
 )?'TSX':'NASDAQ');
