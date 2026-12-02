@@ -3176,22 +3176,21 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
  <button class="sp-day-bell" id="spDaySubscribeBell" type="button" aria-label="Subscribe to StockPilot AI notifications" title="Subscribe to StockPilot AI notifications">🔔</button><a class="sp-day-cta" href="#main-picks">VIEW STOCK →</a>
 <span class="sp-day-terminal-copy"><strong>MARKET TERMINAL</strong><small>WATCHLISTS · STOCK SCREENER · TECHNICAL ANALYSIS</small></span><a class="sp-day-terminal-link" href="#market-terminal">OPEN TERMINAL →</a>
 </div></div>
-<div class="tf-us-growth-panel"><aside class="tf-growth-feature-card" aria-label="Growth sectors and themes">
-  <div class="tf-growth-feature-kicker">THE NEXT WAVES OF INNOVATION</div>
-  <a class="tf-growth-feature-heading" href="/us/growth-sectors/">Explore Growth Sectors <span aria-hidden="true">↗</span></a>
-  <p>Discover the industries building tomorrow’s economy and the technologies driving their expansion.</p>
-  <div class="tf-growth-feature-grid">
-    <a href="/us/growth-sectors/#ai-chips"><strong>AI &amp; Semiconductors</strong><small>AI chips, GPUs and advanced computing</small></a>
-    <a href="/us/growth-sectors/#data-centres"><strong>Data Centers</strong><small>Cloud infrastructure and digital capacity</small></a>
-    <a href="/us/growth-sectors/#energy"><strong>Energy &amp; Power Grids</strong><small>Electricity demand and grid modernization</small></a>
-    <a href="/us/growth-sectors/#cooling"><strong>Cooling Systems</strong><small>Thermal management for high-density computing</small></a>
-    <a href="/us/growth-sectors/#networking"><strong>Networking</strong><small>Connectivity, optical links and network hardware</small></a>
-    <a href="/us/growth-sectors/#robotics"><strong>Robotics &amp; Automation</strong><small>Industrial automation and intelligent machines</small></a>
-    <a href="/us/growth-sectors/#biotechnology"><strong>Biotechnology</strong><small>Life-science research and new therapies</small></a>
-    <a href="/us/growth-sectors/#ai-platforms"><strong>AI Platforms</strong><small>Software, models and AI applications</small></a>
+<div class="tf-us-growth-panel">
+ <section class="tf-us-market-card" aria-label="U.S. market overview">
+  <div class="tf-us-market-copy">
+   <span class="tf-us-market-kicker">U.S. MARKET OVERVIEW</span>
+   <h2 class="tf-us-market-title">Market at a Glance</h2>
+   <p class="tf-us-market-description"><strong>S&amp;P 500</strong> — an index designed to represent 500 leading large-cap U.S. companies across major sectors.</p>
+   <p class="tf-us-market-note">A broad snapshot of the U.S. stock market, not a single company or a guarantee that every stock moves the same way.</p>
+   <a class="tf-us-market-link" href="https://www.spglobal.com/spdji/en/indices/equity/sp-500/" target="_blank" rel="noopener noreferrer">Official index details &amp; constituents ↗</a>
   </div>
-  <a class="tf-growth-feature-footer" href="/us/growth-sectors/">VIEW ALL 8 GROWTH THEMES →</a>
-</aside></div>
+  <div class="tf-us-market-chart" aria-label="Interactive S&amp;P 500 index chart">
+   <iframe title="Interactive S&amp;P 500 index chart by TradingView" src="https://www.tradingview.com/widgetembed/?frameElementId=tf_us_sp500&amp;symbol=SP%3ASPX&amp;interval=D&amp;hidesidetoolbar=1&amp;symboledit=0&amp;saveimage=0&amp;toolbarbg=07182b&amp;studies=%5B%5D&amp;theme=dark&amp;style=1&amp;timezone=America%2FNew_York&amp;withdateranges=1&amp;hideideas=1&amp;hidevolume=1&amp;locale=en" loading="lazy" allowtransparency="true" allowfullscreen></iframe>
+  </div>
+  <span class="tf-us-market-disclaimer">Chart by TradingView. Data availability and any quote delay depend on the exchange and data permissions.</span>
+ </section>
+</div>
 </div>
 
  <div class="tf-market-collection" aria-label="Market lists">
@@ -9860,7 +9859,7 @@ if(wrap.children.length)nav.insertBefore(wrap,nav.firstChild);
 
 
 <style id="tf-us-four-card-opening-row-v2">
-/* Four parallel opening cards: welcome, stock search/tools, daily stock and growth sectors. */
+/* Four parallel opening cards: welcome, stock search/tools, daily stock and U.S. market overview. */
 #live-trading-desk .tf-us-four-column-header{
  display:grid!important;
  grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr) minmax(0,1fr) minmax(0,1.08fr)!important;
@@ -10082,6 +10081,35 @@ html body .topbar .language-switch a:focus-visible {
 })();
 </script>
 
+<style id="tf-us-market-overview-card-v1">
+/* Replace only the former Growth Sectors homepage card; retain its existing fourth-card slot. */
+#live-trading-desk .tf-us-growth-panel{min-width:0!important;min-height:100%!important;box-sizing:border-box!important}
+#live-trading-desk .tf-us-market-card{
+ display:flex!important;flex-direction:column!important;gap:9px!important;width:100%!important;height:100%!important;min-width:0!important;
+ box-sizing:border-box!important;margin:0!important;padding:13px!important;overflow:hidden!important;
+ border:1px solid #294664!important;border-top:3px solid #4b9de5!important;border-radius:14px!important;
+ background:linear-gradient(145deg,#07182b 0%,#102b49 65%,#143b5b 100%)!important;color:#f4f8fc!important;
+ box-shadow:0 10px 24px rgba(7,24,43,.16)!important
+}
+#live-trading-desk .tf-us-market-kicker{display:block!important;color:#9fc8eb!important;font-size:8px!important;font-weight:900!important;letter-spacing:.12em!important}
+#live-trading-desk .tf-us-market-title{margin:0!important;color:#fff!important;font-size:17px!important;line-height:1.15!important;font-weight:950!important}
+#live-trading-desk .tf-us-market-description{margin:0!important;color:#e1ebf5!important;font-size:10px!important;line-height:1.4!important}
+#live-trading-desk .tf-us-market-note{margin:0!important;color:#b9cde0!important;font-size:9px!important;line-height:1.35!important}
+#live-trading-desk .tf-us-market-link{display:inline-block!important;color:#9ed5ff!important;font-size:9px!important;font-weight:850!important;text-decoration:underline!important}
+#live-trading-desk .tf-us-market-chart{flex:1 1 auto!important;min-width:0!important;min-height:180px!important;height:190px!important;border:1px solid #ffffff2b!important;border-radius:9px!important;overflow:hidden!important;background:#07182b!important}
+#live-trading-desk .tf-us-market-chart iframe{display:block!important;width:100%!important;height:100%!important;min-height:180px!important;border:0!important}
+#live-trading-desk .tf-us-market-disclaimer{display:block!important;color:#a9bfd5!important;font-size:8px!important;line-height:1.3!important}
+@media(min-width:761px) and (max-width:1250px){
+ #live-trading-desk .tf-us-market-card{min-height:300px!important}
+ #live-trading-desk .tf-us-market-chart{height:190px!important}
+}
+@media(max-width:760px){
+ #live-trading-desk .tf-us-growth-panel{width:100%!important}
+ #live-trading-desk .tf-us-market-card{height:auto!important;min-height:0!important;padding:14px!important}
+ #live-trading-desk .tf-us-market-chart{flex:none!important;height:205px!important;min-height:205px!important}
+ #live-trading-desk .tf-us-market-chart iframe{height:205px!important;min-height:205px!important}
+}
+</style>
 </body>
 </html>
 <style id="sp-terminal-promo-style">
