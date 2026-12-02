@@ -1,8 +1,9 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-02T19:23:16.648168+00:00",
+  "fetched_at": "2026-12-02T21:27:27.161944+00:00",
   "updated_sections": [
+    "penny",
     "crypto"
   ],
   "sections": {
@@ -154,13 +155,6 @@
         "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
         "source": "cnbc.com",
         "published": "20261202T003000Z",
-        "language": "English"
-      },
-      {
-        "title": "Join Coya Therapeutic Live Investor Webinar : Advancing a Novel Combination Therapy for ALS Ahead of Phase 2 / 3 Clinical Readout",
-        "url": "http://www.newjerseytelegraph.com/news/279477648/join-coya-therapeutics-live-investor-webinar-advancing-a-novel-combination-therapy-for-als-ahead-of-phase-23-clinical-readout",
-        "source": "newjerseytelegraph.com",
-        "published": "20261201T203000Z",
         "language": "English"
       }
     ],
