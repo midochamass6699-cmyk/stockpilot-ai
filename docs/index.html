@@ -4535,7 +4535,14 @@ toggle.dataset.openLabel="EXPAND TERMINAL";toggle.dataset.closeLabel="COLLAPSE T
   syncWorkspace(true);
    loaded=true;
    draw();
-   terminal.scrollIntoView({behavior:'smooth',block:'start'});
+   // Wait until the homepage's remaining scripts finish rearranging the layout.
+   // This keeps the selected stock search focused on the Market Terminal itself.
+   terminal.style.scrollMarginTop='18px';
+   const focusTerminal=()=>requestAnimationFrame(()=>requestAnimationFrame(()=>{
+    terminal.scrollIntoView({behavior:'smooth',block:'start'});
+   }));
+   if(document.readyState==='complete')focusTerminal();
+   else window.addEventListener('load',focusTerminal,{once:true});
  }
  draw();loaded=true;
   load.addEventListener('click',function(){if(workspace.hidden){syncWorkspace(true);if(!loaded){loaded=true;}}draw();});
