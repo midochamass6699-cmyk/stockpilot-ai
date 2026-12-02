@@ -3672,6 +3672,49 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
  }).catch(()=>{name.textContent="Today's Canadian selection unavailable";ticker.textContent='CANADIAN MARKET DATA';meta.textContent='';});
 })();
 </script>
+<style id="tf-ca-header-layout-actual-parent-fix-v4">
+/* Canada desktop: the Market at a Glance card is a direct child of #live-trading-desk,
+   not a child of .trading-desk-header. Grid the actual section parent so all four
+   visible cards occupy the intended two-column, two-row layout. */
+@media (min-width:1051px){
+ #live-trading-desk{
+  display:grid!important;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;
+  grid-template-rows:auto auto!important;
+  column-gap:16px!important;
+  row-gap:4px!important;
+  align-items:start!important;
+ }
+ #live-trading-desk>.trading-desk-header{display:contents!important}
+ #live-trading-desk>.trading-desk-header>div:first-child{
+  grid-column:1!important;grid-row:1!important;
+  width:100%!important;max-width:none!important;min-width:0!important;
+ }
+ #live-trading-desk>.trading-desk-header>.trading-desk-side-stack{display:contents!important}
+ #live-trading-desk .trading-desk-side-stack>.trading-desk-tagline{
+  grid-column:2!important;grid-row:1!important;
+  width:100%!important;max-width:none!important;margin:0!important;
+ }
+ #live-trading-desk .trading-desk-side-stack>#sp-stock-of-day{
+  grid-column:2!important;grid-row:2!important;
+  width:100%!important;max-width:none!important;margin:0!important;
+  align-self:start!important;
+ }
+ #live-trading-desk>.tf-ca-header-market-card{
+  grid-column:1!important;grid-row:2!important;
+  width:100%!important;max-width:none!important;min-width:0!important;
+  min-height:320px!important;height:auto!important;margin:0!important;
+  align-self:start!important;
+  grid-template-columns:minmax(0,.42fr) minmax(0,1.58fr)!important;
+  grid-template-areas:"copy chart"!important;
+ }
+ #live-trading-desk .tf-ca-header-market-chart{min-height:280px!important;height:100%!important}
+}
+@media (max-width:1050px){
+ #live-trading-desk{display:block!important}
+ #live-trading-desk>.trading-desk-header{display:block!important}
+}
+</style>
 <section class="tf-ca-header-market-card" aria-label="Canadian market overview">
  <div class="tf-ca-header-market-copy">
   <span class="tf-ca-header-market-kicker">CANADIAN MARKET OVERVIEW</span>
