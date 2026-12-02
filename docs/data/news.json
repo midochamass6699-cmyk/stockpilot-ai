@@ -1,7 +1,7 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-02T10:53:32.197460+00:00",
+  "fetched_at": "2026-12-02T12:53:50.331273+00:00",
   "updated_sections": [
     "penny",
     "crypto"
@@ -113,13 +113,6 @@
         "url": "http://www.newjerseytelegraph.com/news/279477648/join-coya-therapeutics-live-investor-webinar-advancing-a-novel-combination-therapy-for-als-ahead-of-phase-23-clinical-readout",
         "source": "newjerseytelegraph.com",
         "published": "20261201T203000Z",
-        "language": "English"
-      },
-      {
-        "title": "Top Small - Cap Manager Shares His Stock - Picking Playbook",
-        "url": "https://www.businessinsider.com/small-cap-manager-aaron-monroe-diamond-hill-interview-2026-11",
-        "source": "businessinsider.com",
-        "published": "20261201T113000Z",
         "language": "English"
       }
     ],
