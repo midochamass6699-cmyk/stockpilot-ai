@@ -1,7 +1,7 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-02T05:59:26.280988+00:00",
+  "fetched_at": "2026-12-02T08:05:10.990484+00:00",
   "updated_sections": [
     "crypto"
   ],
@@ -110,6 +110,27 @@
     ],
     "crypto": [
       {
+        "title": "Ethereum Sets Glamsterdam Hoodi Activation for Dec . 15",
+        "url": "https://techreport.com/news/business/ethereum-glamsterdam-hoodi-activation-december-15/",
+        "source": "techreport.com",
+        "published": "20261202T063000Z",
+        "language": "English"
+      },
+      {
+        "title": "BlackRock iShares Bitcoin Trust Leads 10th Straight U . S . Spot Bitcoin ETF Outflow Session",
+        "url": "https://econotimes.com/BlackRock-s-iShares-Bitcoin-Trust-Leads-10th-Straight-U-S-Spot-Bitcoin-ETF-Outflow-Session-1782449",
+        "source": "econotimes.com",
+        "published": "20261202T063000Z",
+        "language": "English"
+      },
+      {
+        "title": "House Sends Senate - Amended Permitting Package to Trump After 249 - 176 Vote",
+        "url": "https://econotimes.com/House-Sends-Senate-Amended-Permitting-Package-to-Trump-After-249-176-Vote-1782442",
+        "source": "econotimes.com",
+        "published": "20261202T063000Z",
+        "language": "English"
+      },
+      {
         "title": "Nevis Weighs $1 Billion Development Deal Amid Debate – NaturalNews . com",
         "url": "https://www.naturalnews.com/2026-12-01-nevis-island-weighs-development-amid-debate.html",
         "source": "naturalnews.com",
@@ -170,27 +191,6 @@
         "url": "https://econotimes.com/Bitcoin-Rebound-Has-Yet-to-Confirm-a-Broader-Trend-Reversal-Cloud-Says-1782420",
         "source": "econotimes.com",
         "published": "20261202T033000Z",
-        "language": "English"
-      },
-      {
-        "title": "Global Affairs breach : 125K files hacked in cyberattack",
-        "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/01/more-than-125000-files-compromised-in-global-affairs-cyberattack-anand/",
-        "source": "bnnbloomberg.ca",
-        "published": "20261202T030000Z",
-        "language": "English"
-      },
-      {
-        "title": "Trump Media & Technology ( DJT ) Just Soared 15 % After This Multi - Million - Dollar Move",
-        "url": "https://www.insidermonkey.com/news/trump-media-technology-djt-just-soared-15-after-this-multi-million-dollar-move-1872947/",
-        "source": "insidermonkey.com",
-        "published": "20261202T030000Z",
-        "language": "English"
-      },
-      {
-        "title": "Johnson City new planning director to take new approach to data center rules",
-        "url": "https://wcyb.com/news/local/johnson-citys-new-planning-director-to-take-new-approach-to-data-center-rules",
-        "source": "wcyb.com",
-        "published": "20261202T030000Z",
         "language": "English"
       }
     ]
