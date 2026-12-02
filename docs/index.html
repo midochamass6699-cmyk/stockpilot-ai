@@ -3620,6 +3620,7 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
 <p class="trading-desk-intro">Hand-Picked Stock Picks · Detailed Analysis · Market Reports · Market Insights</p>
 </div>
 <div class="trading-desk-side-stack">
+<div class="trading-desk-tagline"><strong>YOUR MARKET PIT STOP</strong><span>Your Market Pit Stop — Where Real Data Fuels Better Insights.</span></div>
 <section class="tf-ca-header-market-card" aria-label="Canadian market overview">
  <div class="tf-ca-header-market-copy">
   <span class="tf-ca-header-market-kicker">CANADIAN MARKET OVERVIEW</span>
@@ -11765,17 +11766,37 @@ html body .topbar .language-switch a:focus-visible {
 
 
 <style id="tf-canada-header-market-overview-expanded-v1">
-/* Replace the Market Pit Stop + Growth Sectors sidebar card with a larger TSX overview in that same header slot. */
-#live-trading-desk .trading-desk-header{align-items:stretch!important;gap:22px!important}
-#live-trading-desk .trading-desk-header>div:first-child{flex:1 1 48%!important;min-width:0!important}
+/* Restore the original two-column welcome composition: Check Any Stock left, Pit Stop + market overview right. */
+#live-trading-desk .trading-desk-header{
+ display:grid!important;
+ grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr)!important;
+ align-items:start!important;justify-content:stretch!important;gap:22px!important;
+}
+#live-trading-desk .trading-desk-header>div:first-child{
+ display:block!important;min-width:0!important;width:100%!important;max-width:none!important;flex:none!important;
+}
+#live-trading-desk .trading-desk-header .tf-welcome-actions{
+ display:flex!important;align-items:flex-start!important;justify-content:flex-start!important;
+ flex-wrap:wrap!important;gap:12px!important;width:100%!important;min-width:0!important;
+}
+#live-trading-desk .trading-desk-header .tf-company-quick-form{
+ flex:1 1 330px!important;width:100%!important;max-width:460px!important;min-width:0!important;
+}
+#live-trading-desk .trading-desk-header .tf-stock-tool-links{
+ grid-template-columns:repeat(2,minmax(0,1fr))!important;width:100%!important;
+}
 #live-trading-desk .trading-desk-side-stack{
- display:flex!important;flex:1 1 52%!important;width:auto!important;max-width:none!important;min-width:0!important;
- flex-direction:column!important;align-self:stretch!important;gap:0!important;
+ display:flex!important;flex-direction:column!important;align-self:stretch!important;
+ gap:12px!important;min-width:0!important;width:100%!important;max-width:none!important;flex:none!important;
+}
+#live-trading-desk .trading-desk-side-stack>.trading-desk-tagline{
+ display:flex!important;flex-direction:column!important;gap:5px!important;
+ width:100%!important;box-sizing:border-box!important;margin:0!important;
 }
 #live-trading-desk .tf-ca-header-market-card{
  display:grid!important;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr)!important;
  grid-template-areas:"copy chart"!important;align-items:stretch!important;gap:13px!important;
- width:100%!important;min-width:0!important;min-height:330px!important;height:100%!important;
+ width:100%!important;min-width:0!important;min-height:300px!important;height:auto!important;
  box-sizing:border-box!important;padding:15px!important;overflow:hidden!important;
  border:1px solid #294664!important;border-top:4px solid #4b9de5!important;border-radius:15px!important;
  background:linear-gradient(145deg,#07182b 0%,#102b49 65%,#143b5b 100%)!important;
@@ -11788,15 +11809,14 @@ html body .topbar .language-switch a:focus-visible {
 #live-trading-desk .tf-ca-header-market-copy .tf-ca-header-market-note{color:#b9cde0!important;font-size:11px!important}
 #live-trading-desk .tf-ca-header-market-copy a{color:#9ed5ff!important;font-size:11px!important;font-weight:850!important;text-decoration:underline!important}
 #live-trading-desk .tf-ca-header-market-copy small{color:#a9bfd5!important;font-size:9px!important;line-height:1.35!important}
-#live-trading-desk .tf-ca-header-market-chart{grid-area:chart;position:relative!important;display:block!important;width:100%!important;height:100%!important;min-width:0!important;min-height:290px!important;overflow:hidden!important;border:1px solid #ffffff2b!important;border-radius:10px!important;background:#07182b!important}
+#live-trading-desk .tf-ca-header-market-chart{grid-area:chart;position:relative!important;display:block!important;width:100%!important;height:100%!important;min-width:0!important;min-height:260px!important;overflow:hidden!important;border:1px solid #ffffff2b!important;border-radius:10px!important;background:#07182b!important}
 #live-trading-desk .tf-ca-header-market-chart iframe{position:absolute!important;inset:0!important;display:block!important;width:100%!important;height:100%!important;min-width:0!important;min-height:0!important;border:0!important}
-@media(max-width:900px){
- #live-trading-desk .trading-desk-header{display:flex!important;flex-direction:column!important;align-items:stretch!important}
- #live-trading-desk .trading-desk-header>div:first-child,#live-trading-desk .trading-desk-side-stack{width:100%!important;max-width:none!important;min-width:0!important;flex:1 1 auto!important}
- #live-trading-desk .tf-ca-header-market-card{min-height:300px!important}
+@media(max-width:1050px){
+ #live-trading-desk .trading-desk-header{grid-template-columns:minmax(0,1fr)!important}
+ #live-trading-desk .tf-ca-header-market-card{min-height:290px!important}
 }
 @media(max-width:600px){
- #live-trading-desk .tf-ca-header-market-card{grid-template-columns:minmax(0,1fr)!important;grid-template-areas:"copy" "chart"!important;height:auto!important;min-height:0!important;padding:13px!important}
+ #live-trading-desk .tf-ca-header-market-card{grid-template-columns:minmax(0,1fr)!important;grid-template-areas:"copy" "chart"!important;min-height:0!important;padding:13px!important}
  #live-trading-desk .tf-ca-header-market-chart{height:220px!important;min-height:220px!important}
 }
 </style>
