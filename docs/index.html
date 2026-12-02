@@ -12624,8 +12624,18 @@ html body .topbar .language-switch a:focus-visible {
 #live-trading-desk #sp-stock-of-day .sp-day-source{grid-area:source!important;display:block!important;margin:0!important;color:#63798d!important;font-size:8px!important}
 #live-trading-desk #sp-stock-of-day .sp-day-cta{grid-area:cta!important;display:inline-flex!important;justify-self:start!important;color:#087e70!important;font-size:10px!important;font-weight:900!important}
 @media(min-width:1051px){
- #live-trading-desk .trading-desk-header>.trading-desk-side-stack>#sp-stock-of-day{grid-column:2!important;grid-row:2!important;align-self:start!important}
- #live-trading-desk .trading-desk-header>.trading-desk-side-stack>.tf-ca-header-market-card{grid-column:1/-1!important;grid-row:3!important}
+ /* Keep the right-hand stack together so the featured stock sits immediately below the Pit Stop heading. */
+ #live-trading-desk .trading-desk-header>.trading-desk-side-stack{
+  display:flex!important;flex-direction:column!important;align-self:start!important;
+  grid-column:2!important;grid-row:1!important;width:100%!important;min-width:0!important;
+  gap:10px!important;margin:0!important;padding:0!important;
+ }
+ #live-trading-desk .trading-desk-header>.trading-desk-side-stack>.trading-desk-tagline{
+  display:flex!important;width:100%!important;margin:0!important;
+ }
+ #live-trading-desk .trading-desk-header>.trading-desk-side-stack>#sp-stock-of-day{
+  grid-column:auto!important;grid-row:auto!important;align-self:stretch!important;width:100%!important;margin:0!important
+ }
 }
 @media(min-width:761px) and (max-width:1050px){
  #live-trading-desk .trading-desk-side-stack>#sp-stock-of-day{grid-column:auto!important;grid-row:auto!important}
