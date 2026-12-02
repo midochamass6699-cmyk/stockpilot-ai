@@ -8262,6 +8262,27 @@ html body header.topbar::after{
 }
 </style>
 
+
+<style id="tf-ca-stock-of-day-mobile-stack-final-v1">
+@media(max-width:760px){
+ #tf-mobile-priority-stack #sp-stock-of-day{
+  display:grid!important;grid-template-columns:50px minmax(0,1fr)!important;
+  grid-template-areas:"logo copy" "stats stats" "source source" "cta cta"!important;
+  width:100%!important;max-width:none!important;min-width:0!important;height:auto!important;min-height:0!important;
+  margin:0!important;padding:13px!important;gap:9px!important;box-sizing:border-box!important;
+ }
+ #tf-mobile-priority-stack #sp-stock-of-day .sp-day-logo{grid-area:logo!important;width:48px!important;height:48px!important;min-width:48px!important}
+ #tf-mobile-priority-stack #sp-stock-of-day .sp-day-copy{grid-area:copy!important;display:flex!important;flex-direction:column!important;min-width:0!important}
+ #tf-mobile-priority-stack #sp-stock-of-day .sp-day-name{white-space:normal!important;color:#122b45!important;font-size:16px!important;line-height:1.2!important}
+ #tf-mobile-priority-stack #sp-stock-of-day .sp-day-ticker{color:#36536f!important;font-size:10px!important}
+ #tf-mobile-priority-stack #sp-stock-of-day .sp-day-stats{grid-area:stats!important;display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:6px!important;width:100%!important}
+ #tf-mobile-priority-stack #sp-stock-of-day .sp-day-stat-label{color:#64788b!important;font-size:8px!important;white-space:normal!important}
+ #tf-mobile-priority-stack #sp-stock-of-day .sp-day-stat-value{color:#152f49!important;font-size:12px!important;white-space:normal!important}
+ #tf-mobile-priority-stack #sp-stock-of-day .sp-day-source{grid-area:source!important;display:block!important;margin:0!important;color:#63798d!important;font-size:8px!important}
+ #tf-mobile-priority-stack #sp-stock-of-day .sp-day-cta{grid-area:cta!important;display:inline-flex!important;justify-self:start!important;color:#087e70!important;font-size:10px!important}
+}
+</style>
+
 </body>
 </html>
 )?'TSX':'NASDAQ');
@@ -11399,6 +11420,7 @@ if(wrap.children.length)nav.insertBefore(wrap,nav.firstChild);
    var subscribeWelcome=Array.from(document.querySelectorAll('.subscribe-bell-cta')).find(function(el){return !el.closest('#tf-mobile-after-broker-tools')&&!el.closest('#tf-mobile-priority-stack');});
    var start=desk.querySelector('.tf-mobile-start');
    var pitstop=desk.querySelector('.trading-desk-tagline');
+    var stockDay=desk.querySelector('#sp-stock-of-day');
    var marketGrid=desk.querySelector('.tf-market-collection .trading-desk-grid');
    var welcomeActions=desk.querySelector('.tf-welcome-actions');
    var topTools=document.querySelector('.stockpilot-top-tools');
@@ -11413,6 +11435,7 @@ if(wrap.children.length)nav.insertBefore(wrap,nav.firstChild);
    if(start)move(start,stack);
    if(pitstop)move(pitstop,stack);
    if(marketGrid)move(marketGrid,stack);
+    if(stockDay)move(stockDay,stack,marketGrid||null);
    if(!afterBrokerBox&&topTools){
     afterBrokerBox=document.createElement('div');
     afterBrokerBox.id='tf-mobile-after-broker-tools';
