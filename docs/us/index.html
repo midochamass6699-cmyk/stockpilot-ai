@@ -3185,32 +3185,30 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
    <p class="tf-us-market-note">A broad snapshot of the U.S. stock market, not a single company or a guarantee that every stock moves the same way.</p>
    <a class="tf-us-market-link" href="https://www.spglobal.com/spdji/en/indices/equity/sp-500/" target="_blank" rel="noopener noreferrer">Official index details &amp; constituents ↗</a>
   </div>
-  <div class="tf-us-market-chart" aria-label="Interactive S&amp;P 500 index chart">
+  <div class="tf-us-market-chart" aria-label="Interactive U.S. stock index overview chart">
    <div class="tradingview-widget-container" style="height:100%;width:100%">
     <div class="tradingview-widget-container__widget" style="height:100%;width:100%"></div>
-    <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
+    <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-market-overview.js" async>
     {
-      "autosize": true,
-      "symbol": "SP:SPX",
-      "interval": "D",
-      "timezone": "America/New_York",
-      "theme": "dark",
-      "style": "1",
+      "colorTheme": "dark",
+      "dateRange": "12M",
+      "showChart": true,
       "locale": "en",
-      "backgroundColor": "#07182b",
-      "gridColor": "rgba(255,255,255,0.06)",
-      "hide_top_toolbar": false,
-      "hide_side_toolbar": true,
-      "hide_legend": false,
-      "hide_volume": true,
-      "allow_symbol_change": false,
-      "withdateranges": true,
-      "details": false,
-      "hotlist": false,
-      "calendar": false,
-      "save_image": false,
-      "compareSymbols": [],
-      "studies": []
+      "isTransparent": false,
+      "showSymbolLogo": true,
+      "width": "100%",
+      "height": "100%",
+      "tabs": [
+        {
+          "title": "U.S. Indices",
+          "symbols": [
+            {"s": "SP:SPX", "d": "S&P 500"},
+            {"s": "NASDAQ:NDX", "d": "Nasdaq-100"},
+            {"s": "DJ:DJI", "d": "Dow Jones"}
+          ],
+          "originalTitle": "U.S. Indices"
+        }
+      ]
     }
     </script>
    </div>
@@ -10854,3 +10852,14 @@ html body .topbar .language-switch .edition-link:hover {
  document.addEventListener('click',event=>{if(!form.contains(event.target))close();});
 })();
 </script>
+
+<style id="tf-us-market-overview-widget-final">
+#live-trading-desk .tf-us-market-chart{height:190px!important;min-height:190px!important;flex:1 1 auto!important;overflow:hidden!important}
+#live-trading-desk .tf-us-market-chart>.tradingview-widget-container,
+#live-trading-desk .tf-us-market-chart .tradingview-widget-container__widget{width:100%!important;height:100%!important;min-height:180px!important}
+@media(max-width:760px){
+ #live-trading-desk .tf-us-market-chart{height:205px!important;min-height:205px!important}
+ #live-trading-desk .tf-us-market-chart>.tradingview-widget-container,
+ #live-trading-desk .tf-us-market-chart .tradingview-widget-container__widget{height:205px!important;min-height:205px!important}
+}
+</style>
