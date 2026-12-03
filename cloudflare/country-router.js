@@ -185,7 +185,7 @@ referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
   else start();
 })();
 </script>`;
-      html = html.replace(/<\\/body>/i, labelScript + "\\n</body>");
+      html = html.replace(/<\/body>/i, labelScript + "\n</body>");
     }
 
     // Populate the existing visitor counter only on the language homepages.
