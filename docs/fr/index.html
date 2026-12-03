@@ -7122,7 +7122,7 @@ section:empty, article:empty, aside:empty { display:none!important; }
    panel.className='tf-stock-button-preview tf-stock-feature-panel';
    panel.setAttribute('role','group');
    panel.setAttribute('aria-label','Fonctionnalités disponibles pour l’action recherchée');
-   panel.innerHTML='<div class="tf-stock-preview-note">VOTRE ESPACE DE RECHERCHE · Les outils disponibles pour l’action que vous recherchez</div><div class="tf-stock-preview-item">GRAPHIQUE INTERACTIF<small>Historique des cours, indicateurs et commandes du graphique.</small></div><div class="tf-stock-preview-item">ANALYSE TECHNIQUE<small>Indicateurs techniques et signaux de marché.</small></div><div class="tf-stock-preview-item">ACTUALITÉS DE L’ENTREPRISE<small>Les manchettes récentes concernant l’entreprise sélectionnée.</small></div><div class="tf-stock-preview-item">DONNÉES FONDAMENTALES<small>États financiers et principaux indicateurs de l’entreprise.</small></div><div class="tf-stock-preview-item">ACTIVITÉ DE NÉGOCIATION<small>Aperçu du prix, du volume et de l’activité du titre.</small></div><div class="tf-stock-preview-item">COMPARER DES ACTIONS<small>Comparez cette entreprise à un autre symbole boursier.</small></div><div class="tf-stock-preview-item">RAPPORT COMPLET<small>Profil de l’entreprise et aperçu de ses activités.</small></div><a class="tf-stock-preview-cta" href="#stock-check-entry">SAISISSEZ UNE ENTREPRISE OU UN SYMBOLE →</a>';
+   panel.innerHTML='<div class="tf-stock-preview-note">VOTRE ESPACE DE RECHERCHE · Les outils disponibles pour l’action que vous recherchez</div><div class="tf-stock-preview-item">GRAPHIQUE INTERACTIF<small>Historique des cours, indicateurs et commandes du graphique.</small></div><div class="tf-stock-preview-item">ANALYSE TECHNIQUE<small>Indicateurs techniques et signaux de marché.</small></div><div class="tf-stock-preview-item">ACTUALITÉS DE L’ENTREPRISE<small>Les manchettes récentes concernant l’entreprise sélectionnée.</small></div><div class="tf-stock-preview-item">DONNÉES FONDAMENTALES<small>États financiers et principaux indicateurs de l’entreprise.</small></div><div class="tf-stock-preview-item">ACTIVITÉ DE NÉGOCIATION<small>Aperçu du prix, du volume et de l’activité du titre.</small></div><div class="tf-stock-preview-item">COMPARER DES ACTIONS<small>Comparez cette entreprise à un autre symbole boursier.</small></div><div class="tf-stock-preview-item">RAPPORT COMPLET<small>Profil de l’entreprise et aperçu de ses activités.</small></div>';
    actions.appendChild(panel);
   }
   return true;
@@ -10265,6 +10265,45 @@ var infolinks_wsid = 0;
 }
 </style>
 
+<style id="tf-fr-welcome-actions-single-column-fix">
+/* French edition: remove the empty right-side prompt and center the search + features. */
+.fr-welcome-banner .tf-welcome-actions{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:12px!important;
+  width:100%!important;
+  max-width:760px!important;
+  margin:13px auto 8px!important;
+}
+.fr-welcome-banner .tf-welcome-actions > .tf-company-quick-form{
+  display:grid!important;
+  grid-template-columns:minmax(0,1fr)!important;
+  grid-template-areas:"label" "input" "button" "status"!important;
+  width:100%!important;
+  max-width:560px!important;
+  margin:0 auto!important;
+  box-sizing:border-box!important;
+}
+.fr-welcome-banner .tf-welcome-actions > .tf-stock-feature-panel{
+  position:static!important;
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  width:100%!important;
+  max-width:680px!important;
+  margin:0 auto!important;
+  box-sizing:border-box!important;
+}
+.fr-welcome-banner .tf-welcome-actions > .tf-stock-feature-panel .tf-stock-preview-cta{
+  display:none!important;
+}
+@media(max-width:420px){
+  .fr-welcome-banner .tf-welcome-actions > .tf-stock-feature-panel{
+    grid-template-columns:minmax(0,1fr)!important;
+  }
+}
+</style>
 
 <style id="tf-fr-four-card-opening-row-v1">
 /* French homepage: three centered opening cards, positioned between the side banners. */
