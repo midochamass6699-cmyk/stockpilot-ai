@@ -3308,6 +3308,35 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
   </form>
 </div>
 
+<style id="tf-market-sources-strip-style">
+/* Compact, static source-reference strip on the Canadian homepage only. */
+#tf-market-sources-strip{width:min(1240px,calc(100% - 28px));min-height:52px;margin:8px auto 10px;padding:7px 12px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;gap:clamp(12px,2vw,25px);border:1px solid #d4e0eb;border-radius:10px;background:linear-gradient(100deg,#f8fbff,#edf4fa);box-shadow:0 3px 12px rgba(19,47,75,.06)}
+#tf-market-sources-strip .tf-sources-label{flex:0 0 auto;color:#53677d;font:800 10px/1.2 Arial,sans-serif;letter-spacing:.09em;text-transform:uppercase}
+#tf-market-sources-strip .tf-source-links{min-width:0;display:flex;align-items:center;justify-content:space-around;gap:clamp(12px,2vw,24px);flex:1}
+#tf-market-sources-strip a{display:inline-flex;align-items:center;justify-content:center;min-height:30px;padding:2px 4px;color:#183149;text-decoration:none;white-space:nowrap}
+#tf-market-sources-strip a:focus-visible{outline:2px solid #2875b9;outline-offset:3px;border-radius:4px}
+#tf-market-sources-strip .tf-source-yahoo{font:900 16px/1 Arial,sans-serif;letter-spacing:-.7px;color:#6001d2}
+#tf-market-sources-strip .tf-source-yahoo span{font-weight:600;color:#28384a;margin-left:3px}
+#tf-market-sources-strip .tf-source-nasdaq{font:900 15px/1 Arial,sans-serif;letter-spacing:.4px;color:#0875bd}
+#tf-market-sources-strip .tf-source-nyse{font:900 15px/1 Arial,sans-serif;letter-spacing:.5px;color:#173e63}
+#tf-market-sources-strip .tf-source-sec{font:900 14px/1 Arial,sans-serif;letter-spacing:.4px;color:#173e63}
+#tf-market-sources-strip .tf-source-sec small{display:block;margin-top:3px;font:700 8px/1 Arial,sans-serif;letter-spacing:1px;color:#60758a;text-align:center}
+#tf-market-sources-strip .tf-source-coingecko{font:900 14px/1 Arial,sans-serif;color:#356c42}
+#tf-market-sources-strip a:hover{filter:brightness(.8);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:700px){#tf-market-sources-strip{width:calc(100% - 20px);margin:7px auto 9px;padding:8px 9px;gap:7px;flex-direction:column;align-items:stretch}#tf-market-sources-strip .tf-sources-label{text-align:center;font-size:9px}#tf-market-sources-strip .tf-source-links{width:100%;gap:7px;justify-content:space-between;flex-wrap:wrap}#tf-market-sources-strip a{flex:1 1 auto;min-height:25px}#tf-market-sources-strip .tf-source-yahoo{font-size:14px}#tf-market-sources-strip .tf-source-nasdaq,#tf-market-sources-strip .tf-source-nyse{font-size:13px}#tf-market-sources-strip .tf-source-sec{font-size:12px}#tf-market-sources-strip .tf-source-coingecko{font-size:12px}}
+</style>
+
+<section id="tf-market-sources-strip" aria-label="Market information and data source references">
+  <span class="tf-sources-label">Market information &amp; data sources</span>
+  <div class="tf-source-links">
+    <a href="https://finance.yahoo.com/" target="_blank" rel="noopener noreferrer" aria-label="Yahoo Finance external website"><span class="tf-source-yahoo">yahoo<span>finance</span></span></a>
+    <a href="https://www.nasdaq.com/" target="_blank" rel="noopener noreferrer" aria-label="Nasdaq external website"><span class="tf-source-nasdaq">NASDAQ</span></a>
+    <a href="https://www.nyse.com/" target="_blank" rel="noopener noreferrer" aria-label="New York Stock Exchange external website"><span class="tf-source-nyse">NYSE</span></a>
+    <a href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener noreferrer" aria-label="SEC EDGAR filings external website"><span class="tf-source-sec">SEC<small>EDGAR</small></span></a>
+    <a href="https://www.coingecko.com/" target="_blank" rel="noopener noreferrer" aria-label="CoinGecko external website"><span class="tf-source-coingecko">CoinGecko</span></a>
+  </div>
+</section>
+
 <style id="tf-ca-market-card-reposition-compact">
 /* Canadian landing page: full-width index chart directly below Advanced Research. */
 .tf-ca-market-chart-only{width:min(1240px,calc(100% - 28px))!important;margin:10px auto 14px!important;padding:8px!important;box-sizing:border-box!important;display:block!important;max-height:none!important;min-height:0!important;overflow:hidden!important;border-radius:14px!important}
