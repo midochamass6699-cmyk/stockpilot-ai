@@ -131,7 +131,7 @@ export default {
   new MutationObserver(install).observe(document.documentElement,{childList:true,subtree:true});
 })();
 </script>`;
-      html = html.replace(/<\\/head>/i, etfRouter + "\\n</head>");
+      html = html.replace(new RegExp("</head>", "i"), etfRouter + "\\n</head>");
     }
 
     // Update the existing stock-search button label to include ETFs on localized homepages.
@@ -361,7 +361,7 @@ export default {
   panel.scrollIntoView({behavior:'smooth',block:'start'});
 })();
 </script>`;
-      html = html.replace(/<\\/body>/i, etfAnalysis + "\\n</body>");
+      html = html.replace(new RegExp("</body>", "i"), etfAnalysis + "\\n</body>");
     }
 
     // Add Statcounter to every HTML page served by this Pages Worker.
