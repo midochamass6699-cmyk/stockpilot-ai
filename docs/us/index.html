@@ -3,11 +3,11 @@
 <html lang="en-US">
 <head>
 <script id="tf-us-disable-browser-notifications-early">
-/* U.S. homepage: never trigger a browser notification permission prompt. */
+/* U.S. homepage: prevent any page script from opening a browser notification prompt. */
 (function(){
  if(!('Notification' in window))return;
  var blocked=function(){return Promise.resolve(Notification.permission);};
- try{Object.defineProperty(Notification,'requestPermission',{configurable:true,writable:true,value:blocked});}
+ try{Object.defineProperty(Notification,'requestPermission',{configurable:false,writable:false,value:blocked});}
  catch(e){try{Notification.requestPermission=blocked;}catch(ignore){}}
 })();
 </script>
@@ -2950,7 +2950,7 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
   line-height:1.4!important;
 }
 </style>
-<script src="/assets/stockpilot-symbol-search.js?v=20261201-search-layout-v6"></script>
+<script src="/assets/stockpilot-symbol-search.js?v=20261203-us-no-terminal-jump-v1"></script>
 <script id="tf-us-block-unsolicited-notification-permission">
 /* Keep notifications disabled on this page; do not call the native permission API. */
 (function(){
@@ -9578,30 +9578,7 @@ if(wrap.children.length)nav.insertBefore(wrap,nav.firstChild);
 })();
 </script>
 
-<style id="tf-growth-welcome-placement">
-.tf-growth-welcome-row{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;min-width:0}
-.tf-growth-welcome-row>h1{min-width:0;flex:1 1 auto}
-.tf-growth-welcome-menu{position:relative;display:inline-flex;flex:0 0 auto;align-items:center;z-index:80}
-.tf-growth-welcome-trigger{appearance:none;border:1px solid rgba(104,211,226,.55);border-radius:10px;background:linear-gradient(135deg,#163b59 0%,#176b78 100%);color:#f5fbff;padding:11px 15px;font:inherit;font-size:12px;font-weight:900;line-height:1.2;letter-spacing:.045em;white-space:nowrap;cursor:pointer;box-shadow:0 5px 16px rgba(15,45,68,.22),inset 0 1px 0 rgba(255,255,255,.16);transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease,background .18s ease}
-.tf-growth-welcome-trigger:after{content:"⌄";margin-left:9px;font-size:13px;color:#9ce8e8}
-.tf-growth-welcome-menu:hover>.tf-growth-welcome-trigger,.tf-growth-welcome-menu:focus-within>.tf-growth-welcome-trigger,.tf-growth-welcome-menu.is-open>.tf-growth-welcome-trigger{transform:translateY(-2px);border-color:#8de1e5;background:linear-gradient(135deg,#1b4c70 0%,#168b91 100%);box-shadow:0 9px 22px rgba(15,75,93,.28),inset 0 1px 0 rgba(255,255,255,.2)}
-.tf-growth-welcome-dropdown{display:none;position:absolute;right:0;top:calc(100% + 8px);width:min(310px,calc(100vw - 32px));max-height:min(70vh,440px);overflow:auto;padding:8px;background:#101e31;border:1px solid #36516f;border-radius:11px;box-shadow:0 16px 38px #0006}
-.tf-growth-welcome-menu:hover>.tf-growth-welcome-dropdown,.tf-growth-welcome-menu:focus-within>.tf-growth-welcome-dropdown,.tf-growth-welcome-menu.is-open>.tf-growth-welcome-dropdown{display:grid;gap:4px}
-.tf-growth-welcome-dropdown a{display:block;padding:10px 11px;border-radius:7px;color:#f5f8fc;text-decoration:none;font-size:12px;font-weight:850;line-height:1.35}
-.tf-growth-welcome-dropdown a:hover,.tf-growth-welcome-dropdown a:focus{background:#1c3552;color:#9ce8e8;outline:none}
-.tf-growth-welcome-trigger:focus-visible{outline:3px solid #68cbd8;outline-offset:3px}
-@media(max-width:760px){
- .tf-growth-welcome-row{gap:8px}
- .tf-growth-welcome-trigger{padding:9px 11px;font-size:10px}
- .tf-growth-welcome-trigger:after{margin-left:6px}
- .tf-growth-welcome-dropdown{right:0}
-}
-@media(max-width:390px){
- .tf-growth-welcome-row{align-items:flex-start}
- .tf-growth-welcome-trigger{font-size:9px;padding:8px 8px;white-space:normal;max-width:132px}
-}
-@media(prefers-reduced-motion:reduce){.tf-growth-welcome-trigger{transition:none}}
-</style>
+
 
 <style>.sp-editorial-note,.broker-editorial{margin:38px auto;max-width:1180px;padding:30px 32px;border:1px solid rgba(148,163,184,.28);border-radius:18px;background:linear-gradient(135deg,#f8fafc,#eef4fa);color:#25364b;line-height:1.75}.sp-editorial-inner{max-width:1060px;margin:auto}.sp-editorial-kicker{font-size:11px;text-transform:uppercase;letter-spacing:.16em;font-weight:800;color:#58718e}.sp-editorial-note h2,.broker-editorial h2{font-size:clamp(22px,3vw,30px);line-height:1.2;color:#10243d;margin:8px 0 12px}.sp-editorial-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:22px 0}.sp-editorial-grid article{padding:17px;border:1px solid #d9e3ef;border-radius:13px;background:#fff}.sp-editorial-grid h3,.broker-editorial h3{font-size:16px;color:#173553;margin:0 0 7px}.sp-editorial-grid p,.broker-editorial p{margin:0}.sp-editorial-links{margin-top:16px}.sp-editorial-note a,.broker-editorial a{color:#1763a6;text-decoration:underline}@media(max-width:760px){.sp-editorial-note,.broker-editorial{margin:24px 12px;padding:22px 18px}.sp-editorial-grid{grid-template-columns:1fr}}</style><section class="sp-editorial-note"><div class="sp-editorial-inner"><p class="sp-editorial-kicker">Use the dashboard with context</p><h2>Market activity is a clue, not a verdict.</h2><p>A heavily traded ticker, a large daily move or a new high describes market activity. It does not prove that a business is profitable, financially resilient or attractively valued. Use a screen to form a research question, then check the issuer's filings and compare operating results across consistent reporting periods.</p><div class="sp-editorial-grid"><article><h3>Confirm the listing</h3><p>Match the issuer's legal name, ticker, exchange and quote currency. Similar symbols and multiple share classes can be easy to confuse.</p></article><article><h3>Match the time period</h3><p>Separate quote timestamps, daily market snapshots and quarterly or annual financial statements. They should not be treated as simultaneous evidence.</p></article><article><h3>Test the other side</h3><p>Look for a credible downside explanation alongside every positive signal. Volume can rise during uncertainty, and a low share price is not the same as low valuation.</p></article></div><p class="sp-editorial-links">Explore <a href="/research.html">the research framework</a>, <a href="/us/financial-education.html">U.S. investing basics</a> and <a href="/market-investing-guide.html">the market guide</a>.</p></div></section>
 
