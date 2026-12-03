@@ -12493,7 +12493,9 @@ html body .topbar .language-switch a:focus-visible {
 <!-- Canada terminal expand-button visibility and recovery safeguard -->
 <style id="tf-canada-terminal-expand-visibility">
 #market-terminal .sp-terminal-title-line{display:flex!important;align-items:center!important;flex-wrap:wrap!important;gap:10px!important}
-#market-terminal #sp-terminal-toggle-top{display:inline-flex!important;visibility:visible!important;opacity:1!important;position:relative!important;z-index:20!important;align-items:center!important;justify-content:center!important;min-height:38px!important;padding:9px 13px!important;margin:0 8px 0 0!important;border:1px solid #d5b74b!important;border-radius:8px!important;background:#f2c94c!important;color:#111827!important;font-size:11px!important;font-weight:900!important;cursor:pointer!important;white-space:nowrap!important;flex:0 0 auto!important}
+#market-terminal #sp-terminal-toggle-top{display:inline-flex!important;visibility:visible!important;opacity:1!important;position:relative!important;z-index:30!important;align-items:center!important;justify-content:center!important;min-height:40px!important;padding:9px 14px!important;margin:0 8px 0 0!important;border:1px solid #d5b74b!important;border-radius:8px!important;background:#f2c94c!important;color:#111827!important;font-size:11px!important;font-weight:900!important;cursor:pointer!important;white-space:nowrap!important;flex:0 0 auto!important;order:2!important}
+#market-terminal .sp-terminal-title-line h2{order:1!important}
+#market-terminal .sp-terminal-title-line .sp-terminal-tool-tabs{order:3!important}
 </style>
 <script id="tf-canada-terminal-expand-fallback">
 (function(){
@@ -12509,17 +12511,22 @@ html body .topbar .language-switch a:focus-visible {
    button=document.createElement('button');
    button.type='button';button.id='sp-terminal-toggle-top';
    button.className='sp-terminal-toggle sp-terminal-top-toggle';
-   button.addEventListener('click',function(){original.click();});
    titleLine.insertBefore(button,document.getElementById('sp-terminal-fullscreen')||null);
   }
+  button.type='button';
   button.style.setProperty('display','inline-flex','important');
   button.style.setProperty('visibility','visible','important');
   button.style.setProperty('opacity','1','important');
-  button.style.setProperty('z-index','20','important');
+  button.style.setProperty('z-index','30','important');
   function sync(){var open=!workspace.hidden;button.textContent=(open?'COLLAPSE TERMINAL ×':'EXPAND TERMINAL ↗');button.setAttribute('aria-expanded',String(open));}
   sync();
-  if(!button.dataset.tfSyncBound){
-   button.dataset.tfSyncBound='1';
+  /* The main terminal script binds its own click handler and marks data-ready.
+     If it did not initialize, forward this visible top button to the original toggle. */
+  if(!button.dataset.tfFallbackBound){
+   button.dataset.tfFallbackBound='1';
+   if(button.dataset.ready!=='1'){
+    button.addEventListener('click',function(){original.click();setTimeout(sync,0);});
+   }
    original.addEventListener('click',function(){setTimeout(sync,0);});
   }
  }
