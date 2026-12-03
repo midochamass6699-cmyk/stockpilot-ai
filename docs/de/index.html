@@ -1951,7 +1951,6 @@ input, select, textarea, button {
 .broker-scroll-item .broker-logo-fallback{display:inline-grid;place-items:center;flex:0 0 24px;width:24px;height:24px;border-radius:6px;background:#f1f5f9;color:#172b46;font-size:9px;font-weight:900;line-height:1;padding:0}
 </style>
 <script defer="" src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js"></script>
-<link crossorigin="anonymous" href="https://www.google.com" rel="preconnect"/>
 <link crossorigin="anonymous" href="https://www.googletagmanager.com" rel="preconnect"/>
 <link crossorigin="anonymous" href="https://s3.tradingview.com" rel="preconnect"/>
 <style id="stockpilot-editorial-updates">
@@ -6762,6 +6761,12 @@ section:empty, article:empty, aside:empty { display:none!important; }
 
 <script id="stockpilot-deferred-ticker-loader">
 (function(){
+  window.__stockpilotScheduleIdle = window.__stockpilotScheduleIdle || function(task){
+    if ('requestIdleCallback' in window) window.requestIdleCallback(task,{timeout:1200});
+    else window.setTimeout(task,700);
+  };
+})();
+(function(){
   function loadTicker(){
     document.querySelectorAll('script[type="application/json"][data-stockpilot-deferred-src]').forEach(function(config){
       var liveScript=document.createElement('script');
@@ -6772,7 +6777,7 @@ section:empty, article:empty, aside:empty { display:none!important; }
       config.parentNode.replaceChild(liveScript,config);
     });
   }
-  function scheduleTicker(){window.setTimeout(loadTicker,180);}
+  function scheduleTicker(){window.__stockpilotScheduleIdle(loadTicker);}
   if(document.readyState==='loading'){
     document.addEventListener('DOMContentLoaded',scheduleTicker,{once:true});
   }else{
