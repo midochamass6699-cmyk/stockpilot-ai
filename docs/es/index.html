@@ -4375,6 +4375,12 @@ section:empty, article:empty, aside:empty { display:none!important; }
 
 <script id="stockpilot-deferred-ticker-loader">
 (function(){
+  window.__stockpilotScheduleIdle = window.__stockpilotScheduleIdle || function(task){
+    if ('requestIdleCallback' in window) window.requestIdleCallback(task,{timeout:1200});
+    else window.setTimeout(task,700);
+  };
+})();
+(function(){
   function loadTicker(){
     document.querySelectorAll('script[type="application/json"][data-stockpilot-deferred-src]').forEach(function(config){
       var liveScript=document.createElement('script');
@@ -4385,7 +4391,7 @@ section:empty, article:empty, aside:empty { display:none!important; }
       config.parentNode.replaceChild(liveScript,config);
     });
   }
-  function scheduleTicker(){window.setTimeout(loadTicker,180);}
+  function scheduleTicker(){window.__stockpilotScheduleIdle(loadTicker);}
   if(document.readyState==='loading'){
     document.addEventListener('DOMContentLoaded',scheduleTicker,{once:true});
   }else{
