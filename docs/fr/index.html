@@ -3226,6 +3226,12 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
 
   <article class="tf-fr-opening-card tf-fr-check-panel">
     <div class="tf-fr-card-heading">Vérifier une action</div>
+    <form class="tf-company-quick-form tf-fr-company-quick-form" id="tf-fr-company-form">
+      <label for="tf-fr-company-name">Entrer le nom de l’entreprise ou le symbole boursier</label>
+      <input id="tf-fr-company-name" type="search" minlength="2" required autocomplete="off" placeholder="Ex. Microsoft ou MSFT">
+      <button id="tf-fr-company-submit" type="submit">EXPLORER L’ACTION →</button>
+      <p id="tf-fr-company-status" role="status" aria-live="polite">Entrez un nom d’entreprise ou un symbole boursier pour ouvrir le titre dans le terminal de marché.</p>
+    </form>
     <div class="tf-fr-feature-links-wrap">
       <nav class="tf-stock-tool-links tf-fr-tool-links" aria-label="Outils de recherche sur les actions">
         <a href="/stock-explorer.html#chart-panel"><span aria-hidden="true">↗</span>Graphique interactif</a>
@@ -6982,7 +6988,7 @@ section:empty, article:empty, aside:empty { display:none!important; }
  const lang=(document.documentElement.lang||'en').toLowerCase().slice(0,2);
  const copy={
   en:{label:'Check any stock',placeholder:'Company name or ticker (e.g. Microsoft, MSFT)',button:'CHECK STOCK →',search:'Finding matching listings…',empty:'No matching stock listing found. Try another company name or ticker.',error:'Stock lookup is temporarily unavailable. Please try again.',choose:'Choose a company and exchange, or use the best match:',best:'Use best match',exchange:'Exchange not identified',missing:'This listing is missing a ticker or confirmed exchange. Choose another result.',direct:'Opening the requested listing…'},
-  fr:{label:'Vérifier une action',placeholder:'Nom de l’entreprise ou symbole (ex. Microsoft, MSFT)',button:'EXPLORER L’ACTION →',search:'Recherche des inscriptions correspondantes…',empty:'Aucune inscription correspondante. Essayez un autre nom ou symbole.',error:'La recherche est temporairement indisponible. Réessayez.',choose:'Choisissez une entreprise et une bourse, ou utilisez le meilleur résultat :',best:'Utiliser le meilleur résultat',exchange:'Bourse non identifiée',missing:'Il manque le symbole ou la bourse confirmée. Choisissez un autre résultat.',direct:'Ouverture de l’inscription demandée…'},
+  fr:{label:'Entrer le nom de l’entreprise ou le symbole boursier',placeholder:'Ex. Microsoft ou MSFT',button:'EXPLORER L’ACTION →',search:'Recherche des inscriptions correspondantes…',empty:'Aucune inscription correspondante. Essayez un autre nom ou symbole.',error:'La recherche est temporairement indisponible. Réessayez.',choose:'Choisissez une entreprise et une bourse, ou utilisez le meilleur résultat :',best:'Utiliser le meilleur résultat',exchange:'Bourse non identifiée',missing:'Il manque le symbole ou la bourse confirmée. Choisissez un autre résultat.',direct:'Ouverture de l’inscription demandée…'},
   de:{label:'Aktie prüfen',placeholder:'Unternehmensname oder Ticker (z. B. Microsoft, MSFT)',button:'AKTIE PRÜFEN →',search:'Passende Börsennotierungen werden gesucht…',empty:'Keine passende Aktie gefunden. Versuchen Sie einen anderen Namen oder Ticker.',error:'Die Aktiensuche ist vorübergehend nicht verfügbar.',choose:'Unternehmen und Börse auswählen oder besten Treffer verwenden:',best:'Besten Treffer verwenden',exchange:'Börse nicht erkannt',missing:'Ticker oder bestätigte Börse fehlt. Bitte ein anderes Ergebnis wählen.',direct:'Gewünschte Notierung wird geöffnet…'},
   es:{label:'Consultar una acción',placeholder:'Nombre de empresa o ticker (p. ej., Microsoft, MSFT)',button:'CONSULTAR ACCIÓN →',search:'Buscando cotizaciones coincidentes…',empty:'No se encontró ninguna cotización. Prueba otro nombre o ticker.',error:'La búsqueda no está disponible temporalmente.',choose:'Elige una empresa y una bolsa, o utiliza el mejor resultado:',best:'Usar el mejor resultado',exchange:'Bolsa no identificada',missing:'Falta el ticker o una bolsa confirmada. Elige otro resultado.',direct:'Abriendo la cotización solicitada…'}
  };
@@ -10904,5 +10910,73 @@ html body .tf-fr-opening-row > article.tf-fr-check-panel > .tf-fr-feature-links-
   html body .tf-fr-opening-row > article.tf-fr-check-panel > .tf-fr-feature-links-wrap > nav.tf-fr-tool-links{
     grid-template-columns:minmax(0,1fr)!important;
   }
+}
+</style>
+
+<style id="tf-fr-restore-company-search-market-terminal">
+/* Restore the company/ticker search in the French Vérifier une action card.
+   The existing lookup script resolves the listing and opens this page's embedded #market-terminal. */
+html body .tf-fr-opening-row > article.tf-fr-check-panel > form.tf-fr-company-quick-form{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:stretch!important;
+  gap:9px!important;
+  width:100%!important;
+  max-width:none!important;
+  min-width:0!important;
+  margin:0 0 12px!important;
+  padding:12px!important;
+  box-sizing:border-box!important;
+  border:1px solid #cbd8e5!important;
+  border-radius:10px!important;
+  background:#102b43!important;
+}
+html body .tf-fr-opening-row > article.tf-fr-check-panel > form.tf-fr-company-quick-form > label,
+html body .tf-fr-opening-row > article.tf-fr-check-panel > form.tf-fr-company-quick-form > input,
+html body .tf-fr-opening-row > article.tf-fr-check-panel > form.tf-fr-company-quick-form > button,
+html body .tf-fr-opening-row > article.tf-fr-check-panel > form.tf-fr-company-quick-form > p{
+  display:block!important;
+  position:static!important;
+  width:100%!important;
+  max-width:none!important;
+  min-width:0!important;
+  height:auto!important;
+  margin:0!important;
+  clip:auto!important;
+  overflow:visible!important;
+  white-space:normal!important;
+  box-sizing:border-box!important;
+}
+html body .tf-fr-opening-row > article.tf-fr-check-panel > form.tf-fr-company-quick-form > label{
+  color:#fff!important;
+  font-size:13px!important;
+  font-weight:800!important;
+  text-align:left!important;
+}
+html body .tf-fr-opening-row > article.tf-fr-check-panel > form.tf-fr-company-quick-form > input{
+  min-height:44px!important;
+  padding:10px 12px!important;
+  border:1px solid #cbd8e5!important;
+  border-radius:8px!important;
+  background:#fff!important;
+  color:#172b43!important;
+  font-size:14px!important;
+}
+html body .tf-fr-opening-row > article.tf-fr-check-panel > form.tf-fr-company-quick-form > button{
+  min-height:42px!important;
+  padding:10px 14px!important;
+  border:1px solid #2b8c9b!important;
+  border-radius:8px!important;
+  background:#167d8c!important;
+  color:#fff!important;
+  font-size:12px!important;
+  font-weight:900!important;
+  cursor:pointer!important;
+}
+html body .tf-fr-opening-row > article.tf-fr-check-panel > form.tf-fr-company-quick-form > p{
+  color:#d8e5ef!important;
+  font-size:11px!important;
+  line-height:1.4!important;
+  text-align:left!important;
 }
 </style>
