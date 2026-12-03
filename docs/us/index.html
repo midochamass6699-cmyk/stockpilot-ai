@@ -2957,6 +2957,15 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
  };
 })();
 </script>
+<script id="tf-us-clear-terminal-hash-on-refresh">
+/* A previous terminal deep-link must not pull the homepage down when the visitor refreshes. */
+(function(){
+ const nav=performance.getEntriesByType&&performance.getEntriesByType('navigation')[0];
+ if(location.hash==='#market-terminal'&&nav&&nav.type==='reload'){
+  history.replaceState(null,'',location.pathname+location.search);
+ }
+})();
+</script>
 </head>
 <body>
 <!-- NAVIGATION -->
