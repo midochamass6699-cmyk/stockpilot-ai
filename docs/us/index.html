@@ -10882,47 +10882,61 @@ html body .topbar .language-switch .edition-link:hover {
 }
 </style>
 
-<script id="tf-us-final-entry-scroll-guard-v3">
-/* U.S. entry: ignore delayed widget/graph attempts to jump to the Market Terminal.
-   Do not lock normal wheel, touch, keyboard, or scrollbar navigation. */
+<script id="tf-us-final-entry-scroll-guard-v4">
+/* Keep the U.S. homepage at the top on entry, but release immediately for real user input. */
 (function(){
-  var active=true, duration=20000, started=Date.now();
-  function isTerminalTarget(el){
-    if(!el) return false;
-    return el.id==="market-terminal" || !!(el.closest && el.closest("#market-terminal"));
-  }
+  var active = true;
+  var terminalHash = /^#(?:market-terminal|sp-market-terminal)$/i;
+
   function clearTerminalHash(){
-    if(/^#(?:market-terminal|sp-market-terminal)$/i.test(location.hash)){
+    if(active && terminalHash.test(location.hash)){
       try{history.replaceState(history.state,"",location.pathname+location.search);}catch(e){}
     }
   }
-  try{if("scrollRestoration" in history)history.scrollRestoration="manual";}catch(e){}
-  var oldAnchorHtml=document.documentElement.style.overflowAnchor;
-  var oldAnchorBody=document.body ? document.body.style.overflowAnchor : "";
-  document.documentElement.style.overflowAnchor="none";
-  if(document.body)document.body.style.overflowAnchor="none";
-  var originalIntoView=Element.prototype.scrollIntoView;
-  Element.prototype.scrollIntoView=function(){
-    if(active && isTerminalTarget(this)) return;
-    return originalIntoView.apply(this,arguments);
-  };
-  var originalFocus=HTMLElement.prototype.focus;
-  HTMLElement.prototype.focus=function(){
-    if(active && isTerminalTarget(this)) return;
-    return originalFocus.apply(this,arguments);
-  };
-  window.addEventListener("hashchange",clearTerminalHash,true);
-  window.addEventListener("pageshow",clearTerminalHash,true);
+
+  function resetUnexpectedScroll(){
+    if(active && window.scrollY > 0){
+      try{window.scrollTo({top:0,left:0,behavior:"instant"});}
+      catch(e){window.scrollTo(0,0);}
+    }
+  }
+
+  function release(event){
+    if(event && event.isTrusted === false) return;
+    if(!active) return;
+    active = false;
+    window.removeEventListener("pointerdown",release,true);
+    window.removeEventListener("touchstart",release,true);
+    window.removeEventListener("wheel",release,true);
+    window.removeEventListener("keydown",release,true);
+    window.removeEventListener("click",release,true);
+    window.removeEventListener("scroll",resetUnexpectedScroll,true);
+    window.removeEventListener("pageshow",onPageShow,true);
+  }
+
+  function onPageShow(){
+    if(!active) return;
+    clearTerminalHash();
+    resetUnexpectedScroll();
+    requestAnimationFrame(resetUnexpectedScroll);
+  }
+
+  try{history.scrollRestoration = "manual";}catch(e){}
+  window.addEventListener("pointerdown",release,true);
+  window.addEventListener("touchstart",release,{capture:true,passive:true});
+  window.addEventListener("wheel",release,{capture:true,passive:true});
+  window.addEventListener("keydown",release,true);
+  window.addEventListener("click",release,true);
+  window.addEventListener("scroll",resetUnexpectedScroll,{capture:true,passive:true});
+  window.addEventListener("pageshow",onPageShow,true);
+
   clearTerminalHash();
-  var finish=function(){
-    if(Date.now()-started<duration){requestAnimationFrame(finish);return;}
-    active=false;
-    Element.prototype.scrollIntoView=originalIntoView;
-    HTMLElement.prototype.focus=originalFocus;
-    window.removeEventListener("hashchange",clearTerminalHash,true);
-    document.documentElement.style.overflowAnchor=oldAnchorHtml;
-    if(document.body)document.body.style.overflowAnchor=oldAnchorBody;
-  };
-  requestAnimationFrame(finish);
+  resetUnexpectedScroll();
+  window.addEventListener("load",function(){
+    resetUnexpectedScroll();
+    requestAnimationFrame(resetUnexpectedScroll);
+    setTimeout(resetUnexpectedScroll,120);
+    setTimeout(resetUnexpectedScroll,650);
+  },{once:true});
 })();
 </script>
