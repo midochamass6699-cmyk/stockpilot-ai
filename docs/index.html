@@ -3318,7 +3318,7 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
 
 <section class="tf-ca-header-market-card tf-ca-market-chart-only" aria-label="S&amp;P/TSX Composite interactive market chart">
  <div class="tf-ca-header-market-chart" aria-label="Interactive S&amp;P/TSX Composite chart">
-  <iframe title="S&amp;P/TSX Composite Index interactive chart" src="https://www.tradingview.com/widgetembed/?symbol=TSX%3ATSX&amp;interval=D&amp;theme=dark&amp;style=1&amp;timezone=America%2FToronto&amp;hide_top_toolbar=1&amp;hide_side_toolbar=1&amp;hide_legend=0&amp;hide_volume=1&amp;allow_symbol_change=0&amp;saveimage=0&amp;withdateranges=0&amp;hideideas=1&amp;locale=en" loading="lazy" referrerpolicy="origin" allowtransparency="true" allowfullscreen></iframe>
+  <iframe class="tf-lazy-tradingview" title="S&amp;P/TSX Composite Index interactive chart" data-src="https://www.tradingview.com/widgetembed/?symbol=TSX%3ATSX&amp;interval=D&amp;theme=dark&amp;style=1&amp;timezone=America%2FToronto&amp;hide_top_toolbar=1&amp;hide_side_toolbar=1&amp;hide_legend=0&amp;hide_volume=1&amp;allow_symbol_change=0&amp;saveimage=0&amp;withdateranges=0&amp;hideideas=1&amp;locale=en" loading="lazy" referrerpolicy="origin" allowtransparency="true" allowfullscreen></iframe>
  </div>
 </section>
 
@@ -8339,6 +8339,28 @@ html body header.topbar::after{
 
 
 
+<script id="tf-lazy-tradingview-v1">
+(function(){
+ var frames=document.querySelectorAll('iframe.tf-lazy-tradingview[data-src]');
+ if(!frames.length)return;
+ function load(frame){
+  if(frame.dataset.tfLoaded==='1')return;
+  frame.dataset.tfLoaded='1';
+  frame.src=frame.dataset.src;
+  frame.removeAttribute('data-src');
+ }
+ if('IntersectionObserver' in window){
+  var observer=new IntersectionObserver(function(entries){
+   entries.forEach(function(entry){
+    if(entry.isIntersecting){load(entry.target);observer.unobserve(entry.target);}
+   });
+  },{rootMargin:'180px 0px'});
+  frames.forEach(function(frame){observer.observe(frame);});
+ }else{
+  frames.forEach(function(frame){window.setTimeout(function(){load(frame);},1200);});
+ }
+})();
+</script>
 </body>
 </html>
 )?'TSX':'NASDAQ');
