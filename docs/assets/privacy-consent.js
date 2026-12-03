@@ -95,6 +95,13 @@
       document.cookie=n+"=; Max-Age=0; path=/; domain=.technofront.org";
     });
   }
+  function runWhenIdle(callback) {
+    if ("requestIdleCallback" in window) {
+      window.requestIdleCallback(callback, { timeout: 2500 });
+    } else {
+      window.setTimeout(callback, 900);
+    }
+  }
   function closeBanner(){const b=document.getElementById("tf-privacy-banner");if(b)b.remove();}
   function showSettingsLink(){
     if(document.getElementById("tf-privacy-settings-link"))return;
@@ -111,8 +118,8 @@
       if(!next.analytics)clearAnalyticsCookies();
       window.location.reload();return;
     }
-    if(next.analytics)loadAnalytics();
-    if(next.advertising)loadAdvertising();
+    if(next.analytics)runWhenIdle(loadAnalytics);
+    if(next.advertising)runWhenIdle(loadAdvertising);
     closeBanner();showSettingsLink();
   }
   function openSettings(){
@@ -145,7 +152,7 @@
   }
   function init(){
     addStyles();
-    if(saved){if(saved.analytics)loadAnalytics();if(saved.advertising)loadAdvertising();showSettingsLink();}
+    if(saved){if(saved.analytics)runWhenIdle(loadAnalytics);if(saved.advertising)runWhenIdle(loadAdvertising);showSettingsLink();}
     else showBanner();
   }
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init,{once:true});else init();
