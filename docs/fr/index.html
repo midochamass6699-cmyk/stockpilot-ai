@@ -10401,65 +10401,102 @@ var infolinks_wsid = 0;
 </script>
 
 <style id="tf-fr-check-card-fit-v2">
-/* Fill the existing French stock-check card evenly; do not change its grid position or any sibling card. */
+/* Use the full French stock-check card: center the search controls and spread all eight features through the remaining space. */
 .tf-fr-opening-row > .tf-fr-check-panel{
   display:flex!important;
   flex-direction:column!important;
   align-items:stretch!important;
+  justify-content:stretch!important;
+  width:100%!important;
+  height:100%!important;
+  min-height:100%!important;
   box-sizing:border-box!important;
+  padding:18px!important;
+}
+.tf-fr-opening-row > .tf-fr-check-panel > .tf-fr-card-heading{
+  width:100%!important;
+  text-align:center!important;
+  margin:0 0 12px!important;
 }
 .tf-fr-opening-row > .tf-fr-check-panel > .tf-company-quick-form{
   display:flex!important;
   flex:1 1 auto!important;
   flex-direction:column!important;
   align-items:stretch!important;
+  justify-content:space-between!important;
   width:100%!important;
   max-width:none!important;
   min-width:0!important;
   min-height:0!important;
   box-sizing:border-box!important;
-  gap:8px!important;
+  gap:10px!important;
+  margin:0!important;
 }
-.tf-fr-opening-row > .tf-fr-check-panel > .tf-company-quick-form > label,
-.tf-fr-opening-row > .tf-fr-check-panel > .tf-company-quick-form > input,
-.tf-fr-opening-row > .tf-fr-check-panel > .tf-company-quick-form > button,
+.tf-fr-opening-row > .tf-fr-check-panel > .tf-company-quick-form > label{
+  display:block!important;
+  width:100%!important;
+  text-align:center!important;
+  margin:0!important;
+  font-size:13px!important;
+}
+.tf-fr-opening-row > .tf-fr-check-panel > .tf-company-quick-form > input{
+  display:block!important;
+  width:100%!important;
+  min-width:0!important;
+  min-height:44px!important;
+  box-sizing:border-box!important;
+  text-align:center!important;
+  margin:0!important;
+}
+.tf-fr-opening-row > .tf-fr-check-panel > .tf-company-quick-form > button{
+  display:block!important;
+  width:100%!important;
+  min-height:44px!important;
+  margin:0!important;
+}
 .tf-fr-opening-row > .tf-fr-check-panel > .tf-company-quick-form > p{
-  flex:0 0 auto!important;
+  width:100%!important;
+  text-align:center!important;
+  margin:0!important;
+  font-size:11px!important;
+  line-height:1.35!important;
 }
 .tf-fr-opening-row > .tf-fr-check-panel > .tf-company-quick-form > nav.tf-fr-tool-links{
   display:grid!important;
   flex:1 1 auto!important;
-  align-content:stretch!important;
+  align-content:space-evenly!important;
   align-items:stretch!important;
   grid-template-columns:repeat(2,minmax(0,1fr))!important;
-  grid-auto-rows:minmax(38px,1fr)!important;
-  gap:7px!important;
+  grid-template-rows:repeat(4,minmax(42px,1fr))!important;
+  gap:8px!important;
   width:100%!important;
-  min-height:0!important;
+  min-height:190px!important;
   margin:5px 0 0!important;
-  padding-top:10px!important;
+  padding-top:12px!important;
   box-sizing:border-box!important;
 }
 .tf-fr-opening-row > .tf-fr-check-panel > .tf-company-quick-form > nav.tf-fr-tool-links > a{
   display:flex!important;
   align-items:center!important;
+  justify-content:flex-start!important;
   align-self:stretch!important;
-  min-height:38px!important;
+  min-height:42px!important;
   height:100%!important;
   min-width:0!important;
   box-sizing:border-box!important;
-  padding:8px 9px!important;
+  padding:10px 11px!important;
   line-height:1.35!important;
   overflow-wrap:anywhere!important;
 }
 @media(max-width:420px){
+  .tf-fr-opening-row > .tf-fr-check-panel{padding:16px!important}
   .tf-fr-opening-row > .tf-fr-check-panel > .tf-company-quick-form > nav.tf-fr-tool-links{
     grid-template-columns:minmax(0,1fr)!important;
-    grid-auto-rows:minmax(38px,auto)!important;
+    grid-template-rows:none!important;
+    grid-auto-rows:minmax(42px,auto)!important;
     flex:0 0 auto!important;
+    min-height:0!important;
   }
-  .tf-fr-opening-row > .tf-fr-check-panel > .tf-company-quick-form > nav.tf-fr-tool-links > a{
-    height:auto!important;
-  }
+  .tf-fr-opening-row > .tf-fr-check-panel > .tf-company-quick-form > nav.tf-fr-tool-links > a{height:auto!important}
 }
 </style>
