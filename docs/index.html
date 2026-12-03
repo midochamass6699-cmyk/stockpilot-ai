@@ -8560,6 +8560,43 @@ html body header.topbar::after{
 @media(prefers-reduced-motion:reduce){.tf-ca-gauge-needle{transition:none!important}}
 </style>
 
+<style id="tf-ca-tsx-signal-compact-v1">
+/* Canada: reduce the TSX chart + signal preview block to roughly two-thirds height. */
+.tf-ca-market-split{
+  margin-top:7px!important;
+  margin-bottom:10px!important;
+  padding:7px!important;
+  gap:9px!important;
+}
+.tf-ca-market-chart-panel,.tf-ca-signal-panel{
+  min-height:0!important;
+  padding:8px!important;
+}
+.tf-ca-panel-heading{margin-bottom:5px!important}
+.tf-ca-market-chart-panel .tf-ca-header-market-chart,
+.tf-ca-market-chart-panel .tf-ca-header-market-chart iframe{
+  height:137px!important;
+  min-height:137px!important;
+  max-height:137px!important;
+}
+.tf-ca-gauge-wrap{min-height:127px!important}
+.tf-ca-half-gauge{max-height:127px!important;width:min(100%,330px)!important}
+.tf-ca-gauge-status{margin-top:-5px!important;font-size:10px!important}
+.tf-ca-gauge-note{margin-top:3px!important;font-size:9px!important;line-height:1.25!important}
+@media(max-width:760px){
+  .tf-ca-market-split{gap:7px!important;padding:6px!important}
+  .tf-ca-market-chart-panel,.tf-ca-signal-panel{padding:8px!important}
+  .tf-ca-market-chart-panel .tf-ca-header-market-chart,
+  .tf-ca-market-chart-panel .tf-ca-header-market-chart iframe{
+    height:113px!important;
+    min-height:113px!important;
+    max-height:113px!important;
+  }
+  .tf-ca-gauge-wrap{min-height:117px!important}
+  .tf-ca-half-gauge{max-height:117px!important;width:min(100%,300px)!important}
+}
+</style>
+
 <script id="tf-lazy-tradingview-v1">
 (function(){
  var frames=document.querySelectorAll('iframe.tf-lazy-tradingview[data-src]');
