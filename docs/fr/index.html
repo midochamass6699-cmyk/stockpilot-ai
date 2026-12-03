@@ -3662,17 +3662,19 @@ toggle.dataset.openLabel="AGRANDIR LE TERMINAL";toggle.dataset.closeLabel="FERME
   const resolvedExchange=tvExchange(stock.exchange||stock.mic_code,exchange||'NASDAQ');
   return resolvedExchange+':'+resolvedSymbol;
  }
+ let terminalDrawRequest=0;
  async function draw(){
+  const drawRequest=++terminalDrawRequest;
   const rawSymbol=symbol.value.trim();
   if(!rawSymbol){symbol.focus();return;}
   let ticker;
-  try{ticker=await normalize(rawSymbol,market.value);const resolvedParts=ticker.split(':');if(resolvedParts.length>1){market.value=resolvedParts[0];symbol.value=resolvedParts.slice(1).join(':');symbol.dispatchEvent(new Event('change'));}}
-  catch(error){chart.replaceChildren();const message=document.createElement('div');message.style.cssText='padding:24px;color:#b91c1c;font:14px/1.5 Arial,sans-serif';message.textContent=error.message||'Unable to resolve this company name.';chart.appendChild(message);return;}
+  try{ticker=await normalize(rawSymbol,market.value);if(drawRequest!==terminalDrawRequest)return;const resolvedParts=ticker.split(':');if(resolvedParts.length>1){market.value=resolvedParts[0];symbol.value=resolvedParts.slice(1).join(':');symbol.dispatchEvent(new Event('change'));}}
+  catch(error){if(drawRequest!==terminalDrawRequest)return;chart.replaceChildren();const message=document.createElement('div');message.style.cssText='padding:24px;color:#b91c1c;font:14px/1.5 Arial,sans-serif';message.textContent=error.message||'Unable to resolve this company name.';chart.appendChild(message);return;}
    if(!ticker)return;
   let compareTicker='';
   if(compare.value.trim()){
-   try{compareTicker=await normalize(compare.value,market.value);}
-   catch(error){chart.replaceChildren();const message=document.createElement('div');message.style.cssText='padding:24px;color:#b91c1c;font:14px/1.5 Arial,sans-serif';message.textContent='Compare symbol: '+(error.message||'Unable to resolve company name.');chart.appendChild(message);return;}
+   try{compareTicker=await normalize(compare.value,market.value);if(drawRequest!==terminalDrawRequest)return;}
+   catch(error){if(drawRequest!==terminalDrawRequest)return;chart.replaceChildren();const message=document.createElement('div');message.style.cssText='padding:24px;color:#b91c1c;font:14px/1.5 Arial,sans-serif';message.textContent='Compare symbol: '+(error.message||'Unable to resolve company name.');chart.appendChild(message);return;}
   }
   const benchmarkControl=document.getElementById('sp-terminal-benchmark');
   const benchmarkChoice=benchmarkControl?benchmarkControl.value:'AUTO';
