@@ -10266,18 +10266,20 @@ var infolinks_wsid = 0;
 </style>
 
 <style id="tf-fr-welcome-actions-single-column-fix">
-/* French edition: remove the empty right-side prompt and center the search + features. */
-.tf-welcome-actions{
+/* Higher-specificity correction: the previous .fr-welcome-banner rule was overriding the single-column layout. */
+.fr-welcome-banner .tf-welcome-actions{
   display:flex!important;
   flex-direction:column!important;
+  grid-template-columns:minmax(0,1fr)!important;
   align-items:center!important;
   justify-content:center!important;
   gap:12px!important;
   width:100%!important;
   max-width:760px!important;
   margin:13px auto 8px!important;
+  text-align:center!important;
 }
-.tf-welcome-actions > .tf-company-quick-form{
+.fr-welcome-banner .tf-welcome-actions > .tf-company-quick-form{
   display:grid!important;
   grid-template-columns:minmax(0,1fr)!important;
   grid-template-areas:"label" "input" "button" "status"!important;
@@ -10285,8 +10287,9 @@ var infolinks_wsid = 0;
   max-width:560px!important;
   margin:0 auto!important;
   box-sizing:border-box!important;
+  text-align:center!important;
 }
-.tf-welcome-actions > .tf-stock-feature-panel{
+.fr-welcome-banner .tf-welcome-actions > .tf-stock-feature-panel{
   position:static!important;
   display:grid!important;
   grid-template-columns:repeat(2,minmax(0,1fr))!important;
@@ -10294,12 +10297,13 @@ var infolinks_wsid = 0;
   max-width:680px!important;
   margin:0 auto!important;
   box-sizing:border-box!important;
+  text-align:left!important;
 }
-.tf-welcome-actions > .tf-stock-feature-panel .tf-stock-preview-cta{
+.fr-welcome-banner .tf-welcome-actions > .tf-stock-feature-panel .tf-stock-preview-cta{
   display:none!important;
 }
 @media(max-width:420px){
-  .tf-welcome-actions > .tf-stock-feature-panel{
+  .fr-welcome-banner .tf-welcome-actions > .tf-stock-feature-panel{
     grid-template-columns:minmax(0,1fr)!important;
   }
 }
