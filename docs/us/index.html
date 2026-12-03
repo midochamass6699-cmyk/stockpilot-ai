@@ -11,17 +11,21 @@
  catch(e){try{Notification.requestPermission=blocked;}catch(ignore){}}
 })();
 </script>
-  <script type="text/javascript">(function(i,m,p,a,c,t){c.ire_o=p;c[p]=c[p]||function(){(c[p].a=c[p].a||[]).push(arguments)};t=a.createElement(m);var z=a.getElementsByTagName(m)[0];t.async=1;t.src=i;z.parentNode.insertBefore(t,z)})('https://utt.impactcdn.com/P-A7797224-727f-48f4-89dc-05dcedd192681.js','script','impactStat',document,window);impactStat('transformLinks');impactStat('trackImpression');</script>
-<!-- Google Tag Manager -->
-<script>
-(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
-j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
-f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-5V6GSD');
+<script id="tf-us-force-top-on-entry">
+/* U.S. homepage must always open at the top, including refresh and history restoration. */
+(function(){
+  try { if ('scrollRestoration' in history) history.scrollRestoration = 'manual'; } catch(e) {}
+  function resetTop(){ window.scrollTo(0,0); }
+  window.addEventListener('pageshow',resetTop,{once:false});
+  window.addEventListener('load',resetTop,{once:true});
+  if (location.hash === '#market-terminal') {
+    history.replaceState(null,'',location.pathname+location.search);
+  }
+  resetTop();
+})();
 </script>
-<!-- End Google Tag Manager -->
+  <script type="text/javascript">(function(i,m,p,a,c,t){c.ire_o=p;c[p]=c[p]||function(){(c[p].a=c[p].a||[]).push(arguments)};t=a.createElement(m);var z=a.getElementsByTagName(m)[0];t.async=1;t.src=i;z.parentNode.insertBefore(t,z)})('https://utt.impactcdn.com/P-A7797224-727f-48f4-89dc-05dcedd192681.js','script','impactStat',document,window);impactStat('transformLinks');impactStat('trackImpression');</script>
+<!-- Google Tag Manager disabled on U.S. edition while unsolicited notification permission is investigated. -->
 
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
@@ -220,12 +224,7 @@ body {
   line-height:1.5;
 }
 
-<!-- Google Tag Manager (noscript) -->
-<noscript>
-<iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5V6GSD"
-height="0" width="0" style="display:none;visibility:hidden"></iframe>
-</noscript>
-<!-- End Google Tag Manager (noscript) -->
+<!-- GTM noscript iframe disabled on U.S. edition. -->
 
 a {color:inherit;}
 
