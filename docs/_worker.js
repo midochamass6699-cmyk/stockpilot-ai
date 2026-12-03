@@ -85,7 +85,7 @@ export default {
 
     // Update the existing stock-search button label to include ETFs on localized homepages.
     // Keep one button only; do not add a second control or change page layout.
-    const pagePath = url.pathname.replace(/index\\.html$/i, "").replace(/\\/$/, "") || "/";
+    const pagePath = url.pathname.replace("index.html", "").replace(/[/]$/, "") || "/";
     if (["/", "/us", "/fr", "/es", "/de", "/ar"].includes(pagePath) && !html.includes("tf-stock-etf-button-label-v1")) {
       const buttonCopy = {
         en: "CHECK STOCK / ETF →",
@@ -116,7 +116,7 @@ export default {
   else watchForms();
 })();
 </script>`;
-      html = html.replace(/<\\/body>/i, labelScript + "\\n</body>");
+      html = html.replace(new RegExp("</body>", "i"), labelScript + "</body>");
     }
     if (["/", "/fr", "/es", "/de", "/us"].includes(pagePath) && !/\bdata-site-advertising=/i.test(html.slice(0, html.indexOf(">") + 1))) {
       html = html.replace(/<html\b/i, '<html data-site-advertising="true"');
