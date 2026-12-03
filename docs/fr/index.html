@@ -10368,3 +10368,67 @@ var infolinks_wsid = 0;
  document.addEventListener('click',event=>{if(!form.contains(event.target))close();});
 })();
 </script>
+
+<style id="tf-fr-check-card-fit-v2">
+/* Fill the existing French stock-check card evenly; do not change its grid position or any sibling card. */
+.tf-fr-opening-row > .tf-fr-check-panel{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:stretch!important;
+  box-sizing:border-box!important;
+}
+.tf-fr-opening-row > .tf-fr-check-panel > .tf-company-quick-form{
+  display:flex!important;
+  flex:1 1 auto!important;
+  flex-direction:column!important;
+  align-items:stretch!important;
+  width:100%!important;
+  max-width:none!important;
+  min-width:0!important;
+  min-height:0!important;
+  box-sizing:border-box!important;
+  gap:8px!important;
+}
+.tf-fr-opening-row > .tf-fr-check-panel > .tf-company-quick-form > label,
+.tf-fr-opening-row > .tf-fr-check-panel > .tf-company-quick-form > input,
+.tf-fr-opening-row > .tf-fr-check-panel > .tf-company-quick-form > button,
+.tf-fr-opening-row > .tf-fr-check-panel > .tf-company-quick-form > p{
+  flex:0 0 auto!important;
+}
+.tf-fr-opening-row > .tf-fr-check-panel > .tf-company-quick-form > nav.tf-fr-tool-links{
+  display:grid!important;
+  flex:1 1 auto!important;
+  align-content:stretch!important;
+  align-items:stretch!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  grid-auto-rows:minmax(38px,1fr)!important;
+  gap:7px!important;
+  width:100%!important;
+  min-height:0!important;
+  margin:5px 0 0!important;
+  padding-top:10px!important;
+  box-sizing:border-box!important;
+}
+.tf-fr-opening-row > .tf-fr-check-panel > .tf-company-quick-form > nav.tf-fr-tool-links > a{
+  display:flex!important;
+  align-items:center!important;
+  align-self:stretch!important;
+  min-height:38px!important;
+  height:100%!important;
+  min-width:0!important;
+  box-sizing:border-box!important;
+  padding:8px 9px!important;
+  line-height:1.35!important;
+  overflow-wrap:anywhere!important;
+}
+@media(max-width:420px){
+  .tf-fr-opening-row > .tf-fr-check-panel > .tf-company-quick-form > nav.tf-fr-tool-links{
+    grid-template-columns:minmax(0,1fr)!important;
+    grid-auto-rows:minmax(38px,auto)!important;
+    flex:0 0 auto!important;
+  }
+  .tf-fr-opening-row > .tf-fr-check-panel > .tf-company-quick-form > nav.tf-fr-tool-links > a{
+    height:auto!important;
+  }
+}
+</style>
