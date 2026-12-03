@@ -1,10 +1,9 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-03T06:13:29.549544+00:00",
+  "fetched_at": "2026-12-03T09:10:53.862433+00:00",
   "updated_sections": [
-    "penny",
-    "crypto"
+    "penny"
   ],
   "sections": {
     "markets": [
@@ -95,24 +94,10 @@
     ],
     "penny": [
       {
-        "title": "Northern Star says no view yet on Gold Field revised $25 . 6 billion offer",
-        "url": "https://www.aol.com/articles/northern-star-says-no-view-214713000.html",
-        "source": "aol.com",
-        "published": "20261203T023000Z",
-        "language": "English"
-      },
-      {
         "title": "Largecaps lead market rally as mid , smallcaps lag behind",
         "url": "https://economictimes.indiatimes.com/markets/stocks/news/bluechips-lead-mid-smallcaps-play-second-fiddle/articleshow/136396025.cms",
         "source": "economictimes.indiatimes.com",
         "published": "20261203T013000Z",
-        "language": "English"
-      },
-      {
-        "title": "Eternal , Adani Ports , ICICI Bank lead Nifty pack with up to 33 % gains . Will 2027 be bigger and better for bluechip companies ?",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/eternal-adani-ports-icici-bank-lead-nifty-pack-with-up-to-33-gains-will-2027-be-bigger-and-better-for-bluechip-companies/articleshow/136359800.cms",
-        "source": "economictimes.indiatimes.com",
-        "published": "20261202T063000Z",
         "language": "English"
       }
     ],
