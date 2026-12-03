@@ -3206,41 +3206,23 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
 <span class="sp-day-terminal-copy"><strong>MARKET TERMINAL</strong><small>WATCHLISTS · STOCK SCREENER · TECHNICAL ANALYSIS</small></span><a class="sp-day-terminal-link" href="#market-terminal">OPEN TERMINAL →</a>
 </div></div>
 <div class="tf-us-growth-panel">
- <section class="tf-us-market-card tf-us-market-split" aria-label="U.S. market chart and TechnoFront signal gauge">
-  <div class="tf-us-market-chart-panel">
-   <div class="tf-us-panel-heading"><strong>S&amp;P 500</strong><span>U.S. MARKET</span></div>
-   <div class="tf-us-market-chart" aria-label="Interactive SPY ETF chart tracking the S&amp;P 500">
-    <iframe class="tf-lazy-tradingview"
-     title="SPY ETF chart tracking the S&amp;P 500" data-src="https://www.tradingview.com/widgetembed/?symbol=AMEX%3ASPY&amp;interval=D&amp;theme=dark&amp;style=1&amp;timezone=America%2FNew_York&amp;hide_top_toolbar=1&amp;hide_side_toolbar=1&amp;hide_legend=0&amp;hide_volume=1&amp;allow_symbol_change=0&amp;saveimage=0&amp;withdateranges=0&amp;hideideas=1&amp;locale=en"
-     loading="lazy"
-     referrerpolicy="origin"
-     allowtransparency="true"
-     allowfullscreen></iframe>
-   </div>
-   <span class="tf-us-market-disclaimer">Chart by TradingView. The chart uses SPY, an ETF designed to track the S&amp;P 500; it is a proxy, not the index itself. Data availability and quote delays depend on exchange permissions.</span>
+ <section class="tf-us-market-card" aria-label="U.S. market overview">
+  <div class="tf-us-market-copy">
+   <span class="tf-us-market-kicker">U.S. MARKET OVERVIEW</span>
+   <h2 class="tf-us-market-title">Market at a Glance</h2>
+   <p class="tf-us-market-description"><strong>S&amp;P 500</strong> — an index designed to represent 500 leading large-cap U.S. companies across major sectors.</p>
+   <p class="tf-us-market-note">A broad market snapshot. The chart uses SPY, an exchange-traded fund designed to track the S&amp;P 500; it is a proxy, not the index itself.</p>
+   <a class="tf-us-market-link" href="https://www.spglobal.com/spdji/en/indices/equity/sp-500/" target="_blank" rel="noopener noreferrer">Official index details &amp; constituents ↗</a>
   </div>
-  <div class="tf-us-signal-panel" id="tf-us-signal-panel" role="region" aria-label="TechnoFront semicircular U.S. market signal gauge">
-   <div class="tf-us-panel-heading"><strong>TECHNOFRONT SIGNAL</strong><span>MARKET GAUGE</span></div>
-   <div class="tf-us-gauge-wrap">
-    <svg class="tf-us-half-gauge" viewBox="0 0 360 220" role="img" aria-labelledby="tfUsGaugeTitle tfUsGaugeDesc">
-     <title id="tfUsGaugeTitle">U.S. market semicircular signal gauge</title>
-     <desc id="tfUsGaugeDesc">A dashboard-style gauge with negative, neutral and positive zones. The live signal calculation is not connected yet.</desc>
-     <path d="M 42 178 A 138 138 0 0 1 318 178" pathLength="100" fill="none" stroke="#e35d5b" stroke-width="27" stroke-linecap="butt" stroke-dasharray="32 68"/>
-     <path d="M 42 178 A 138 138 0 0 1 318 178" pathLength="100" fill="none" stroke="#e9b64d" stroke-width="27" stroke-linecap="butt" stroke-dasharray="36 64" stroke-dashoffset="-32"/>
-     <path d="M 42 178 A 138 138 0 0 1 318 178" pathLength="100" fill="none" stroke="#24ad83" stroke-width="27" stroke-linecap="butt" stroke-dasharray="32 68" stroke-dashoffset="-68"/>
-     <g stroke="#dce8f1" stroke-width="2" opacity=".9">
-      <path d="M42 178 l13 0"/><path d="M82 81 l11 8"/><path d="M180 40 v14"/><path d="M278 81 l-11 8"/><path d="M318 178 h-13"/>
-     </g>
-     <path class="tf-us-gauge-needle" d="M180 178 L180 70" fill="none" stroke="#f4f8fc" stroke-width="5" stroke-linecap="round"/>
-     <circle cx="180" cy="178" r="12" fill="#f4f8fc" stroke="#183149" stroke-width="4"/>
-     <text x="42" y="207" text-anchor="middle" fill="#ff8c87" font-size="12" font-weight="800">SELL</text>
-     <text x="180" y="25" text-anchor="middle" fill="#f3d58e" font-size="12" font-weight="800">NEUTRAL</text>
-     <text x="318" y="207" text-anchor="middle" fill="#66e0b4" font-size="12" font-weight="800">BUY</text>
-    </svg>
-    <div class="tf-us-gauge-status">SIGNAL ENGINE PREVIEW</div>
-    <p class="tf-us-gauge-note">Live U.S. market scoring will appear here once the data calculation is connected.</p>
-   </div>
+  <div class="tf-us-market-chart" aria-label="Interactive SPY ETF chart tracking the S&amp;P 500">
+   <iframe class="tf-lazy-tradingview"
+    title="SPY ETF chart tracking the S&amp;P 500" data-src="https://www.tradingview.com/widgetembed/?symbol=AMEX%3ASPY&amp;interval=D&amp;theme=dark&amp;style=1&amp;timezone=America%2FNew_York&amp;hide_top_toolbar=1&amp;hide_side_toolbar=1&amp;hide_legend=0&amp;hide_volume=1&amp;allow_symbol_change=0&amp;saveimage=0&amp;withdateranges=0&amp;hideideas=1&amp;locale=en"
+    loading="lazy"
+    referrerpolicy="origin"
+    allowtransparency="true"
+    allowfullscreen></iframe>
   </div>
+  <span class="tf-us-market-disclaimer">Chart by TradingView. Data availability and any quote delay depend on the exchange and data permissions.</span>
  </section>
  <details class="tf-growth-menu tf-us-growth-under-market"><summary>GROWTH SECTORS</summary><div class="tf-growth-dropdown" aria-label="GROWTH SECTORS sections"><a href="/us/growth-sectors/#ai-chips">AI &amp; SEMICONDUCTORS</a><a href="/us/growth-sectors/#data-centres">DATA CENTERS</a><a href="/us/growth-sectors/#energy">ENERGY &amp; POWER GRIDS</a><a href="/us/growth-sectors/#cooling">COOLING SYSTEMS</a><a href="/us/growth-sectors/#networking">NETWORKING</a><a href="/us/growth-sectors/#robotics">ROBOTICS &amp; AUTOMATION</a><a href="/us/growth-sectors/#biotechnology">BIOTECHNOLOGY</a><a href="/us/growth-sectors/#ai-platforms">AI PLATFORMS</a></div></details>
 </div>
@@ -10177,67 +10159,6 @@ var infolinks_wsid = 0;
 <script defer type="text/javascript" src="https://resources.infolinks.com/js/infolinks_main.js"></script>
 
 
-<style id="tf-us-sp500-half-gauge-layout-v1">
-/* U.S. homepage: keep the existing market overview slot, split into S&P 500 chart + semicircular gauge. */
-#live-trading-desk .tf-us-market-card.tf-us-market-split{
- display:grid!important;
- grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;
- grid-template-rows:minmax(0,1fr)!important;
- align-items:stretch!important;
- gap:12px!important;
- width:100%!important;height:auto!important;min-height:270px!important;
- box-sizing:border-box!important;padding:10px!important;overflow:hidden!important;
-}
-#live-trading-desk .tf-us-market-chart-panel,
-#live-trading-desk .tf-us-signal-panel{
- display:flex!important;flex-direction:column!important;min-width:0!important;min-height:250px!important;
- padding:12px!important;box-sizing:border-box!important;overflow:hidden!important;
- border:1px solid rgba(179,211,229,.18)!important;border-radius:11px!important;
- background:rgba(5,17,30,.42)!important;
-}
-#live-trading-desk .tf-us-panel-heading{
- display:flex!important;justify-content:space-between!important;align-items:center!important;
- gap:8px!important;margin:0 0 8px!important;color:#f4f8fc!important;
-}
-#live-trading-desk .tf-us-panel-heading strong{font-size:12px!important;letter-spacing:.075em!important;font-weight:900!important}
-#live-trading-desk .tf-us-panel-heading span{font-size:9px!important;letter-spacing:.06em!important;color:#a9c4d6!important;font-weight:800!important}
-#live-trading-desk .tf-us-market-chart-panel .tf-us-market-chart{
- display:block!important;position:relative!important;flex:1 1 auto!important;
- width:100%!important;min-width:0!important;height:190px!important;min-height:190px!important;
- overflow:hidden!important;box-sizing:border-box!important;
-}
-#live-trading-desk .tf-us-market-chart-panel .tf-us-market-chart>iframe{
- display:block!important;position:absolute!important;inset:0!important;
- width:100%!important;height:100%!important;min-width:0!important;min-height:0!important;border:0!important;
-}
-#live-trading-desk .tf-us-market-chart-panel .tf-us-market-disclaimer{
- display:block!important;margin-top:7px!important;color:#a9bfd5!important;font-size:8px!important;line-height:1.3!important;
-}
-#live-trading-desk .tf-us-signal-panel{display:flex!important;flex-direction:column!important}
-#live-trading-desk .tf-us-gauge-wrap{
- display:flex!important;flex:1!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;min-height:190px!important;
-}
-#live-trading-desk .tf-us-half-gauge{display:block!important;width:min(100%,350px)!important;height:auto!important;max-height:190px!important;overflow:visible!important}
-#live-trading-desk .tf-us-gauge-needle{transform-origin:180px 178px;filter:drop-shadow(0 2px 3px rgba(0,0,0,.35))}
-#live-trading-desk .tf-us-gauge-status{
- margin-top:-3px!important;color:#f3d58e!important;font-size:11px!important;font-weight:950!important;letter-spacing:.12em!important;text-align:center!important;
-}
-#live-trading-desk .tf-us-gauge-note{
- max-width:340px!important;margin:5px auto 0!important;color:#c3d5e2!important;font-size:10px!important;line-height:1.4!important;text-align:center!important;
-}
-@media(max-width:760px){
- #live-trading-desk .tf-us-market-card.tf-us-market-split{
-  grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto auto!important;
-  min-height:0!important;height:auto!important;gap:9px!important;padding:8px!important;
- }
- #live-trading-desk .tf-us-market-chart-panel,
- #live-trading-desk .tf-us-signal-panel{min-height:0!important;padding:10px!important}
- #live-trading-desk .tf-us-market-chart-panel .tf-us-market-chart{height:170px!important;min-height:170px!important;flex:none!important}
- #live-trading-desk .tf-us-gauge-wrap{min-height:175px!important}
- #live-trading-desk .tf-us-half-gauge{width:min(100%,330px)!important;max-height:175px!important}
-}
-@media(prefers-reduced-motion:reduce){#live-trading-desk .tf-us-gauge-needle{transition:none!important}}
-</style>
 </body>
 </html>
 <style id="sp-terminal-promo-style">
