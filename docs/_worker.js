@@ -83,6 +83,8 @@ export default {
       html = html.replace(/<\/head>/i, '<link rel="stylesheet" href="/assets/technofront-theme.css?v=20261126">\n</head>');
     }
 
+    const pagePath = url.pathname.replace("index.html", "").replace(/[/]$/, "") || "/";
+
     // ETF-aware search: recognize common ETF symbols and explicit ETF:SYMBOL input.
     // This runs in the document head so it can route ETF searches before the stock form handler.
     if (["/", "/us", "/fr", "/es", "/de", "/ar"].includes(pagePath) && !html.includes("tf-etf-search-router-v1")) {
@@ -130,7 +132,6 @@ export default {
 
     // Update the existing stock-search button label to include ETFs on localized homepages.
     // Keep one button only; do not add a second control or change page layout.
-    const pagePath = url.pathname.replace("index.html", "").replace(/[/]$/, "") || "/";
     if (["/", "/us", "/fr", "/es", "/de", "/ar"].includes(pagePath) && !html.includes("tf-stock-etf-button-label-v1")) {
       const buttonCopy = {
         en: "CHECK STOCK / ETF →",
