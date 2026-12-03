@@ -83,6 +83,57 @@ export default {
       html = html.replace(/<\/head>/i, '<link rel="stylesheet" href="/assets/technofront-theme.css?v=20261126">\n</head>');
     }
 
+    // ETF-aware search: recognize common ETF symbols and explicit ETF:SYMBOL input.
+    // This runs in the document head so it can route ETF searches before the stock form handler.
+    if (["/", "/us", "/fr", "/es", "/de", "/ar"].includes(pagePath) && !html.includes("tf-etf-search-router-v1")) {
+      const etfRouter = `<script id="tf-etf-search-router-v1">
+(function(){
+  var known = {
+    SPY:"ARCA", QQQ:"NASDAQ", VOO:"ARCA", IVV:"ARCA", VTI:"ARCA", VXUS:"NASDAQ",
+    IWM:"ARCA", DIA:"ARCA", SCHD:"ARCA", VUG:"ARCA", VTV:"ARCA", XLK:"ARCA",
+    XLF:"ARCA", XLE:"ARCA", XLV:"ARCA", ARKK:"ARCA", GLD:"ARCA", SLV:"ARCA",
+    TLT:"NASDAQ", HYG:"ARCA", LQD:"ARCA", JEPI:"ARCA", JEPQ:"NASDAQ",
+    VFV:"TSX", XIU:"TSX", XIC:"TSX", ZSP:"TSX", XUU:"TSX", XEF:"TSX",
+    XEC:"TSX", XGRO:"TSX", VGRO:"TSX", XEQT:"TSX", VEQT:"TSX", VDY:"TSX",
+    ZCN:"TSX", ZEB:"TSX", CASH:"TSX", HXT:"TSX", HXS:"TSX"
+  };
+  var forms = '#tf-company-quick-form,#tf-fr-company-form,#tf-fr-company-start-form,#stock-check-entry';
+  function go(form, raw, exchange, ticker){
+    var path=location.pathname, lang=path.indexOf('/fr')===0?'fr':path.indexOf('/es')===0?'es':path.indexOf('/de')===0?'de':path.indexOf('/ar')===0?'ar':'en';
+    var target=new URL(path,location.origin);
+    target.searchParams.set('symbol',exchange+':'+ticker);
+    target.searchParams.set('name',ticker);
+    target.searchParams.set('assetType','etf');
+    target.searchParams.set('lang',lang);
+    target.searchParams.set('region',path.indexOf('/us')===0?'us':'ca');
+    target.hash='market-terminal';
+    var status=form.querySelector('[role="status"]');if(status)status.textContent='Opening dedicated ETF analysis…';
+    location.assign(target.toString());
+  }
+  function install(){
+    document.querySelectorAll(forms).forEach(function(form){
+      if(form.dataset.tfEtfRouter==='1')return;
+      form.dataset.tfEtfRouter='1';
+      form.addEventListener('submit',function(e){
+        var input=form.querySelector('input[type="search"],input');
+        if(!input)return;
+        var raw=String(input.value||'').trim().toUpperCase();
+        var explicit=raw.match(/^ETF\\s*:\\s*([A-Z0-9.\\-]+)$/);
+        var ticker=explicit?explicit[1]:raw;
+        var exchange=known[ticker];
+        if(!exchange)return;
+        e.preventDefault();e.stopImmediatePropagation();
+        go(form,raw,exchange,ticker);
+      },true);
+    });
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',install,{once:true});else install();
+  new MutationObserver(install).observe(document.documentElement,{childList:true,subtree:true});
+})();
+</script>`;
+      html = html.replace(/<\\/head>/i, etfRouter + "\\n</head>");
+    }
+
     // Update the existing stock-search button label to include ETFs on localized homepages.
     // Keep one button only; do not add a second control or change page layout.
     const pagePath = url.pathname.replace("index.html", "").replace(/[/]$/, "") || "/";
