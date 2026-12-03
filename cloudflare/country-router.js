@@ -166,12 +166,25 @@ referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
       const labelScript = `<script id="tf-stock-etf-button-label-v1">
 (function(){
   var label=${JSON.stringify(buttonCopy[locale])};
+  var locale=${JSON.stringify(locale)};
+  var etfLabel=({en:"CHECK ETF →",fr:"VÉRIFIER FNB →",es:"CONSULTAR ETF →",de:"ETF PRÜFEN →",ar:"افحص ETF ←"})[locale] || "CHECK ETF →";
   function updateButtonLabels(){
     document.querySelectorAll('.tf-company-quick-form,#tf-company-quick-form,#tf-fr-company-form,#tf-fr-company-start-form,#stock-check-entry').forEach(function(form){
       var button=form.querySelector('button[type="submit"],#tf-company-submit');
-      if(button && button.getAttribute('data-tf-stock-etf-label')!==label){
+      if(!button)return;
+      if(button.getAttribute('data-tf-stock-etf-label')!==label){
         button.textContent=label;
         button.setAttribute('data-tf-stock-etf-label',label);
+      }
+      if(!form.querySelector('[data-tf-etf-submit]')){
+        var etf=button.cloneNode(false);
+        etf.removeAttribute('id');
+        etf.type='submit';
+        etf.textContent=etfLabel;
+        etf.setAttribute('data-tf-etf-submit','1');
+        etf.style.marginLeft='8px';
+        etf.addEventListener('click',function(){form.setAttribute('data-tf-lookup-mode','etf');});
+        button.parentNode.insertBefore(etf,button.nextSibling);
       }
     });
   }
