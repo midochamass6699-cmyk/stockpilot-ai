@@ -182,9 +182,25 @@ referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
         etf.type='submit';
         etf.textContent=etfLabel;
         etf.setAttribute('data-tf-etf-submit','1');
-        etf.style.marginLeft='8px';
         etf.addEventListener('click',function(){form.setAttribute('data-tf-lookup-mode','etf');});
-        button.parentNode.insertBefore(etf,button.nextSibling);
+        var holder=button.parentNode;
+        if(holder===form){
+          holder=document.createElement('div');
+          holder.className='tf-stock-submit-row';
+          holder.style.cssText='display:flex;align-items:stretch;gap:8px;width:100%;';
+          form.insertBefore(holder,button);
+          holder.appendChild(button);
+        }else{
+          holder.style.display='flex';
+          holder.style.alignItems='stretch';
+          holder.style.gap='8px';
+          holder.style.width='100%';
+        }
+        button.style.flex='1 1 0';
+        button.style.minWidth='0';
+        etf.style.flex='1 1 0';
+        etf.style.minWidth='0';
+        holder.insertBefore(etf,button.nextSibling);
       }
     });
   }
