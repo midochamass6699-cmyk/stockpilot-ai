@@ -2735,6 +2735,70 @@ body{background:#052a20 url('/assets/green-digital-globe.webp') center center / 
 </script>
 
 <link rel="stylesheet" href="/assets/technofront-theme.css?v=white-header-20261127">
+
+<style id="tf-unified-slate-header-background">
+/* Header-only visual update: preserve all existing dimensions, spacing, order and navigation behavior. */
+html body header.topbar {
+  background-color:#263f57 !important;
+  background-image:
+    radial-gradient(ellipse at 16% 0%, rgba(108,174,211,.20) 0%, rgba(108,174,211,0) 44%),
+    radial-gradient(ellipse at 86% 100%, rgba(77,143,184,.16) 0%, rgba(77,143,184,0) 42%),
+    linear-gradient(112deg,#304b63 0%,#263f57 52%,#1d3045 100%) !important;
+  background-repeat:no-repeat !important;
+  border-bottom:1px solid rgba(174,211,235,.42) !important;
+  box-shadow:0 4px 18px rgba(12,29,46,.22) !important;
+  color:#ffffff !important;
+}
+html body header.topbar::before,
+html body header.topbar::after {
+  content:none !important;
+  display:none !important;
+  background:none !important;
+  background-image:none !important;
+  animation:none !important;
+}
+html body header.topbar .tf-header-edge-photo {
+  display:none !important;
+}
+html body header.topbar nav,
+html body header.topbar .nav,
+html body header.topbar .nav-menu,
+html body header.topbar .navlinks,
+html body header.topbar .nav-bottom-row {
+  background:transparent !important;
+  background-color:transparent !important;
+  background-image:none !important;
+  color:#ffffff !important;
+}
+html body header.topbar .brand,
+html body header.topbar .brand *,
+html body header.topbar .navlinks a:not(.nav-cta),
+html body header.topbar .nav-menu a:not(.nav-cta),
+html body header.topbar .nav-bottom-row,
+html body header.topbar .nav-toggle,
+html body header.topbar .language-switch,
+html body header.topbar .language-switch * {
+  color:#ffffff !important;
+}
+html body header.topbar .navlinks a:hover,
+html body header.topbar .nav-menu a:hover,
+html body header.topbar .language-switch a:hover {
+  color:#b9e6ff !important;
+}
+html body header.topbar .nav-toggle span {
+  background:#ffffff !important;
+}
+html body header.topbar .language-switch {
+  background:rgba(9,25,42,.42) !important;
+  background-color:rgba(9,25,42,.42) !important;
+  border-color:rgba(204,228,244,.58) !important;
+}
+html body header.topbar #tf-visitor-counter,
+html body header.topbar #tf-visitor-counter-mobile {
+  color:#ffffff !important;
+}
+</style>
+
 </head>
 <body>
 <!-- NAVIGATION -->
