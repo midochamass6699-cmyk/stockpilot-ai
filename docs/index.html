@@ -8325,45 +8325,7 @@ html body header.topbar::after{
 </style>
 
 
-<style id="tf-ca-market-glance-below-header-row-v1">
-/* Canada desktop: keep Welcome/Check Any Stock on the left and Pit Stop/Stock of the Day on the right.
-   Place Market at a Glance as its own full-width horizontal row beneath that complete header row. */
-@media (min-width:1051px){
- #live-trading-desk .trading-desk-header{
-  display:grid!important;
-  grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;
-  grid-template-rows:auto auto auto!important;
-  align-items:start!important;
-  column-gap:16px!important;
-  row-gap:14px!important;
- }
- #live-trading-desk .trading-desk-header>div:first-child{
-  grid-column:1!important;grid-row:1 / span 2!important;
-  width:100%!important;max-width:none!important;min-width:0!important;
- }
- #live-trading-desk .trading-desk-header>.trading-desk-side-stack{
-  display:contents!important;
- }
- #live-trading-desk .trading-desk-header>.trading-desk-side-stack>.trading-desk-tagline{
-  grid-column:2!important;grid-row:1!important;
-  width:100%!important;margin:0!important;
- }
- #live-trading-desk .trading-desk-header>.trading-desk-side-stack>#sp-stock-of-day{
-  grid-column:2!important;grid-row:2!important;
-  align-self:start!important;width:100%!important;max-width:100%!important;margin:0!important;
- }
- #live-trading-desk .trading-desk-header>.trading-desk-side-stack>.tf-ca-header-market-card{
-  grid-column:1 / -1!important;grid-row:3!important;
-  display:grid!important;
-  grid-template-columns:minmax(0,.42fr) minmax(0,1.58fr)!important;
-  grid-template-areas:"copy chart"!important;
-  width:100%!important;max-width:none!important;min-width:0!important;
-  min-height:320px!important;height:auto!important;margin:0!important;padding:16px!important;
-  box-sizing:border-box!important;gap:16px!important;
- }
- #live-trading-desk .tf-ca-header-market-chart{height:100%!important;min-height:280px!important}
-}
-</style>
+
 
 </body>
 </html>
@@ -12687,5 +12649,45 @@ html body .topbar .language-switch a:focus-visible {
  #live-trading-desk #sp-stock-of-day .sp-day-stats{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:6px!important}
  #live-trading-desk #sp-stock-of-day .sp-day-stat-label{font-size:8px!important}
  #live-trading-desk #sp-stock-of-day .sp-day-stat-value{font-size:12px!important}
+}
+</style>
+
+<style id="tf-ca-market-glance-below-header-row-v1">
+/* Canada desktop: keep Welcome/Check Any Stock on the left and Pit Stop/Stock of the Day on the right.
+   Place Market at a Glance as its own full-width horizontal row beneath that complete header row. */
+@media (min-width:1051px){
+ #live-trading-desk .trading-desk-header{
+  display:grid!important;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;
+  grid-template-rows:auto auto auto!important;
+  align-items:start!important;
+  column-gap:16px!important;
+  row-gap:14px!important;
+ }
+ #live-trading-desk .trading-desk-header>div:first-child{
+  grid-column:1!important;grid-row:1 / span 2!important;
+  width:100%!important;max-width:none!important;min-width:0!important;
+ }
+ #live-trading-desk .trading-desk-header>.trading-desk-side-stack{
+  display:contents!important;
+ }
+ #live-trading-desk .trading-desk-header>.trading-desk-side-stack>.trading-desk-tagline{
+  grid-column:2!important;grid-row:1!important;
+  width:100%!important;margin:0!important;
+ }
+ #live-trading-desk .trading-desk-header>.trading-desk-side-stack>#sp-stock-of-day{
+  grid-column:2!important;grid-row:2!important;
+  align-self:start!important;width:100%!important;max-width:100%!important;margin:0!important;
+ }
+ #live-trading-desk .trading-desk-header>.trading-desk-side-stack>.tf-ca-header-market-card{
+  grid-column:1 / -1!important;grid-row:3!important;
+  display:grid!important;
+  grid-template-columns:minmax(0,.42fr) minmax(0,1.58fr)!important;
+  grid-template-areas:"copy chart"!important;
+  width:100%!important;max-width:none!important;min-width:0!important;
+  min-height:320px!important;height:auto!important;margin:0!important;padding:16px!important;
+  box-sizing:border-box!important;gap:16px!important;
+ }
+ #live-trading-desk .tf-ca-header-market-chart{height:100%!important;min-height:280px!important}
 }
 </style>
