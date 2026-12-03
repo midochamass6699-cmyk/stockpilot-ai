@@ -1977,7 +1977,6 @@ input, select, textarea, button {
 <style id="sp-onpage-research-anchor-style">.stock-card[id^="sp-stock-"],.stock-card[id^="sp-crypto-"]{scroll-margin-top:110px}</style>
 </style>
 <script defer="" src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js"></script>
-<link crossorigin="anonymous" href="https://www.google.com" rel="preconnect"/>
 <link crossorigin="anonymous" href="https://www.googletagmanager.com" rel="preconnect"/>
 <link crossorigin="anonymous" href="https://s3.tradingview.com" rel="preconnect"/>
 <style id="stockpilot-editorial-updates">
@@ -6691,6 +6690,12 @@ section:empty, article:empty, aside:empty { display:none!important; }
 </style>
 <script id="stockpilot-deferred-ticker-loader">
 (function(){
+  window.__stockpilotScheduleIdle = window.__stockpilotScheduleIdle || function(task){
+    if ('requestIdleCallback' in window) window.requestIdleCallback(task,{timeout:1200});
+    else window.setTimeout(task,700);
+  };
+})();
+(function(){
   function loadTicker(){
     document.querySelectorAll('script[type="application/json"][data-stockpilot-deferred-src]').forEach(function(config){
       var liveScript=document.createElement('script');
@@ -6701,8 +6706,8 @@ section:empty, article:empty, aside:empty { display:none!important; }
       config.parentNode.replaceChild(liveScript,config);
     });
   }
-  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){window.setTimeout(loadTicker,180);},{once:true});
-  else window.setTimeout(loadTicker,180);
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){window.__stockpilotScheduleIdle(loadTicker);},{once:true});
+  else window.__stockpilotScheduleIdle(loadTicker);
 })();
 </script>
 
