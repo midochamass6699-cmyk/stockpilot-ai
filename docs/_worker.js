@@ -83,7 +83,47 @@ export default {
       html = html.replace(/<\/head>/i, '<link rel="stylesheet" href="/assets/technofront-theme.css?v=20261126">\n</head>');
     }
 
-    const pagePath = url.pathname.replace(/index\.html$/i, "").replace(/\/$/, "") || "/";
+    // Add a Check ETF shortcut beside the existing stock-search button on localized homepages only.
+    // The shortcut scrolls to the existing Market Terminal; no page sections or terminal logic are changed.
+    const pagePath = url.pathname.replace(/index\\.html$/i, "").replace(/\\/$/, "") || "/";
+    if (["/", "/us", "/fr", "/es", "/de", "/ar"].includes(pagePath) && !html.includes("tf-check-etf-terminal-v1")) {
+      const etfCopy = {
+        en: "CHECK ETF →", fr: "VÉRIFIER UN FNB →", es: "CONSULTAR ETF →",
+        de: "ETF PRÜFEN →", ar: "افحص ETF ←"
+      };
+      const locale = pagePath === "/fr" ? "fr" : pagePath === "/es" ? "es" : pagePath === "/de" ? "de" : pagePath === "/ar" ? "ar" : "en";
+      const etfShortcut = `<style id="tf-check-etf-terminal-v1">
+.tf-check-stock-actions{display:flex!important;align-items:stretch!important;gap:8px!important;width:100%!important;grid-area:button!important;min-width:0!important}
+.tf-check-stock-actions>button{flex:1 1 0!important;min-width:0!important;width:auto!important;margin:0!important}
+.tf-check-etf-link{display:flex!important;flex:1 1 0!important;align-items:center!important;justify-content:center!important;min-width:0!important;min-height:41px!important;box-sizing:border-box!important;padding:8px 9px!important;border:1px solid #6688a8!important;border-radius:9px!important;background:linear-gradient(135deg,#244d70 0%,#183954 100%)!important;color:#fff!important;font:900 11px/1.2 Arial,sans-serif!important;letter-spacing:.02em!important;text-align:center!important;text-decoration:none!important;white-space:nowrap!important;box-shadow:0 5px 13px rgba(4,22,34,.18)!important}
+.tf-check-etf-link:hover{filter:brightness(1.12)!important;transform:translateY(-1px)!important}
+@media(max-width:390px){.tf-check-stock-actions{gap:6px!important}.tf-check-stock-actions>button,.tf-check-etf-link{font-size:10px!important;padding-left:5px!important;padding-right:5px!important}}
+</style><script id="tf-check-etf-terminal-script-v1">
+(function(){
+  var label=${JSON.stringify(etfCopy[locale])};
+  function addEtfLinks(){
+    document.querySelectorAll('#tf-company-quick-form,#tf-fr-company-form,#tf-fr-company-start-form').forEach(function(form){
+      if(form.querySelector('.tf-check-etf-link'))return;
+      var submit=form.querySelector('button[type="submit"],#tf-company-submit');
+      if(!submit||!submit.parentNode)return;
+      var actions=document.createElement('div');
+      actions.className='tf-check-stock-actions';
+      submit.parentNode.insertBefore(actions,submit);
+      actions.appendChild(submit);
+      var link=document.createElement('a');
+      link.className='tf-check-etf-link';
+      link.href='#market-terminal';
+      link.textContent=label;
+      link.setAttribute('aria-label',label.replace(/\\s*→|\\s*←/g,'')+' — open Market Terminal');
+      actions.appendChild(link);
+    });
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',addEtfLinks,{once:true});
+  else addEtfLinks();
+})();
+</script>`;
+      html = html.replace(/<\\/body>/i, etfShortcut + "\\n</body>");
+    }
     if (["/", "/fr", "/es", "/de", "/us"].includes(pagePath) && !/\bdata-site-advertising=/i.test(html.slice(0, html.indexOf(">") + 1))) {
       html = html.replace(/<html\b/i, '<html data-site-advertising="true"');
     }
