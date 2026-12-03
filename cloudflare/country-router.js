@@ -152,6 +152,42 @@ referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
       html = html.replace(/<\/body>/i, statcounterCode + "\n</body>");
     }
 
+    // Label the existing homepage stock-check button for both stocks and ETFs.
+    // This is the active Wrangler entrypoint (cloudflare/country-router.js).
+    if (["/", "/fr", "/es", "/de", "/us", "/ar"].includes(pagePath)) {
+      const buttonCopy = {
+        en: "CHECK STOCK / ETF →",
+        fr: "VÉRIFIER ACTION / FNB →",
+        es: "CONSULTAR ACCIÓN / ETF →",
+        de: "AKTIE / ETF PRÜFEN →",
+        ar: "افحص الأسهم / ETF ←"
+      };
+      const locale = pagePath === "/fr" ? "fr" : pagePath === "/es" ? "es" : pagePath === "/de" ? "de" : pagePath === "/ar" ? "ar" : "en";
+      const labelScript = `<script id="tf-stock-etf-button-label-v1">
+(function(){
+  var label=${JSON.stringify(buttonCopy[locale])};
+  function updateButtonLabels(){
+    document.querySelectorAll('.tf-company-quick-form,#tf-company-quick-form,#tf-fr-company-form,#tf-fr-company-start-form,#stock-check-entry').forEach(function(form){
+      var button=form.querySelector('button[type="submit"],#tf-company-submit');
+      if(button && button.getAttribute('data-tf-stock-etf-label')!==label){
+        button.textContent=label;
+        button.setAttribute('data-tf-stock-etf-label',label);
+      }
+    });
+  }
+  function start(){
+    updateButtonLabels();
+    if(document.body && window.MutationObserver){
+      new MutationObserver(updateButtonLabels).observe(document.body,{childList:true,subtree:true});
+    }
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});
+  else start();
+})();
+</script>`;
+      html = html.replace(/<\\/body>/i, labelScript + "\\n</body>");
+    }
+
     // Populate the existing visitor counter only on the language homepages.
     // Do not create a second counter beside the language selector.
     if (["/", "/fr", "/es", "/de", "/us"].includes(pagePath)) {
