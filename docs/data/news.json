@@ -1,7 +1,7 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-03T18:26:36.174140+00:00",
+  "fetched_at": "2026-12-03T20:30:18.444154+00:00",
   "updated_sections": [
     "penny",
     "crypto"
@@ -118,6 +118,13 @@
         "language": "English"
       },
       {
+        "title": "Iran warns it will target regional infrastructure if its facilities are attacked",
+        "url": "https://dailytimes.com.pk/1590445/iran-warns-it-will-target-regional-infrastructure-if-its-facilities-are-attacked/",
+        "source": "dailytimes.com.pk",
+        "published": "20261203T023000Z",
+        "language": "English"
+      },
+      {
         "title": "Hospitals , schools and power plants to be banned from paying hacker ransoms",
         "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo",
         "source": "bbc.co.uk",
@@ -132,9 +139,23 @@
         "language": "English"
       },
       {
+        "title": "Bernie Sanders Declares AI A National Emergency",
+        "url": "https://newsradio910wltp.iheart.com/content/2026-12-02-bernie-sanders-declares-ai-a-national-emergency/",
+        "source": "newsradio910wltp.iheart.com",
+        "published": "20261203T013000Z",
+        "language": "English"
+      },
+      {
         "title": "Singapore Gulf Bank and Blockchain . com Partner on 24 / 7 Settlement and Institutional Liquidity",
         "url": "https://www.prnewswire.com/news-releases/singapore-gulf-bank-and-blockchaincom-partner-on-247-settlement-and-institutional-liquidity-302956085.html",
         "source": "prnewswire.com",
+        "published": "20261203T013000Z",
+        "language": "English"
+      },
+      {
+        "title": "Bernie Sanders Declares AI A National Emergency | News Radio 94 . 3 WSC",
+        "url": "https://943wsc.iheart.com/content/2026-12-02-bernie-sanders-declares-ai-a-national-emergency/",
+        "source": "943wsc.iheart.com",
         "published": "20261203T013000Z",
         "language": "English"
       },
@@ -160,30 +181,9 @@
         "language": "English"
       },
       {
-        "title": "Bitcoin Struggles at $60 , 000 as Risk Rebound Bypasses Crypto",
-        "url": "https://www.livemint.com/market/bitcoin-struggles-at-60-000-as-risk-rebound-bypasses-crypto-11796249307093.html",
-        "source": "livemint.com",
-        "published": "20261203T003000Z",
-        "language": "English"
-      },
-      {
-        "title": "UPS manager prevents elderly customer from being scammed out of $50K , Cobb County deputies say",
-        "url": "https://www.atlantanewsfirst.com/2026/12/02/ups-manager-prevents-elderly-customer-being-scammed-out-50k-cobb-county-deputies-say/",
-        "source": "atlantanewsfirst.com",
-        "published": "20261203T003000Z",
-        "language": "English"
-      },
-      {
-        "title": "Reservist charged in Toronto crypto abduction , stolen ammo now accused of fraud : CAF - Medicine Hat NewsMedicine Hat News",
-        "url": "https://medicinehatnews.com/news/national-news/2026/12/02/reservist-charged-in-toronto-crypto-abduction-stolen-ammo-now-accused-of-fraud-caf/",
-        "source": "medicinehatnews.com",
-        "published": "20261203T003000Z",
-        "language": "English"
-      },
-      {
-        "title": "Wellen Park residents question delayed disclosure after $580K wire fraud scam",
-        "url": "https://www.mysuncoast.com/2026/12/02/wellen-park-residents-question-delayed-disclosure-after-580k-wire-fraud-scam/",
-        "source": "mysuncoast.com",
+        "title": "Biotech CTO Urges Congress to Back  Internet of Health",
+        "url": "https://www.bankinfosecurity.com/ais-medical-promise-comes-mounting-cyber-risks-a-33577",
+        "source": "bankinfosecurity.com",
         "published": "20261203T003000Z",
         "language": "English"
       }
