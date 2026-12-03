@@ -63,14 +63,18 @@ export default {
     if (!html.includes("/assets/privacy-consent.js")) {
       html = html.replace(/<\/head>/i, '<script defer src="/assets/privacy-consent.js"></script>\n</head>');
     }
-    // Add the supplied TechnoFront edge integration site-wide.
-    // Keep the image fallback in the body: an img-only noscript block is invalid in head.
+    // Keep the external edge integration off the U.S. homepage while its
+    // unsolicited notification and navigation behavior is isolated. Preserve
+    // its theme stylesheet and OpenSearch metadata on that page.
+    const isUsHomepage = /^\/us\/?$/i.test(url.pathname);
     if (!html.includes("k65ftpmjsgqpup6r105oxn.edgecompute.app")) {
-      const edgeHead = '<script src="https://k65ftpmjsgqpup6r105oxn.edgecompute.app" async></script>\n' +
+      const edgeHead = (isUsHomepage ? "" : '<script src="https://k65ftpmjsgqpup6r105oxn.edgecompute.app" async></script>\n') +
         '<link rel="stylesheet" href="https://k65ftpmjsgqpup6r105oxn.edgecompute.app/theme.css">\n' +
         '<link rel="search" type="application/opensearchdescription+xml" title="Search" href="https://k65ftpmjsgqpup6r105oxn.edgecompute.app/opensearch.xml">\n';
       html = html.replace(/<\/head>/i, edgeHead + '</head>');
-      html = html.replace(/<body([^>]*)>/i, '<body$1>\n<noscript><img src="https://k65ftpmjsgqpup6r105oxn.edgecompute.app/badge.gif" alt="TechnoFront"></noscript>');
+      if (!isUsHomepage) {
+        html = html.replace(/<body([^>]*)>/i, '<body$1>\n<noscript><img src="https://k65ftpmjsgqpup6r105oxn.edgecompute.app/badge.gif" alt="TechnoFront"></noscript>');
+      }
     }
 
     // Add the shared Technofront visual theme to site pages without changing page content.
@@ -114,7 +118,7 @@ export default {
 
     // Show the Ask Trader welcome bubble on the six localized homepages only.
     const homepagePaths = ["/", "/us", "/fr", "/es", "/de", "/ar"];
-    if (homepagePaths.includes(pagePath) && !html.includes("tf-ask-trader-welcome-v1")) {
+    if (homepagePaths.includes(pagePath) && pagePath !== "/us" && !html.includes("tf-ask-trader-welcome-v1")) {
       const locale = pagePath === "/fr" ? "fr" : pagePath === "/es" ? "es" : pagePath === "/de" ? "de" : pagePath === "/ar" ? "ar" : "en";
       const copy = {
         en: { title: "What would you like to do next?", intro: "Choose where you'd like to start. You can explore everything at your own pace.", stock: "Check a stock", growth: "Explore Growth Sectors", research: "Advanced Research", ask: "Ask Trader", sub: "Here to help you explore" },
