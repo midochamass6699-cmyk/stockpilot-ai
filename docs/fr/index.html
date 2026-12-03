@@ -10776,3 +10776,47 @@ html body .tf-fr-opening-row > article.tf-fr-check-panel > form.tf-company-quick
   }
 }
 </style>
+
+<style id="tf-fr-vrifier-une-action-one-panel">
+/* Keep the existing Vérifiez une action card in place; remove only its right-hand company/ticker search column and expand the feature content. */
+html body .fr-welcome-banner .tf-welcome-actions{
+  display:block!important;
+  width:100%!important;
+  max-width:980px!important;
+  box-sizing:border-box!important;
+  margin-left:auto!important;
+  margin-right:auto!important;
+}
+html body .fr-welcome-banner .tf-welcome-actions > .tf-company-quick-form{
+  display:none!important;
+}
+html body .fr-welcome-banner .tf-welcome-actions > .tf-stock-feature-panel{
+  display:grid!important;
+  position:static!important;
+  float:none!important;
+  width:100%!important;
+  max-width:none!important;
+  min-width:0!important;
+  box-sizing:border-box!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  justify-items:stretch!important;
+  align-items:stretch!important;
+  justify-content:center!important;
+  margin:0!important;
+  text-align:center!important;
+}
+html body .fr-welcome-banner .tf-welcome-actions > .tf-stock-feature-panel > .tf-stock-preview-note{
+  grid-column:1/-1!important;
+  text-align:center!important;
+}
+html body .fr-welcome-banner .tf-welcome-actions > .tf-stock-feature-panel > .tf-stock-preview-item{
+  min-width:0!important;
+  box-sizing:border-box!important;
+  text-align:center!important;
+}
+@media(max-width:420px){
+  html body .fr-welcome-banner .tf-welcome-actions > .tf-stock-feature-panel{
+    grid-template-columns:minmax(0,1fr)!important;
+  }
+}
+</style>
