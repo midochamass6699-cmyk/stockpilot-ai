@@ -284,7 +284,7 @@
     if (f.name) target.searchParams.set('name', f.name);
     target.searchParams.set('lang', language);
     target.searchParams.set('region', region);
-    target.hash = standaloneCheckPage ? 'chart-panel' : 'market-terminal';
+    target.hash = standaloneCheckPage ? 'chart-panel' : (location.pathname.indexOf('/us/') === 0 ? '' : 'market-terminal');
     status.textContent = t.direct;
     window.location.assign(target.toString());
   }
