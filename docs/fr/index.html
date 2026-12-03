@@ -2976,6 +2976,21 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
 .tf-fr-company-start-topics{color:#64748b;font-size:11px;line-height:1.5}
 @media(max-width:760px){.tf-fr-company-start{grid-template-columns:1fr;gap:14px;margin:10px;padding:14px}.tf-fr-company-start-left{padding:0 0 13px;border-right:0;border-bottom:1px solid #e2e9f1}.tf-fr-company-start-form{grid-template-columns:1fr}.tf-fr-company-start-form button{width:100%}}
 
+/* French stock-check card: balanced content, compact form, no unused column space. */
+.tf-fr-company-start{width:min(1200px,calc(100% - 36px))!important;max-width:1200px!important;box-sizing:border-box!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;align-items:stretch!important;gap:24px!important;padding:18px 20px!important;margin:12px auto!important}
+.tf-fr-company-start-left{display:flex!important;flex-direction:column!important;justify-content:center!important;min-width:0!important;padding:2px 22px 2px 0!important;border-right:1px solid rgba(204,224,236,.22)!important}
+.tf-fr-company-start-copy{font-size:16px!important;line-height:1.4!important;margin:0 0 12px!important}
+.tf-fr-company-start-form{display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;gap:8px!important;align-items:center!important}
+.tf-fr-company-start-form input{width:100%!important;min-width:0!important;box-sizing:border-box!important}
+.tf-fr-company-start-form button{max-width:100%!important;white-space:nowrap!important}
+.tf-fr-company-start-status{grid-column:1/-1!important;margin:0!important;min-height:0!important}
+.tf-fr-company-start-right{display:flex!important;flex-direction:column!important;justify-content:center!important;min-width:0!important}
+.tf-fr-company-start-right h2{margin:0 0 7px!important;font-size:18px!important;line-height:1.3!important}
+.tf-fr-company-start-right p{margin:0 0 10px!important;font-size:13px!important;line-height:1.5!important}
+.tf-fr-company-start-links{gap:8px 16px!important;margin:0 0 8px!important}
+.tf-fr-company-start-topics{font-size:11px!important;line-height:1.45!important;overflow-wrap:anywhere!important}
+@media(max-width:760px){.tf-fr-company-start{width:calc(100% - 24px)!important;grid-template-columns:minmax(0,1fr)!important;gap:12px!important;padding:15px!important}.tf-fr-company-start-left{padding:0 0 12px!important;border-right:0!important;border-bottom:1px solid rgba(204,224,236,.22)!important}.tf-fr-company-start-form{grid-template-columns:minmax(0,1fr)!important}.tf-fr-company-start-form button{width:100%!important}.tf-fr-company-start-right{padding:0!important}}
+
 /* StockPilot AI — interface premium de recherche d’actions */
 .tf-fr-company-start{max-width:1120px;margin:16px auto;padding:20px 22px;border:1px solid rgba(103,211,211,.34);border-radius:16px;background:linear-gradient(145deg,#10243a 0%,#142f46 58%,#123b45 100%);box-shadow:0 12px 30px rgba(7,20,35,.18),inset 0 1px 0 rgba(255,255,255,.08)}
 .tf-fr-company-start-left{padding-right:22px;border-color:rgba(204,224,236,.18)}
@@ -3893,7 +3908,7 @@ toggle.dataset.openLabel="AGRANDIR LE TERMINAL";toggle.dataset.closeLabel="FERME
   const chart=vals.length>1?'<svg viewBox="0 0 100 32" preserveAspectRatio="none" aria-label="Mini graphique sur trois mois"><polyline points="'+points+'"/></svg>':'<span>Historique à venir</span>';
   return '<a class="sp-top-pick" href="./recherche.html?ticker='+encodeURIComponent(p.ticker)+'&kind=main"><span class="sp-pick-rank">TOP PICK</span><span class="sp-pick-name">'+esc(p.company||p.ticker)+'</span><strong class="sp-pick-ticker">'+esc(p.ticker)+'</strong><strong class="sp-pick-price">'+money(p.price,p.currency)+'</strong><span class="sp-pick-change '+(up?'up':'down')+'">'+(up?'▲':'▼')+' '+(up?'+':'')+ch.toFixed(2)+' %</span><span class="sp-pick-chart">'+chart+'</span><small>ÉVOLUTION · 3 MOIS</small></a>';
  }
- const promo='<div class="sp-ticker-message"><strong>🏆 TOP 3 SÉLECTIONS STOCKPILOT</strong><span>ACTIONS · PENNY STOCKS · CRYPTO</span><b>100 % GRATUIT</b><small>Aucune barrière payante · Données informatives</small></div>';
+ const promo='';
   let latestItems=[],lastWidth=0;
   function render(items){
    if(!Array.isArray(items)||!items.length)return;
