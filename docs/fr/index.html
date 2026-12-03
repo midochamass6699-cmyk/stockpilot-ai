@@ -10500,3 +10500,62 @@ var infolinks_wsid = 0;
   .tf-fr-opening-row > .tf-fr-check-panel > .tf-company-quick-form > nav.tf-fr-tool-links > a{height:auto!important}
 }
 </style>
+
+
+<style id="tf-fr-check-card-single-column-final">
+/* The stock-check card is one centered column; keep the helper/status below the button, never in a side column. */
+.tf-fr-opening-row > article.tf-fr-check-panel{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:center!important;
+  justify-content:flex-start!important;
+  grid-template-columns:minmax(0,1fr)!important;
+  grid-template-areas:none!important;
+  text-align:center!important;
+}
+.tf-fr-opening-row > article.tf-fr-check-panel > .tf-fr-card-heading{
+  width:100%!important;
+  text-align:center!important;
+}
+.tf-fr-opening-row > article.tf-fr-check-panel > form.tf-company-quick-form{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:stretch!important;
+  justify-content:flex-start!important;
+  width:100%!important;
+  max-width:760px!important;
+  margin:0 auto!important;
+  padding:0!important;
+  gap:9px!important;
+  grid-template-columns:minmax(0,1fr)!important;
+  grid-template-areas:none!important;
+}
+.tf-fr-opening-row > article.tf-fr-check-panel > form.tf-company-quick-form > label,
+.tf-fr-opening-row > article.tf-fr-check-panel > form.tf-company-quick-form > input,
+.tf-fr-opening-row > article.tf-fr-check-panel > form.tf-company-quick-form > button,
+.tf-fr-opening-row > article.tf-fr-check-panel > form.tf-company-quick-form > p,
+.tf-fr-opening-row > article.tf-fr-check-panel > form.tf-company-quick-form > nav.tf-fr-tool-links{
+  grid-column:1/-1!important;
+  grid-area:auto!important;
+  width:100%!important;
+  max-width:none!important;
+  align-self:stretch!important;
+}
+.tf-fr-opening-row > article.tf-fr-check-panel > form.tf-company-quick-form > label,
+.tf-fr-opening-row > article.tf-fr-check-panel > form.tf-company-quick-form > p{
+  text-align:center!important;
+}
+.tf-fr-opening-row > article.tf-fr-check-panel > form.tf-company-quick-form > nav.tf-fr-tool-links{
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  grid-template-rows:repeat(4,minmax(42px,auto))!important;
+  gap:8px!important;
+  margin:5px 0 0!important;
+}
+@media(max-width:420px){
+  .tf-fr-opening-row > article.tf-fr-check-panel > form.tf-company-quick-form > nav.tf-fr-tool-links{
+    grid-template-columns:minmax(0,1fr)!important;
+    grid-template-rows:none!important;
+  }
+}
+</style>
