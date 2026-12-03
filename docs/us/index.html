@@ -10029,48 +10029,7 @@ html body .topbar .language-switch a:focus-visible {
  });
 })();
 </script>
-<script id="tf-us-final-entry-scroll-guard-v2">
-/* Final guard: cancel any late script or restored fragment that moves the U.S. homepage to the terminal on entry. */
-(function(){
-  var started=Date.now(), duration=2500, active=true;
-  function cleanHash(){
-    if(location.hash && /^#(?:market-terminal|sp-market-terminal)$/i.test(location.hash)){
-      try{history.replaceState(null,"",location.pathname+location.search);}catch(e){}
-    }
-  }
-  function keepAtTop(){
-    cleanHash();
-    if(active && (window.scrollY>0 || window.pageYOffset>0)){
-      try{window.scrollTo({top:0,left:0,behavior:"instant"});}catch(e){window.scrollTo(0,0);}
-    }
-  }
-  var originalScrollIntoView=Element.prototype.scrollIntoView;
-  Element.prototype.scrollIntoView=function(){
-    if(active && this && (this.id==="market-terminal" || (this.closest && this.closest("#market-terminal")))) return;
-    return originalScrollIntoView.apply(this,arguments);
-  };
-  var originalScrollTo=window.scrollTo;
-  window.scrollTo=function(){
-    if(active && arguments.length && (arguments[0]===0 || (typeof arguments[0]==="object" && Number(arguments[0].top||0)>0))){
-      if(typeof arguments[0]==="object") return originalScrollTo.call(window,{top:0,left:0,behavior:"instant"});
-      return originalScrollTo.call(window,0,0);
-    }
-    return originalScrollTo.apply(window,arguments);
-  };
-  window.addEventListener("pageshow",keepAtTop,true);
-  window.addEventListener("load",keepAtTop,true);
-  window.addEventListener("scroll",keepAtTop,true);
-  cleanHash(); keepAtTop();
-  var stop=function(){
-    if(Date.now()-started<duration){requestAnimationFrame(stop);return;}
-    active=false;
-    Element.prototype.scrollIntoView=originalScrollIntoView;
-    window.scrollTo=originalScrollTo;
-    window.removeEventListener("scroll",keepAtTop,true);
-  };
-  requestAnimationFrame(stop);
-})();
-</script>
+
 </body>
 </html>
 <style id="sp-terminal-promo-style">
@@ -10823,3 +10782,46 @@ html body .topbar .language-switch .edition-link:hover {
  #live-trading-desk .tf-us-growth-under-market .tf-growth-dropdown{width:100%!important}
 }
 </style>
+
+<script id="tf-us-final-entry-scroll-guard-v2">
+/* Final guard: cancel any late script or restored fragment that moves the U.S. homepage to the terminal on entry. */
+(function(){
+  var started=Date.now(), duration=2500, active=true;
+  function cleanHash(){
+    if(location.hash && /^#(?:market-terminal|sp-market-terminal)$/i.test(location.hash)){
+      try{history.replaceState(null,"",location.pathname+location.search);}catch(e){}
+    }
+  }
+  function keepAtTop(){
+    cleanHash();
+    if(active && (window.scrollY>0 || window.pageYOffset>0)){
+      try{window.scrollTo({top:0,left:0,behavior:"instant"});}catch(e){window.scrollTo(0,0);}
+    }
+  }
+  var originalScrollIntoView=Element.prototype.scrollIntoView;
+  Element.prototype.scrollIntoView=function(){
+    if(active && this && (this.id==="market-terminal" || (this.closest && this.closest("#market-terminal")))) return;
+    return originalScrollIntoView.apply(this,arguments);
+  };
+  var originalScrollTo=window.scrollTo;
+  window.scrollTo=function(){
+    if(active && arguments.length && (arguments[0]===0 || (typeof arguments[0]==="object" && Number(arguments[0].top||0)>0))){
+      if(typeof arguments[0]==="object") return originalScrollTo.call(window,{top:0,left:0,behavior:"instant"});
+      return originalScrollTo.call(window,0,0);
+    }
+    return originalScrollTo.apply(window,arguments);
+  };
+  window.addEventListener("pageshow",keepAtTop,true);
+  window.addEventListener("load",keepAtTop,true);
+  window.addEventListener("scroll",keepAtTop,true);
+  cleanHash(); keepAtTop();
+  var stop=function(){
+    if(Date.now()-started<duration){requestAnimationFrame(stop);return;}
+    active=false;
+    Element.prototype.scrollIntoView=originalScrollIntoView;
+    window.scrollTo=originalScrollTo;
+    window.removeEventListener("scroll",keepAtTop,true);
+  };
+  requestAnimationFrame(stop);
+})();
+</script>
