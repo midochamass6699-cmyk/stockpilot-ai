@@ -3309,7 +3309,7 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
 </div>
 
 <style id="tf-market-sources-strip-style">
-/* Canadian homepage source bar: compact, high-contrast brand cluster. */
+/* Canadian homepage: show only confirmed market-data providers, with clear separation. */
 #tf-market-sources-strip{
   width:min(1240px,calc(100% - 28px));
   min-height:68px;
@@ -3327,62 +3327,34 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
   box-shadow:0 7px 20px rgba(8,31,52,.2),inset 0 1px 0 rgba(255,255,255,.08);
 }
 #tf-market-sources-strip .tf-sources-label{
-  flex:0 0 auto;
-  display:inline-flex;
-  align-items:center;
-  gap:8px;
-  color:#f3f8fc;
-  font:900 10px/1.2 Arial,sans-serif;
-  letter-spacing:.14em;
-  white-space:nowrap;
+  flex:0 0 auto;display:inline-flex;align-items:center;gap:8px;
+  color:#f3f8fc;font:900 10px/1.2 Arial,sans-serif;letter-spacing:.14em;white-space:nowrap;
 }
 #tf-market-sources-strip .tf-sources-label:before{
-  content:"";
-  width:7px;height:7px;flex:0 0 7px;
-  border-radius:50%;
-  background:#42dfc1;
-  box-shadow:0 0 0 3px rgba(66,223,193,.13),0 0 11px rgba(66,223,193,.7);
+  content:"";width:7px;height:7px;flex:0 0 7px;border-radius:50%;
+  background:#42dfc1;box-shadow:0 0 0 3px rgba(66,223,193,.13),0 0 11px rgba(66,223,193,.7);
   animation:tfSourcePulse 2.2s ease-in-out infinite;
 }
 @keyframes tfSourcePulse{0%,100%{opacity:1;box-shadow:0 0 0 3px rgba(66,223,193,.13),0 0 11px rgba(66,223,193,.7)}50%{opacity:.62;box-shadow:0 0 0 5px rgba(66,223,193,.08),0 0 16px rgba(66,223,193,.9)}}
 #tf-market-sources-strip .tf-source-links{
-  min-width:0;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  gap:8px;
-  flex:1;
+  min-width:0;display:flex;align-items:center;justify-content:center;
+  gap:14px;flex:1;
 }
 #tf-market-sources-strip a{
-  min-width:0;
-  min-height:44px;
-  padding:5px 11px;
-  box-sizing:border-box;
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  gap:7px;
-  border:1px solid rgba(207,224,239,.95);
-  border-radius:9px;
-  background:linear-gradient(180deg,#fff 0%,#edf4fa 100%);
-  color:#183149;
-  text-decoration:none;
-  white-space:nowrap;
+  min-width:0;min-height:44px;padding:5px 13px;box-sizing:border-box;
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  border:1px solid rgba(207,224,239,.95);border-radius:9px;
+  background:linear-gradient(180deg,#fff 0%,#edf4fa 100%);color:#183149;
+  text-decoration:none;white-space:nowrap;
   box-shadow:0 3px 8px rgba(0,0,0,.16),inset 0 1px 0 #fff;
   transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease,filter .16s ease;
 }
-#tf-market-sources-strip a:hover{
-  transform:translateY(-2px);
-  border-color:#75d9e5;
-  box-shadow:0 6px 15px rgba(0,0,0,.23),0 0 0 2px rgba(74,205,221,.15);
-  filter:saturate(1.12);
-}
+#tf-market-sources-strip a:hover{transform:translateY(-2px);border-color:#75d9e5;box-shadow:0 6px 15px rgba(0,0,0,.23),0 0 0 2px rgba(74,205,221,.15);filter:saturate(1.12)}
 #tf-market-sources-strip a:focus-visible{outline:2px solid #65dce8;outline-offset:3px}
 #tf-market-sources-strip img{display:block;width:27px;height:27px;object-fit:contain;flex:0 0 27px}
 #tf-market-sources-strip .tf-source-name{font:850 12px/1 Arial,sans-serif;letter-spacing:-.15px}
 #tf-market-sources-strip .tf-source-yahoo .tf-source-name{color:#6001d2}
-#tf-market-sources-strip .tf-source-nasdaq .tf-source-name{color:#0875bd;letter-spacing:.35px}
-#tf-market-sources-strip .tf-source-nyse .tf-source-name{color:#173e63;font-size:14px;letter-spacing:.7px}
+#tf-market-sources-strip .tf-source-tradingview .tf-source-name{color:#1b6b50}
 #tf-market-sources-strip .tf-source-sec-mark{
   width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center;
   border:2px solid #1e527d;border-radius:50%;color:#1e527d;
@@ -3395,8 +3367,8 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
 @media(max-width:700px){
   #tf-market-sources-strip{width:calc(100% - 20px);margin:7px auto 9px;padding:9px 10px;gap:8px;flex-direction:column;align-items:center}
   #tf-market-sources-strip .tf-sources-label{text-align:center;font-size:9px}
-  #tf-market-sources-strip .tf-source-links{width:100%;gap:6px;justify-content:center;flex-wrap:wrap}
-  #tf-market-sources-strip a{flex:0 1 auto;min-height:36px;padding:4px 8px;gap:5px}
+  #tf-market-sources-strip .tf-source-links{width:100%;gap:10px;justify-content:center;flex-wrap:wrap}
+  #tf-market-sources-strip a{flex:0 1 auto;min-height:36px;padding:4px 9px;gap:6px}
   #tf-market-sources-strip img{width:22px;height:22px;flex-basis:22px}
   #tf-market-sources-strip .tf-source-name{font-size:11px}
 }
@@ -3406,19 +3378,16 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
 }
 </style>
 
-<section id="tf-market-sources-strip" aria-label="Data sources">
+<section id="tf-market-sources-strip" aria-label="Market data sources and tools">
   <span class="tf-sources-label">DATA SOURCES</span>
   <div class="tf-source-links">
     <a class="tf-source-yahoo" href="https://finance.yahoo.com/" target="_blank" rel="noopener noreferrer" aria-label="Yahoo Finance external website">
       <img src="https://cdn.simpleicons.org/yahoo/6001D2" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'">
       <span class="tf-source-name">Yahoo Finance</span>
     </a>
-    <a class="tf-source-nasdaq" href="https://www.nasdaq.com/" target="_blank" rel="noopener noreferrer" aria-label="Nasdaq external website">
-      <img src="https://cdn.simpleicons.org/nasdaq/0095D9" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'">
-      <span class="tf-source-name">NASDAQ</span>
-    </a>
-    <a class="tf-source-nyse" href="https://www.nyse.com/" target="_blank" rel="noopener noreferrer" aria-label="New York Stock Exchange external website">
-      <span class="tf-source-name">NYSE</span>
+    <a class="tf-source-tradingview" href="https://www.tradingview.com/" target="_blank" rel="noopener noreferrer" aria-label="TradingView external website">
+      <img src="https://cdn.simpleicons.org/tradingview/2962FF" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'">
+      <span class="tf-source-name">TradingView</span>
     </a>
     <a class="tf-source-sec" href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener noreferrer" aria-label="SEC EDGAR filings external website">
       <span class="tf-source-sec-mark" aria-hidden="true">SEC</span>
