@@ -10783,45 +10783,47 @@ html body .topbar .language-switch .edition-link:hover {
 }
 </style>
 
-<script id="tf-us-final-entry-scroll-guard-v2">
-/* Final guard: cancel any late script or restored fragment that moves the U.S. homepage to the terminal on entry. */
+<script id="tf-us-final-entry-scroll-guard-v3">
+/* U.S. entry: ignore delayed widget/graph attempts to jump to the Market Terminal.
+   Do not lock normal wheel, touch, keyboard, or scrollbar navigation. */
 (function(){
-  var started=Date.now(), duration=2500, active=true;
-  function cleanHash(){
-    if(location.hash && /^#(?:market-terminal|sp-market-terminal)$/i.test(location.hash)){
-      try{history.replaceState(null,"",location.pathname+location.search);}catch(e){}
+  var active=true, duration=20000, started=Date.now();
+  function isTerminalTarget(el){
+    if(!el) return false;
+    return el.id==="market-terminal" || !!(el.closest && el.closest("#market-terminal"));
+  }
+  function clearTerminalHash(){
+    if(/^#(?:market-terminal|sp-market-terminal)$/i.test(location.hash)){
+      try{history.replaceState(history.state,"",location.pathname+location.search);}catch(e){}
     }
   }
-  function keepAtTop(){
-    cleanHash();
-    if(active && (window.scrollY>0 || window.pageYOffset>0)){
-      try{window.scrollTo({top:0,left:0,behavior:"instant"});}catch(e){window.scrollTo(0,0);}
-    }
-  }
-  var originalScrollIntoView=Element.prototype.scrollIntoView;
+  try{if("scrollRestoration" in history)history.scrollRestoration="manual";}catch(e){}
+  var oldAnchorHtml=document.documentElement.style.overflowAnchor;
+  var oldAnchorBody=document.body ? document.body.style.overflowAnchor : "";
+  document.documentElement.style.overflowAnchor="none";
+  if(document.body)document.body.style.overflowAnchor="none";
+  var originalIntoView=Element.prototype.scrollIntoView;
   Element.prototype.scrollIntoView=function(){
-    if(active && this && (this.id==="market-terminal" || (this.closest && this.closest("#market-terminal")))) return;
-    return originalScrollIntoView.apply(this,arguments);
+    if(active && isTerminalTarget(this)) return;
+    return originalIntoView.apply(this,arguments);
   };
-  var originalScrollTo=window.scrollTo;
-  window.scrollTo=function(){
-    if(active && arguments.length && (arguments[0]===0 || (typeof arguments[0]==="object" && Number(arguments[0].top||0)>0))){
-      if(typeof arguments[0]==="object") return originalScrollTo.call(window,{top:0,left:0,behavior:"instant"});
-      return originalScrollTo.call(window,0,0);
-    }
-    return originalScrollTo.apply(window,arguments);
+  var originalFocus=HTMLElement.prototype.focus;
+  HTMLElement.prototype.focus=function(){
+    if(active && isTerminalTarget(this)) return;
+    return originalFocus.apply(this,arguments);
   };
-  window.addEventListener("pageshow",keepAtTop,true);
-  window.addEventListener("load",keepAtTop,true);
-  window.addEventListener("scroll",keepAtTop,true);
-  cleanHash(); keepAtTop();
-  var stop=function(){
-    if(Date.now()-started<duration){requestAnimationFrame(stop);return;}
+  window.addEventListener("hashchange",clearTerminalHash,true);
+  window.addEventListener("pageshow",clearTerminalHash,true);
+  clearTerminalHash();
+  var finish=function(){
+    if(Date.now()-started<duration){requestAnimationFrame(finish);return;}
     active=false;
-    Element.prototype.scrollIntoView=originalScrollIntoView;
-    window.scrollTo=originalScrollTo;
-    window.removeEventListener("scroll",keepAtTop,true);
+    Element.prototype.scrollIntoView=originalIntoView;
+    HTMLElement.prototype.focus=originalFocus;
+    window.removeEventListener("hashchange",clearTerminalHash,true);
+    document.documentElement.style.overflowAnchor=oldAnchorHtml;
+    if(document.body)document.body.style.overflowAnchor=oldAnchorBody;
   };
-  requestAnimationFrame(stop);
+  requestAnimationFrame(finish);
 })();
 </script>
