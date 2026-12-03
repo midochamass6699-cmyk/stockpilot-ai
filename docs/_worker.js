@@ -85,7 +85,7 @@ export default {
 
     // Add a Check ETF shortcut beside the existing stock-search button on localized homepages only.
     // The shortcut scrolls to the existing Market Terminal; no page sections or terminal logic are changed.
-    const pagePath = url.pathname.replace(/index\\.html$/i, "").replace(/\\/$/, "") || "/";
+    const pagePath = url.pathname.replace(/index\.html$/i, "").replace(/\/$/, "") || "/";
     if (["/", "/us", "/fr", "/es", "/de", "/ar"].includes(pagePath) && !html.includes("tf-check-etf-terminal-v1")) {
       const etfCopy = {
         en: "CHECK ETF →", fr: "VÉRIFIER UN FNB →", es: "CONSULTAR ETF →",
@@ -114,7 +114,7 @@ export default {
       link.className='tf-check-etf-link';
       link.href='#market-terminal';
       link.textContent=label;
-      link.setAttribute('aria-label',label.replace(/\\s*→|\\s*←/g,'')+' — open Market Terminal');
+      link.setAttribute('aria-label',label.replace(/\s*→|\s*←/g,'')+' — open Market Terminal');
       actions.appendChild(link);
     });
   }
@@ -122,7 +122,7 @@ export default {
   else addEtfLinks();
 })();
 </script>`;
-      html = html.replace(/<\\/body>/i, etfShortcut + "\\n</body>");
+      html = html.replace(/<\/body>/i, etfShortcut + "\n</body>");
     }
     if (["/", "/fr", "/es", "/de", "/us"].includes(pagePath) && !/\bdata-site-advertising=/i.test(html.slice(0, html.indexOf(">") + 1))) {
       html = html.replace(/<html\b/i, '<html data-site-advertising="true"');
