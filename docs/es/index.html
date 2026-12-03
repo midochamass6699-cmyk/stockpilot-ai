@@ -5948,17 +5948,37 @@ html body header.topbar #tf-visitor-counter-mobile { color:#ffffff !important; }
 </style>
 
 
-<style id="tf-header-market-life-v1">
-/* Decorative market activity at the far edges only; header geometry and page content stay unchanged. */
-@media (min-width: 761px){
- html body header.topbar{position:relative!important;isolation:isolate!important;overflow:hidden!important}
- html body header.topbar:before,html body header.topbar:after{content:"";position:absolute!important;top:0!important;bottom:0!important;z-index:0!important;display:block!important;pointer-events:none!important;opacity:.9!important}
- html body header.topbar:before{left:0!important;width:27%!important;content:"NVDA  +1.8%     TSLA  +0.9%     AAPL  +1.2%     QQQ  +0.7%"!important;padding:13px 12px 0 18px!important;box-sizing:border-box!important;color:rgba(193,224,244,.25)!important;font:800 10px/1.2 ui-monospace,monospace!important;letter-spacing:1.4px!important;white-space:normal!important;overflow:hidden!important;background-image:repeating-linear-gradient(90deg,transparent 0 18px,rgba(131,190,224,.10) 19px 20px,transparent 21px 38px),linear-gradient(180deg,transparent 48%,rgba(111,190,229,.15) 49%,transparent 51%)!important;text-shadow:0 0 12px rgba(119,196,238,.22)!important}
- html body header.topbar:after{right:0!important;width:27%!important;background-image:linear-gradient(180deg,transparent 0 62%,rgba(111,190,229,.22) 62% 64%,transparent 64%),repeating-linear-gradient(90deg,transparent 0 13px,rgba(164,213,241,.28) 13px 15px,transparent 15px 28px),linear-gradient(135deg,transparent 0 18%,rgba(117,195,237,.24) 18.5% 19%,transparent 19.5% 35%,rgba(117,195,237,.24) 35.5% 36%,transparent 36.5% 53%,rgba(117,195,237,.24) 53.5% 54%,transparent 54.5%)!important;background-size:100% 100%,100% 44%,100% 100%!important;background-position:center,center bottom,center!important;background-repeat:no-repeat!important;mask-image:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent)!important;opacity:.65!important}
- html body header.topbar>*{position:relative;z-index:1}
+
+
+<style id="tf-header-market-life-v2">
+@media(min-width:1100px){
+html body header.topbar{position:relative!important;isolation:isolate!important}
+html body header.topbar .tf-market-edge{position:absolute!important;top:50%!important;transform:translateY(-50%)!important;z-index:0!important;pointer-events:none!important;display:flex!important;opacity:1!important}
+html body header.topbar .tf-market-edge-left{left:14px!important;width:clamp(175px,17vw,270px)!important;flex-direction:column!important;gap:9px!important}
+html body header.topbar .tf-market-edge-right{right:14px!important;width:clamp(175px,17vw,270px)!important;height:76px!important}
+html body header.topbar .tf-market-ticker-row{display:flex!important;gap:6px!important;flex-wrap:wrap!important}
+html body header.topbar .tf-market-chip{display:inline-flex!important;align-items:center!important;gap:5px!important;padding:5px 7px!important;border:1px solid rgba(159,211,243,.42)!important;border-radius:5px!important;background:rgba(8,26,44,.48)!important;color:#d9efff!important;font:800 10px/1 ui-monospace,monospace!important;letter-spacing:.35px!important;white-space:nowrap!important;box-shadow:0 0 12px rgba(83,169,220,.12)!important}
+html body header.topbar .tf-market-chip em{font-style:normal!important;color:#72e2b0!important;font-size:9px!important}
+html body header.topbar .tf-market-caption{color:rgba(202,229,246,.66)!important;font:700 8px/1 ui-monospace,monospace!important;letter-spacing:2px!important}
+html body header.topbar .tf-market-edge-right svg{display:block!important;width:100%!important;height:100%!important;overflow:visible!important;filter:drop-shadow(0 0 7px rgba(93,192,237,.4))!important}
+html body header.topbar nav{position:relative!important;z-index:2!important}
 }
-@media(max-width:760px){html body header.topbar:before,html body header.topbar:after{display:none!important}}
+@media(max-width:1099px){html body header.topbar .tf-market-edge{display:none!important}}
 </style>
+<script id="tf-header-market-life-v2-script">
+(function(){
+function addMarketEdges(){
+var h=document.querySelector('header.topbar');if(!h||h.querySelector('.tf-market-edge'))return;
+var left=document.createElement('div');left.className='tf-market-edge tf-market-edge-left';left.setAttribute('aria-hidden','true');
+left.innerHTML='<div class="tf-market-caption">MARKET PULSE</div><div class="tf-market-ticker-row"><span class="tf-market-chip">NVDA <em>↗ 1.8%</em></span><span class="tf-market-chip">TSLA <em>↗ 0.9%</em></span></div><div class="tf-market-ticker-row"><span class="tf-market-chip">AAPL <em>↗ 1.2%</em></span><span class="tf-market-chip">QQQ <em>↗ 0.7%</em></span></div>';
+var right=document.createElement('div');right.className='tf-market-edge tf-market-edge-right';right.setAttribute('aria-hidden','true');
+right.innerHTML='<svg viewBox="0 0 270 76" role="presentation"><defs><linearGradient id="tfEdgeFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#7bd5ff" stop-opacity=".32"/><stop offset="1" stop-color="#7bd5ff" stop-opacity="0"/></linearGradient></defs><path d="M2 65 L35 53 L61 58 L91 35 L118 43 L149 22 L177 30 L207 10 L238 18 L267 3 L267 76 L2 76Z" fill="url(#tfEdgeFill)"/><path d="M2 65 L35 53 L61 58 L91 35 L118 43 L149 22 L177 30 L207 10 L238 18 L267 3" fill="none" stroke="#9cdefe" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><g fill="#d5f2ff" stroke="#70c6ef" stroke-width="1"><circle cx="91" cy="35" r="3"/><circle cx="149" cy="22" r="3"/><circle cx="207" cy="10" r="3"/><circle cx="267" cy="3" r="3"/></g><g stroke="#9cdefe" stroke-width="3" opacity=".65"><path d="M20 39v16m-4-11h8M48 24v20m-4-14h8M77 43v16m-4-11h8M107 12v22m-4-15h8M137 32v18m-4-12h8M168 8v18m-4-12h8M197 24v18m-4-12h8M228 1v18m-4-12h8M253 28v18m-4-12h8"/></g></svg>';
+h.insertBefore(left,h.firstChild);h.insertBefore(right,h.firstChild);
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',addMarketEdges,{once:true});else addMarketEdges();
+window.addEventListener('load',addMarketEdges,{once:true});
+})();
+</script>
 
 </body>
 </html>
