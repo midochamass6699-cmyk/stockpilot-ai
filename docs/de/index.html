@@ -3029,7 +3029,7 @@ body{background:#052a20 url('/assets/green-digital-globe.webp') center center / 
    </div></div><p>Suchen Sie US- und kanadische Aktien oder Kryptowährungen, öffnen Sie interaktive Charts und vergleichen Sie Symbole.</p></div>
  </div>
  <div class="sp-terminal-controls">
-   <label>Markt<select id="sp-terminal-market"><option value="NASDAQ">US-Aktien</option><option value="NYSE">NYSE</option><option value="TSX">Kanadische Aktien</option><option value="BINANCE">Krypto</option></select></label>
+   <label>Markt<select id="sp-terminal-market"><option value="NASDAQ">US-Aktien</option><option value="NYSE">NYSE</option><option value="AMEX">NYSE Arca / ETFs</option><option value="TSX">Kanadische Aktien</option><option value="BINANCE">Krypto</option></select></label>
    <label>Unternehmen, Aktie oder Krypto<input id="sp-terminal-symbol" type="text" value="AAPL" placeholder="Apple, Bombardier, AAPL, SHOP oder BTCUSDT" autocomplete="off"></label>
    <label>Vergleichen mit (optional)<input id="sp-terminal-compare" type="text" placeholder="MSFT, RY oder ETHUSDT" autocomplete="off"></label>
    <button id="sp-terminal-load" type="button">CHART LADEN</button>
@@ -3692,7 +3692,7 @@ body{background:#052a20 url('/assets/green-digital-globe.webp') center center / 
  function tvExchange(exchange,fallback){
   const value=String(exchange||'').trim().toUpperCase();
   if(value.includes('NASDAQ')||value.includes('NASDAQGS')||value.includes('NASDAQGM')||value.includes('NASDAQCM')||value==='XNAS')return 'NASDAQ';
-  if(value.includes('NYSE')||value.includes('NEW YORK')||value==='XNYS')return 'NYSE';
+  if(value.includes('AMEX')||value.includes('NYSE ARCA')||value==='XASE'||value==='ARCX'||value==='ARCA')return 'AMEX';if(value.includes('NYSE')||value.includes('NEW YORK')||value==='XNYS')return 'NYSE';
   if(value==='TSX'||value.includes('TORONTO')||value==='XTSE')return 'TSX';
   if(value.includes('TSXV')||value.includes('VENTURE')||value==='XTSX')return 'TSXV';
   if(value.includes('BINANCE'))return 'BINANCE';
@@ -3808,7 +3808,7 @@ body{background:#052a20 url('/assets/green-digital-globe.webp') center center / 
   if(raw.includes(':'))return raw.toUpperCase().replace(/\s+/g,'');
   const clean=v=>String(v||'').toUpperCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/&/g,' AND ').replace(/[.,'’]/g,' ').replace(/\b(THE|INCORPORATED|INC|CORPORATION|CORP|LIMITED|LTD|PLC|HOLDINGS|HOLDING|COMPANY|CO)\b/g,' ').replace(/\s+/g,' ').trim();
   const key=clean(raw),aliases={'APPLE':{symbol:'AAPL',exchange:'NASDAQ'},'MICROSOFT':{symbol:'MSFT',exchange:'NASDAQ'},'MICROSOFT CORPORATION':{symbol:'MSFT',exchange:'NASDAQ'},'MICROSOFT CORP':{symbol:'MSFT',exchange:'NASDAQ'},'NVIDIA':{symbol:'NVDA',exchange:'NASDAQ'},'NVIDIA CORPORATION':{symbol:'NVDA',exchange:'NASDAQ'},'AMAZON':{symbol:'AMZN',exchange:'NASDAQ'},'AMAZON.COM':{symbol:'AMZN',exchange:'NASDAQ'},'ALPHABET':{symbol:'GOOGL',exchange:'NASDAQ'},'GOOGLE':{symbol:'GOOGL',exchange:'NASDAQ'},'META':{symbol:'META',exchange:'NASDAQ'},'META PLATFORMS':{symbol:'META',exchange:'NASDAQ'},'TESLA':{symbol:'TSLA',exchange:'NASDAQ'},'AIR CANADA':{symbol:'AC',exchange:'TSX'},'BOMBARDIER':{symbol:'BBD.B',exchange:'TSX'}};
-  const exchangeKey=v=>{const x=String(v||'').toUpperCase();if(x.includes('NASDAQ')||x==='XNAS')return 'NASDAQ';if(x.includes('NYSE')||x.includes('NEW YORK')||x==='XNYS')return 'NYSE';if(x.includes('TORONTO')||x==='XTSE'||x==='TSX')return 'TSX';if(x.includes('VENTURE')||x==='XTSX'||x==='TSXV')return 'TSXV';if(x.includes('BINANCE'))return 'BINANCE';return '';};
+  const exchangeKey=v=>{const x=String(v||'').toUpperCase();if(x.includes('NASDAQ')||x==='XNAS')return 'NASDAQ';if(x.includes('AMEX')||x.includes('NYSE ARCA')||x.includes('ARCA')||x==='XASE'||x==='ARCX')return 'AMEX';if(x.includes('NYSE')||x.includes('NEW YORK')||x==='XNYS')return 'NYSE';if(x.includes('TORONTO')||x==='XTSE'||x==='TSX')return 'TSX';if(x.includes('VENTURE')||x==='XTSX'||x==='TSXV')return 'TSXV';if(x.includes('BINANCE'))return 'BINANCE';return '';};
   if(aliases[key])return aliases[key].exchange+':'+aliases[key].symbol;
   if(String(preferredExchange||'').toUpperCase()==='BINANCE'||/USDT$/i.test(raw))return 'BINANCE:'+raw.toUpperCase().replace(/\s+/g,'');
   const url=new URL('https://stockpilot-lookup.midochamass6699.workers.dev/');url.searchParams.set('action','search');url.searchParams.set('q',raw);
@@ -3830,7 +3830,7 @@ body{background:#052a20 url('/assets/green-digital-globe.webp') center center / 
  function updateSnapshotStatus(data){const host=$('sp-terminal-snapshot-time');if(!host)return;const dates=[...(Array.isArray(data.main)?data.main:[]),...(Array.isArray(data.penny)?data.penny:[])].map(x=>x.price_date).filter(Boolean).sort();const generated=data.updated_at?new Date(data.updated_at).toLocaleString():'—';host.textContent=labels.snapshotGenerated+': '+generated+' · '+labels.latestSession+': '+(dates.length?dates[dates.length-1]:'—');}
  const fetchPicks=fetch('/data/picks.json').then(r=>r.ok?r.json():Promise.reject()).then(d=>{picks={main:Array.isArray(d.main)?d.main:[],penny:Array.isArray(d.penny)?d.penny:[]};updateSnapshotStatus(d);renderScreener();renderCompany();}).catch(()=>{ $('sp-terminal-screen-results').textContent='Market snapshot is temporarily unavailable.';const status=$('sp-terminal-snapshot-time');if(status)status.textContent=labels.snapshotUnavailable; });
  function currentSymbol(){const raw=(symbol?.value||activeTicker).trim().toUpperCase();if(raw.includes(':'))return raw;const ex=market?.value||activeExchange;return (ex==='BINANCE'?'BINANCE':ex)+':'+raw;}
- function loadTicker(ticker,exchange){if(!ticker)return;const m=$('sp-terminal-market'),s=$('sp-terminal-symbol');const ex=String(exchange||'NASDAQ').toUpperCase();if(m)m.value=ex.includes('NYSE')?'NYSE':ex.includes('TSX')?'TSX':ex.includes('BINANCE')?'BINANCE':'NASDAQ';if(s)s.value=ticker;activeTicker=ticker;activeExchange=m?.value||'NASDAQ';const ta=$('sp-terminal-ta-widget');if(ta){ta.dataset.loaded='';ta.replaceChildren();}if(load)load.click();renderCompany();}
+ function loadTicker(ticker,exchange){if(!ticker)return;const m=$('sp-terminal-market'),s=$('sp-terminal-symbol');const ex=String(exchange||'NASDAQ').toUpperCase();if(m)m.value=ex.includes('AMEX')?'AMEX':ex.includes('NYSE')?'NYSE':ex.includes('TSX')?'TSX':ex.includes('BINANCE')?'BINANCE':'NASDAQ';if(s)s.value=ticker;activeTicker=ticker;activeExchange=m?.value||'NASDAQ';const ta=$('sp-terminal-ta-widget');if(ta){ta.dataset.loaded='';ta.replaceChildren();}if(load)load.click();renderCompany();}
  const toolButtons=document.querySelectorAll('#market-terminal [data-sp-tool]');const toolPanels=root.querySelectorAll('.sp-terminal-tool-panel');function activateTool(n){toolButtons.forEach(b=>{const active=b.dataset.spTool===String(n);b.setAttribute('aria-selected',String(active));b.setAttribute('tabindex',active?'0':'-1');});toolPanels.forEach(p=>p.classList.toggle('is-active',p.id==='sp-terminal-tool-panel-'+n));if(String(n)==='2')renderTechnical();if(String(n)==='3')renderCompany();}toolButtons.forEach(btn=>btn.addEventListener('click',()=>activateTool(btn.dataset.spTool)));activateTool(0);
  function getSaved(key,fallback){try{const v=JSON.parse(localStorage.getItem(key)||'null');return Array.isArray(v)?v:fallback;}catch(e){return fallback;}}
  function save(key,v){try{localStorage.setItem(key,JSON.stringify(v));}catch(e){}}
@@ -3852,7 +3852,7 @@ body{background:#052a20 url('/assets/green-digital-globe.webp') center center / 
   const url=new URL('https://stockpilot-lookup.midochamass6699.workers.dev/');
   url.searchParams.set('action','quote');url.searchParams.set('symbol',String(ticker||'').toUpperCase());
   const ex=String(exchange||'NASDAQ').toUpperCase();url.searchParams.set('exchange',ex);
-  const mic={NASDAQ:'XNAS',NYSE:'XNYS',TSX:'XTSE',TSXV:'XTSX'}[ex];if(mic)url.searchParams.set('mic_code',mic);
+  const mic={NASDAQ:'XNAS',NYSE:'XNYS',AMEX:'XASE',TSX:'XTSE',TSXV:'XTSX'}[ex];if(mic)url.searchParams.set('mic_code',mic);
   const response=await fetch(url.toString());if(!response.ok)throw new Error('Quote service unavailable.');
   const quote=await response.json();if(quote.status==='error'||quote.code||!Number.isFinite(Number(quote.close)))throw new Error(quote.message||'No latest quote is available for this listing.');
   terminalQuoteCache.set(key,quote);return quote;
