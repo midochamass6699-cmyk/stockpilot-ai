@@ -10,15 +10,6 @@
     })(window, document, "clarity", "script", "zn1fjnyara");
 </script>
 
-<script id="tf-us-disable-browser-notifications-early">
-/* U.S. homepage: prevent any page script from opening a browser notification prompt. */
-(function(){
- if(!('Notification' in window))return;
- var blocked=function(){return Promise.resolve(Notification.permission);};
- try{Object.defineProperty(Notification,'requestPermission',{configurable:false,writable:false,value:blocked});}
- catch(e){try{Notification.requestPermission=blocked;}catch(ignore){}}
-})();
-</script>
 <script id="tf-us-force-top-on-entry">
 /* U.S. homepage must always open at the top, including refresh and history restoration. */
 (function(){
@@ -1992,7 +1983,7 @@ input, select, textarea, button {
 .broker-scroll-item .broker-logo-fallback{display:inline-grid;place-items:center;flex:0 0 24px;width:24px;height:24px;border-radius:6px;background:#f1f5f9;color:#172b46;font-size:9px;font-weight:900;line-height:1;padding:0}
 </style>
 </style>
-<!-- OneSignal auto-initialization disabled to prevent unsolicited notification prompts on page load. -->
+<script defer src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js"></script>
 <link crossorigin="anonymous" href="https://www.google.com" rel="preconnect"/>
 <link crossorigin="anonymous" href="https://www.googletagmanager.com" rel="preconnect"/>
 <link crossorigin="anonymous" href="https://s3.tradingview.com" rel="preconnect"/>
@@ -2958,15 +2949,6 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
 }
 </style>
 <script src="/assets/stockpilot-symbol-search.js?v=20261203-us-no-terminal-jump-v1"></script>
-<script id="tf-us-block-unsolicited-notification-permission">
-/* Keep notifications disabled on this page; do not call the native permission API. */
-(function(){
- if(!('Notification' in window))return;
- const blocked=function(){return Promise.resolve(Notification.permission);};
- try{Object.defineProperty(Notification,'requestPermission',{configurable:true,writable:true,value:blocked});}
- catch(e){try{Notification.requestPermission=blocked;}catch(ignore){}}
-})();
-</script>
 <script id="tf-us-clear-terminal-hash-on-entry">
 /* Do not let a stale terminal fragment pull the U.S. homepage to the bottom on entry. */
 (function(){
@@ -10027,14 +10009,118 @@ html body .topbar .language-switch a:focus-visible {
 #stockpilot-subscribe-btn{cursor:pointer}
 </style>
 
-<script id="tf-us-notification-disabled-feedback">
-(function(){
- const button=document.getElementById("stockpilot-subscribe-btn");
- const status=document.getElementById("stockpilot-subscribe-status");
- if(!button||!status)return;
- button.addEventListener("click",function(){
-  status.textContent="Browser notifications are temporarily unavailable on this page. The market charts and research tools work without enabling notifications.";
- });
+<script>
+(function () {
+  const button = document.getElementById("stockpilot-subscribe-btn");
+  const status = document.getElementById("stockpilot-subscribe-status");
+  if (!button || !status) return;
+
+  let oneSignalClient = null;
+  let initFailed = false;
+  let clickInProgress = false;
+
+  function show(text) {
+    status.textContent = text;
+  }
+
+  function updateSubscribeButton() {
+    if (!oneSignalClient) return;
+
+    const subscription = oneSignalClient.User.PushSubscription;
+    const isSubscribed = subscription && subscription.optedIn === true;
+
+    if (isSubscribed) {
+      button.textContent = "✓ YOU'RE SUBSCRIBED";
+      button.disabled = true;
+      show("You're subscribed to StockPilot AI updates. Thank you!");
+      return;
+    }
+
+    button.textContent = "🔔 GET FREE UPDATES";
+    button.disabled = false;
+
+    if (oneSignalClient.Notifications.permissionNative === "denied") {
+      show("Notifications are blocked in this browser. Enable them in this site's browser settings, then try again.");
+    } else {
+      show("No email or payment required. You can turn off notifications anytime.");
+    }
+  }
+
+  // Attach the click handler immediately, so the button always gives feedback.
+  button.addEventListener("click", async function () {
+    if (clickInProgress) return;
+
+    if (!oneSignalClient) {
+      show(initFailed
+        ? "The notification service could not start. Refresh the page and try again."
+        : "The notification service is still connecting. Please try again in a moment.");
+      return;
+    }
+
+    if (!oneSignalClient.Notifications.isPushSupported()) {
+      show("Push notifications are not supported by this browser or device.");
+      return;
+    }
+
+    if (oneSignalClient.Notifications.permissionNative === "denied") {
+      show("Notifications are blocked. Open your browser's site settings for technofront.org and allow notifications.");
+      return;
+    }
+
+    clickInProgress = true;
+    button.disabled = true;
+    button.textContent = "CONNECTING...";
+    show("Requesting notification permission...");
+
+    try {
+      // optIn() prompts for permission when needed and subscribes this browser.
+      await oneSignalClient.User.PushSubscription.optIn();
+      updateSubscribeButton();
+
+      if (oneSignalClient.User.PushSubscription.optedIn !== true) {
+        button.disabled = false;
+        button.textContent = "🔔 GET FREE UPDATES";
+        show("Subscription not completed. If your browser asked for permission, choose Allow. If no prompt appeared, check browser settings.");
+      }
+    } catch (error) {
+      console.error("StockPilot OneSignal subscription error:", error);
+      button.disabled = false;
+      button.textContent = "🔔 GET FREE UPDATES";
+      show("We couldn't complete the subscription. Check browser notification permissions and try again.");
+    } finally {
+      clickInProgress = false;
+      if (oneSignalClient.User.PushSubscription.optedIn !== true) {
+        button.disabled = false;
+        button.textContent = "🔔 GET FREE UPDATES";
+      }
+    }
+  });
+
+  window.OneSignalDeferred = window.OneSignalDeferred || [];
+  window.OneSignalDeferred.push(async function (OneSignal) {
+    try {
+      await OneSignal.init({
+        appId: "e88adecc-e047-49d3-afa9-559d28f8fcc3",
+        safari_web_id: "web.onesignal.auto.4ed01e00-f557-41b7-a4bd-c51172d553fd",
+        notifyButton: { enable: false }
+      });
+
+      oneSignalClient = OneSignal;
+
+      if (!OneSignal.Notifications.isPushSupported()) {
+        button.disabled = true;
+        show("Push notifications are not supported by this browser or device.");
+        return;
+      }
+
+      OneSignal.User.PushSubscription.addEventListener("change", updateSubscribeButton);
+      updateSubscribeButton();
+    } catch (error) {
+      initFailed = true;
+      console.error("StockPilot OneSignal initialization error:", error);
+      show("The notification service could not start. Please refresh and try again.");
+    }
+  });
 })();
 </script>
 
