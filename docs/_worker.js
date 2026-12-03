@@ -110,25 +110,19 @@ export default {
     var status=form.querySelector('[role="status"]');if(status)status.textContent='Opening dedicated ETF analysis…';
     location.assign(target.toString());
   }
-  function install(){
-    document.querySelectorAll(forms).forEach(function(form){
-      if(form.dataset.tfEtfRouter==='1')return;
-      form.dataset.tfEtfRouter='1';
-      form.addEventListener('submit',function(e){
-        var input=form.querySelector('input[type="search"],input');
-        if(!input)return;
-        var raw=String(input.value||'').trim().toUpperCase();
-        var explicit=raw.match(/^ETF\\s*:\\s*([A-Z0-9.\\-]+)$/);
-        var ticker=explicit?explicit[1]:raw;
-        var exchange=known[ticker];
-        if(!exchange)return;
-        e.preventDefault();e.stopImmediatePropagation();
-        go(form,raw,exchange,ticker);
-      },true);
-    });
-  }
-  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',install,{once:true});else install();
-  new MutationObserver(install).observe(document.documentElement,{childList:true,subtree:true});
+  document.addEventListener('submit',function(e){
+    var form=e.target;
+    if(!form||!form.matches||!form.matches(forms))return;
+    var input=form.querySelector('input[type="search"],input');
+    if(!input)return;
+    var raw=String(input.value||'').trim().toUpperCase();
+    var explicit=raw.match(/^ETF\\s*:\\s*([A-Z0-9.\\-]+)$/);
+    var ticker=explicit?explicit[1]:raw;
+    var exchange=known[ticker];
+    if(!exchange)return;
+    e.preventDefault();e.stopImmediatePropagation();
+    go(form,raw,exchange,ticker);
+  },true);
 })();
 </script>`;
       html = html.replace(new RegExp("</head>", "i"), etfRouter + "\\n</head>");
