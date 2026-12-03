@@ -88,7 +88,7 @@ export default {
     if (["/", "/us", "/fr", "/es", "/de", "/ar"].includes(pagePath) && !html.includes("tf-etf-search-router-v1")) {
       const etfRouter = `<script id="tf-etf-search-router-v1">
 (function(){
-  var known = {
+  var bootParams=new URLSearchParams(location.search);\n  window.__TF_ETF_PARAMS={assetType:bootParams.get('assetType'),symbol:bootParams.get('symbol')};\n  var known = {
     SPY:"ARCA", QQQ:"NASDAQ", VOO:"ARCA", IVV:"ARCA", VTI:"ARCA", VXUS:"NASDAQ",
     IWM:"ARCA", DIA:"ARCA", SCHD:"ARCA", VUG:"ARCA", VTV:"ARCA", XLK:"ARCA",
     XLF:"ARCA", XLE:"ARCA", XLV:"ARCA", ARKK:"ARCA", GLD:"ARCA", SLV:"ARCA",
@@ -118,7 +118,7 @@ export default {
     var raw=String(input.value||'').trim().toUpperCase();
     var explicit=raw.match(/^ETF\\s*:\\s*([A-Z0-9.\\-]+)$/);
     var ticker=explicit?explicit[1]:raw;
-    var exchange=known[ticker];
+    var exchange=explicit?(known[ticker]||'ARCA'):known[ticker];
     if(!exchange)return;
     e.preventDefault();e.stopImmediatePropagation();
     go(form,raw,exchange,ticker);
