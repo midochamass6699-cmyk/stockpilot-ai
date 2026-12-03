@@ -10820,3 +10820,52 @@ html body .fr-welcome-banner .tf-welcome-actions > .tf-stock-feature-panel > .tf
   }
 }
 </style>
+
+
+<style id="tf-fr-verifier-action-static-card-layout">
+/* Correct target: the visible static card titled "Vérifier une action" in the French opening row. Keep its card and position; show only the eight research-feature links. */
+html body .tf-fr-opening-row > article.tf-fr-check-panel > form.tf-company-quick-form{
+  display:block!important;
+  width:100%!important;
+  max-width:none!important;
+  min-width:0!important;
+  margin:0!important;
+  padding:0!important;
+  box-sizing:border-box!important;
+}
+html body .tf-fr-opening-row > article.tf-fr-check-panel > form.tf-company-quick-form > label,
+html body .tf-fr-opening-row > article.tf-fr-check-panel > form.tf-company-quick-form > input,
+html body .tf-fr-opening-row > article.tf-fr-check-panel > form.tf-company-quick-form > button,
+html body .tf-fr-opening-row > article.tf-fr-check-panel > form.tf-company-quick-form > p[role="status"]{
+  display:none!important;
+}
+html body .tf-fr-opening-row > article.tf-fr-check-panel > form.tf-company-quick-form > nav.tf-fr-tool-links{
+  display:grid!important;
+  width:100%!important;
+  max-width:none!important;
+  min-width:0!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  justify-content:center!important;
+  align-items:stretch!important;
+  gap:10px!important;
+  margin:0!important;
+  padding:0!important;
+  box-sizing:border-box!important;
+  text-align:center!important;
+}
+html body .tf-fr-opening-row > article.tf-fr-check-panel > form.tf-company-quick-form > nav.tf-fr-tool-links > a{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  width:100%!important;
+  min-width:0!important;
+  min-height:48px!important;
+  box-sizing:border-box!important;
+  text-align:center!important;
+}
+@media(max-width:520px){
+  html body .tf-fr-opening-row > article.tf-fr-check-panel > form.tf-company-quick-form > nav.tf-fr-tool-links{
+    grid-template-columns:minmax(0,1fr)!important;
+  }
+}
+</style>
