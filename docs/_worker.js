@@ -60,8 +60,8 @@ export default {
       html = html.replace(/<\/head>/i, '<script src="/assets/stockpilot-symbol-search.js?v=20261201-search-layout-v5"></script>\n</head>');
     }
 
-    if (!html.includes("/assets/privacy-consent.js")) {
-      html = html.replace(/<\/head>/i, '<script defer src="/assets/privacy-consent.js"></script>\n</head>');
+    if (!html.includes("/assets/privacy-consent.js?v=20261203-idle-deferral-v1")) {
+      html = html.replace(/<\/head>/i, '<script defer src="/assets/privacy-consent.js?v=20261203-idle-deferral-v1"></script>\n</head>');
     }
     // Keep the external edge integration off the U.S. homepage while its
     // unsolicited notification and navigation behavior is isolated. Preserve
