@@ -3315,9 +3315,34 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
 @media(max-width:700px){.tf-ca-market-chart-only{width:calc(100% - 20px)!important;padding:6px!important;margin:8px auto 12px!important}.tf-ca-market-chart-only .tf-ca-header-market-chart,.tf-ca-market-chart-only .tf-ca-header-market-chart iframe{height:130px!important;min-height:130px!important;max-height:130px!important}}
 </style>
 
-<section class="tf-ca-header-market-card tf-ca-market-chart-only" aria-label="S&amp;P/TSX Composite interactive market chart">
- <div class="tf-ca-header-market-chart" aria-label="Interactive S&amp;P/TSX Composite chart">
-  <iframe class="tf-lazy-tradingview" title="S&amp;P/TSX Composite Index interactive chart" data-src="https://www.tradingview.com/widgetembed/?symbol=TSX%3ATSX&amp;interval=D&amp;theme=dark&amp;style=1&amp;timezone=America%2FToronto&amp;hide_top_toolbar=1&amp;hide_side_toolbar=1&amp;hide_legend=0&amp;hide_volume=1&amp;allow_symbol_change=0&amp;saveimage=0&amp;withdateranges=0&amp;hideideas=1&amp;locale=en" loading="lazy" referrerpolicy="origin" allowtransparency="true" allowfullscreen></iframe>
+<section class="tf-ca-market-split" aria-label="Canadian market chart and TechnoFront signal gauge">
+ <div class="tf-ca-market-chart-panel">
+  <div class="tf-ca-panel-heading"><strong>S&amp;P/TSX COMPOSITE</strong><span>CANADIAN MARKET</span></div>
+  <div class="tf-ca-header-market-chart" aria-label="Interactive S&amp;P/TSX Composite chart">
+   <iframe class="tf-lazy-tradingview" title="S&amp;P/TSX Composite Index interactive chart" data-src="https://www.tradingview.com/widgetembed/?symbol=TSX%3ATSX&amp;interval=D&amp;theme=dark&amp;style=1&amp;timezone=America%2FToronto&amp;hide_top_toolbar=1&amp;hide_side_toolbar=1&amp;hide_legend=0&amp;hide_volume=1&amp;allow_symbol_change=0&amp;saveimage=0&amp;withdateranges=0&amp;hideideas=1&amp;locale=en" loading="lazy" referrerpolicy="origin" allowtransparency="true" allowfullscreen></iframe>
+  </div>
+ </div>
+ <div class="tf-ca-signal-panel" id="tf-ca-signal-panel" role="region" aria-label="TechnoFront semicircular market signal gauge">
+  <div class="tf-ca-panel-heading"><strong>TECHNOFRONT SIGNAL</strong><span>MARKET GAUGE</span></div>
+  <div class="tf-ca-gauge-wrap">
+   <svg class="tf-ca-half-gauge" viewBox="0 0 360 220" role="img" aria-labelledby="tfCaGaugeTitle tfCaGaugeDesc">
+    <title id="tfCaGaugeTitle">Semicircular market signal gauge</title>
+    <desc id="tfCaGaugeDesc">A dashboard-style gauge with negative, neutral and positive zones. The live signal calculation is not connected yet.</desc>
+    <path d="M 42 178 A 138 138 0 0 1 318 178" pathLength="100" fill="none" stroke="#e35d5b" stroke-width="27" stroke-linecap="butt" stroke-dasharray="32 68"/>
+    <path d="M 42 178 A 138 138 0 0 1 318 178" pathLength="100" fill="none" stroke="#e9b64d" stroke-width="27" stroke-linecap="butt" stroke-dasharray="36 64" stroke-dashoffset="-32"/>
+    <path d="M 42 178 A 138 138 0 0 1 318 178" pathLength="100" fill="none" stroke="#24ad83" stroke-width="27" stroke-linecap="butt" stroke-dasharray="32 68" stroke-dashoffset="-68"/>
+    <g class="tf-ca-gauge-ticks" stroke="#dce8f1" stroke-width="2" opacity=".9">
+     <path d="M42 178 l13 0"/><path d="M82 81 l11 8"/><path d="M180 40 v14"/><path d="M278 81 l-11 8"/><path d="M318 178 h-13"/>
+    </g>
+    <path class="tf-ca-gauge-needle" d="M180 178 L180 70" fill="none" stroke="#f4f8fc" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="180" cy="178" r="12" fill="#f4f8fc" stroke="#183149" stroke-width="4"/>
+    <text x="42" y="207" text-anchor="middle" fill="#ff8c87" font-size="12" font-weight="800">SELL</text>
+    <text x="180" y="25" text-anchor="middle" fill="#f3d58e" font-size="12" font-weight="800">NEUTRAL</text>
+    <text x="318" y="207" text-anchor="middle" fill="#66e0b4" font-size="12" font-weight="800">BUY</text>
+   </svg>
+   <div class="tf-ca-gauge-status">SIGNAL ENGINE PREVIEW</div>
+   <p class="tf-ca-gauge-note">Live market scoring will appear here once the data calculation is connected.</p>
+  </div>
  </div>
 </section>
 
@@ -8343,6 +8368,73 @@ html body header.topbar::after{
 
 
 
+
+
+<style id="tf-ca-tsx-half-gauge-layout-v1">
+/* Canadian homepage: split the existing TSX chart into a chart + semicircular signal gauge. */
+.tf-ca-market-split{
+ width:min(1240px,calc(100% - 28px))!important;
+ margin:10px auto 16px!important;
+ padding:10px!important;
+ display:grid!important;
+ grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;
+ gap:12px!important;
+ align-items:stretch!important;
+ box-sizing:border-box!important;
+ border:1px solid #cbd8e8!important;
+ border-radius:15px!important;
+ background:linear-gradient(135deg,#102238 0%,#142f46 58%,#123b45 100%)!important;
+ box-shadow:0 8px 24px rgba(7,20,35,.16)!important;
+}
+.tf-ca-market-chart-panel,.tf-ca-signal-panel{
+ min-width:0!important;min-height:250px!important;
+ padding:12px!important;box-sizing:border-box!important;
+ border:1px solid rgba(179,211,229,.18)!important;
+ border-radius:11px!important;
+ background:rgba(5,17,30,.42)!important;
+ overflow:hidden!important;
+}
+.tf-ca-panel-heading{
+ display:flex!important;justify-content:space-between!important;align-items:center!important;
+ gap:8px!important;margin:0 0 8px!important;color:#f4f8fc!important;
+}
+.tf-ca-panel-heading strong{font-size:12px!important;letter-spacing:.075em!important;font-weight:900!important}
+.tf-ca-panel-heading span{font-size:9px!important;letter-spacing:.06em!important;color:#a9c4d6!important;font-weight:800!important}
+.tf-ca-market-chart-panel .tf-ca-header-market-chart{
+ width:100%!important;height:205px!important;min-height:205px!important;max-height:205px!important;
+ display:block!important;overflow:hidden!important;border-radius:8px!important;
+}
+.tf-ca-market-chart-panel .tf-ca-header-market-chart iframe{
+ width:100%!important;height:205px!important;min-height:205px!important;max-height:205px!important;
+ display:block!important;border:0!important;
+}
+.tf-ca-signal-panel{display:flex!important;flex-direction:column!important}
+.tf-ca-gauge-wrap{display:flex!important;flex:1!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;min-height:190px!important}
+.tf-ca-half-gauge{display:block!important;width:min(100%,350px)!important;height:auto!important;max-height:190px!important;overflow:visible!important}
+.tf-ca-gauge-needle{transform-origin:180px 178px;filter:drop-shadow(0 2px 3px rgba(0,0,0,.35))}
+.tf-ca-gauge-status{
+ margin-top:-3px!important;color:#f3d58e!important;font-size:11px!important;
+ font-weight:950!important;letter-spacing:.12em!important;text-align:center!important;
+}
+.tf-ca-gauge-note{
+ max-width:340px!important;margin:5px auto 0!important;color:#c3d5e2!important;
+ font-size:10px!important;line-height:1.4!important;text-align:center!important;
+}
+@media(max-width:760px){
+ .tf-ca-market-split{
+  width:calc(100% - 20px)!important;margin:8px auto 12px!important;
+  grid-template-columns:minmax(0,1fr)!important;gap:9px!important;padding:8px!important;
+ }
+ .tf-ca-market-chart-panel,.tf-ca-signal-panel{min-height:0!important;padding:10px!important}
+ .tf-ca-market-chart-panel .tf-ca-header-market-chart,
+ .tf-ca-market-chart-panel .tf-ca-header-market-chart iframe{
+  height:170px!important;min-height:170px!important;max-height:170px!important;
+ }
+ .tf-ca-gauge-wrap{min-height:175px!important}
+ .tf-ca-half-gauge{width:min(100%,330px)!important;max-height:175px!important}
+}
+@media(prefers-reduced-motion:reduce){.tf-ca-gauge-needle{transition:none!important}}
+</style>
 
 <script id="tf-lazy-tradingview-v1">
 (function(){
