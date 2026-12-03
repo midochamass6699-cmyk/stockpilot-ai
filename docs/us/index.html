@@ -2943,6 +2943,20 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
 }
 </style>
 <script src="/assets/stockpilot-symbol-search.js?v=20261201-search-layout-v6"></script>
+<script id="tf-us-block-unsolicited-notification-permission">
+/* Do not show a browser notification permission prompt on page load or refresh.
+   Permission can only be requested from a deliberate user interaction. */
+(function(){
+ if(!('Notification' in window))return;
+ const nativeRequest=Notification.requestPermission.bind(Notification);
+ Notification.requestPermission=function(){
+  if(!navigator.userActivation || !navigator.userActivation.isActive){
+   return Promise.resolve(Notification.permission);
+  }
+  return nativeRequest.apply(Notification,arguments);
+ };
+})();
+</script>
 </head>
 <body>
 <!-- NAVIGATION -->
@@ -3196,6 +3210,7 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
   </div>
   <span class="tf-us-market-disclaimer">Chart by TradingView. Data availability and any quote delay depend on the exchange and data permissions.</span>
  </section>
+ <details class="tf-growth-menu tf-us-growth-under-market"><summary>GROWTH SECTORS</summary><div class="tf-growth-dropdown" aria-label="GROWTH SECTORS sections"><a href="/us/growth-sectors/#ai-chips">AI &amp; SEMICONDUCTORS</a><a href="/us/growth-sectors/#data-centres">DATA CENTERS</a><a href="/us/growth-sectors/#energy">ENERGY &amp; POWER GRIDS</a><a href="/us/growth-sectors/#cooling">COOLING SYSTEMS</a><a href="/us/growth-sectors/#networking">NETWORKING</a><a href="/us/growth-sectors/#robotics">ROBOTICS &amp; AUTOMATION</a><a href="/us/growth-sectors/#biotechnology">BIOTECHNOLOGY</a><a href="/us/growth-sectors/#ai-platforms">AI PLATFORMS</a></div></details>
 </div>
 </div>
 
@@ -4104,7 +4119,7 @@ toggle.dataset.openLabel="EXPAND TERMINAL";toggle.dataset.closeLabel="COLLAPSE T
   const parts=requestedSymbol.split(':');
   if(parts.length>1&&parts.slice(1).join(':')){
    openWithSymbol(parts.slice(1).join(':'),parts[0]);
-   history.replaceState(null,'',location.pathname+'#market-terminal');
+   history.replaceState(null,'',location.pathname);
   }
  }
 })();
@@ -10764,5 +10779,33 @@ html body .topbar .language-switch .edition-link:hover {
  #live-trading-desk .tf-us-market-chart{height:205px!important;min-height:205px!important}
  #live-trading-desk .tf-us-market-chart>.tradingview-widget-container,
  #live-trading-desk .tf-us-market-chart .tradingview-widget-container__widget{height:205px!important;min-height:205px!important}
+}
+</style>
+
+
+<style id="tf-us-growth-under-market-and-refresh-fixes-v1">
+/* Put Growth Sectors immediately below the S&P 500 overview, never over the welcome panel. */
+#live-trading-desk .tf-us-growth-panel{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:10px!important}
+#live-trading-desk .tf-us-growth-under-market{position:relative!important;display:block!important;width:100%!important;margin:0!important;z-index:2!important}
+#live-trading-desk .tf-us-growth-under-market>summary{
+ list-style:none!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;
+ gap:8px!important;min-height:38px!important;padding:9px 15px!important;
+ border:1px solid #56e0dc88!important;border-radius:8px!important;
+ background:linear-gradient(110deg,#12384a,#10283b)!important;color:#d8fffc!important;
+ font-size:11px!important;font-weight:950!important;letter-spacing:.045em!important;cursor:pointer!important;
+}
+#live-trading-desk .tf-us-growth-under-market>summary::-webkit-details-marker{display:none!important}
+#live-trading-desk .tf-us-growth-under-market>summary:after{content:"▾";font-size:10px}
+#live-trading-desk .tf-us-growth-under-market[open]>summary{background:#17465a!important;color:#fff!important}
+#live-trading-desk .tf-us-growth-under-market .tf-growth-dropdown{
+ position:relative!important;top:auto!important;left:auto!important;display:none!important;
+ width:min(100%,420px)!important;min-width:0!important;margin-top:7px!important;
+ grid-template-columns:repeat(2,minmax(0,1fr))!important;
+}
+#live-trading-desk .tf-us-growth-under-market[open] .tf-growth-dropdown{display:grid!important}
+@media(max-width:760px){
+ #live-trading-desk .tf-us-growth-under-market{margin-top:8px!important}
+ #live-trading-desk .tf-us-growth-under-market>summary{width:100%!important;box-sizing:border-box!important}
+ #live-trading-desk .tf-us-growth-under-market .tf-growth-dropdown{width:100%!important}
 }
 </style>
