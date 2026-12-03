@@ -3005,6 +3005,22 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
 .tf-fr-company-start-links a{color:#79dcd2}
 .tf-fr-company-start-topics{color:#a9bfce}
 </style>
+<style id="tf-fr-company-start-full-width-layout">
+/* Use the full card width: compact left search area and broad right information area. */
+.tf-fr-company-start{display:grid!important;width:min(1200px,calc(100% - 36px))!important;max-width:1200px!important;box-sizing:border-box!important;grid-template-columns:minmax(0,38%) minmax(0,62%)!important;gap:0!important;align-items:stretch!important;padding:14px 18px!important;margin:12px auto!important}
+.tf-fr-company-start-left{box-sizing:border-box!important;min-width:0!important;display:flex!important;flex-direction:column!important;justify-content:center!important;padding:0 16px 0 0!important;margin:0!important;border:0!important;border-right:1px solid rgba(204,224,236,.22)!important}
+.tf-fr-company-start-copy{margin:0 0 8px!important;font-size:15px!important;line-height:1.35!important}
+.tf-fr-company-start-form{display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;gap:7px!important;align-items:center!important;margin:0!important}
+.tf-fr-company-start-form input{box-sizing:border-box!important;width:100%!important;min-width:0!important;height:40px!important}
+.tf-fr-company-start-form button{box-sizing:border-box!important;height:40px!important;padding:0 12px!important;white-space:nowrap!important}
+.tf-fr-company-start-status:empty{display:none!important}
+.tf-fr-company-start-right{box-sizing:border-box!important;min-width:0!important;display:flex!important;flex-direction:column!important;justify-content:center!important;padding:0 0 0 16px!important;margin:0!important}
+.tf-fr-company-start-right h2{margin:0 0 5px!important;font-size:17px!important;line-height:1.25!important}
+.tf-fr-company-start-right p{margin:0 0 7px!important;font-size:13px!important;line-height:1.4!important}
+.tf-fr-company-start-links{display:flex!important;flex-wrap:wrap!important;gap:6px 18px!important;margin:0 0 5px!important}
+.tf-fr-company-start-topics{font-size:11px!important;line-height:1.35!important;overflow-wrap:anywhere!important}
+@media(max-width:760px){.tf-fr-company-start{width:calc(100% - 24px)!important;grid-template-columns:minmax(0,1fr)!important;gap:11px!important;padding:14px!important}.tf-fr-company-start-left{padding:0 0 11px!important;border:0!important;border-bottom:1px solid rgba(204,224,236,.22)!important}.tf-fr-company-start-form{grid-template-columns:minmax(0,1fr)!important}.tf-fr-company-start-form button{width:100%!important}.tf-fr-company-start-right{padding:0!important}}
+</style>
 <section class="tf-fr-company-start" aria-label="Rapport financier, guide avancé et échange d’experts">
  <div class="tf-fr-company-start-left">
   <div class="tf-fr-company-start-copy">Vérifiez une action et ouvrez son espace interactif de recherche.</div>
