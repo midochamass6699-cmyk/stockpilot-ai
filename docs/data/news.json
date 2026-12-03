@@ -1,7 +1,7 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-03T01:23:08.935102+00:00",
+  "fetched_at": "2026-12-03T04:01:38.455153+00:00",
   "updated_sections": [
     "penny",
     "crypto"
@@ -95,67 +95,67 @@
     ],
     "penny": [
       {
-        "title": "Eternal , Adani Ports , ICICI Bank lead Nifty pack with up to 33 % gains . Will 2027 be bigger and better for bluechip companies ?",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/eternal-adani-ports-icici-bank-lead-nifty-pack-with-up-to-33-gains-will-2027-be-bigger-and-better-for-bluechip-companies/articleshow/136359800.cms",
+        "title": "Largecaps lead market rally as mid , smallcaps lag behind",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/bluechips-lead-mid-smallcaps-play-second-fiddle/articleshow/136396025.cms",
         "source": "economictimes.indiatimes.com",
-        "published": "20261202T063000Z",
-        "language": "English"
-      },
-      {
-        "title": "Swara Baby Products IPO : Dates , anchor investors and brokerage review",
-        "url": "https://www.thehindubusinessline.com/markets/swara-baby-products-ipo-should-investors-subscribe-heres-what-brokerages-recommend/article71767700.ece",
-        "source": "thehindubusinessline.com",
-        "published": "20261202T040000Z",
-        "language": "English"
-      },
-      {
-        "title": "ETMarkets Smart Talk | Financials first , capex next , consumption last : Dheeraj Gaur on India next market leaders",
-        "url": "https://economictimes.indiatimes.com/markets/expert-view/etmarkets-smart-talk-financials-first-capex-next-consumption-last-dheeraj-gaur-on-indias-next-market-leaders/articleshow/136356008.cms",
-        "source": "economictimes.indiatimes.com",
-        "published": "20261202T033000Z",
-        "language": "English"
-      },
-      {
-        "title": "Join BioVie Live Investor Webinar : Advancing a First - in - Class Therapeutic Across Parkinson Disease , Long COVID , and Alzheimer Disease",
-        "url": "https://www.rutlandherald.com/ap/state/join-biovies-live-investor-webinar-advancing-a-first-in-class-therapeutic-across-parkinsons-disease-long/article_e0d6f37c-29c2-5e97-8d09-ef0207004a9e.html",
-        "source": "rutlandherald.com",
-        "published": "20261202T033000Z",
-        "language": "English"
-      },
-      {
-        "title": "10 Best Alcohol Stocks to Buy for 2027 - Insider Monkey",
-        "url": "https://www.insidermonkey.com/news/10-best-alcohol-stocks-to-buy-for-2027-1872890/",
-        "source": "insidermonkey.com",
-        "published": "20261202T033000Z",
-        "language": "English"
-      },
-      {
-        "title": "Sangoma Technologies Corporation Files Management Information Circular Supplement",
-        "url": "https://financialpost.com/press-releases/business-wire/sangoma-technologies-corporation-files-management-information-circular-supplement/",
-        "source": "financialpost.com",
-        "published": "20261202T024500Z",
-        "language": "English"
-      },
-      {
-        "title": "IT growth to be better in FY28 with AI boost , says Nomura",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/it-growth-to-be-better-in-fy28-with-ai-boost-says-nomura/articleshow/136354178.cms",
-        "source": "economictimes.indiatimes.com",
-        "published": "20261202T024500Z",
+        "published": "20261203T013000Z",
         "language": "English"
       }
     ],
     "crypto": [
       {
-        "title": "Red dog Casino poker : Legislation , Method and Greatest Gambling enterprises",
-        "url": "https://www.15rounds.com/2026/12/02/red-dog-casino-poker-legislation-method-and-greatest-gambling-enterprises/",
-        "source": "15rounds.com",
-        "published": "20261203T003000Z",
+        "title": "Asian Market Rebound Battles Into Sixth Day as Nvidia and Fed Loom Large",
+        "url": "https://english.kontan.co.id/news/asian-market-rebound-battles-into-sixth-day-as-nvidia-and-fed-loom-large",
+        "source": "english.kontan.co.id",
+        "published": "20261203T023000Z",
         "language": "English"
       },
       {
-        "title": "Biotech CTO Urges Congress to Back  Internet of Health",
-        "url": "https://www.bankinfosecurity.com/ais-medical-promise-comes-mounting-cyber-risks-a-33577",
-        "source": "bankinfosecurity.com",
+        "title": "City of LA aims to regulate all kinds of data centers via zoning code",
+        "url": "https://www.dailynews.com/2026/12/02/city-of-la-aims-to-regulate-all-kinds-of-data-centers-via-zoning-code/",
+        "source": "dailynews.com",
+        "published": "20261203T023000Z",
+        "language": "English"
+      },
+      {
+        "title": "Hospitals , schools and power plants to be banned from paying hacker ransoms",
+        "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo",
+        "source": "bbc.co.uk",
+        "published": "20261203T013000Z",
+        "language": "English"
+      },
+      {
+        "title": "Reported a scam ad ? Virginia Attorney General Jay Jones wants platforms to answer",
+        "url": "https://www.29news.com/2026/12/02/reported-scam-ad-virginia-attorney-general-jay-jones-wants-platforms-answer/",
+        "source": "29news.com",
+        "published": "20261203T013000Z",
+        "language": "English"
+      },
+      {
+        "title": "Singapore Gulf Bank and Blockchain . com Partner on 24 / 7 Settlement and Institutional Liquidity",
+        "url": "https://www.prnewswire.com/news-releases/singapore-gulf-bank-and-blockchaincom-partner-on-247-settlement-and-institutional-liquidity-302956085.html",
+        "source": "prnewswire.com",
+        "published": "20261203T013000Z",
+        "language": "English"
+      },
+      {
+        "title": "Reservist charged in Toronto crypto abduction , stolen ammo now accused of fraud : CAF",
+        "url": "https://www.therecord.com/news/canada/reservist-charged-in-toronto-crypto-abduction-stolen-ammo-now-accused-of-fraud-caf/article_e03853eb-d96e-5e70-9e6a-cac084f82679.html",
+        "source": "therecord.com",
+        "published": "20261203T013000Z",
+        "language": "English"
+      },
+      {
+        "title": "AI Financial Corporation Update on Its Asset Management Strategy and Commercial Arrangements",
+        "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70290558-ai-financial-corporation-update-on-its-asset-management-strategy-and-commercial-arrangements-200.htm",
+        "source": "finanznachrichten.de",
+        "published": "20261203T013000Z",
+        "language": "English"
+      },
+      {
+        "title": "Red dog Casino poker : Legislation , Method and Greatest Gambling enterprises",
+        "url": "https://www.15rounds.com/2026/12/02/red-dog-casino-poker-legislation-method-and-greatest-gambling-enterprises/",
+        "source": "15rounds.com",
         "published": "20261203T003000Z",
         "language": "English"
       },
@@ -167,51 +167,9 @@
         "language": "English"
       },
       {
-        "title": "AI companies will likely come under EU financial supervision , regulators say",
-        "url": "https://www.thestar.com.my/tech/tech-news/2026/12/03/ai-companies-will-likely-come-under-eu-financial-supervision-regulators-say",
-        "source": "thestar.com.my",
-        "published": "20261203T003000Z",
-        "language": "English"
-      },
-      {
-        "title": "Reservist charged in Toronto crypto abduction , stolen ammo now accused of fraud : CAF",
-        "url": "https://cheknews.ca/reservist-charged-in-toronto-crypto-abduction-stolen-ammo-now-accused-of-fraud-caf-1366225/",
-        "source": "cheknews.ca",
-        "published": "20261203T003000Z",
-        "language": "English"
-      },
-      {
-        "title": "Hyperliquid Faces Regulatory Risk Despite DEX Lead : Neuner",
-        "url": "https://cointelegraph.com/news/hyperliquids-biggest-risk-is-regulation-says-ran-neuner?t=hyperliquid%E2%80%99s%20biggest%20risk%20is%20regulation,%20says%20ran%20neuner&fnp_t=1796253675.e220e6186e2bc465",
-        "source": "cointelegraph.com",
-        "published": "20261203T003000Z",
-        "language": "English"
-      },
-      {
-        "title": "Bernie Sanders Declares AI A National Emergency",
-        "url": "https://600wrec.iheart.com/content/2026-12-02-bernie-sanders-declares-ai-a-national-emergency/",
-        "source": "600wrec.iheart.com",
-        "published": "20261203T003000Z",
-        "language": "English"
-      },
-      {
         "title": "UPS manager prevents elderly customer from being scammed out of $50K , Cobb County deputies say",
         "url": "https://www.atlantanewsfirst.com/2026/12/02/ups-manager-prevents-elderly-customer-being-scammed-out-50k-cobb-county-deputies-say/",
         "source": "atlantanewsfirst.com",
-        "published": "20261203T003000Z",
-        "language": "English"
-      },
-      {
-        "title": "Bernie Sanders Declares AI A National Emergency | News / Talk 1130 WISN",
-        "url": "https://newstalk1130.iheart.com/content/2026-12-02-bernie-sanders-declares-ai-a-national-emergency/",
-        "source": "newstalk1130.iheart.com",
-        "published": "20261203T003000Z",
-        "language": "English"
-      },
-      {
-        "title": "Finest Cellular Casinos 2026 - Greatest Real goldbet live money Gambling enterprise Programs Boxing News - Boxing , UFC and MMA News , Fight Results , Schedule , Rankings , Videos and More",
-        "url": "https://www.15rounds.com/2026/12/02/finest-cellular-casinos-2026-greatest-real-goldbet-live-money-gambling-enterprise-programs/",
-        "source": "15rounds.com",
         "published": "20261203T003000Z",
         "language": "English"
       },
@@ -223,9 +181,9 @@
         "language": "English"
       },
       {
-        "title": "Bernie Sanders Declares AI A National Emergency | Newstalk 1400 , 104 . 5 , and 105 . 9 WJMX",
-        "url": "https://newstalk1400online.iheart.com/content/2026-12-02-bernie-sanders-declares-ai-a-national-emergency/",
-        "source": "newstalk1400online.iheart.com",
+        "title": "Wellen Park residents question delayed disclosure after $580K wire fraud scam",
+        "url": "https://www.mysuncoast.com/2026/12/02/wellen-park-residents-question-delayed-disclosure-after-580k-wire-fraud-scam/",
+        "source": "mysuncoast.com",
         "published": "20261203T003000Z",
         "language": "English"
       }
