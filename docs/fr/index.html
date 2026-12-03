@@ -3026,7 +3026,7 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
   <div class="tf-fr-company-start-copy">Vérifiez une action et ouvrez son espace interactif de recherche.</div>
   <form class="tf-fr-company-start-form" id="tf-fr-company-form">
    <input id="tf-fr-company-name" type="search" minlength="2" required autocomplete="off" placeholder="Nom de l’entreprise ou symbole boursier">
-   <button type="submit" id="tf-fr-company-submit">EXPLORER L’ACTION →</button>
+   <button type="submit" id="tf-fr-company-submit">VÉRIFIER ACTION / FNB →</button>
    <p class="tf-fr-company-start-status" id="tf-fr-company-status" role="status" aria-live="polite"></p>
   </form>
  </div>
@@ -3241,7 +3241,7 @@ html body .container .eyebrow, html body .container .kicker, html body .containe
     <form class="tf-company-quick-form tf-fr-company-quick-form" id="tf-fr-company-form">
       <label for="tf-fr-company-name">Entrer le nom de l’entreprise ou le symbole boursier</label>
       <input id="tf-fr-company-name" type="search" minlength="2" required autocomplete="off" placeholder="Ex. Microsoft ou MSFT">
-      <button id="tf-fr-company-submit" type="submit">EXPLORER L’ACTION →</button>
+      <button id="tf-fr-company-submit" type="submit">VÉRIFIER ACTION / FNB →</button>
       <p id="tf-fr-company-status" role="status" aria-live="polite">Entrez un nom d’entreprise ou un symbole boursier pour ouvrir le titre dans le terminal de marché.</p>
     </form>
     <div class="tf-fr-feature-links-wrap">
@@ -7026,7 +7026,7 @@ section:empty, article:empty, aside:empty { display:none!important; }
  const lang=(document.documentElement.lang||'en').toLowerCase().slice(0,2);
  const copy={
   en:{label:'Check any stock',placeholder:'Company name or ticker (e.g. Microsoft, MSFT)',button:'CHECK STOCK →',search:'Finding matching listings…',empty:'No matching stock listing found. Try another company name or ticker.',error:'Stock lookup is temporarily unavailable. Please try again.',choose:'Choose a company and exchange, or use the best match:',best:'Use best match',exchange:'Exchange not identified',missing:'This listing is missing a ticker or confirmed exchange. Choose another result.',direct:'Opening the requested listing…'},
-  fr:{label:'Entrer le nom de l’entreprise ou le symbole boursier',placeholder:'Ex. Microsoft ou MSFT',button:'EXPLORER L’ACTION →',search:'Recherche des inscriptions correspondantes…',empty:'Aucune inscription correspondante. Essayez un autre nom ou symbole.',error:'La recherche est temporairement indisponible. Réessayez.',choose:'Choisissez une entreprise et une bourse, ou utilisez le meilleur résultat :',best:'Utiliser le meilleur résultat',exchange:'Bourse non identifiée',missing:'Il manque le symbole ou la bourse confirmée. Choisissez un autre résultat.',direct:'Ouverture de l’inscription demandée…'},
+  fr:{label:'Entrer le nom de l’entreprise ou le symbole boursier',placeholder:'Ex. Microsoft ou MSFT',button:'VÉRIFIER ACTION / FNB →',search:'Recherche des inscriptions correspondantes…',empty:'Aucune inscription correspondante. Essayez un autre nom ou symbole.',error:'La recherche est temporairement indisponible. Réessayez.',choose:'Choisissez une entreprise et une bourse, ou utilisez le meilleur résultat :',best:'Utiliser le meilleur résultat',exchange:'Bourse non identifiée',missing:'Il manque le symbole ou la bourse confirmée. Choisissez un autre résultat.',direct:'Ouverture de l’inscription demandée…'},
   de:{label:'Aktie prüfen',placeholder:'Unternehmensname oder Ticker (z. B. Microsoft, MSFT)',button:'AKTIE PRÜFEN →',search:'Passende Börsennotierungen werden gesucht…',empty:'Keine passende Aktie gefunden. Versuchen Sie einen anderen Namen oder Ticker.',error:'Die Aktiensuche ist vorübergehend nicht verfügbar.',choose:'Unternehmen und Börse auswählen oder besten Treffer verwenden:',best:'Besten Treffer verwenden',exchange:'Börse nicht erkannt',missing:'Ticker oder bestätigte Börse fehlt. Bitte ein anderes Ergebnis wählen.',direct:'Gewünschte Notierung wird geöffnet…'},
   es:{label:'Consultar una acción',placeholder:'Nombre de empresa o ticker (p. ej., Microsoft, MSFT)',button:'CONSULTAR ACCIÓN →',search:'Buscando cotizaciones coincidentes…',empty:'No se encontró ninguna cotización. Prueba otro nombre o ticker.',error:'La búsqueda no está disponible temporalmente.',choose:'Elige una empresa y una bolsa, o utiliza el mejor resultado:',best:'Usar el mejor resultado',exchange:'Bolsa no identificada',missing:'Falta el ticker o una bolsa confirmada. Elige otro resultado.',direct:'Abriendo la cotización solicitada…'}
  };
