@@ -318,6 +318,52 @@ export default {
       html = html.replace(/<\\/body>/i, calendarNavScript + "\\n</body>");
     }
 
+    // Render a dedicated ETF analysis workspace when the ETF-aware search routes here.
+    if (["/", "/us", "/fr", "/es", "/de", "/ar"].includes(pagePath) && !html.includes("tf-etf-analysis-workspace-v1")) {
+      const etfAnalysis = `<script id="tf-etf-analysis-workspace-v1">
+(function(){
+  var params=new URLSearchParams(location.search);
+  if(params.get('assetType')!=='etf')return;
+  var raw=params.get('symbol')||'',parts=raw.split(':'),exchange=(parts.shift()||'ARCA').toUpperCase(),ticker=parts.join(':').toUpperCase();
+  if(!ticker)return;
+  var panel=document.getElementById('sp-terminal-tool-panel-3');
+  if(!panel)return;
+  var tabs=document.querySelector('#market-terminal [data-sp-tool="3"]');
+  if(tabs)tabs.click();
+  var host=document.createElement('section');host.id='tf-etf-analysis-panel';host.style.cssText='margin:14px 0;padding:16px;border:1px solid #8baac7;border-radius:12px;background:#f5f9fe;color:#142a43';
+  var title=document.createElement('h3');title.textContent='ETF ANALYSIS · '+ticker;title.style.cssText='margin:0 0 6px;font-size:18px;color:#123451';
+  var intro=document.createElement('p');intro.textContent='Dedicated fund research for '+exchange+':'+ticker+'. Quote and chart data may be delayed; fund-specific facts should be checked against the issuer’s latest documents.';intro.style.cssText='margin:0 0 12px;line-height:1.45;font-size:13px';
+  var quote=document.createElement('div');quote.style.cssText='display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin:10px 0 14px';
+  var chart=document.createElement('div');chart.style.cssText='height:360px;min-height:300px;border:1px solid #c8d7e7;border-radius:9px;overflow:hidden;background:#fff';
+  var research=document.createElement('div');research.style.cssText='display:flex;flex-wrap:wrap;gap:8px;margin-top:12px';
+  var note=document.createElement('p');note.textContent='Fund research checklist: holdings and concentration · sector allocation · expense ratio · assets under management · NAV versus market price · distributions and yield · performance and risk. These values are not guessed or filled with stale estimates; verify them in the linked fund documents.';note.style.cssText='font-size:12px;line-height:1.5;color:#40556c;margin:12px 0 0';
+  function link(label,url){var a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=label;a.style.cssText='display:inline-flex;padding:9px 11px;border:1px solid #9bb2c9;border-radius:8px;background:#fff;color:#16456d;font-size:12px;font-weight:800;text-decoration:none';return a;}
+  research.append(link('ETF.com fund profile','https://www.etf.com/'+encodeURIComponent(ticker)),link('Yahoo Finance fund profile','https://finance.yahoo.com/quote/'+encodeURIComponent(ticker)+'/profile/'),link('TradingView ETF overview','https://www.tradingview.com/symbols/'+encodeURIComponent(exchange)+ '-'+encodeURIComponent(ticker)+'/'));
+  host.append(title,intro,quote,chart,research,note);
+  var facts=panel.querySelector('#sp-terminal-company-facts');if(facts)facts.insertAdjacentElement('afterend',host);else panel.append(host);
+  var metricNames=['LATEST PRICE','DAY CHANGE','VOLUME','QUOTE TIME'];
+  function metric(k,v){var box=document.createElement('div');box.style.cssText='padding:10px;border:1px solid #d3e0ed;border-radius:8px;background:#fff';var small=document.createElement('small');small.textContent=k;small.style.cssText='display:block;font-size:10px;font-weight:800;color:#60758b';var strong=document.createElement('strong');strong.textContent=v;strong.style.cssText='display:block;margin-top:4px;font-size:14px;color:#153b5c';box.append(small,strong);return box;}
+  quote.append(metric('FUND SYMBOL',exchange+':'+ticker));
+  var apiExchange=exchange==='ARCA'?'AMEX':exchange;
+  var url=new URL('https://stockpilot-lookup.midochamass6699.workers.dev/');url.searchParams.set('action','quote');url.searchParams.set('symbol',ticker);url.searchParams.set('exchange',apiExchange);
+  fetch(url.toString()).then(function(r){if(!r.ok)throw Error('Quote endpoint unavailable');return r.json();}).then(function(q){
+    if(q.status==='error'||q.code||!Number.isFinite(Number(q.close)))throw Error(q.message||'No quote available');
+    quote.append(metric('LATEST PRICE',(q.currency||'USD')+' '+Number(q.close).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:4})));
+    var change=q.percent_change??q.change_percent;
+    quote.append(metric('DAY CHANGE',Number.isFinite(Number(change))?Number(change).toFixed(2)+'%':'Not supplied by quote provider'));
+    quote.append(metric('VOLUME',Number.isFinite(Number(q.volume))?Number(q.volume).toLocaleString():'Not supplied by quote provider'));
+    quote.append(metric('QUOTE TIME',q.datetime|| (q.last_quote_at?new Date(Number(q.last_quote_at)*1000).toLocaleString():'Not supplied')));
+  }).catch(function(error){quote.append(metric('LIVE QUOTE','Unavailable: '+String(error.message||error)));});
+  var box=document.createElement('div');box.className='tradingview-widget-container';box.style.cssText='height:100%;width:100%';
+  var widget=document.createElement('div');widget.className='tradingview-widget-container__widget';widget.style.cssText='height:calc(100% - 32px);width:100%';box.append(widget);
+  var attribution=document.createElement('div');attribution.style.cssText='font-size:10px;padding:5px;text-align:center';var attributionLink=document.createElement('a');attributionLink.href='https://www.tradingview.com/';attributionLink.target='_blank';attributionLink.rel='noopener noreferrer';attributionLink.textContent='Chart by TradingView';attribution.append(attributionLink);box.append(attribution);
+  var script=document.createElement('script');script.async=true;script.src='https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js';script.textContent=JSON.stringify({autosize:true,symbol:(exchange==='ARCA'?'AMEX':exchange)+':'+ticker,interval:'D',timezone:'Etc/UTC',theme:'light',style:'1',locale:'en',allow_symbol_change:false,calendar:false,support_host:'https://www.tradingview.com'});box.append(script);chart.append(box);
+  panel.scrollIntoView({behavior:'smooth',block:'start'});
+})();
+</script>`;
+      html = html.replace(/<\\/body>/i, etfAnalysis + "\\n</body>");
+    }
+
     // Add Statcounter to every HTML page served by this Pages Worker.
     // Existing page-level copies are left untouched to prevent duplicate tracking.
     if (!html.includes("sc_project=13368384")) {
