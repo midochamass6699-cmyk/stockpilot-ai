@@ -102,7 +102,7 @@ export default {
 (function(){
   var label=${JSON.stringify(etfCopy[locale])};
   function addEtfLinks(){
-    document.querySelectorAll('#tf-company-quick-form,#tf-fr-company-form,#tf-fr-company-start-form').forEach(function(form){
+    document.querySelectorAll('#tf-company-quick-form,#tf-fr-company-form,#tf-fr-company-start-form,#stock-check-entry').forEach(function(form){
       if(form.querySelector('.tf-check-etf-link'))return;
       var submit=form.querySelector('button[type="submit"],#tf-company-submit');
       if(!submit||!submit.parentNode)return;
@@ -118,8 +118,14 @@ export default {
       actions.appendChild(link);
     });
   }
-  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',addEtfLinks,{once:true});
-  else addEtfLinks();
+  function startEtfLinkWatcher(){
+    addEtfLinks();
+    if(!document.body||!window.MutationObserver)return;
+    var observer=new MutationObserver(function(){addEtfLinks();});
+    observer.observe(document.body,{childList:true,subtree:true});
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',startEtfLinkWatcher,{once:true});
+  else startEtfLinkWatcher();
 })();
 </script>`;
       html = html.replace(/<\/body>/i, etfShortcut + "\n</body>");
