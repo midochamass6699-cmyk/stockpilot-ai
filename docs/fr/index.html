@@ -11180,3 +11180,62 @@ html body .tf-fr-opening-row > article.tf-fr-check-panel > form.tf-fr-company-qu
   text-align:left!important;
 }
 </style>
+
+<script id="tf-fr-market-picks-recovery-v1">
+/* Final recovery for the French homepage market cards.
+   Uses the same verified JSON feed and existing card renderers; no sample data. */
+(async function(){
+  const all = id => Array.from(document.querySelectorAll('[id="' + id + '"]'));
+  const put = (id, html) => all(id).forEach(node => { node.innerHTML = html; });
+  const note = (id, value) => all(id).forEach(node => { node.textContent = value; });
+  try {
+    const url = new URL('/data/picks.json', window.location.origin);
+    url.searchParams.set('refresh', String(Date.now()));
+    const response = await fetch(url.toString(), {
+      cache:'no-store',
+      headers:{'Accept':'application/json'}
+    });
+    if (!response.ok) throw new Error('Flux boursier HTTP ' + response.status);
+    const data = await response.json();
+    if (!data || data.status === 'error') throw new Error(data && data.error || 'Flux boursier invalide');
+    const canada = rows => (Array.isArray(rows) ? rows : [])
+      .filter(x => x && typeof x === 'object' && String(x.market || '').trim().toUpperCase() === 'CANADA');
+    const main = canada(data.main).slice(0,3);
+    const pennyAll = canada(data.penny);
+    const mainSymbols = new Set(main.map(x => String(x.ticker || '').trim().toUpperCase()));
+    const penny = pennyAll.filter(x => {
+      const symbol = String(x.ticker || '').trim().toUpperCase();
+      return symbol && !mainSymbols.has(symbol);
+    }).slice(0,3);
+    if (typeof renderStock !== 'function') throw new Error('Rendu des actions indisponible');
+    const rate = typeof getUsdCadRate === 'function' ? await getUsdCadRate() : null;
+    put('mainStocks', main.length
+      ? main.map(x => renderStock(x,false,rate)).join('')
+      : '<div class="empty">Aucune action canadienne vérifiée disponible pour le moment.</div>');
+    put('pennyStocks', penny.length
+      ? penny.map(x => renderStock(x,true,rate)).join('')
+      : '<div class="empty">Aucun penny stock canadien vérifié disponible pour le moment.</div>');
+    const stamp = data.updated_at || data.generated_at_utc;
+    const date = stamp && !Number.isNaN(new Date(stamp).getTime())
+      ? new Date(stamp).toLocaleString('fr-CA') : 'date indisponible';
+    note('updated','Dernière mise à jour : ' + date + ' · Source : ' + (data.source || data.data_source || 'flux de données du marché'));
+    if (typeof setMarketPreview === 'function') {
+      setMarketPreview('previewMainStocks',main,'stock',rate);
+      setMarketPreview('previewPennyStocks',penny,'stock',rate);
+    }
+  } catch (error) {
+    console.error('Récupération finale des actions TechnoFront FR :',error);
+    const msg = 'Les données boursières ne sont pas accessibles pour le moment. Veuillez actualiser la page.';
+    ['mainStocks','pennyStocks'].forEach(id => put(id,'<div class="empty">' + msg + '</div>'));
+    note('updated','Données boursières temporairement indisponibles.');
+  }
+  try {
+    if (typeof loadCrypto === 'function') await loadCrypto();
+    else throw new Error('Chargeur crypto indisponible');
+  } catch (error) {
+    console.error('Récupération finale des cryptomonnaies TechnoFront FR :',error);
+    put('cryptoCards','<div class="empty">Les données des cryptomonnaies sont temporairement indisponibles. Veuillez actualiser la page.</div>');
+    note('cryptoUpdated','Données des cryptomonnaies temporairement indisponibles.');
+  }
+})();
+</script>
