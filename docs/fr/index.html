@@ -7482,36 +7482,30 @@ html body .tf-fr-opening-row > article.tf-fr-check-panel > form#tf-fr-company-fo
 </body>
 
 <style id="tf-fr-opening-card-layout-final-correction">
-/* Keep the existing three-card row intact and anchor the lookup to its middle card. */
-@media (min-width:761px){
-  html body .tf-fr-opening-row > article.tf-fr-check-panel{
-    grid-column:2!important;
-    justify-self:stretch!important;
-    align-self:stretch!important;
-  }
-}
-@media (max-width:760px){
-  html body .tf-fr-opening-row > article.tf-fr-check-panel{
-    grid-column:1!important;
-    justify-self:stretch!important;
-    align-self:stretch!important;
-  }
-}
+/* Keep the card in its original grid position. Stack only its lookup controls in one column. */
 html body .tf-fr-opening-row > article.tf-fr-check-panel{
   position:relative!important;
   inset:auto!important;
   float:none!important;
   transform:none!important;
-  z-index:2!important;
+  z-index:auto!important;
   width:100%!important;
   min-width:0!important;
   box-sizing:border-box!important;
 }
+html body .tf-fr-opening-row > article.tf-fr-check-panel > .tf-fr-card-heading{
+  display:block!important;
+  position:static!important;
+  width:100%!important;
+  margin:0 0 12px!important;
+  text-align:center!important;
+}
 html body .tf-fr-opening-row > article.tf-fr-check-panel > form#tf-fr-company-form{
-  display:flex!important;
-  flex-direction:column!important;
+  display:grid!important;
+  grid-template-columns:minmax(0,1fr)!important;
+  grid-auto-flow:row!important;
   align-items:stretch!important;
-  justify-content:flex-start!important;
+  justify-items:stretch!important;
   gap:10px!important;
   position:static!important;
   inset:auto!important;
@@ -7524,36 +7518,33 @@ html body .tf-fr-opening-row > article.tf-fr-check-panel > form#tf-fr-company-fo
   padding:0!important;
   box-sizing:border-box!important;
 }
-html body .tf-fr-opening-row > article.tf-fr-check-panel > form#tf-fr-company-form > label{
-  order:1!important;
-  position:static!important;
-  width:100%!important;
-  max-width:none!important;
-  margin:0!important;
-  text-align:left!important;
-}
-html body .tf-fr-opening-row > article.tf-fr-check-panel > form#tf-fr-company-form > input#tf-fr-company-name{
-  order:2!important;
+html body .tf-fr-opening-row > article.tf-fr-check-panel > form#tf-fr-company-form > label,
+html body .tf-fr-opening-row > article.tf-fr-check-panel > form#tf-fr-company-form > input#tf-fr-company-name,
+html body .tf-fr-opening-row > article.tf-fr-check-panel > form#tf-fr-company-form > button#tf-fr-company-submit,
+html body .tf-fr-opening-row > article.tf-fr-check-panel > form#tf-fr-company-form > #tf-fr-company-status{
   display:block!important;
+  grid-column:1!important;
+  grid-row:auto!important;
   position:static!important;
   float:none!important;
   width:100%!important;
   max-width:none!important;
   min-width:0!important;
   margin:0!important;
+  align-self:stretch!important;
+  justify-self:stretch!important;
   box-sizing:border-box!important;
 }
+html body .tf-fr-opening-row > article.tf-fr-check-panel > form#tf-fr-company-form > input#tf-fr-company-name{
+  height:52px!important;
+  min-height:52px!important;
+  padding:12px 14px!important;
+  background:#fff!important;
+  color:#172b43!important;
+}
 html body .tf-fr-opening-row > article.tf-fr-check-panel > form#tf-fr-company-form > button#tf-fr-company-submit{
-  order:3!important;
-  display:block!important;
-  position:static!important;
-  float:none!important;
-  align-self:stretch!important;
-  width:100%!important;
-  max-width:none!important;
-  min-width:0!important;
   min-height:46px!important;
-  margin:0!important;
+  height:auto!important;
   padding:10px 14px!important;
   writing-mode:horizontal-tb!important;
   text-orientation:mixed!important;
@@ -7562,23 +7553,15 @@ html body .tf-fr-opening-row > article.tf-fr-check-panel > form#tf-fr-company-fo
   word-break:normal!important;
   overflow-wrap:normal!important;
   letter-spacing:normal!important;
+  line-height:1.25!important;
   text-align:center!important;
-  box-sizing:border-box!important;
-}
-html body .tf-fr-opening-row > article.tf-fr-check-panel > form#tf-fr-company-form > #tf-fr-company-status{
-  order:4!important;
-  display:block!important;
-  position:static!important;
-  width:100%!important;
-  max-width:none!important;
-  margin:0!important;
+  cursor:pointer!important;
 }
 html body .tf-fr-opening-row > article.tf-fr-check-panel > .tf-fr-feature-links-wrap{
   display:block!important;
   position:static!important;
   float:none!important;
   transform:none!important;
-  order:5!important;
   width:100%!important;
   max-width:none!important;
   min-width:0!important;
