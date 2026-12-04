@@ -10774,3 +10774,124 @@ html body .tf-fr-opening-row > article.tf-fr-check-panel > form.tf-fr-company-qu
   margin-top:0!important;
 }
 </style>
+
+
+<style id="tf-fr-company-search-card-final-size-fix">
+/* Final French-only sizing correction: keep the search field full-width and the eight feature links below it. */
+html body .tf-fr-opening-row > article.tf-fr-check-panel{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:stretch!important;
+  justify-content:flex-start!important;
+  width:100%!important;
+  min-width:0!important;
+  height:auto!important;
+  min-height:0!important;
+  box-sizing:border-box!important;
+  padding:18px!important;
+}
+html body .tf-fr-opening-row > article.tf-fr-check-panel > .tf-fr-card-heading{
+  display:block!important;
+  width:100%!important;
+  margin:0 0 14px!important;
+  text-align:center!important;
+}
+html body .tf-fr-opening-row > article.tf-fr-check-panel > form.tf-fr-company-quick-form{
+  display:grid!important;
+  grid-template-columns:minmax(0,1fr)!important;
+  grid-auto-flow:row!important;
+  align-items:stretch!important;
+  justify-items:stretch!important;
+  gap:10px!important;
+  width:100%!important;
+  max-width:none!important;
+  min-width:0!important;
+  min-height:0!important;
+  margin:0!important;
+  padding:0!important;
+  flex:0 0 auto!important;
+  box-sizing:border-box!important;
+}
+html body .tf-fr-opening-row > article.tf-fr-check-panel > form.tf-fr-company-quick-form > label{
+  display:block!important;
+  width:100%!important;
+  margin:0!important;
+  text-align:left!important;
+  font-size:13px!important;
+  line-height:1.4!important;
+}
+html body .tf-fr-opening-row > article.tf-fr-check-panel > form.tf-fr-company-quick-form > input{
+  display:block!important;
+  width:100%!important;
+  max-width:none!important;
+  min-width:0!important;
+  height:50px!important;
+  min-height:50px!important;
+  margin:0!important;
+  padding:12px 14px!important;
+  box-sizing:border-box!important;
+  font-size:16px!important;
+  line-height:1.3!important;
+}
+html body .tf-fr-opening-row > article.tf-fr-check-panel > form.tf-fr-company-quick-form > button{
+  display:block!important;
+  width:100%!important;
+  max-width:none!important;
+  min-width:0!important;
+  min-height:44px!important;
+  margin:0!important;
+  box-sizing:border-box!important;
+}
+html body .tf-fr-opening-row > article.tf-fr-check-panel > form.tf-fr-company-quick-form > #tf-fr-company-status{
+  display:block!important;
+  position:static!important;
+  width:100%!important;
+  height:auto!important;
+  margin:0!important;
+  padding:0!important;
+  overflow:visible!important;
+  clip:auto!important;
+  white-space:normal!important;
+  text-align:left!important;
+  font-size:11px!important;
+  line-height:1.45!important;
+}
+html body .tf-fr-opening-row > article.tf-fr-check-panel > .tf-fr-feature-links-wrap{
+  display:block!important;
+  width:100%!important;
+  min-width:0!important;
+  margin:12px 0 0!important;
+  padding:0!important;
+  box-sizing:border-box!important;
+}
+html body .tf-fr-opening-row > article.tf-fr-check-panel > .tf-fr-feature-links-wrap > nav.tf-fr-tool-links{
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  grid-auto-rows:minmax(48px,auto)!important;
+  gap:9px!important;
+  width:100%!important;
+  min-width:0!important;
+  margin:0!important;
+  padding:0!important;
+  box-sizing:border-box!important;
+}
+html body .tf-fr-opening-row > article.tf-fr-check-panel > .tf-fr-feature-links-wrap > nav.tf-fr-tool-links > a{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  min-width:0!important;
+  min-height:48px!important;
+  height:auto!important;
+  box-sizing:border-box!important;
+  text-align:center!important;
+  overflow-wrap:anywhere!important;
+}
+@media(max-width:520px){
+  html body .tf-fr-opening-row > article.tf-fr-check-panel{
+    padding:15px!important;
+  }
+  html body .tf-fr-opening-row > article.tf-fr-check-panel > .tf-fr-feature-links-wrap > nav.tf-fr-tool-links{
+    grid-template-columns:minmax(0,1fr)!important;
+  }
+}
+</style>
