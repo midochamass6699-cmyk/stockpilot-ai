@@ -3093,7 +3093,7 @@ html body header.topbar #tf-visitor-counter-mobile {
    </div></div><p>Suchen Sie US- und kanadische Aktien oder Kryptowährungen, öffnen Sie interaktive Charts und vergleichen Sie Symbole.</p></div>
  </div>
  <div class="sp-terminal-controls">
-   <label>Markt<select id="sp-terminal-market"><option value="NASDAQ">US-Aktien</option><option value="NYSE">NYSE</option><option value="AMEX">NYSE Arca / ETFs</option><option value="TSX">Kanadische Aktien</option><option value="BINANCE">Krypto</option></select></label>
+   <label>Markt<select id="sp-terminal-market"><option value="NASDAQ">US-Aktien</option><option value="NYSE">NYSE</option><option value="AMEX">NYSE Arca / ETFs</option><option value="TSX">Kanadische Aktien</option><option value="XETR">Deutsche Aktien (Xetra)</option><option value="BINANCE">Krypto</option></select></label>
    <label>Unternehmen, Aktie oder Krypto<input id="sp-terminal-symbol" type="text" value="AAPL" placeholder="Apple, Bombardier, AAPL, SHOP oder BTCUSDT" autocomplete="off"></label>
    <label>Vergleichen mit (optional)<input id="sp-terminal-compare" type="text" placeholder="MSFT, RY oder ETHUSDT" autocomplete="off"></label>
    <button id="sp-terminal-load" type="button">CHART LADEN</button>
@@ -3766,6 +3766,7 @@ html body header.topbar #tf-visitor-counter-mobile {
   if(value.includes('NASDAQ')||value.includes('NASDAQGS')||value.includes('NASDAQGM')||value.includes('NASDAQCM')||value==='XNAS')return 'NASDAQ';
   if(value.includes('AMEX')||value.includes('NYSE ARCA')||value==='XASE'||value==='ARCX'||value==='ARCA')return 'AMEX';if(value.includes('NYSE')||value.includes('NEW YORK')||value==='XNYS')return 'NYSE';
   if(value==='TSX'||value.includes('TORONTO')||value==='XTSE')return 'TSX';
+  if(value==='XETR'||value.includes('XETRA')||value.includes('FRANKFURT')||value==='XFRA')return 'XETR';
   if(value.includes('TSXV')||value.includes('VENTURE')||value==='XTSX')return 'TSXV';
   if(value.includes('BINANCE'))return 'BINANCE';
   return fallback||'NASDAQ';
@@ -3798,7 +3799,7 @@ html body header.topbar #tf-visitor-counter-mobile {
   const exactSymbols=matches.filter(item=>key(item.symbol)===cleanName);
   const exactNames=matches.filter(item=>key(item.name)===cleanName);
   const selectedMarket=tvExchange(exchange,'');
-  const isSelectedMarket=item=>{const ex=String(item.exchange||item.mic_code||'').toUpperCase();return selectedMarket==='NASDAQ'?(ex.includes('NASDAQ')||ex==='XNAS'):selectedMarket==='NYSE'?(ex.includes('NYSE')||ex.includes('NEW YORK')||ex==='XNYS'):selectedMarket==='TSX'?(ex.includes('TORONTO')||ex==='XTSE'||ex==='TSX'):selectedMarket==='TSXV'?(ex.includes('VENTURE')||ex==='XTSX'||ex==='TSXV'):false;};
+  const isSelectedMarket=item=>{const ex=String(item.exchange||item.mic_code||'').toUpperCase();return selectedMarket==='NASDAQ'?(ex.includes('NASDAQ')||ex==='XNAS'):selectedMarket==='NYSE'?(ex.includes('NYSE')||ex.includes('NEW YORK')||ex==='XNYS'):selectedMarket==='TSX'?(ex.includes('TORONTO')||ex==='XTSE'||ex==='TSX'):selectedMarket==='TSXV'?(ex.includes('VENTURE')||ex==='XTSX'||ex==='TSXV'):selectedMarket==='XETR'?(ex.includes('XETRA')||ex.includes('FRANKFURT')||ex==='XFRA'||ex==='XETR'):false;};
   const stock=exactSymbols.find(isSelectedMarket)||exactNames.find(isSelectedMarket)||exactSymbols[0]||exactNames[0]||matches.find(isSelectedMarket)||matches[0];
   const resolvedSymbol=String(stock.symbol||'').trim().toUpperCase();
   if(!resolvedSymbol)throw new Error('The company search returned a listing without a ticker symbol.');
@@ -3902,7 +3903,7 @@ html body header.topbar #tf-visitor-counter-mobile {
  function updateSnapshotStatus(data){const host=$('sp-terminal-snapshot-time');if(!host)return;const dates=[...(Array.isArray(data.main)?data.main:[]),...(Array.isArray(data.penny)?data.penny:[])].map(x=>x.price_date).filter(Boolean).sort();const generated=data.updated_at?new Date(data.updated_at).toLocaleString():'—';host.textContent=labels.snapshotGenerated+': '+generated+' · '+labels.latestSession+': '+(dates.length?dates[dates.length-1]:'—');}
  const fetchPicks=fetch('/data/picks.json').then(r=>r.ok?r.json():Promise.reject()).then(d=>{picks={main:Array.isArray(d.main)?d.main:[],penny:Array.isArray(d.penny)?d.penny:[]};updateSnapshotStatus(d);renderScreener();renderCompany();}).catch(()=>{ $('sp-terminal-screen-results').textContent='Market snapshot is temporarily unavailable.';const status=$('sp-terminal-snapshot-time');if(status)status.textContent=labels.snapshotUnavailable; });
  function currentSymbol(){const raw=(symbol?.value||activeTicker).trim().toUpperCase();if(raw.includes(':'))return raw;const ex=market?.value||activeExchange;return (ex==='BINANCE'?'BINANCE':ex)+':'+raw;}
- function loadTicker(ticker,exchange){if(!ticker)return;const m=$('sp-terminal-market'),s=$('sp-terminal-symbol');const ex=String(exchange||'NASDAQ').toUpperCase();if(m)m.value=ex.includes('AMEX')?'AMEX':ex.includes('NYSE')?'NYSE':ex.includes('TSX')?'TSX':ex.includes('BINANCE')?'BINANCE':'NASDAQ';if(s)s.value=ticker;activeTicker=ticker;activeExchange=m?.value||'NASDAQ';const ta=$('sp-terminal-ta-widget');if(ta){ta.dataset.loaded='';ta.replaceChildren();}if(load)load.click();renderCompany();}
+ function loadTicker(ticker,exchange){if(!ticker)return;const m=$('sp-terminal-market'),s=$('sp-terminal-symbol');const ex=String(exchange||'NASDAQ').toUpperCase();if(m)m.value=ex.includes('AMEX')?'AMEX':ex.includes('NYSE')?'NYSE':ex.includes('XETR')||ex.includes('XETRA')||ex.includes('FRANKFURT')?'XETR':ex.includes('TSX')?'TSX':ex.includes('BINANCE')?'BINANCE':'NASDAQ';if(s)s.value=ticker;activeTicker=ticker;activeExchange=m?.value||'NASDAQ';const ta=$('sp-terminal-ta-widget');if(ta){ta.dataset.loaded='';ta.replaceChildren();}if(load)load.click();renderCompany();}
  const toolButtons=document.querySelectorAll('#market-terminal [data-sp-tool]');const toolPanels=root.querySelectorAll('.sp-terminal-tool-panel');function activateTool(n){toolButtons.forEach(b=>{const active=b.dataset.spTool===String(n);b.setAttribute('aria-selected',String(active));b.setAttribute('tabindex',active?'0':'-1');});toolPanels.forEach(p=>p.classList.toggle('is-active',p.id==='sp-terminal-tool-panel-'+n));if(String(n)==='2')renderTechnical();if(String(n)==='3')renderCompany();}toolButtons.forEach(btn=>btn.addEventListener('click',()=>activateTool(btn.dataset.spTool)));activateTool(0);
  function getSaved(key,fallback){try{const v=JSON.parse(localStorage.getItem(key)||'null');return Array.isArray(v)?v:fallback;}catch(e){return fallback;}}
  function save(key,v){try{localStorage.setItem(key,JSON.stringify(v));}catch(e){}}
@@ -9467,18 +9468,16 @@ window.addEventListener('load',addMarketEdges,{once:true});
 <script id="tf-germany-market-focus-placement">
 (function(){
  const addGermanyFocus=()=>{
-  const stock=document.getElementById('sp-stock-of-day');
-  if(!stock)return;
-  const host=stock.parentElement;
-  if(!host || host.classList.contains('tf-mobile-priority-stack'))return;
+  const terminal=document.getElementById('market-terminal');
+  if(!terminal)return;
   let panel=document.getElementById('tf-germany-market-focus');
   if(!panel){
    panel=document.createElement('section');
    panel.id='tf-germany-market-focus';
    panel.setAttribute('aria-labelledby','tf-gmf-title');
-   panel.innerHTML='<div class="tf-gmf-head"><span class="tf-gmf-kicker">DEUTSCHER AKTIENMARKT</span><span aria-hidden="true">🇩🇪</span></div><h2 id="tf-gmf-title">Deutschland im Fokus</h2><p>Verfolgen Sie den DAX 40 mit einem interaktiven Chart und entdecken Sie die Unternehmen des deutschen Leitindex.</p><iframe class="tf-gmf-chart" title="DAX 40 Indexchart von TradingView" loading="lazy" referrerpolicy="origin" src="https://www.tradingview.com/widgetembed/?symbol=XETR%3ADAX&interval=D&hidesidetoolbar=1&symboledit=0&saveimage=0&toolbarbg=07182B&theme=dark&style=1&timezone=Europe%2FBerlin&withdateranges=0&hideideas=1&locale=de_DE"></iframe><div class="tf-gmf-links"><a href="https://www.tradingview.com/symbols/XETR-DAX/components/" target="_blank" rel="noopener noreferrer">DAX-40-Unternehmen ansehen ↗</a><a href="https://live.deutsche-boerse.com/en/indices" target="_blank" rel="noopener noreferrer">Deutsche Börse ↗</a></div><small class="tf-gmf-note">Chartdaten von TradingView; Kurse können je nach Börse und Datenberechtigung verzögert sein. Indexinformationen: Deutsche Börse.</small>';
+   panel.innerHTML='<div class="tf-gmf-head"><span class="tf-gmf-kicker">DEUTSCHER AKTIENMARKT</span><span aria-hidden="true">🇩🇪</span></div><h2 id="tf-gmf-title">Deutschland im Fokus · DAX 40</h2><p>Verfolgen Sie den deutschen Leitindex und recherchieren Sie deutsche Börsenwerte. Wählen Sie im Terminal „Deutsche Aktien (Xetra)“ und geben Sie ein Symbol wie SAP, SIE oder BMW ein – oder nutzen Sie die vollständige Börsenangabe XETR:SAP.</p><iframe class="tf-gmf-chart" title="DAX 40 Indexchart von TradingView" loading="lazy" referrerpolicy="origin" src="https://www.tradingview.com/widgetembed/?symbol=XETR%3ADAX&interval=D&hidesidetoolbar=1&symboledit=0&saveimage=0&toolbarbg=07182B&theme=dark&style=1&timezone=Europe%2FBerlin&withdateranges=0&hideideas=1&locale=de_DE"></iframe><div class="tf-gmf-links"><a href="https://www.tradingview.com/symbols/XETR-DAX/components/" target="_blank" rel="noopener noreferrer">DAX-40-Unternehmen ansehen ↗</a><a href="https://live.deutsche-boerse.com/en/indices" target="_blank" rel="noopener noreferrer">Deutsche Börse · Indizes ↗</a></div><small class="tf-gmf-note">Chartdaten von TradingView; Kurse können je nach Börse und Datenberechtigung verzögert sein. Börseninformationen: Deutsche Börse.</small>';
   }
-  if(stock.nextElementSibling!==panel)stock.insertAdjacentElement('afterend',panel);
+  if(terminal.nextElementSibling!==panel)terminal.insertAdjacentElement('afterend',panel);
  };
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',addGermanyFocus,{once:true});else addGermanyFocus();
  window.addEventListener('load',addGermanyFocus,{once:true});
