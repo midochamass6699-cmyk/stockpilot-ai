@@ -10741,3 +10741,34 @@ html body .tf-fr-opening-row > article.tf-fr-check-panel > form.tf-fr-company-qu
   }
 })();
 </script>
+
+<style id="tf-fr-company-search-button-below-input-fix">
+/* Keep the ETF/company action button directly below the search field. */
+html body .tf-fr-opening-row > article.tf-fr-check-panel > form.tf-fr-company-quick-form{
+  display:grid!important;
+  grid-template-columns:minmax(0,1fr)!important;
+  grid-auto-flow:row!important;
+  align-items:stretch!important;
+  justify-items:stretch!important;
+  gap:9px!important;
+}
+html body .tf-fr-opening-row > article.tf-fr-check-panel > form.tf-fr-company-quick-form > label,
+html body .tf-fr-opening-row > article.tf-fr-check-panel > form.tf-fr-company-quick-form > input,
+html body .tf-fr-opening-row > article.tf-fr-check-panel > form.tf-fr-company-quick-form > button,
+html body .tf-fr-opening-row > article.tf-fr-check-panel > form.tf-fr-company-quick-form > p{
+  grid-column:1!important;
+  grid-row:auto!important;
+  position:static!important;
+  float:none!important;
+  justify-self:stretch!important;
+  align-self:stretch!important;
+  width:100%!important;
+  max-width:none!important;
+  min-width:0!important;
+  box-sizing:border-box!important;
+}
+html body .tf-fr-opening-row > article.tf-fr-check-panel > form.tf-fr-company-quick-form > button{
+  white-space:normal!important;
+  margin-top:0!important;
+}
+</style>
