@@ -14,7 +14,11 @@
 /* U.S. homepage must always open at the top, including refresh and history restoration. */
 (function(){
   try { if ('scrollRestoration' in history) history.scrollRestoration = 'manual'; } catch(e) {}
-  function resetTop(){ window.scrollTo(0,0); }
+  function resetTop(){
+    // A stock-search return is meant to land at the Market Terminal, not the homepage top.
+    if (new URLSearchParams(location.search).has('symbol')) return;
+    window.scrollTo(0,0);
+  }
   window.addEventListener('pageshow',resetTop,{once:false});
   window.addEventListener('load',resetTop,{once:true});
   if (location.hash === '#market-terminal') {
@@ -4205,8 +4209,10 @@ toggle.dataset.openLabel="EXPAND TERMINAL";toggle.dataset.closeLabel="COLLAPSE T
   market.value=tvExchange(exchange,market.value||'NASDAQ');
   symbol.value=ticker;
   syncWorkspace(true);
-   loaded=true;
-   draw();
+  loaded=true;
+  draw();
+  // Land the visitor at the terminal after a successful homepage stock lookup.
+  requestAnimationFrame(()=>terminal.scrollIntoView({behavior:'smooth',block:'start'}));
  }
  draw();loaded=true;
   load.addEventListener('click',function(){if(workspace.hidden){syncWorkspace(true);if(!loaded){loaded=true;}}draw();});
@@ -10675,7 +10681,8 @@ html body .topbar .language-switch .edition-link:hover {
   }
 
   function resetUnexpectedScroll(){
-    if(active && window.scrollY > 0){
+    // Do not undo the intentional terminal navigation after a stock lookup.
+    if(active && !new URLSearchParams(location.search).has("symbol") && window.scrollY > 0){
       try{window.scrollTo({top:0,left:0,behavior:"instant"});}
       catch(e){window.scrollTo(0,0);}
     }
