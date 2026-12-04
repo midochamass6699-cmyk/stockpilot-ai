@@ -1,8 +1,10 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-04T10:28:25.184634+00:00",
-  "updated_sections": [],
+  "fetched_at": "2026-12-04T19:21:15.968597+00:00",
+  "updated_sections": [
+    "penny"
+  ],
   "sections": {
     "markets": [
       {
@@ -92,10 +94,52 @@
     ],
     "penny": [
       {
-        "title": "Largecaps lead market rally as mid , smallcaps lag behind",
-        "url": "https://economictimes.indiatimes.com/markets/stocks/news/bluechips-lead-mid-smallcaps-play-second-fiddle/articleshow/136396025.cms",
+        "title": "Indian Shares Snap Three - day Losing Streak",
+        "url": "https://www.finanzen.ch/nachrichten/aktien/indian-shares-snap-three-day-losing-streak-1036824468",
+        "source": "finanzen.ch",
+        "published": "20261204T110000Z",
+        "language": "English"
+      },
+      {
+        "title": "Fund manager diary : Joanna Nash | Portfolio Adviser",
+        "url": "https://portfolio-adviser.com/fund-manager-diary-joanna-nash/",
+        "source": "portfolio-adviser.com",
+        "published": "20261204T110000Z",
+        "language": "English"
+      },
+      {
+        "title": "10 Oversold Dividend Stocks To Buy for 2027",
+        "url": "https://www.insidermonkey.com/news/10-oversold-dividend-stocks-to-buy-for-2027-1870389/",
+        "source": "insidermonkey.com",
+        "published": "20261204T033000Z",
+        "language": "English"
+      },
+      {
+        "title": "Equity MFs see estimated Rs 4 , 400 crore outflows in November : Nomura",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/equity-mfs-see-estimated-rs-4400-crore-outflows-in-november-nomura/articleshow/136437268.cms",
         "source": "economictimes.indiatimes.com",
-        "published": "20261203T013000Z",
+        "published": "20261204T023000Z",
+        "language": "English"
+      },
+      {
+        "title": "Rate - hike fears weigh on markets as Sensex , Nifty extend losses",
+        "url": "https://economictimes.indiatimes.com/markets/stocks/news/large-rate-hike-jitters-pull-down-markets-for-a-third-day/articleshow/136437072.cms",
+        "source": "economictimes.indiatimes.com",
+        "published": "20261204T023000Z",
+        "language": "English"
+      },
+      {
+        "title": "10 Worst Dow Jones Stocks to Buy Right Now",
+        "url": "https://www.insidermonkey.com/news/10-worst-dow-jones-stocks-to-buy-right-now-1873956/",
+        "source": "insidermonkey.com",
+        "published": "20261203T223000Z",
+        "language": "English"
+      },
+      {
+        "title": "Is Anthropic a Millionaire - Maker Stock at These Valuations ?",
+        "url": "https://www.fool.com/investing/2026/12/03/is-anthropic-a-millionaire-maker-stock-at-these-valuations/?source=iedfolrf0000001",
+        "source": "fool.com",
+        "published": "20261203T213000Z",
         "language": "English"
       }
     ],
