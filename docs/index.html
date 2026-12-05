@@ -3496,29 +3496,55 @@ html body header.topbar #tf-visitor-counter-mobile {
    <iframe class="tf-lazy-tradingview" title="S&amp;P/TSX Composite Index interactive chart" data-src="https://www.tradingview.com/widgetembed/?symbol=TSX%3ATSX&amp;interval=D&amp;theme=dark&amp;style=1&amp;timezone=America%2FToronto&amp;hide_top_toolbar=1&amp;hide_side_toolbar=1&amp;hide_legend=0&amp;hide_volume=1&amp;allow_symbol_change=0&amp;saveimage=0&amp;withdateranges=0&amp;hideideas=1&amp;locale=en" loading="lazy" referrerpolicy="origin" allowtransparency="true" allowfullscreen></iframe>
   </div>
  </div>
- <div class="tf-ca-signal-panel" id="tf-ca-signal-panel" role="region" aria-label="TechnoFront semicircular market signal gauge">
-  <div class="tf-ca-panel-heading"><strong>TECHNOFRONT SIGNAL</strong><span>MARKET GAUGE</span></div>
-  <div class="tf-ca-gauge-wrap">
-   <svg class="tf-ca-half-gauge" viewBox="0 0 360 220" role="img" aria-labelledby="tfCaGaugeTitle tfCaGaugeDesc">
-    <title id="tfCaGaugeTitle">Semicircular market signal gauge</title>
-    <desc id="tfCaGaugeDesc">A dashboard-style gauge with negative, neutral and positive zones. The live signal calculation is not connected yet.</desc>
-    <path d="M 42 178 A 138 138 0 0 1 318 178" pathLength="100" fill="none" stroke="#e35d5b" stroke-width="27" stroke-linecap="butt" stroke-dasharray="32 68"/>
-    <path d="M 42 178 A 138 138 0 0 1 318 178" pathLength="100" fill="none" stroke="#e9b64d" stroke-width="27" stroke-linecap="butt" stroke-dasharray="36 64" stroke-dashoffset="-32"/>
-    <path d="M 42 178 A 138 138 0 0 1 318 178" pathLength="100" fill="none" stroke="#24ad83" stroke-width="27" stroke-linecap="butt" stroke-dasharray="32 68" stroke-dashoffset="-68"/>
-    <g class="tf-ca-gauge-ticks" stroke="#dce8f1" stroke-width="2" opacity=".9">
-     <path d="M42 178 l13 0"/><path d="M82 81 l11 8"/><path d="M180 40 v14"/><path d="M278 81 l-11 8"/><path d="M318 178 h-13"/>
-    </g>
-    <path class="tf-ca-gauge-needle" d="M180 178 L180 70" fill="none" stroke="#f4f8fc" stroke-width="5" stroke-linecap="round"/>
-    <circle cx="180" cy="178" r="12" fill="#f4f8fc" stroke="#183149" stroke-width="4"/>
-    <text x="42" y="207" text-anchor="middle" fill="#ff8c87" font-size="12" font-weight="800">SELL</text>
-    <text x="180" y="25" text-anchor="middle" fill="#f3d58e" font-size="12" font-weight="800">NEUTRAL</text>
-    <text x="318" y="207" text-anchor="middle" fill="#66e0b4" font-size="12" font-weight="800">BUY</text>
-   </svg>
-   <div class="tf-ca-gauge-status">SIGNAL ENGINE PREVIEW</div>
-   <p class="tf-ca-gauge-note">Live market scoring will appear here once the data calculation is connected.</p>
+ <div class="tf-ca-signal-panel" id="tf-ca-signal-panel" role="region" aria-label="Top picks promotional card">
+  <div class="tf-ca-panel-heading"><strong>START WITH OUR TOP PICKS</strong><span>EXAMPLE</span></div>
+  <div class="tf-ca-promo-content">
+   <div class="tf-ca-promo-main">
+    <div class="tf-ca-promo-money">$20</div>
+    <div class="tf-ca-promo-sharebox">
+     <strong>40 <span>SHARES</span></strong>
+     <small>You would own 40 shares</small>
+     <em>At $0.50 per share</em>
+    </div>
+   </div>
+   <div class="tf-ca-promo-brokers" aria-label="Available brokers">
+    <span class="tf-ca-broker tf-ca-broker-ib"><b>IBKR</b></span>
+    <span class="tf-ca-broker tf-ca-broker-moo"><b>moomoo</b></span>
+    <span class="tf-ca-broker tf-ca-broker-q"><b>Q</b><b>uestrade</b></span>
+   </div>
+   <button class="tf-ca-promo-subscribe" type="button" onclick="document.getElementById('stockpilot-subscribe-btn')?.click()">
+    <span aria-hidden="true">●</span> SUBSCRIBE FREE
+   </button>
+   <div class="tf-ca-promo-disclaimer">Hypothetical example, before fees. Not a live quote or recommendation.</div>
   </div>
  </div>
 </section>
+
+<style id="tf-ca-top-picks-replacement-style">
+/* Replace only the contents of the existing Canadian signal panel; preserve its grid slot and dimensions. */
+#tf-ca-signal-panel .tf-ca-promo-content{display:flex;flex:1;min-height:0;flex-direction:column;justify-content:space-between;gap:5px;width:100%;}
+#tf-ca-signal-panel .tf-ca-promo-main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:8px;min-width:0;}
+#tf-ca-signal-panel .tf-ca-promo-money{font-size:clamp(42px,5vw,58px);line-height:.95;font-weight:1000;letter-spacing:-3px;white-space:nowrap;padding:0 4px 3px 0;background:linear-gradient(145deg,#fff 4%,#bdf8ff 24%,#26d9ff 58%,#fff 85%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 9px rgba(28,211,255,.55));animation:tfCaTwentyGlow 2.6s ease-in-out infinite;}
+#tf-ca-signal-panel .tf-ca-promo-sharebox{min-width:0;padding-left:9px;border-left:1px solid rgba(130,218,245,.3);}
+#tf-ca-signal-panel .tf-ca-promo-sharebox strong{display:block;color:#6affd9;font-size:clamp(22px,2.5vw,30px);line-height:1;font-weight:1000;white-space:nowrap;}
+#tf-ca-signal-panel .tf-ca-promo-sharebox strong span{font-size:9px;letter-spacing:.06em;}
+#tf-ca-signal-panel .tf-ca-promo-sharebox small,#tf-ca-signal-panel .tf-ca-promo-sharebox em{display:block;margin-top:3px;color:#f4f8fc;font-size:9px;line-height:1.2;font-style:normal;}
+#tf-ca-signal-panel .tf-ca-promo-sharebox em{color:#9fc0d2;font-size:8px;}
+#tf-ca-signal-panel .tf-ca-promo-brokers{display:flex;align-items:center;justify-content:center;gap:7px;min-height:21px;}
+#tf-ca-signal-panel .tf-ca-broker{display:inline-flex;align-items:center;justify-content:center;gap:2px;min-width:0;padding:3px 6px;border-radius:5px;background:rgba(255,255,255,.09);color:#fff;font-size:9px;line-height:1;font-weight:900;white-space:nowrap;}
+#tf-ca-signal-panel .tf-ca-broker-ib{color:#ff9a83;letter-spacing:.04em;}
+#tf-ca-signal-panel .tf-ca-broker-moo{color:#ff8585;}
+#tf-ca-signal-panel .tf-ca-broker-q b:first-child{color:#7ce4b5;font-size:12px;}
+#tf-ca-signal-panel .tf-ca-broker-q b:last-child{color:#e8f4f5;font-size:8px;}
+#tf-ca-signal-panel .tf-ca-promo-subscribe{display:block;width:100%;min-height:27px;padding:5px 8px;border:1px solid rgba(139,255,226,.8);border-radius:6px;background:linear-gradient(95deg,#00d9b5,#00a8ed);color:#031522;font-size:10px;font-weight:950;letter-spacing:.07em;cursor:pointer;box-shadow:0 0 12px rgba(0,220,195,.25);animation:tfCaSubscribeGlow 2.4s ease-in-out infinite;}
+#tf-ca-signal-panel .tf-ca-promo-subscribe span{font-size:8px;margin-right:4px;}
+#tf-ca-signal-panel .tf-ca-promo-subscribe:focus-visible{outline:2px solid #fff;outline-offset:2px;}
+#tf-ca-signal-panel .tf-ca-promo-disclaimer{color:#9db5c5;font-size:7px;line-height:1.2;text-align:center;}
+@keyframes tfCaTwentyGlow{0%,100%{filter:drop-shadow(0 0 6px rgba(28,211,255,.38));}50%{filter:drop-shadow(0 0 14px rgba(28,211,255,.8));}}
+@keyframes tfCaSubscribeGlow{0%,100%{box-shadow:0 0 7px rgba(0,220,195,.18);}50%{box-shadow:0 0 13px rgba(0,220,195,.48);}}
+@media(max-width:760px){#tf-ca-signal-panel .tf-ca-promo-money{font-size:clamp(40px,10vw,54px);}#tf-ca-signal-panel .tf-ca-promo-sharebox strong{font-size:25px;}#tf-ca-signal-panel .tf-ca-promo-brokers{gap:4px;}#tf-ca-signal-panel .tf-ca-broker{padding:3px 5px;font-size:8px;}}
+@media(prefers-reduced-motion:reduce){#tf-ca-signal-panel .tf-ca-promo-money,#tf-ca-signal-panel .tf-ca-promo-subscribe{animation:none!important;}}
+</style>
 
 <style id="tf-advanced-promo-ribbon-style">
 .tf-advanced-promo-ribbon{width:100%;min-height:58px;box-sizing:border-box;display:grid;grid-template-columns:minmax(190px,250px) minmax(0,1fr);align-items:stretch;overflow:hidden;background:linear-gradient(105deg,#0b1728 0%,#10243c 48%,#0b1a2c 100%);border-top:1px solid #294766;border-bottom:1px solid #294766;font-family:Arial,sans-serif;color:#f5f8fc}
