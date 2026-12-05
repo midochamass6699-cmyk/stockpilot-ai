@@ -380,6 +380,27 @@ referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
 
     // The homepage HTML owns the single centered visitor counter.
     // Avoid injecting a second header/mobile counter.
+    // Add one shared BLOG link to the primary navigation in every language edition.
+    // The label stays BLOG across locales, as requested; the page URL is language-neutral.
+    if (!html.includes("tf-blog-nav-link-v1")) {
+      const blogNavScript = `<script id="tf-blog-nav-link-v1">
+(function(){
+  function addBlogLink(){
+    document.querySelectorAll(".navlinks").forEach(function(nav){
+      if(nav.querySelector('a[href="/blog/"]')) return;
+      var link=document.createElement("a");
+      link.href="/blog/";
+      link.textContent="BLOG";
+      nav.appendChild(link);
+    });
+  }
+  if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",addBlogLink,{once:true});
+  else addBlogLink();
+})();
+</script>`;
+      html = html.replace(/<\\/head>/i, blogNavScript + "\\n</head>");
+    }
+
     const headers = new Headers(response.headers);
     headers.delete("content-length");
     headers.delete("content-encoding");
