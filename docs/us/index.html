@@ -3289,39 +3289,21 @@ html body header.topbar #tf-visitor-counter-mobile {
 </nav>
 </form>
 </div>
-<div class="tf-us-day-panel"><div id="sp-stock-of-day" role="region" aria-label="StockPilot AI stock of the day">
- <span class="sp-day-logo" id="spDayLogo" aria-hidden="true">SP</span>
- <span class="sp-day-copy"><span class="sp-day-eyebrow">★ MUST BUY</span><strong class="sp-day-name" id="spDayName">Loading today's stock…</strong><span class="sp-day-ticker" id="spDayTicker">STOCKPILOT AI</span><span class="sp-day-meta" id="spDayMeta"></span></span>
- <span class="sp-day-stats" id="sp-day-stats" aria-label="Stock market data">
-  <span class="sp-day-stat"><span class="sp-day-stat-label">LAST PRICE</span><strong class="sp-day-stat-value" id="spDayPrice">—</strong><small class="sp-day-updated">UPDATED DAILY</small></span>
-  <span class="sp-day-stat"><span class="sp-day-stat-label">DAY MOVE</span><strong class="sp-day-stat-value" id="spDayMove">—</strong></span>
-  <span class="sp-day-stat"><span class="sp-day-stat-label">VOLUME</span><strong class="sp-day-stat-value" id="spDayVolume">—</strong></span>
-  <span class="sp-day-stat"><span class="sp-day-stat-label">5-DAY MOVE</span><strong class="sp-day-stat-value" id="spDayFiveDay">—</strong></span>
-  <span class="sp-day-stat"><span class="sp-day-stat-label">REL. VOLUME</span><strong class="sp-day-stat-value" id="spDayRelVolume">—</strong></span>
- </span>
- <span class="sp-day-source" id="spDaySource">Closing data · —</span>
- <button class="sp-day-bell" id="spDaySubscribeBell" type="button" aria-label="Subscribe to StockPilot AI notifications" title="Subscribe to StockPilot AI notifications">🔔</button><a class="sp-day-cta" href="#main-picks">VIEW STOCK →</a>
-<span class="sp-day-terminal-copy"><strong>MARKET TERMINAL</strong><small>WATCHLISTS · STOCK SCREENER · TECHNICAL ANALYSIS</small></span><a class="sp-day-terminal-link" href="#market-terminal">OPEN TERMINAL →</a>
-</div></div>
 <div class="tf-us-growth-panel">
- <section class="tf-us-market-card" aria-label="U.S. market overview">
-  <div class="tf-us-market-copy">
-   <span class="tf-us-market-kicker">U.S. MARKET OVERVIEW</span>
-   <h2 class="tf-us-market-title">Market at a Glance</h2>
-   <p class="tf-us-market-description"><strong>S&amp;P 500</strong> — an index designed to represent 500 leading large-cap U.S. companies across major sectors.</p>
-   <p class="tf-us-market-note">A broad market snapshot. The chart uses SPY, an exchange-traded fund designed to track the S&amp;P 500; it is a proxy, not the index itself.</p>
-   <a class="tf-us-market-link" href="https://www.spglobal.com/spdji/en/indices/equity/sp-500/" target="_blank" rel="noopener noreferrer">Official index details &amp; constituents ↗</a>
+ <section class="tf-us-twenty-card" aria-label="Educational twenty dollar share example">
+  <div class="tf-us-twenty-topline"><span class="tf-us-twenty-pulse" aria-hidden="true"></span> START WITH OUR TOP PICKS</div>
+  <div class="tf-us-twenty-amount"><span class="tf-us-currency">$</span>20</div>
+  <div class="tf-us-twenty-subtitle">A SMALL EXAMPLE. A BIGGER PICTURE.</div>
+  <div class="tf-us-twenty-example">
+    <span class="tf-us-twenty-example-label">HYPOTHETICAL SHARE EXAMPLE</span>
+    <strong>40 <small>SHARES</small></strong>
+    <span>at $0.50 per share</span>
   </div>
-  <div class="tf-us-market-chart" aria-label="Interactive SPY ETF chart tracking the S&amp;P 500">
-   <iframe class="tf-lazy-tradingview"
-    title="SPY ETF chart tracking the S&amp;P 500" data-src="https://www.tradingview.com/widgetembed/?symbol=AMEX%3ASPY&amp;interval=D&amp;theme=dark&amp;style=1&amp;timezone=America%2FNew_York&amp;hide_top_toolbar=1&amp;hide_side_toolbar=1&amp;hide_legend=0&amp;hide_volume=1&amp;allow_symbol_change=0&amp;saveimage=0&amp;withdateranges=0&amp;hideideas=1&amp;locale=en"
-    loading="lazy"
-    referrerpolicy="origin"
-    allowtransparency="true"
-    allowfullscreen></iframe>
+  <div class="tf-us-twenty-footer">
+    <span class="tf-us-twenty-note">Illustration only · Not a live quote or recommendation · Fees excluded</span>
+    <button type="button" class="tf-us-twenty-subscribe" id="tfUsTwentySubscribe">SUBSCRIBE FREE <span aria-hidden="true">→</span></button>
   </div>
-  <span class="tf-us-market-disclaimer">Chart by TradingView. Data availability and any quote delay depend on the exchange and data permissions.</span>
- </section>
+</section>
  <details class="tf-growth-menu tf-us-growth-under-market"><summary>GROWTH SECTORS</summary><div class="tf-growth-dropdown" aria-label="GROWTH SECTORS sections"><a href="/us/growth-sectors/#ai-chips">AI &amp; SEMICONDUCTORS</a><a href="/us/growth-sectors/#data-centres">DATA CENTERS</a><a href="/us/growth-sectors/#energy">ENERGY &amp; POWER GRIDS</a><a href="/us/growth-sectors/#cooling">COOLING SYSTEMS</a><a href="/us/growth-sectors/#networking">NETWORKING</a><a href="/us/growth-sectors/#robotics">ROBOTICS &amp; AUTOMATION</a><a href="/us/growth-sectors/#biotechnology">BIOTECHNOLOGY</a><a href="/us/growth-sectors/#ai-platforms">AI PLATFORMS</a></div></details>
 </div>
 </div>
@@ -9924,6 +9906,74 @@ window.addEventListener('load',addMarketEdges,{once:true});
 })();
 </script>
 
+
+<style id="tf-us-three-card-twenty-promo-v1">
+/* U.S. opening row: welcome, stock research and the compact educational $20 card. */
+#live-trading-desk .tf-us-four-column-header{
+ display:grid!important;
+ grid-template-columns:minmax(0,.94fr) minmax(0,1.12fr) minmax(0,1.02fr)!important;
+ gap:13px!important;align-items:stretch!important;margin:0 0 14px!important;
+}
+#live-trading-desk .tf-us-welcome-panel,
+#live-trading-desk .tf-us-check-panel,
+#live-trading-desk .tf-us-growth-panel{min-width:0!important;min-height:100%!important;box-sizing:border-box!important}
+#live-trading-desk .tf-us-growth-panel{display:flex!important;flex-direction:column!important;gap:10px!important}
+#live-trading-desk .tf-us-twenty-card{
+ position:relative!important;isolation:isolate!important;display:flex!important;flex-direction:column!important;
+ justify-content:flex-start!important;gap:8px!important;width:100%!important;height:100%!important;min-height:300px!important;
+ box-sizing:border-box!important;overflow:hidden!important;padding:15px!important;border:1px solid #285b77!important;
+ border-top:4px solid #40d9c4!important;border-radius:14px!important;
+ background:radial-gradient(ellipse at 85% 5%,rgba(38,201,190,.22),transparent 42%),linear-gradient(145deg,#071725 0%,#102d49 56%,#123c4a 100%)!important;
+ color:#f5fbff!important;box-shadow:0 10px 26px rgba(5,22,39,.2)!important;
+}
+#live-trading-desk .tf-us-twenty-card:after{
+ content:"";position:absolute;z-index:-1;width:170px;height:170px;right:-75px;top:65px;border:1px solid rgba(83,232,214,.22);
+ border-radius:50%;box-shadow:0 0 0 18px rgba(83,232,214,.035),0 0 0 38px rgba(83,232,214,.025);
+ animation:tfUsTwentyOrbit 8s ease-in-out infinite alternate;
+}
+#live-trading-desk .tf-us-twenty-topline{display:flex;align-items:center;gap:7px;color:#a8e9e2;font-size:9px;font-weight:950;letter-spacing:.13em}
+#live-trading-desk .tf-us-twenty-pulse{width:7px;height:7px;flex:0 0 7px;border-radius:50%;background:#48e1c7;box-shadow:0 0 0 4px rgba(72,225,199,.13);animation:tfUsTwentyPulse 1.8s ease-in-out infinite}
+#live-trading-desk .tf-us-twenty-amount{display:flex;align-items:flex-start;justify-content:center;gap:2px;margin:0;color:#fff;font-size:clamp(68px,6vw,92px);font-weight:1000;line-height:.95;letter-spacing:-.075em;text-shadow:0 0 28px rgba(65,220,205,.3);font-variant-numeric:tabular-nums}
+#live-trading-desk .tf-us-currency{padding-top:8px;color:#57e0cf;font-size:.43em;letter-spacing:-.04em}
+#live-trading-desk .tf-us-twenty-subtitle{text-align:center;color:#c4d9e9;font-size:9px;font-weight:900;letter-spacing:.12em}
+#live-trading-desk .tf-us-twenty-example{display:flex;flex-direction:column;align-items:center;gap:2px;margin:2px 0 0;padding:9px 8px;border:1px solid rgba(130,207,224,.24);border-radius:10px;background:rgba(255,255,255,.055)}
+#live-trading-desk .tf-us-twenty-example-label{color:#a9c8dc;font-size:8px;font-weight:900;letter-spacing:.11em}
+#live-trading-desk .tf-us-twenty-example strong{color:#fff;font-size:29px;font-weight:950;line-height:1.05}
+#live-trading-desk .tf-us-twenty-example strong small{color:#55dfcb;font-size:10px;letter-spacing:.1em}
+#live-trading-desk .tf-us-twenty-example>span:last-child{color:#d0e1ed;font-size:10px}
+#live-trading-desk .tf-us-twenty-footer{display:flex;flex-direction:column;align-items:stretch;gap:8px;margin-top:auto}
+#live-trading-desk .tf-us-twenty-note{color:#a9bfd0;font-size:8px;line-height:1.35;text-align:center}
+#live-trading-desk .tf-us-twenty-subscribe{display:flex;align-items:center;justify-content:center;gap:8px;min-height:36px;padding:8px 12px;border:1px solid #5de5d2;border-radius:8px;background:linear-gradient(100deg,#0caa9b,#197f9a);color:#fff;font-size:11px;font-weight:950;letter-spacing:.055em;cursor:pointer;box-shadow:0 5px 15px rgba(8,174,159,.2);transition:transform .2s,filter .2s}
+#live-trading-desk .tf-us-twenty-subscribe:hover{transform:translateY(-2px);filter:brightness(1.12)}
+#live-trading-desk .tf-us-twenty-subscribe:focus-visible{outline:2px solid #fff;outline-offset:3px}
+@keyframes tfUsTwentyPulse{0%,100%{opacity:1;box-shadow:0 0 0 4px rgba(72,225,199,.13)}50%{opacity:.55;box-shadow:0 0 0 7px rgba(72,225,199,.04)}}
+@keyframes tfUsTwentyOrbit{from{transform:translateY(-4px) rotate(-8deg)}to{transform:translateY(10px) rotate(8deg)}}
+@media(min-width:761px) and (max-width:1250px){
+ #live-trading-desk .tf-us-four-column-header{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ #live-trading-desk .tf-us-welcome-panel,#live-trading-desk .tf-us-check-panel,#live-trading-desk .tf-us-growth-panel{min-height:300px!important}
+}
+@media(max-width:760px){
+ #live-trading-desk .tf-us-four-column-header{display:flex!important;flex-direction:column!important;gap:11px!important}
+ #live-trading-desk .tf-us-welcome-panel,#live-trading-desk .tf-us-check-panel,#live-trading-desk .tf-us-growth-panel{width:100%!important}
+ #live-trading-desk .tf-us-twenty-card{height:auto!important;min-height:0!important}
+ #live-trading-desk .tf-us-twenty-amount{font-size:76px!important}
+}
+@media(prefers-reduced-motion:reduce){
+ #live-trading-desk .tf-us-twenty-pulse,#live-trading-desk .tf-us-twenty-card:after{animation:none!important}
+}
+</style>
+<script id="tf-us-twenty-subscribe-handler">
+(function(){
+ const button=document.getElementById('tfUsTwentySubscribe');
+ if(!button)return;
+ button.addEventListener('click',function(){
+  const existing=document.getElementById('stockpilot-subscribe-btn');
+  if(existing){existing.click();return;}
+  const status=document.getElementById('stockpilot-subscribe-status');
+  if(status){status.scrollIntoView({behavior:'smooth',block:'center'});}
+ });
+})();
+</script>
 </body>
 </html>
 <style id="sp-terminal-promo-style">
