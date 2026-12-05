@@ -6,6 +6,105 @@
  */
 const COOKIE_NAME = "sp_country_choice";
 
+async function blogHash(value) {
+  const bytes = new TextEncoder().encode("technofront-blog-rate-v1:" + value);
+  const digest = await crypto.subtle.digest("SHA-256", bytes);
+  return Array.from(new Uint8Array(digest), b => b.toString(16).padStart(2, "0")).join("");
+}
+
+function blogJson(data, status = 200) {
+  return Response.json(data, {
+    status,
+    headers: {
+      "Cache-Control": "no-store, no-cache, must-revalidate",
+      "X-Content-Type-Options": "nosniff"
+    }
+  });
+}
+
+async function handleBlogApi(request, env, url) {
+  if (!env.VISITOR_DB) return blogJson({ error: "Blog database is not configured." }, 503);
+  const db = env.VISITOR_DB;
+  const admin = url.pathname === "/api/blog/moderation";
+  if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: { "Allow": "GET, POST, OPTIONS" } });
+
+  if (admin) {
+    const expected = env.BLOG_ADMIN_TOKEN;
+    const supplied = (request.headers.get("Authorization") || "").replace(/^Bearer\s+/i, "");
+    if (!expected || supplied.length !== expected.length || supplied !== expected) {
+      return blogJson({ error: "Unauthorized." }, 401);
+    }
+    if (request.method === "GET") {
+      const rows = await db.prepare(
+        "SELECT id, article_id, parent_id, nickname, body, created_at FROM blog_comments WHERE status = 'pending' ORDER BY created_at ASC LIMIT 100"
+      ).all();
+      return blogJson({ comments: rows.results || [] });
+    }
+    if (request.method === "POST") {
+      let data;
+      try { data = await request.json(); } catch { return blogJson({ error: "Invalid JSON." }, 400); }
+      const id = Number(data.id);
+      const action = data.action;
+      if (!Number.isSafeInteger(id) || id < 1 || !["approve", "reject"].includes(action)) {
+        return blogJson({ error: "Invalid moderation request." }, 400);
+      }
+      const result = await db.prepare(
+        "UPDATE blog_comments SET status = ? WHERE id = ? AND status = 'pending'"
+      ).bind(action === "approve" ? "approved" : "rejected", id).run();
+      return blogJson({ updated: result.meta?.changes || 0 });
+    }
+    return blogJson({ error: "Method not allowed." }, 405);
+  }
+
+  if (request.method === "GET") {
+    const article = (url.searchParams.get("article") || "").toLowerCase();
+    if (!/^[a-z0-9][a-z0-9/_-]{0,119}$/.test(article)) return blogJson({ error: "Invalid article identifier." }, 400);
+    const rows = await db.prepare(
+      "SELECT id, parent_id, nickname, body, created_at FROM blog_comments WHERE article_id = ? AND status = 'approved' ORDER BY created_at ASC LIMIT 100"
+    ).bind(article).all();
+    return blogJson({ comments: rows.results || [] });
+  }
+
+  if (request.method === "POST") {
+    const origin = request.headers.get("Origin");
+    if (origin !== url.origin) return blogJson({ error: "Request origin not allowed." }, 403);
+    let data;
+    try { data = await request.json(); } catch { return blogJson({ error: "Invalid JSON." }, 400); }
+    if (typeof data.website === "string" && data.website.trim()) return blogJson({ received: true });
+    const article = String(data.articleId || "").toLowerCase().trim();
+    const nickname = String(data.nickname || "").trim().replace(/\s+/g, " ");
+    const body = String(data.body || "").trim();
+    const parentId = data.parentId == null ? null : Number(data.parentId);
+    if (!/^[a-z0-9][a-z0-9/_-]{0,119}$/.test(article)) return blogJson({ error: "Invalid article identifier." }, 400);
+    if (nickname.length < 2 || nickname.length > 30) return blogJson({ error: "Nickname must be 2–30 characters." }, 400);
+    if (body.length < 3 || body.length > 1200) return blogJson({ error: "Comment must be 3–1,200 characters." }, 400);
+    if (parentId !== null) {
+      if (!Number.isSafeInteger(parentId) || parentId < 1) return blogJson({ error: "Invalid reply target." }, 400);
+      const parent = await db.prepare(
+        "SELECT id FROM blog_comments WHERE id = ? AND article_id = ? AND status = 'approved' AND parent_id IS NULL"
+      ).bind(parentId, article).first();
+      if (!parent) return blogJson({ error: "That comment is not available for replies." }, 400);
+    }
+    const ip = request.headers.get("CF-Connecting-IP") || "unknown";
+    const ipHash = await blogHash(ip);
+    const now = Math.floor(Date.now() / 1000);
+    const limit = await db.prepare(
+      "INSERT INTO blog_rate_limits (ip_hash, window_start, count) VALUES (?, ?, 1) " +
+      "ON CONFLICT(ip_hash) DO UPDATE SET " +
+      "count = CASE WHEN blog_rate_limits.window_start < ? THEN 1 ELSE blog_rate_limits.count + 1 END, " +
+      "window_start = CASE WHEN blog_rate_limits.window_start < ? THEN ? ELSE blog_rate_limits.window_start END " +
+      "RETURNING count"
+    ).bind(ipHash, now, now - 3600, now - 3600, now).first();
+    if (!limit || limit.count > 3) return blogJson({ error: "Please wait before submitting another comment. The limit is three per hour." }, 429);
+    await db.prepare(
+      "INSERT INTO blog_comments (article_id, parent_id, nickname, body, status, created_at, ip_hash) VALUES (?, ?, ?, ?, 'pending', ?, ?)"
+    ).bind(article, parentId, nickname, body, now, ipHash).run();
+    return blogJson({ received: true, message: "Thanks. Your comment is waiting for approval." }, 201);
+  }
+  return blogJson({ error: "Method not allowed." }, 405);
+}
+
+
 function readCookie(header, name) {
   if (!header) return "";
   const prefix = name + "=";
@@ -25,6 +124,11 @@ function json(data, status = 200) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+
+    if (url.pathname === "/api/blog/comments" || url.pathname === "/api/blog/moderation") {
+      try { return await handleBlogApi(request, env, url); }
+      catch { return blogJson({ error: "Blog service temporarily unavailable." }, 503); }
+    }
 
     // The country-router Worker receives this route before the Pages project.
     // Serve the counter here so /api/visitor-number is not sent to the static origin.
