@@ -1,7 +1,7 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-04T19:21:15.968597+00:00",
+  "fetched_at": "2026-12-05T02:00:21.776738+00:00",
   "updated_sections": [
     "penny"
   ],
@@ -126,20 +126,6 @@
         "url": "https://economictimes.indiatimes.com/markets/stocks/news/large-rate-hike-jitters-pull-down-markets-for-a-third-day/articleshow/136437072.cms",
         "source": "economictimes.indiatimes.com",
         "published": "20261204T023000Z",
-        "language": "English"
-      },
-      {
-        "title": "10 Worst Dow Jones Stocks to Buy Right Now",
-        "url": "https://www.insidermonkey.com/news/10-worst-dow-jones-stocks-to-buy-right-now-1873956/",
-        "source": "insidermonkey.com",
-        "published": "20261203T223000Z",
-        "language": "English"
-      },
-      {
-        "title": "Is Anthropic a Millionaire - Maker Stock at These Valuations ?",
-        "url": "https://www.fool.com/investing/2026/12/03/is-anthropic-a-millionaire-maker-stock-at-these-valuations/?source=iedfolrf0000001",
-        "source": "fool.com",
-        "published": "20261203T213000Z",
         "language": "English"
       }
     ],
