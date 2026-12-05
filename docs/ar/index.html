@@ -3055,6 +3055,14 @@ html body header.topbar #tf-visitor-counter-mobile {
   <p class="fr-welcome-tagline">Parce que l’avenir est clair.</p>
   <a class="tf-free-tools-cta" href="#market-terminal">Découvrir nos outils gratuits pour les traders <span aria-hidden="true">↗</span></a>
   <p>Actions, penny stocks et cryptomonnaies à surveiller.</p>
+  <section class="tf-global20-card tf-global20-rtl" aria-label="مثال تعليمي افتراضي بقيمة عشرين دولارًا">
+ <div class="tf-global20-top"><span class="tf-global20-dot"></span> ابدأ باختياراتنا المميزة</div>
+ <div class="tf-global20-amount"><span>$</span>20</div>
+ <div class="tf-global20-subtitle">مثال بسيط لفهم الفكرة</div>
+ <div class="tf-global20-example"><small>مثال افتراضي للأسهم</small><strong>40 <i>سهمًا</i></strong><span>بسعر 0.50 دولار للسهم</span></div>
+ <div class="tf-global20-note">مثال توضيحي افتراضي، وليس سعرًا مباشرًا أو توصية. لا يشمل الرسوم.</div>
+ <button type="button" class="tf-global20-button" onclick="document.getElementById('stockpilot-subscribe-btn')?.click()">اشترك مجانًا <span aria-hidden="true">←</span></button>
+</section>
 </section>
 <section class="tf-mobile-start" aria-labelledby="tf-mobile-start-title">
 <h2 id="tf-mobile-start-title">Que souhaitez-vous faire aujourd’hui ?</h2>
@@ -8692,6 +8700,35 @@ window.addEventListener('load',addMarketEdges,{once:true});
 })();
 </script>
 
+
+<style id="tf-global20-promo-v1-ar">
+.tf-global20-card{position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:stretch;gap:9px;width:min(100%,720px);box-sizing:border-box;overflow:hidden;margin:16px auto;padding:17px 20px;border:1px solid #285b77;border-top:4px solid #40d9c4;border-radius:15px;background:radial-gradient(ellipse at 88% 0%,rgba(38,201,190,.22),transparent 42%),linear-gradient(120deg,#071725 0%,#102d49 58%,#123c4a 100%);color:#f5fbff;box-shadow:0 10px 26px rgba(5,22,39,.16);text-align:center}
+.tf-global20-card:after{content:"";position:absolute;z-index:-1;width:180px;height:180px;right:-78px;top:36px;border:1px solid rgba(83,232,214,.22);border-radius:50%;box-shadow:0 0 0 18px rgba(83,232,214,.035),0 0 0 38px rgba(83,232,214,.025);animation:tfGlobal20Orbit 8s ease-in-out infinite alternate}
+.tf-global20-top{display:flex;justify-content:center;align-items:center;gap:8px;color:#a8e9e2;font-size:10px;font-weight:950;letter-spacing:.12em}
+.tf-global20-dot{width:7px;height:7px;flex:0 0 7px;border-radius:50%;background:#48e1c7;box-shadow:0 0 0 4px rgba(72,225,199,.13);animation:tfGlobal20Pulse 1.8s ease-in-out infinite}
+.tf-global20-amount{display:flex;justify-content:center;align-items:flex-start;gap:2px;color:#fff;font-size:clamp(66px,8vw,88px);font-weight:1000;line-height:.92;letter-spacing:-.075em;text-shadow:0 0 28px rgba(65,220,205,.3);font-variant-numeric:tabular-nums}
+.tf-global20-amount>span{padding-top:8px;color:#57e0cf;font-size:.43em;letter-spacing:-.04em}
+.tf-global20-subtitle{color:#c4d9e9;font-size:10px;font-weight:900;letter-spacing:.1em}
+.tf-global20-example{display:flex;flex-direction:column;align-items:center;gap:3px;margin:0 auto;padding:10px 20px;min-width:min(270px,100%);box-sizing:border-box;border:1px solid rgba(130,207,224,.24);border-radius:10px;background:rgba(255,255,255,.055)}
+.tf-global20-example small{color:#a9c8dc;font-size:9px;font-weight:900;letter-spacing:.08em}
+.tf-global20-example strong{color:#fff;font-size:30px;font-weight:950;line-height:1.05}
+.tf-global20-example i{color:#55dfcb;font-size:11px;font-style:normal;letter-spacing:.08em}
+.tf-global20-example>span{color:#d0e1ed;font-size:11px}
+.tf-global20-note{color:#b7c9d8;font-size:9px;line-height:1.45}
+.tf-global20-button{align-self:center;display:flex;align-items:center;justify-content:center;gap:9px;min-height:39px;max-width:100%;padding:9px 18px;border:1px solid #5de5d2;border-radius:9px;background:linear-gradient(100deg,#0caa9b,#197f9a);color:#fff;font-size:11px;font-weight:950;letter-spacing:.04em;cursor:pointer;box-shadow:0 5px 15px rgba(8,174,159,.2);transition:transform .2s,filter .2s}
+.tf-global20-button:hover{transform:translateY(-2px);filter:brightness(1.12)}
+.tf-global20-button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.tf-global20-rtl{direction:rtl;text-align:center}
+.tf-global20-rtl .tf-global20-top{letter-spacing:0}
+.tf-global20-rtl .tf-global20-subtitle{letter-spacing:0}
+.tf-global20-rtl .tf-global20-example small{letter-spacing:0}
+@media(max-width:760px){.tf-global20-card{width:calc(100% - 20px);margin:12px auto;padding:15px 12px}.tf-global20-amount{font-size:74px}.tf-global20-example{width:100%;min-width:0}}
+@media(prefers-reduced-motion:reduce){.tf-global20-card:after,.tf-global20-dot{animation:none!important}}
+@keyframes tfGlobal20Pulse{0%,100%{opacity:1;box-shadow:0 0 0 4px rgba(72,225,199,.13)}50%{opacity:.55;box-shadow:0 0 0 7px rgba(72,225,199,.04)}}
+@keyframes tfGlobal20Orbit{from{transform:translateY(-4px) rotate(-8deg)}to{transform:translateY(10px) rotate(8deg)}}
+@media(min-width:851px){#live-trading-desk .trading-desk-header .tf-global20-de{flex:0 1 360px;width:min(360px,40%);margin:0 0 0 auto}}
+@media(max-width:850px){#live-trading-desk .trading-desk-header .tf-global20-de{width:100%;max-width:620px;margin:12px 0 0}}
+</style>
 </body>
 </html>
 
