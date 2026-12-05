@@ -3277,6 +3277,61 @@ html body header.topbar #tf-visitor-counter-mobile {
     <h1 id="fr-welcome-title">Bienvenue chez Technofront</h1>
     <p class="tf-fr-tagline">Parce que l’avenir est clair.</p>
     <p class="tf-fr-intro">Recherche sur les marchés canadien et américain · Actions, penny stocks et cryptomonnaies · Données de marché et ressources éducatives</p>
+    <style id="tf-fr-mini-promo-style">
+      .tf-fr-mini-promo{box-sizing:border-box;width:min(100%,330px);margin:9px 0 8px;padding:9px 10px;border:1px solid rgba(0,190,230,.7);border-radius:10px;background:radial-gradient(circle at 8% 0%,rgba(0,185,230,.2),transparent 52%),linear-gradient(120deg,#071522,#122238);color:#fff;font-family:Arial,sans-serif;box-shadow:0 0 13px rgba(0,180,230,.13)}
+      .tf-fr-mini-promo *{box-sizing:border-box}
+      .tf-fr-mini-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;align-items:center}
+      .tf-fr-mini-title{font-size:9px;font-weight:900;line-height:1.25;letter-spacing:.45px;color:#9ceeff}
+      .tf-fr-mini-money{display:block;margin-top:1px;padding-right:3px;white-space:nowrap;font-size:48px;line-height:1.02;font-weight:1000;letter-spacing:-3px;background:linear-gradient(140deg,#fff 8%,#8af1ff 45%,#00aaff 85%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 7px rgba(0,195,255,.55))}
+      .tf-fr-mini-result{min-width:0;padding-left:9px;border-left:1px solid rgba(130,220,255,.28)}
+      .tf-fr-mini-price{font-size:9px;font-weight:800;color:#a9c4d5}
+      .tf-fr-mini-shares{margin-top:1px;color:#66ffda;font-size:28px;line-height:1.08;font-weight:1000;white-space:nowrap}
+      .tf-fr-mini-shares small{font-size:9px;letter-spacing:.5px}
+      .tf-fr-mini-own{margin-top:2px;color:#fff;font-size:9px;font-weight:700}
+      .tf-fr-mini-brokers-label{margin-top:7px;color:#a9c4d5;font-size:8px;font-weight:900;letter-spacing:.8px}
+      .tf-fr-mini-brokers{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
+      .tf-fr-mini-brokers span{padding:4px 6px;border-radius:4px;background:rgba(255,255,255,.09);font-size:9px;font-weight:900;white-space:nowrap}
+      .tf-fr-mini-ib{color:#ff9a83}.tf-fr-mini-moo{color:#ff8888}.tf-fr-mini-q{color:#85e9ba}
+      .tf-fr-mini-subscribe{display:block;width:100%;margin-top:7px;padding:7px 8px;border:0;border-radius:6px;background:linear-gradient(90deg,#00d8b5,#00a9ec);color:#06151d;font-size:10px;font-weight:900;letter-spacing:.5px;cursor:pointer;box-shadow:0 0 10px rgba(0,220,190,.25)}
+      .tf-fr-mini-subscribe:hover{filter:brightness(1.1)}
+      .tf-fr-mini-note{margin-top:5px;color:#91a8b8;font-size:7px;line-height:1.3}
+      @media(prefers-reduced-motion:no-preference){.tf-fr-mini-money{animation:tfFrMoneyGlow 2.8s ease-in-out infinite alternate}}
+      @keyframes tfFrMoneyGlow{from{filter:drop-shadow(0 0 5px rgba(0,195,255,.35))}to{filter:drop-shadow(0 0 13px rgba(0,220,255,.8))}}
+      @media(max-width:600px){.tf-fr-mini-promo{max-width:100%}.tf-fr-mini-money{font-size:clamp(42px,13vw,48px)}}
+    </style>
+    <div class="tf-fr-mini-promo" aria-label="Promotion éducative des sélections">
+      <div class="tf-fr-mini-top">
+        <div>
+          <div class="tf-fr-mini-title">COMMENCEZ AVEC NOS MEILLEURES SÉLECTIONS</div>
+          <div class="tf-fr-mini-money">$20</div>
+        </div>
+        <div class="tf-fr-mini-result">
+          <div class="tf-fr-mini-price">0,50 $ / ACTION</div>
+          <div class="tf-fr-mini-shares">40 <small>ACTIONS</small></div>
+          <div class="tf-fr-mini-own">Vous auriez 40 actions</div>
+        </div>
+      </div>
+      <div class="tf-fr-mini-brokers-label">COURTIERS DISPONIBLES</div>
+      <div class="tf-fr-mini-brokers" aria-label="Interactive Brokers, moomoo et Questrade">
+        <span class="tf-fr-mini-ib">IBKR</span>
+        <span class="tf-fr-mini-moo">moomoo</span>
+        <span class="tf-fr-mini-q">Questrade</span>
+      </div>
+      <button class="tf-fr-mini-subscribe" id="tfFrMiniSubscribe" type="button">🔔 S’ABONNER GRATUITEMENT</button>
+      <div class="tf-fr-mini-note">Exemple hypothétique avant frais. Ni cours en direct ni recommandation.</div>
+    </div>
+    <script id="tf-fr-mini-onesignal-bridge">
+      (function(){
+        var mini=document.getElementById('tfFrMiniSubscribe');
+        if(!mini||mini.dataset.onesignalBound==='1')return;
+        mini.dataset.onesignalBound='1';
+        mini.addEventListener('click',function(){
+          var existing=document.getElementById('stockpilot-subscribe-btn');
+          if(existing){existing.click();}
+          else{mini.textContent='ABONNEMENT INDISPONIBLE';mini.disabled=true;}
+        });
+      })();
+    </script>
     <a class="tf-fr-primary-link" href="#market-terminal">Découvrir le terminal des marchés <span aria-hidden="true">↗</span></a>
   </article>
 
