@@ -151,7 +151,7 @@ export default {
   else addBlogLink();
 })();
 </script>`;
-      html = html.replace(/<\\/head>/i, blogNavScript + "\\n</head>");
+      html = html.replace(/<\/head>/i, blogNavScript + "\n</head>");
     }
 
     // Add Statcounter to every HTML page served by this domain.
