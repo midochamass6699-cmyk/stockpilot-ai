@@ -398,7 +398,7 @@ referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
   else addBlogLink();
 })();
 </script>`;
-      html = html.replace(/<\\/head>/i, blogNavScript + "\\n</head>");
+      html = html.replace(/<\/head>/i, blogNavScript + "\n</head>");
     }
 
     const headers = new Headers(response.headers);
