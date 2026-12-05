@@ -133,6 +133,27 @@ export default {
       html = html.replace(/<\/head>/i, goldInputStyle + "\n</head>");
     }
 
+    // Add BLOG to the primary navigation on every language homepage.
+    // This is the active Wrangler Worker entrypoint for technofront.org.
+    if (!html.includes("tf-blog-nav-link-v1")) {
+      const blogNavScript = `<script id="tf-blog-nav-link-v1">
+(function(){
+  function addBlogLink(){
+    document.querySelectorAll(".navlinks").forEach(function(nav){
+      if(nav.querySelector('a[href="/blog/"]')) return;
+      var link=document.createElement("a");
+      link.href="/blog/";
+      link.textContent="BLOG";
+      nav.appendChild(link);
+    });
+  }
+  if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",addBlogLink,{once:true});
+  else addBlogLink();
+})();
+</script>`;
+      html = html.replace(/<\\/head>/i, blogNavScript + "\\n</head>");
+    }
+
     // Add Statcounter to every HTML page served by this domain.
     // Keep existing page-level copies, and avoid adding a duplicate tracker.
     if (!html.includes("sc_project=13368384")) {
