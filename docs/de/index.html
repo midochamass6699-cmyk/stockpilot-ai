@@ -4774,7 +4774,7 @@ function getStockInsight(s, penny) {
   return parts.join(' ');
 }
 
-function getCryptoInsight(c) + ' ' + getCryptoMomentumInsight(c) {
+function getCryptoInsight(c) {
   const symbol = String(c.symbol || '').toUpperCase();
   const name = insightText(c.name || symbol || 'This cryptocurrency');
   const volume = Number(c.total_volume);
@@ -7261,7 +7261,7 @@ function getStockInsight(s, penny) {
   return parts.join(' ');
 }
 
-function getCryptoInsight(c) + ' ' + getCryptoMomentumInsight(c) {
+function getCryptoInsight(c) {
   const symbol = String(c.symbol || '').toUpperCase();
   const name = insightText(c.name || symbol || 'This cryptocurrency');
   const volume = Number(c.total_volume);
