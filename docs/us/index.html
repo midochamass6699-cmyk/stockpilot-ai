@@ -8921,7 +8921,7 @@ header{margin-bottom:0!important}
 <script id="sp-stock-of-day-data">
 (function(){
  const host=document.getElementById('sp-stock-of-day');if(!host)return;
- const bell=document.getElementById('spDaySubscribeBell');if(bell)bell.addEventListener('click',function(){const subscribe=document.getElementById('stockpilot-subscribe-btn');if(subscribe){subscribe.click();}else{const target=document.getElementById('stockpilot-subscribe-status');if(target)target.scrollIntoView({behavior:'smooth',block:'center'});}});
+ const bell=document.getElementById('spDaySubscribeBell');if(bell)bell.addEventListener('click',function(){const subscribe=document.getElementById('stockpilot-subscribe-btn');if(subscribe){window.stockPilotSubscribe(bell);}else{const target=document.getElementById('stockpilot-subscribe-status');if(target)target.scrollIntoView({behavior:'smooth',block:'center'});}});
 
  const name=document.getElementById('spDayName'),ticker=document.getElementById('spDayTicker'),meta=document.getElementById('spDayMeta'),logo=document.getElementById('spDayLogo');
  const priceEl=document.getElementById('spDayPrice'),moveEl=document.getElementById('spDayMove'),volumeEl=document.getElementById('spDayVolume'),fiveEl=document.getElementById('spDayFiveDay'),relEl=document.getElementById('spDayRelVolume'),sourceEl=document.getElementById('spDaySource');
