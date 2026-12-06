@@ -6579,7 +6579,7 @@ body { overflow-x: hidden; }
  if(!document.querySelector('.tf-mobile-subscribe')){
    cta=document.createElement('button');cta.type='button';cta.className='tf-mobile-subscribe';
    cta.innerHTML="<span aria-hidden=\"true\">🔔</span> GET FREE UPDATES";
-   cta.addEventListener('click',function(){if(subscribe){subscribe.click();}else{const target=document.getElementById('stockpilot-alert-signup');if(target)target.scrollIntoView({behavior:'smooth',block:'center'});}});
+   cta.addEventListener('click',function(){if(subscribe){window.stockPilotSubscribe(bell);}else{const target=document.getElementById('stockpilot-alert-signup');if(target)target.scrollIntoView({behavior:'smooth',block:'center'});}});
  }
  function arrange(){
    if(mq.matches){
