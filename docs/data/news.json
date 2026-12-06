@@ -1,7 +1,7 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-06T00:43:34.650615+00:00",
+  "fetched_at": "2026-12-06T08:25:06.709087+00:00",
   "updated_sections": [
     "crypto"
   ],
@@ -110,16 +110,51 @@
     ],
     "crypto": [
       {
-        "title": "Big Short  Michael Burry echoes Warren Buffett amid Bitcoin crash",
-        "url": "https://www.aol.com/articles/big-short-michael-burry-echoes-180202000.html",
-        "source": "aol.com",
-        "published": "20261205T213000Z",
+        "title": "Bitcoin Miners Face Record Pressure as Revenue Falls Below $20",
+        "url": "https://www.newsbtc.com/bitcoin-mining/bitcoin-miners-hashprice-below-20/",
+        "source": "newsbtc.com",
+        "published": "20261206T073000Z",
+        "language": "English"
+      },
+      {
+        "title": "Will Bitcoin Bounce Back Next Week ? Fed Rate Decision , ETF Outflows and Quantum Fears Hold the Key After Crash",
+        "url": "https://www.ibtimes.com.au/bitcoin-price-outlook-fed-etf-outflows-quantum-fears-1879857",
+        "source": "ibtimes.com.au",
+        "published": "20261206T041500Z",
         "language": "English"
       },
       {
         "title": "Sun calls for Trump - linked token delisting",
-        "url": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?t=Justin%20Sun%20calls%20for%20Trump%20family-linked%20WLFI%20token%20to%20be%20delisted&fnp_t=1796504236.cdddc96ac27db122",
+        "url": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?t=Justin%20Sun%20calls%20for%20Trump%20family-linked%20WLFI%20token%20to%20be%20delisted&fnp_t=1796526008.598cb3e4ad50889d",
         "source": "cointelegraph.com",
+        "published": "20261206T041500Z",
+        "language": "English"
+      },
+      {
+        "title": "Trump Media Got a Margin Call On A $200 Million Loan As Bitcoin Cratered . Could These Bitcoin Treasury Companies Be Next ?",
+        "url": "https://247wallst.com/investing/2026/12/05/trump-media-got-a-margin-call-on-a-200-million-loan-as-bitcoin-cratered-could-these-bitcoin-treasury-companies-be-next/",
+        "source": "247wallst.com",
+        "published": "20261206T041500Z",
+        "language": "English"
+      },
+      {
+        "title": "GitHub - EspressoSystems / PQSB",
+        "url": "https://github.com/EspressoSystems/PQSB",
+        "source": "github.com",
+        "published": "20261206T041500Z",
+        "language": "English"
+      },
+      {
+        "title": "Secret Elliptic Curveballs",
+        "url": "https://www.netmeister.org/blog/curveballs.html",
+        "source": "netmeister.org",
+        "published": "20261206T041500Z",
+        "language": "English"
+      },
+      {
+        "title": "Big Short  Michael Burry echoes Warren Buffett amid Bitcoin crash",
+        "url": "https://www.aol.com/articles/big-short-michael-burry-echoes-180202000.html",
+        "source": "aol.com",
         "published": "20261205T213000Z",
         "language": "English"
       },
@@ -155,34 +190,6 @@
         "title": "Man charged in crypto theft in Coinbase fraud",
         "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud",
         "source": "cointelegraph.com",
-        "published": "20261205T123000Z",
-        "language": "English"
-      },
-      {
-        "title": "Ultimate Guide _ OKX Account Locked _ Step - by - Step Unlock & Avoid Pitfalls , Bind Referral Code for Mystery Boxes ( Referral Code _ 55109973 ) stery Boxes ( Referral Code _ 55109973 ) - 链思路",
-        "url": "http://blog.udn.com/b5d78074/193242872",
-        "source": "blog.udn.com",
-        "published": "20261205T123000Z",
-        "language": "English"
-      },
-      {
-        "title": "Live Game Show Community Jackpots : EV & Pacing Guide",
-        "url": "https://diarioelprogreso.net/live-game-show-community-jackpots-ev-pacing/",
-        "source": "diarioelprogreso.net",
-        "published": "20261205T123000Z",
-        "language": "English"
-      },
-      {
-        "title": "US Embassy lauds Kenyan DCI after five arrests in KSh 234 . 4 million student ‑ aid fraud",
-        "url": "https://kenya-today.com/report-us-embassy-lauds-kenyan-dci-after-five-arrests-in-ksh-2344-million-studentaid-fraud-38392/",
-        "source": "kenya-today.com",
-        "published": "20261205T123000Z",
-        "language": "English"
-      },
-      {
-        "title": "Coinhubtion . com Scam How I Lost My Money To A Romance Scam And Got It All Back - G _ 105603777456747958 的部落格",
-        "url": "http://blog.udn.com/G_105603777456747958/193242875",
-        "source": "blog.udn.com",
         "published": "20261205T123000Z",
         "language": "English"
       }
