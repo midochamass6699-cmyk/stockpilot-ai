@@ -5806,7 +5806,7 @@ function getStockInsight(s,penny){
  if(cautions.length)signals.push('Risk context: '+cautions.join('; ')+'.');
  return company+' appears in the current research screen because its available market signals'+(f&&s.score_basis==='SEC fundamentals + market data'?' and SEC filing indicators':'')+' stood out. '+signals.join(' ')+' These observations describe the available data, not company quality or future performance.';
 }
-function getCryptoInsight(c,index){
+function getCryptoInsight(c,index) + ' ' + getCryptoMomentumInsight(c){
  const name=insightText(c.name||c.symbol||'This cryptocurrency'),symbol=String(c.symbol||'').toUpperCase(),facts=[];
  const volume=Number(c.total_volume),change=Number(c.price_change_percentage_24h),cap=Number(c.market_cap),rank=Number(c.market_cap_rank),fdv=Number(c.fully_diluted_valuation);
  if(volume>0)facts.push('24-hour volume US$'+volume.toLocaleString('en-US',{maximumFractionDigits:0})+' (rank #'+(index+1)+' in this displayed group)');
@@ -5820,6 +5820,44 @@ function getCryptoInsight(c,index){
 }
 
 /* CRYPTO CARD */
+function cryptoMomentumScore(coin) {
+  const daily = Number(coin.price_change_percentage_24h);
+  const weekly = Number(coin.price_change_percentage_7d_in_currency ?? coin.price_change_percentage_7d);
+  const volume = Number(coin.total_volume);
+  const cap = Number(coin.market_cap);
+  const clampScore = value => Math.max(0, Math.min(100, value));
+  const dailyScore = Number.isFinite(daily) ? clampScore(50 + daily * 2.5) : 50;
+  const weeklyScore = Number.isFinite(weekly) ? clampScore(50 + weekly * 1.2) : 50;
+  const turnover = volume > 0 && cap > 0 ? volume / cap : 0;
+  const turnoverScore = clampScore(50 + 20 * Math.log2(Math.max(turnover, 0.001)));
+  const liquidityScore = clampScore(50 + 10 * Math.log10(Math.max(volume, 1) / 1000000));
+  return Number.isFinite(weekly)
+    ? dailyScore * 0.40 + weeklyScore * 0.35 + turnoverScore * 0.15 + liquidityScore * 0.10
+    : dailyScore * 0.65 + turnoverScore * 0.20 + liquidityScore * 0.15;
+}
+
+function getCryptoMomentumInsight(coin) {
+  const path = String(window.location.pathname || '').toLowerCase();
+  const lang = path.startsWith('/fr') ? 'fr' : path.startsWith('/es') ? 'es' : path.startsWith('/de') ? 'de' : path.startsWith('/ar') ? 'ar' : 'en';
+  const daily = Number(coin.price_change_percentage_24h);
+  const weekly = Number(coin.price_change_percentage_7d_in_currency ?? coin.price_change_percentage_7d);
+  const volume = Number(coin.total_volume);
+  const cap = Number(coin.market_cap);
+  const score = cryptoMomentumScore(coin);
+  const fmt = value => (value > 0 ? '+' : '') + value.toFixed(2) + '%';
+  const d = Number.isFinite(daily) ? fmt(daily) : 'n/a';
+  const w = Number.isFinite(weekly) ? fmt(weekly) : 'n/a';
+  const turnover = volume > 0 && cap > 0 ? (volume / cap * 100).toFixed(1) + '%' : 'n/a';
+  const copy = {
+    en: 'Momentum snapshot: 24-hour move ' + d + '; 7-day move ' + w + '; 24-hour turnover/market-cap ratio ' + turnover + '; momentum score ' + score.toFixed(1) + '/100. This describes recent activity, not a forecast.',
+    fr: 'Aperçu du momentum : variation sur 24 h ' + d + ; variation sur 7 jours ' + w + ; ratio volume 24 h/capitalisation ' + turnover + ; score de momentum ' + score.toFixed(1) + '/100. Il s’agit d’un instantané, pas d’une prévision.',
+    es: 'Resumen del impulso: variación en 24 h ' + d + '; variación en 7 días ' + w + '; relación entre volumen de 24 h y capitalización ' + turnover + '; puntuación de impulso ' + score.toFixed(1) + '/100. Describe actividad reciente, no es una previsión.',
+    de: 'Momentum-Überblick: Veränderung in 24 Stunden ' + d + '; Veränderung in 7 Tagen ' + w + '; Verhältnis von 24-Stunden-Volumen zur Marktkapitalisierung ' + turnover + '; Momentum-Wert ' + score.toFixed(1) + '/100. Dies beschreibt die jüngste Aktivität, nicht eine Prognose.',
+    ar: 'ملخص الزخم: التغير خلال 24 ساعة ' + d + '؛ التغير خلال 7 أيام ' + w + '؛ نسبة حجم التداول خلال 24 ساعة إلى القيمة السوقية ' + turnover + '؛ درجة الزخم ' + score.toFixed(1) + '/100. هذا وصف للنشاط الأخير وليس توقعًا.'
+  };
+  return copy[lang] || copy.en;
+}
+
 function renderCrypto(c,index) {
 
   const price = Number(c.current_price);
@@ -5862,7 +5900,7 @@ function renderCrypto(c,index) {
     <article id="sp-crypto-${String(c.id || c.symbol || index).toLowerCase().replace(/[^a-z0-9_-]/g, '-')}" class="stock-card crypto-card">
 
       <span class="crypto-rank">
-        #${index+1} BY 24H VOLUME
+        #${index+1} BY MOMENTUM SCORE
       </span>
 
       ${image}
@@ -5894,7 +5932,7 @@ function renderCrypto(c,index) {
 
       <section class="stock-insight" aria-label="Why this cryptocurrency is worth watching">
         <h4>Why it’s worth watching</h4>
-        <p class="stock-insight-copy">${esc(getCryptoInsight(c,index))}</p>
+        <p class="stock-insight-copy">${esc(getCryptoInsight(c,index) + ' ' + getCryptoMomentumInsight(c))}</p>
         <button type="button" class="stock-insight-toggle" aria-expanded="false" onclick="const p=this.previousElementSibling;const open=this.getAttribute('aria-expanded')!=='true';p.classList.toggle('is-expanded',open);this.setAttribute('aria-expanded',String(open));this.textContent=open?'Read less':'Read more';">Read more</button>
       </section>
 
@@ -5983,12 +6021,13 @@ async function loadCrypto() {
 
   const rankCoins = coins => coins
     .filter(qualityFilter)
-    .sort((a,b) => Number(b.total_volume) - Number(a.total_volume))
+    .filter(coin => cryptoMomentumScore(coin) > 50)
+    .sort((a,b) => cryptoMomentumScore(b) - cryptoMomentumScore(a))
     .slice(0,3);
 
   async function fromCoinGecko() {
     const response = await fetch(
-      'https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=volume_desc&per_page=50&page=1&sparkline=false',
+      'https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=volume_desc&per_page=50&page=1&sparkline=false&price_change_percentage=24h,7d',
       {cache:'no-store'}
     );
     if (!response.ok) throw new Error('CoinGecko HTTP ' + response.status);
@@ -6089,7 +6128,7 @@ async function loadCrypto() {
     window.dispatchEvent(new CustomEvent('stockpilot:crypto-updated',{detail:ranked}));
     updated.textContent =
       'Last updated: ' + new Date().toLocaleString() +
-      ' · Ranked by 24-hour USD trading volume · Source: ' + source;
+      ' · Ranked by short-term momentum and market activity · Source: ' + source;
   } catch(error) {
     cards.innerHTML =
       '<div class="empty">Live cryptocurrency data is temporarily unavailable. Please refresh later.</div>';
@@ -8830,7 +8869,7 @@ function getStockInsight(s,penny){
  if(cautions.length)signals.push('Risk context: '+cautions.join('; ')+'.');
  return company+' appears in the current research screen because its available market signals'+(f&&s.score_basis==='SEC fundamentals + market data'?' and SEC filing indicators':'')+' stood out. '+signals.join(' ')+' These observations describe the available data, not company quality or future performance.';
 }
-function getCryptoInsight(c,index){
+function getCryptoInsight(c,index) + ' ' + getCryptoMomentumInsight(c){
  const name=insightText(c.name||c.symbol||'This cryptocurrency'),symbol=String(c.symbol||'').toUpperCase(),facts=[];
  const volume=Number(c.total_volume),change=Number(c.price_change_percentage_24h),cap=Number(c.market_cap),rank=Number(c.market_cap_rank),fdv=Number(c.fully_diluted_valuation);
  if(volume>0)facts.push('24-hour volume US$'+volume.toLocaleString('en-US',{maximumFractionDigits:0})+' (rank #'+(index+1)+' in this displayed group)');
@@ -8886,7 +8925,7 @@ function renderCrypto(c,index) {
     <article class="stock-card crypto-card">
 
       <span class="crypto-rank">
-        #${index+1} BY 24H VOLUME
+        #${index+1} BY MOMENTUM SCORE
       </span>
 
       ${image}
@@ -8918,7 +8957,7 @@ function renderCrypto(c,index) {
 
       <section class="stock-insight" aria-label="Why this cryptocurrency is worth watching">
         <h4>Why it’s worth watching</h4>
-        <p class="stock-insight-copy">${esc(getCryptoInsight(c,index))}</p>
+        <p class="stock-insight-copy">${esc(getCryptoInsight(c,index) + ' ' + getCryptoMomentumInsight(c))}</p>
         <button type="button" class="stock-insight-toggle" aria-expanded="false" onclick="const p=this.previousElementSibling;const open=this.getAttribute('aria-expanded')!=='true';p.classList.toggle('is-expanded',open);this.setAttribute('aria-expanded',String(open));this.textContent=open?'Read less':'Read more';">Read more</button>
       </section>
 
@@ -8992,7 +9031,7 @@ async function loadCryptoLegacy() {
   try {
 
     const url =
-      'https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=volume_desc&per_page=3&page=1&sparkline=false';
+      'https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=volume_desc&per_page=50&page=1&sparkline=false&price_change_percentage=24h,7d';
 
     const response = await fetch(url, {
       cache:'no-store'
@@ -9026,10 +9065,8 @@ async function loadCryptoLegacy() {
         return !isKnownBadQuote && hasValidMarketCap && hasValidRank
           && hasSaneQuote && hasSaneVolume && hasSaneChange;
       })
-      .sort((a,b) =>
-        (Number(b.total_volume) || 0) -
-        (Number(a.total_volume) || 0)
-      )
+      .filter(coin => cryptoMomentumScore(coin) > 50)
+      .sort((a,b) => cryptoMomentumScore(b) - cryptoMomentumScore(a))
       .slice(0,3);
 
     if (!ranked.length) {
@@ -9045,7 +9082,7 @@ async function loadCryptoLegacy() {
 
     updated.textContent =
       'Last updated: ' + new Date().toLocaleString() +
-      ' · Ranked by 24-hour USD trading volume · Source: CoinGecko';
+      ' · Ranked by short-term momentum and market activity · Source: CoinGecko';
 
   } catch(error) {
 
