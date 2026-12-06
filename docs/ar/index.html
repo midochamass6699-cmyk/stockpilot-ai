@@ -4494,8 +4494,11 @@ function usdCadMarkup(amount, rate, maximumFractionDigits = 2) {
 
 /* CRYPTO CARD */
 function cryptoMomentumScore(coin) {
+  const symbol = String(coin.symbol || '').toUpperCase();
+  if (['USDT','USDC','DAI','FDUSD','USDE','USDS'].includes(symbol)) return 0;
   const daily = Number(coin.price_change_percentage_24h);
   const weekly = Number(coin.price_change_percentage_7d_in_currency ?? coin.price_change_percentage_7d);
+  if (!(Number.isFinite(daily) && daily > 0) && !(Number.isFinite(weekly) && weekly > 0)) return 0;
   const volume = Number(coin.total_volume);
   const cap = Number(coin.market_cap);
   const clampScore = value => Math.max(0, Math.min(100, value));
