@@ -5806,7 +5806,7 @@ function getStockInsight(s,penny){
  if(cautions.length)signals.push('Risk context: '+cautions.join('; ')+'.');
  return company+' appears in the current research screen because its available market signals'+(f&&s.score_basis==='SEC fundamentals + market data'?' and SEC filing indicators':'')+' stood out. '+signals.join(' ')+' These observations describe the available data, not company quality or future performance.';
 }
-function getCryptoInsight(c,index) + ' ' + getCryptoMomentumInsight(c){
+function getCryptoInsight(c,index){
  const name=insightText(c.name||c.symbol||'This cryptocurrency'),symbol=String(c.symbol||'').toUpperCase(),facts=[];
  const volume=Number(c.total_volume),change=Number(c.price_change_percentage_24h),cap=Number(c.market_cap),rank=Number(c.market_cap_rank),fdv=Number(c.fully_diluted_valuation);
  if(volume>0)facts.push('24-hour volume US$'+volume.toLocaleString('en-US',{maximumFractionDigits:0})+' (rank #'+(index+1)+' in this displayed group)');
@@ -5850,7 +5850,7 @@ function getCryptoMomentumInsight(coin) {
   const turnover = volume > 0 && cap > 0 ? (volume / cap * 100).toFixed(1) + '%' : 'n/a';
   const copy = {
     en: 'Momentum snapshot: 24-hour move ' + d + '; 7-day move ' + w + '; 24-hour turnover/market-cap ratio ' + turnover + '; momentum score ' + score.toFixed(1) + '/100. This describes recent activity, not a forecast.',
-    fr: 'Aperçu du momentum : variation sur 24 h ' + d + ; variation sur 7 jours ' + w + ; ratio volume 24 h/capitalisation ' + turnover + ; score de momentum ' + score.toFixed(1) + '/100. Il s’agit d’un instantané, pas d’une prévision.',
+    fr: 'Aperçu du momentum : variation sur 24 h ' + d + '; variation sur 7 jours ' + w + '; ratio volume 24 h/capitalisation ' + turnover + '; score de momentum ' + score.toFixed(1) + '/100. Il s’agit d’un instantané, pas d’une prévision.',
     es: 'Resumen del impulso: variación en 24 h ' + d + '; variación en 7 días ' + w + '; relación entre volumen de 24 h y capitalización ' + turnover + '; puntuación de impulso ' + score.toFixed(1) + '/100. Describe actividad reciente, no es una previsión.',
     de: 'Momentum-Überblick: Veränderung in 24 Stunden ' + d + '; Veränderung in 7 Tagen ' + w + '; Verhältnis von 24-Stunden-Volumen zur Marktkapitalisierung ' + turnover + '; Momentum-Wert ' + score.toFixed(1) + '/100. Dies beschreibt die jüngste Aktivität, nicht eine Prognose.',
     ar: 'ملخص الزخم: التغير خلال 24 ساعة ' + d + '؛ التغير خلال 7 أيام ' + w + '؛ نسبة حجم التداول خلال 24 ساعة إلى القيمة السوقية ' + turnover + '؛ درجة الزخم ' + score.toFixed(1) + '/100. هذا وصف للنشاط الأخير وليس توقعًا.'
@@ -8869,7 +8869,7 @@ function getStockInsight(s,penny){
  if(cautions.length)signals.push('Risk context: '+cautions.join('; ')+'.');
  return company+' appears in the current research screen because its available market signals'+(f&&s.score_basis==='SEC fundamentals + market data'?' and SEC filing indicators':'')+' stood out. '+signals.join(' ')+' These observations describe the available data, not company quality or future performance.';
 }
-function getCryptoInsight(c,index) + ' ' + getCryptoMomentumInsight(c){
+function getCryptoInsight(c,index){
  const name=insightText(c.name||c.symbol||'This cryptocurrency'),symbol=String(c.symbol||'').toUpperCase(),facts=[];
  const volume=Number(c.total_volume),change=Number(c.price_change_percentage_24h),cap=Number(c.market_cap),rank=Number(c.market_cap_rank),fdv=Number(c.fully_diluted_valuation);
  if(volume>0)facts.push('24-hour volume US$'+volume.toLocaleString('en-US',{maximumFractionDigits:0})+' (rank #'+(index+1)+' in this displayed group)');
