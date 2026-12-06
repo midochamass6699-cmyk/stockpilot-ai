@@ -605,7 +605,7 @@ def main():
         previous_output = {}
     previous_stock_of_day = previous_output.get("stock_of_day", {}) or {}
 
-    print("StockPilot Multi-Factor Research v5 — US + Canada candidate screeners")
+    print("StockPilot Short-Term Momentum v6 — US + Canada candidate screeners")
     universe, universe_errors, screeners_ok = build_universe()
     all_meta = universe.get("US", []) + universe.get("Canada", [])
     # Remove duplicate symbols while preserving first occurrence.
@@ -640,7 +640,7 @@ def main():
     for symbol, frame in histories.items():
         try:
             meta = meta_by_symbol[symbol]
-            results.append(analyze(meta, frame, fundamentals_by_symbol.get(symbol), penny=eligible({"price": float(frame["Close"].iloc[-1]), "average_dollar_volume_20d": float((frame["Close"].tail(20) * frame["Volume"].tail(20)).mean()), "average_volume_20d": float(frame["Volume"].tail(20).mean())}, True)))
+            results.append(analyze(meta, frame, fundamentals_by_symbol.get(symbol)))
         except Exception as exc:
             history_errors.append(f"{symbol}: analysis failed: {exc}")
 
