@@ -4958,7 +4958,7 @@ function getStockInsight(s,penny){
  if(s.average_dollar_volume_20d!==null&&s.average_dollar_volume_20d!==undefined&&Number.isFinite(liq)&&liq>0)activity.push('20-day average dollar volume is '+(s.currency==='CAD'?'CA$':'US$')+liq.toLocaleString('en-US',{maximumFractionDigits:0}));
  if(activity.length)signals.push('Trading activity and liquidity: '+activity.join('; ')+'.');
  const f=s.fundamentals&&s.fundamentals.metrics?s.fundamentals:null,m=f&&f.metrics?f.metrics:{};
- if(f&&s.score_basis==='SEC fundamentals + market data'){
+ if(f){
   const facts=[];
   if(f.fiscal_year)facts.push('fiscal year '+f.fiscal_year);
   if(f.revenue_growth_percent!==null&&f.revenue_growth_percent!==undefined&&Number.isFinite(Number(f.revenue_growth_percent)))facts.push('revenue growth '+pct(f.revenue_growth_percent));
@@ -7561,7 +7561,7 @@ function getStockInsight(s,penny){
  if(s.average_dollar_volume_20d!==null&&s.average_dollar_volume_20d!==undefined&&Number.isFinite(liq)&&liq>0)activity.push('20-day average dollar volume is '+(s.currency==='CAD'?'CA$':'US$')+liq.toLocaleString('en-US',{maximumFractionDigits:0}));
  if(activity.length)signals.push('Trading activity and liquidity: '+activity.join('; ')+'.');
  const f=s.fundamentals&&s.fundamentals.metrics?s.fundamentals:null,m=f&&f.metrics?f.metrics:{};
- if(f&&s.score_basis==='SEC fundamentals + market data'){
+ if(f){
   const facts=[];
   if(f.fiscal_year)facts.push('fiscal year '+f.fiscal_year);
   if(f.revenue_growth_percent!==null&&f.revenue_growth_percent!==undefined&&Number.isFinite(Number(f.revenue_growth_percent)))facts.push('revenue growth '+pct(f.revenue_growth_percent));
