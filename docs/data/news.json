@@ -1,7 +1,7 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-05T18:53:12.111424+00:00",
+  "fetched_at": "2026-12-06T00:43:34.650615+00:00",
   "updated_sections": [
     "crypto"
   ],
@@ -110,6 +110,48 @@
     ],
     "crypto": [
       {
+        "title": "Big Short  Michael Burry echoes Warren Buffett amid Bitcoin crash",
+        "url": "https://www.aol.com/articles/big-short-michael-burry-echoes-180202000.html",
+        "source": "aol.com",
+        "published": "20261205T213000Z",
+        "language": "English"
+      },
+      {
+        "title": "Sun calls for Trump - linked token delisting",
+        "url": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?t=Justin%20Sun%20calls%20for%20Trump%20family-linked%20WLFI%20token%20to%20be%20delisted&fnp_t=1796504236.cdddc96ac27db122",
+        "source": "cointelegraph.com",
+        "published": "20261205T213000Z",
+        "language": "English"
+      },
+      {
+        "title": "NYC subway beating victim Jie Cai Liang GoFundMe nears $2 million as Bill Ackman donates",
+        "url": "https://nypost.com/2026/12/05/world-news/nyc-subway-beating-victim-jie-cai-liangs-gofundme-nears-2-million-as-bill-ackman-donates/",
+        "source": "nypost.com",
+        "published": "20261205T213000Z",
+        "language": "English"
+      },
+      {
+        "title": "Mark Cuban Admits  I Was Wrong . It Never Happened  About One Potential Crypto Application , As Bitcoin Falls To Its Lowest Level Since 2024",
+        "url": "https://247wallst.com/investing/2026/12/05/mark-cuban-admits-i-was-wrong-it-never-happened-about-one-potential-crypto-application-as-bitcoin-falls-to-its-lowest-level-since-2024/",
+        "source": "247wallst.com",
+        "published": "20261205T123000Z",
+        "language": "English"
+      },
+      {
+        "title": "Weekend Reload and Tournament Combos : Stacked Value",
+        "url": "https://diarioelprogreso.net/weekend-reload-tournament-combo-promotions/",
+        "source": "diarioelprogreso.net",
+        "published": "20261205T123000Z",
+        "language": "English"
+      },
+      {
+        "title": "Trump officials cant seem to remember anything that matters - Las Vegas Sun News",
+        "url": "https://lasvegassun.com/news/2026/dec/05/trumps-officials-cant-seem-to-remember-anything-th/",
+        "source": "lasvegassun.com",
+        "published": "20261205T123000Z",
+        "language": "English"
+      },
+      {
         "title": "Man charged in crypto theft in Coinbase fraud",
         "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud",
         "source": "cointelegraph.com",
@@ -141,27 +183,6 @@
         "title": "Coinhubtion . com Scam How I Lost My Money To A Romance Scam And Got It All Back - G _ 105603777456747958 的部落格",
         "url": "http://blog.udn.com/G_105603777456747958/193242875",
         "source": "blog.udn.com",
-        "published": "20261205T123000Z",
-        "language": "English"
-      },
-      {
-        "title": "Mark Cuban Admits  I Was Wrong . It Never Happened  About One Potential Crypto Application , As Bitcoin Falls To Its Lowest Level Since 2024",
-        "url": "https://247wallst.com/investing/2026/12/05/mark-cuban-admits-i-was-wrong-it-never-happened-about-one-potential-crypto-application-as-bitcoin-falls-to-its-lowest-level-since-2024/",
-        "source": "247wallst.com",
-        "published": "20261205T123000Z",
-        "language": "English"
-      },
-      {
-        "title": "Weekend Reload and Tournament Combos : Stacked Value",
-        "url": "https://diarioelprogreso.net/weekend-reload-tournament-combo-promotions/",
-        "source": "diarioelprogreso.net",
-        "published": "20261205T123000Z",
-        "language": "English"
-      },
-      {
-        "title": "Trump officials cant seem to remember anything that matters - Las Vegas Sun News",
-        "url": "https://lasvegassun.com/news/2026/dec/05/trumps-officials-cant-seem-to-remember-anything-th/",
-        "source": "lasvegassun.com",
         "published": "20261205T123000Z",
         "language": "English"
       }
