@@ -5847,7 +5847,7 @@ body { overflow-x: hidden; }
 <button aria-label="Recevoir les mises à jour gratuites de StockPilot AI" id="sp-fr-subscribe-fab" title="Recevoir les mises à jour gratuites">🔔</button>
 
 <script id="sp-fr-subscribe-fab-script">
-(function(){const fab=document.getElementById('sp-fr-subscribe-fab');if(!fab)return;fab.addEventListener('click',function(){const main=document.getElementById('stockpilot-subscribe-btn');if(main){main.scrollIntoView({behavior:'smooth',block:'center'});main.click();}else{fab.title='Abonnement indisponible sur cette page';}});})();
+(function(){const fab=document.getElementById('sp-fr-subscribe-fab');if(!fab)return;fab.addEventListener('click',function(){const main=document.getElementById('stockpilot-subscribe-btn');if(main){window.stockPilotSubscribe(fab);}else{fab.title='Abonnement indisponible sur cette page';}});})();
 </script>
 
 <style id="technofront-mobile-home-order">
@@ -7811,7 +7811,7 @@ body { overflow-x: hidden; }
 <button aria-label="Recevoir les mises à jour gratuites de StockPilot AI" id="sp-fr-subscribe-fab" title="Recevoir les mises à jour gratuites">🔔</button>
 
 <script id="sp-fr-subscribe-fab-script">
-(function(){const fab=document.getElementById('sp-fr-subscribe-fab');if(!fab)return;fab.addEventListener('click',function(){const main=document.getElementById('stockpilot-subscribe-btn');if(main){main.scrollIntoView({behavior:'smooth',block:'center'});main.click();}else{fab.title='Abonnement indisponible sur cette page';}});})();
+(function(){const fab=document.getElementById('sp-fr-subscribe-fab');if(!fab)return;fab.addEventListener('click',function(){const main=document.getElementById('stockpilot-subscribe-btn');if(main){window.stockPilotSubscribe(fab);}else{fab.title='Abonnement indisponible sur cette page';}});})();
 </script>
 
 <script id="technofront-mobile-welcome-order">
