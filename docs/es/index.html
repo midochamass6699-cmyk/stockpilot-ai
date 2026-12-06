@@ -2492,7 +2492,7 @@ html body header.topbar #tf-visitor-counter-mobile {
  <div class="tf-global20-subtitle">UN EJEMPLO SENCILLO. UNA IDEA MÁS CLARA.</div>
  <div class="tf-global20-example"><small>EJEMPLO HIPOTÉTICO DE ACCIONES</small><strong>40 <i>ACCIONES</i></strong><span>a $0.50 por acción</span></div>
  <div class="tf-global20-note">Ejemplo ilustrativo; no es una cotización en vivo ni una recomendación. No incluye comisiones.</div>
- <button type="button" class="tf-global20-button" onclick="document.getElementById('stockpilot-subscribe-btn')?.click()">SUSCRÍBETE GRATIS <span aria-hidden="true">→</span></button>
+ <button type="button" class="tf-global20-button" onclick="window.stockPilotSubscribe?.(this)">SUSCRÍBETE GRATIS <span aria-hidden="true">→</span></button>
 </section>
 <section class="tf-mobile-start" aria-labelledby="tf-mobile-start-title">
 <h2 id="tf-mobile-start-title">¿Qué te gustaría hacer hoy?</h2>
@@ -4645,10 +4645,15 @@ html body .topbar .nav-toggle span {background:#18334d !important;}
   }
 
   // Attach the click handler immediately, so the button always gives feedback.
-  button.addEventListener("click", async function () {
+  // Expose a direct, trusted-click entry point for every visible subscribe button.
+  // Calling optIn() directly from the user's click preserves the browser's user-gesture permission.
+  window.stockPilotSubscribe = async function (trigger) {
     if (clickInProgress) return;
+    const originalLabel = trigger.dataset.originalLabel || trigger.textContent.trim();
+    trigger.dataset.originalLabel = originalLabel;
 
     if (!oneSignalClient) {
+      trigger.textContent = initFailed ? "SERVICE UNAVAILABLE" : "CONNECTING...";
       show(initFailed
         ? "The notification service could not start. Refresh the page and try again."
         : "The notification service is still connecting. Please try again in a moment.");
@@ -4656,42 +4661,52 @@ html body .topbar .nav-toggle span {background:#18334d !important;}
     }
 
     if (!oneSignalClient.Notifications.isPushSupported()) {
+      trigger.textContent = "NOT SUPPORTED";
       show("Push notifications are not supported by this browser or device.");
       return;
     }
 
     if (oneSignalClient.Notifications.permissionNative === "denied") {
+      trigger.textContent = "ALLOW IN SETTINGS";
       show("Notifications are blocked. Open your browser's site settings for technofront.org and allow notifications.");
       return;
     }
 
     clickInProgress = true;
-    button.disabled = true;
-    button.textContent = "CONNECTING...";
-    show("Requesting notification permission...");
+    trigger.disabled = true;
+    trigger.textContent = "CONNECTING...";
 
     try {
-      // optIn() prompts for permission when needed and subscribes this browser.
+      // This call is made directly from the real button click, not a synthetic .click().
+      show("Requesting notification permission...");
       await oneSignalClient.User.PushSubscription.optIn();
-      updateSubscribeButton();
 
-      if (oneSignalClient.User.PushSubscription.optedIn !== true) {
-        button.disabled = false;
-        button.textContent = "🔔 RECIBIR ACTUALIZACIONES GRATIS";
+      if (oneSignalClient.User.PushSubscription.optedIn === true) {
+        trigger.textContent = "✓ SUBSCRIBED";
+        updateSubscribeButton();
+      } else {
+        trigger.textContent = "TRY AGAIN";
         show("Subscription not completed. If your browser asked for permission, choose Allow. If no prompt appeared, check browser settings.");
       }
     } catch (error) {
       console.error("StockPilot OneSignal subscription error:", error);
-      button.disabled = false;
-      button.textContent = "🔔 RECIBIR ACTUALIZACIONES GRATIS";
+      trigger.textContent = "TRY AGAIN";
       show("We couldn't complete the subscription. Check browser notification permissions and try again.");
     } finally {
       clickInProgress = false;
       if (oneSignalClient.User.PushSubscription.optedIn !== true) {
-        button.disabled = false;
-        button.textContent = "🔔 RECIBIR ACTUALIZACIONES GRATIS";
+        trigger.disabled = false;
+        window.setTimeout(function () {
+          if (trigger.isConnected && trigger.textContent !== "✓ SUBSCRIBED") {
+            trigger.textContent = originalLabel;
+          }
+        }, 2600);
       }
     }
+  };
+
+  button.addEventListener("click", function () {
+    window.stockPilotSubscribe(button);
   });
 
   window.OneSignalDeferred = window.OneSignalDeferred || [];
