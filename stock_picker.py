@@ -470,20 +470,21 @@ def score_momentum(frame):
     avg_dollar_volume20 = sum(closes[i] * volumes[i] for i in range(len(closes) - 20, len(closes))) / 20
     daily_returns = [pct_change(closes[i], closes[i - 1]) for i in range(len(closes) - 20, len(closes))]
     volatility20 = pstdev(daily_returns) if daily_returns else 0.0
-    # Trend-quality and trading-conditions score. Absolute price spikes no
-    # longer dominate: trend alignment and sustained returns matter more.
+    # Short-term momentum score: prioritize positive price movement and
+    # unusual participation while retaining liquidity and volatility checks.
     trend_alignment = (50 if last > ma20 else 0) + (50 if ma20 > ma50 else 0)
     score_trend = clamp(trend_alignment)
-    score_50d = clamp(50 + ret50 * 1.2)
-    score_20d = clamp(50 + ret20 * 1.6)
-    score_5d = clamp(50 + ret5 * 1.5)
-    score_relative_volume = clamp(50 + 20 * math.log2(max(volume_ratio, 0.01)))
+    score_daily_move = clamp(50 + daily_change * 5.0)
+    score_5d = clamp(50 + ret5 * 2.5)
+    score_20d = clamp(50 + ret20 * 1.0)
+    score_relative_volume = clamp(50 + 25 * math.log2(max(volume_ratio, 0.01)))
     score_liquidity = clamp(50 + 10 * math.log10(max(avg_dollar_volume20, 1.0) / 1_000_000))
-    volatility_penalty = min(12.0, max(0.0, volatility20 - 4.0) * 0.8)
+    volatility_penalty = min(10.0, max(0.0, volatility20 - 5.0) * 0.7)
     technical = clamp(
-        score_trend * .25 + score_50d * .20 + score_20d * .20
-        + score_5d * .10 + score_relative_volume * .10
-        + score_liquidity * .15 - volatility_penalty
+        score_relative_volume * .30 + score_daily_move * .25
+        + score_5d * .25 + score_20d * .10
+        + score_trend * .05 + score_liquidity * .05
+        - volatility_penalty
     )
     return {
         "score_technical": round(technical, 1),
@@ -510,21 +511,17 @@ def score_momentum(frame):
 def analyze(meta, frame, fundamentals=None, penny=False):
     m = score_momentum(frame)
     fundamental_score, fundamental_coverage, fundamental_risks = score_fundamentals(fundamentals)
-    # Use filings when an exact SEC registrant match exists. Canadian issuers
-    # without SEC filings remain technical-only; never infer or fabricate facts.
-    if fundamental_score is not None:
-        fundamental_weight = 0.30 if penny else 0.60
-        m["score"] = round(m["score_technical"] * (1 - fundamental_weight) + fundamental_score * fundamental_weight, 1)
-        m["score_basis"] = "SEC fundamentals + market data"
-        m["score_fundamental"] = fundamental_score
-        m["fundamental_coverage"] = fundamental_coverage
-        m["fundamental_confidence"] = "higher" if len(fundamental_coverage) >= 6 else "moderate"
-    else:
-        m["score"] = m["score_technical"]
-        m["score_basis"] = "market data only — SEC fundamentals unavailable or insufficient"
-        m["score_fundamental"] = None
-        m["fundamental_coverage"] = fundamental_coverage
-        m["fundamental_confidence"] = "not rated"
+    # Rank picks on current market momentum only. Exact SEC filings remain
+    # available as separate company-research context and never override the
+    # short-term price/volume ranking.
+    m["score"] = m["score_technical"]
+    m["score_basis"] = "short-term market momentum; SEC fundamentals displayed separately"
+    m["score_fundamental"] = fundamental_score
+    m["fundamental_coverage"] = fundamental_coverage
+    m["fundamental_confidence"] = (
+        "higher" if fundamental_score is not None and len(fundamental_coverage) >= 6
+        else ("moderate" if fundamental_score is not None else "not rated")
+    )
     # Keep the latest 63 daily adjusted closes (approximately three trading months)
     # for compact, data-backed sparklines on the homepage stock cards.
     chart_frame = frame.dropna(subset=["Close"]).tail(63)
@@ -533,9 +530,13 @@ def analyze(meta, frame, fundamentals=None, penny=False):
         for date, close in zip(chart_frame.index, chart_frame["Close"].tolist())
     ]
     reasons = []
-    reasons.append(f"daily price move {m['change_percent']:+.2f}%")
+    reasons.append(
+        f"short-term momentum: 1-day {m['change_percent']:+.2f}%, "
+        f"5-day {m['return_5d']:+.1f}%, 20-day {m['return_20d']:+.1f}%"
+    )
     reasons.append(f"relative volume {m['volume_ratio']:.1f}x its 20-day average")
-    reasons.append(f"5-day move {m['return_5d']:+.1f}%")
+    reasons.append(f"trend: {'above' if m['above_20day_average'] else 'below'} 20-day average and "
+                   f"{'above' if m['above_50day_average'] else 'below'} 50-day average")
     if m["average_dollar_volume_20d"] > 0:
         reasons.append(f"20-day average dollar volume ${m['average_dollar_volume_20d']:,.0f}")
     risks = list(fundamental_risks)
@@ -566,8 +567,10 @@ def analyze(meta, frame, fundamentals=None, penny=False):
 
 
 def eligible(stock, penny=False):
-    # Keep the list liquid enough to be useful, but do not require positive
-    # momentum: active gainers AND decliners can qualify for a market-activity screen.
+    # Require positive five-session momentum: the watchlist is designed to
+    # surface active upward movers, not merely the most heavily traded decliners.
+    if stock["return_5d"] <= 0:
+        return False
     if penny:
         return (PENNY_MIN_PRICE <= stock["price"] <= PENNY_MAX_PRICE
                 and stock["average_dollar_volume_20d"] >= PENNY_MIN_AVG_DOLLAR_VOLUME
@@ -745,15 +748,14 @@ def main():
             "other issuers are explicitly marked market-data-only. Prices use local trading currencies."
         ),
         "strategy": (
-            "Multi-factor score 0–100. Technical score: 25% trend alignment, 20% 50-day return, "
-            "20% 20-day return, 10% 5-day return, 10% relative volume, and 15% liquidity, less a "
-            "volatility penalty. Where exact SEC annual fundamentals are available, the main-stock "
-            "score blends 60% filing-based financial health/growth/profitability with 40% technical "
-            "conditions; penny stocks blend 30% fundamentals with 70% technical conditions. "
-            "Without SEC fundamentals, the score is technical-only and is explicitly labelled. "
-            "Main stocks require 20-day average dollar volume of at least $1 million; penny stocks "
-            "must be $0.05–$10 with at least $100,000 average daily dollar volume. Stock of the Day "
-            "is selected independently for each market from that market's highest-ranked eligible "
+            "Short-term momentum score 0–100: 30% relative volume, 25% daily price move, "
+            "25% five-session return, 10% 20-session return, 5% trend alignment and 5% average "
+            "dollar liquidity, less a capped penalty for unusually high volatility. Picks must "
+            "have positive five-session momentum. Exact SEC fundamentals remain available as "
+            "separate research context and do not override the momentum ranking. Main stocks "
+            "require 20-day average dollar volume of at least $1 million; penny stocks must be "
+            "$0.05–$10 with at least $100,000 average daily dollar volume. Stock of the Day is "
+            "selected independently for each market from that market's highest-ranked eligible "
             "main stock, with a clearly labelled penny-stock fallback only if necessary."
         ),
         "universe": {
