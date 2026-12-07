@@ -1,8 +1,10 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-06T17:22:54.030572+00:00",
-  "updated_sections": [],
+  "fetched_at": "2026-12-07T04:28:35.969333+00:00",
+  "updated_sections": [
+    "crypto"
+  ],
   "sections": {
     "markets": [
       {
@@ -108,87 +110,24 @@
     ],
     "crypto": [
       {
+        "title": "Bitcoin rebounds after testing $40K",
+        "url": "https://seekingalpha.com/news/4679782-bitcoin-rebounds-after-testing-40k",
+        "source": "seekingalpha.com",
+        "published": "20261206T160000Z",
+        "language": "English"
+      },
+      {
+        "title": "Crypto Rebels",
+        "url": "https://www.wired.com/1993/02/crypto-rebels/",
+        "source": "wired.com",
+        "published": "20261206T160000Z",
+        "language": "English"
+      },
+      {
         "title": "Bitcoin Miners Face Record Pressure as Revenue Falls Below $20",
         "url": "https://www.newsbtc.com/bitcoin-mining/bitcoin-miners-hashprice-below-20/",
         "source": "newsbtc.com",
         "published": "20261206T073000Z",
-        "language": "English"
-      },
-      {
-        "title": "Will Bitcoin Bounce Back Next Week ? Fed Rate Decision , ETF Outflows and Quantum Fears Hold the Key After Crash",
-        "url": "https://www.ibtimes.com.au/bitcoin-price-outlook-fed-etf-outflows-quantum-fears-1879857",
-        "source": "ibtimes.com.au",
-        "published": "20261206T041500Z",
-        "language": "English"
-      },
-      {
-        "title": "Sun calls for Trump - linked token delisting",
-        "url": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?t=Justin%20Sun%20calls%20for%20Trump%20family-linked%20WLFI%20token%20to%20be%20delisted&fnp_t=1796526008.598cb3e4ad50889d",
-        "source": "cointelegraph.com",
-        "published": "20261206T041500Z",
-        "language": "English"
-      },
-      {
-        "title": "Trump Media Got a Margin Call On A $200 Million Loan As Bitcoin Cratered . Could These Bitcoin Treasury Companies Be Next ?",
-        "url": "https://247wallst.com/investing/2026/12/05/trump-media-got-a-margin-call-on-a-200-million-loan-as-bitcoin-cratered-could-these-bitcoin-treasury-companies-be-next/",
-        "source": "247wallst.com",
-        "published": "20261206T041500Z",
-        "language": "English"
-      },
-      {
-        "title": "GitHub - EspressoSystems / PQSB",
-        "url": "https://github.com/EspressoSystems/PQSB",
-        "source": "github.com",
-        "published": "20261206T041500Z",
-        "language": "English"
-      },
-      {
-        "title": "Secret Elliptic Curveballs",
-        "url": "https://www.netmeister.org/blog/curveballs.html",
-        "source": "netmeister.org",
-        "published": "20261206T041500Z",
-        "language": "English"
-      },
-      {
-        "title": "Big Short  Michael Burry echoes Warren Buffett amid Bitcoin crash",
-        "url": "https://www.aol.com/articles/big-short-michael-burry-echoes-180202000.html",
-        "source": "aol.com",
-        "published": "20261205T213000Z",
-        "language": "English"
-      },
-      {
-        "title": "NYC subway beating victim Jie Cai Liang GoFundMe nears $2 million as Bill Ackman donates",
-        "url": "https://nypost.com/2026/12/05/world-news/nyc-subway-beating-victim-jie-cai-liangs-gofundme-nears-2-million-as-bill-ackman-donates/",
-        "source": "nypost.com",
-        "published": "20261205T213000Z",
-        "language": "English"
-      },
-      {
-        "title": "Mark Cuban Admits  I Was Wrong . It Never Happened  About One Potential Crypto Application , As Bitcoin Falls To Its Lowest Level Since 2024",
-        "url": "https://247wallst.com/investing/2026/12/05/mark-cuban-admits-i-was-wrong-it-never-happened-about-one-potential-crypto-application-as-bitcoin-falls-to-its-lowest-level-since-2024/",
-        "source": "247wallst.com",
-        "published": "20261205T123000Z",
-        "language": "English"
-      },
-      {
-        "title": "Weekend Reload and Tournament Combos : Stacked Value",
-        "url": "https://diarioelprogreso.net/weekend-reload-tournament-combo-promotions/",
-        "source": "diarioelprogreso.net",
-        "published": "20261205T123000Z",
-        "language": "English"
-      },
-      {
-        "title": "Trump officials cant seem to remember anything that matters - Las Vegas Sun News",
-        "url": "https://lasvegassun.com/news/2026/dec/05/trumps-officials-cant-seem-to-remember-anything-th/",
-        "source": "lasvegassun.com",
-        "published": "20261205T123000Z",
-        "language": "English"
-      },
-      {
-        "title": "Man charged in crypto theft in Coinbase fraud",
-        "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud",
-        "source": "cointelegraph.com",
-        "published": "20261205T123000Z",
         "language": "English"
       }
     ]
