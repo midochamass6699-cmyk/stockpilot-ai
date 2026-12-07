@@ -1,8 +1,9 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-07T04:28:35.969333+00:00",
+  "fetched_at": "2026-12-07T15:58:28.996182+00:00",
   "updated_sections": [
+    "penny",
     "crypto"
   ],
   "sections": {
@@ -94,21 +95,56 @@
     ],
     "penny": [
       {
-        "title": "Indian Shares Snap Three - day Losing Streak",
-        "url": "https://www.finanzen.ch/nachrichten/aktien/indian-shares-snap-three-day-losing-streak-1036824468",
-        "source": "finanzen.ch",
-        "published": "20261204T110000Z",
+        "title": "Small - cap stock under ₹50 Sudarshan Pharma hits 20 % upper circuit ; what driving the rally ?",
+        "url": "https://www.livemint.com/market/stock-market-news/smallcap-stock-under-50-sudarshan-pharma-hits-20-upper-circuit-whats-driving-the-rally-11796634913520.html",
+        "source": "livemint.com",
+        "published": "20261207T114500Z",
         "language": "English"
       },
       {
-        "title": "Fund manager diary : Joanna Nash | Portfolio Adviser",
-        "url": "https://portfolio-adviser.com/fund-manager-diary-joanna-nash/",
-        "source": "portfolio-adviser.com",
-        "published": "20261204T110000Z",
+        "title": "Multibagger defence stock Apollo Micro Systems retraces 8 % from record high ; opportunity to buy ? Expert views , target",
+        "url": "https://www.livemint.com/market/stock-market-news/multibagger-defence-stock-apollo-micro-systems-retraces-8-from-record-high-opportunity-to-buy-experts-views-target-11796635454527.html",
+        "source": "livemint.com",
+        "published": "20261207T114500Z",
         "language": "English"
       }
     ],
     "crypto": [
+      {
+        "title": "Stocks ease as caution prevails before Nvidia earnings",
+        "url": "https://www.bendigoadvertiser.com.au/story/9404897/stocks-ease-as-caution-prevails-before-nvidia-earnings/",
+        "source": "bendigoadvertiser.com.au",
+        "published": "20261207T114500Z",
+        "language": "English"
+      },
+      {
+        "title": "Bitcoin crash : Deutsche Bank says watch these 3 things before the sell - off ends",
+        "url": "https://www.aol.com/articles/bitcoin-crash-deutsche-bank-says-110546000.html",
+        "source": "aol.com",
+        "published": "20261207T114500Z",
+        "language": "English"
+      },
+      {
+        "title": "Bybit Card Setup | Bybit Code BTC9149 , Up to 58 % Off Trading Fees - web3高手的部落格",
+        "url": "http://blog.udn.com/G_109197366056535183/193248181",
+        "source": "blog.udn.com",
+        "published": "20261207T114500Z",
+        "language": "English"
+      },
+      {
+        "title": "Bitcoin nine - week slide gets a quantum plot twist",
+        "url": "https://seekingalpha.com/news/4679879-bitcoins-nine-week-slide-gets-a-quantum-plot-twist",
+        "source": "seekingalpha.com",
+        "published": "20261207T114500Z",
+        "language": "English"
+      },
+      {
+        "title": "Beware of EasyEquities impersonation scams",
+        "url": "https://www.itweb.co.za/article/beware-of-easyequities-impersonation-scams/xA9PO7NEnxlvo4J8",
+        "source": "itweb.co.za",
+        "published": "20261207T114500Z",
+        "language": "English"
+      },
       {
         "title": "Bitcoin rebounds after testing $40K",
         "url": "https://seekingalpha.com/news/4679782-bitcoin-rebounds-after-testing-40k",
@@ -121,13 +157,6 @@
         "url": "https://www.wired.com/1993/02/crypto-rebels/",
         "source": "wired.com",
         "published": "20261206T160000Z",
-        "language": "English"
-      },
-      {
-        "title": "Bitcoin Miners Face Record Pressure as Revenue Falls Below $20",
-        "url": "https://www.newsbtc.com/bitcoin-mining/bitcoin-miners-hashprice-below-20/",
-        "source": "newsbtc.com",
-        "published": "20261206T073000Z",
         "language": "English"
       }
     ]
