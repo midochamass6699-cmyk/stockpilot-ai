@@ -7455,10 +7455,14 @@ html body .topbar .nav-toggle span {background:#18334d !important;}
     trigger.dataset.originalLabel = originalLabel;
 
     if (!oneSignalClient) {
-      trigger.textContent = initFailed ? "SERVICE UNAVAILABLE" : "CONNECTING...";
-      show(initFailed
-        ? "The notification service could not start. Refresh the page and try again."
-        : "The notification service is still connecting. Please try again in a moment.");
+      if (initFailed) {
+        trigger.textContent = "RELOADING...";
+        show("Reloading the notification service. Please try again after the page refreshes.");
+        window.location.reload();
+        return;
+      }
+      trigger.textContent = "CONNECTING...";
+      show("The notification service is still starting. Please wait a moment, then try again.");
       return;
     }
 
@@ -7518,7 +7522,7 @@ html body .topbar .nav-toggle span {background:#18334d !important;}
       readyTimedOut = true;
       initFailed = true;
       show("Notifications are taking too long to load. Refresh the page and try again.");
-      if (button) button.textContent = "RELOAD TO TRY AGAIN";
+      if (button) button.textContent = "TRY AGAIN";
     }
   }, 15000);
 
