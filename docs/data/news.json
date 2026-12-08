@@ -1,9 +1,8 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-07T15:58:28.996182+00:00",
+  "fetched_at": "2026-12-08T04:47:11.229064+00:00",
   "updated_sections": [
-    "penny",
     "crypto"
   ],
   "sections": {
@@ -143,20 +142,6 @@
         "url": "https://www.itweb.co.za/article/beware-of-easyequities-impersonation-scams/xA9PO7NEnxlvo4J8",
         "source": "itweb.co.za",
         "published": "20261207T114500Z",
-        "language": "English"
-      },
-      {
-        "title": "Bitcoin rebounds after testing $40K",
-        "url": "https://seekingalpha.com/news/4679782-bitcoin-rebounds-after-testing-40k",
-        "source": "seekingalpha.com",
-        "published": "20261206T160000Z",
-        "language": "English"
-      },
-      {
-        "title": "Crypto Rebels",
-        "url": "https://www.wired.com/1993/02/crypto-rebels/",
-        "source": "wired.com",
-        "published": "20261206T160000Z",
         "language": "English"
       }
     ]
