@@ -1989,6 +1989,29 @@ input, select, textarea, button {
 </style>
 </style>
 <script defer src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js"></script>
+<script>
+/* Start OneSignal as soon as the page parser reaches the SDK tag, not after the entire homepage. */
+window.OneSignalDeferred = window.OneSignalDeferred || [];
+window.StockPilotOneSignalReady = new Promise(function(resolve) {
+  window.OneSignalDeferred.push(async function(OneSignal) {
+    try {
+      await OneSignal.init({
+        appId: "e88adecc-e047-49d3-afa9-559d28f8fcc3",
+        safari_web_id: "web.onesignal.auto.4ed01e00-f557-41b7-a4bd-c51172d553fd",
+        serviceWorkerPath: "/OneSignalSDKWorker.js",
+        serviceWorkerParam: { scope: "/" },
+        notifyButton: { enable: false }
+      });
+      window.StockPilotOneSignalClient = OneSignal;
+      resolve(OneSignal);
+    } catch (error) {
+      window.StockPilotOneSignalInitError = error;
+      console.error("StockPilot OneSignal initialization error:", error);
+      resolve(null);
+    }
+  });
+});
+</script>
 <link crossorigin="anonymous" href="https://www.googletagmanager.com" rel="preconnect"/>
 <link crossorigin="anonymous" href="https://s3.tradingview.com" rel="preconnect"/>
 <style id="stockpilot-editorial-updates">
@@ -7488,18 +7511,26 @@ html body .topbar .nav-toggle span {background:#18334d !important;}
     window.stockPilotSubscribe(button);
   });
 
-  window.OneSignalDeferred = window.OneSignalDeferred || [];
-  window.OneSignalDeferred.push(async function (OneSignal) {
-    try {
-      await OneSignal.init({
-        appId: "e88adecc-e047-49d3-afa9-559d28f8fcc3",
-        safari_web_id: "web.onesignal.auto.4ed01e00-f557-41b7-a4bd-c51172d553fd",
-        serviceWorkerPath: "/OneSignalSDKWorker.js",
-        serviceWorkerParam: { scope: "/" },
-        notifyButton: { enable: false }
-      });
+  // Initialization begins near the SDK tag, so the service is ready before visitors reach this button.
+  let readyTimedOut = false;
+  window.setTimeout(function () {
+    if (!oneSignalClient) {
+      readyTimedOut = true;
+      initFailed = true;
+      show("Notifications are taking too long to load. Refresh the page and try again.");
+      if (button) button.textContent = "RELOAD TO TRY AGAIN";
+    }
+  }, 15000);
 
+  if (window.StockPilotOneSignalReady && typeof window.StockPilotOneSignalReady.then === "function") {
+    window.StockPilotOneSignalReady.then(function (OneSignal) {
+      if (!OneSignal) {
+        initFailed = true;
+        show("The notification service could not start. Refresh the page and try again.");
+        return;
+      }
       oneSignalClient = OneSignal;
+      initFailed = false;
 
       if (!OneSignal.Notifications.isPushSupported()) {
         button.disabled = true;
@@ -7509,12 +7540,11 @@ html body .topbar .nav-toggle span {background:#18334d !important;}
 
       OneSignal.User.PushSubscription.addEventListener("change", updateSubscribeButton);
       updateSubscribeButton();
-    } catch (error) {
-      initFailed = true;
-      console.error("StockPilot OneSignal initialization error:", error);
-      show("The notification service could not start. Please refresh and try again.");
-    }
-  });
+    });
+  } else {
+    initFailed = true;
+    show("The notification service could not start. Refresh the page and try again.");
+  }
 })();
 </script>
 
