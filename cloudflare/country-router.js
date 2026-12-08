@@ -197,6 +197,45 @@ export default {
     }
 
     const pagePath = url.pathname.replace(/index\.html$/i, "").replace(/\/$/, "") || "/";
+
+    // Promote the separate security-camera service only on English and French homepages.
+    // Other language editions and all existing stock-market sections remain unchanged.
+    if ((pagePath === "/" || pagePath === "/fr") && !html.includes("tf-security-camera-promo-v1")) {
+      const isFrench = pagePath === "/fr";
+      const securityPromo = `<style id="tf-security-camera-promo-v1">
+.tf-security-promo{background:linear-gradient(90deg,#102d3d,#123d43);border-bottom:1px solid #2b6b67;color:#f4fffc}
+.tf-security-promo-inner{max-width:1180px;margin:auto;padding:10px 20px;display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;text-align:center;font:600 13px/1.4 Inter,Arial,sans-serif}
+.tf-security-promo strong{color:#7df0ca}
+.tf-security-promo a{display:inline-block;padding:5px 11px;border-radius:6px;background:#39d6a5;color:#06131b;text-decoration:none;font-weight:900}
+@media(max-width:600px){.tf-security-promo-inner{padding:9px 12px;gap:7px;font-size:12px}}
+</style>
+<script>
+(function(){
+  var fr=${JSON.stringify(isFrench)};
+  function addSecurityPromotion(){
+    var nav=document.querySelector(".navlinks");
+    if(nav && !nav.querySelector('a[href="/security-cameras/"]')){
+      var link=document.createElement("a");
+      link.href="/security-cameras/";
+      link.textContent=fr?"CAMÉRAS DE SÉCURITÉ":"SECURITY CAMERAS";
+      nav.appendChild(link);
+    }
+    if(document.querySelector(".tf-security-promo"))return;
+    var header=document.querySelector("header.topbar");
+    if(!header)return;
+    var bar=document.createElement("div");
+    bar.className="tf-security-promo";
+    bar.innerHTML=fr
+      ?'<div class="tf-security-promo-inner"><span><strong>Nouveau service :</strong> installation de caméras de sécurité à Montréal et Laval.</span><a href="/security-cameras/">En savoir plus</a></div>'
+      :'<div class="tf-security-promo-inner"><span><strong>New service:</strong> security camera installation in Montréal and Laval.</span><a href="/security-cameras/">Learn more</a></div>';
+    header.insertAdjacentElement("afterend",bar);
+  }
+  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",addSecurityPromotion,{once:true});
+  else addSecurityPromotion();
+})();
+</script>`;
+      html = html.replace(/<\/head>/i, securityPromo + "\n</head>");
+    }
     // Animate a restrained golden highlight travelling around the Check Any Stock input on every language homepage.
     if (["/", "/fr", "/es", "/de", "/us", "/ar"].includes(pagePath) && !html.includes("tf-check-stock-gold-flow-v2")) {
       const goldInputStyle = `<style id="tf-check-stock-gold-flow-v2">
