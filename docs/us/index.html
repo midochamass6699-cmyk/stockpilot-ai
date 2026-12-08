@@ -3290,18 +3290,18 @@ html body header.topbar #tf-visitor-counter-mobile {
 </form>
 </div>
 <div class="tf-us-growth-panel">
- <section class="tf-us-twenty-card" aria-label="Educational twenty dollar share example">
-  <div class="tf-us-twenty-topline"><span class="tf-us-twenty-pulse" aria-hidden="true"></span> START WITH OUR TOP PICKS</div>
-  <div class="tf-us-twenty-amount"><span class="tf-us-currency">$</span>20</div>
-  <div class="tf-us-twenty-subtitle">A SMALL EXAMPLE. A BIGGER PICTURE.</div>
+ <section class="tf-us-twenty-card" aria-label="Wealthsimple 25 dollar cash bonus">
+  <div class="tf-us-twenty-topline"><span class="tf-us-twenty-pulse" aria-hidden="true"></span> WEALTHSIMPLE CASH BONUS</div>
+  <div class="tf-us-twenty-amount"><span class="tf-us-currency">$</span>25</div>
+  <div class="tf-us-twenty-subtitle">CASH BONUS FOR ELIGIBLE NEW CUSTOMERS</div>
   <div class="tf-us-twenty-example">
-    <span class="tf-us-twenty-example-label">HYPOTHETICAL SHARE EXAMPLE</span>
-    <strong>40 <small>SHARES</small></strong>
-    <span>at $0.50 per share</span>
+    <img class="tf-us-wealthsimple-logo" src="https://upload.wikimedia.org/wikipedia/commons/3/39/Wealthsimple_2026_logo.svg" alt="Wealthsimple">
+    <strong>BOTH GET $25</strong>
+    <span>When a new customer joins through a referral</span>
   </div>
   <div class="tf-us-twenty-footer">
-    <span class="tf-us-twenty-note">Illustration only · Not a live quote or recommendation · Fees excluded</span>
-    <button type="button" class="tf-us-twenty-subscribe" id="tfUsTwentySubscribe" onclick="window.stockPilotSubscribe?.(this)">SUBSCRIBE FREE <span aria-hidden="true">→</span></button>
+    <span class="tf-us-twenty-note">Deposit $100+ from an external source within 30 days. A Wealthsimple chequing account is required to receive the bonus.</span>
+    <a class="tf-us-twenty-subscribe" href="https://www.wealthsimple.com/en-ca/referrals" target="_blank" rel="noopener noreferrer">SEE OFFER DETAILS <span aria-hidden="true">→</span></a>
   </div>
 </section>
  <details class="tf-growth-menu tf-us-growth-under-market"><summary>GROWTH SECTORS</summary><div class="tf-growth-dropdown" aria-label="GROWTH SECTORS sections"><a href="/us/growth-sectors/#ai-chips">AI &amp; SEMICONDUCTORS</a><a href="/us/growth-sectors/#data-centres">DATA CENTERS</a><a href="/us/growth-sectors/#energy">ENERGY &amp; POWER GRIDS</a><a href="/us/growth-sectors/#cooling">COOLING SYSTEMS</a><a href="/us/growth-sectors/#networking">NETWORKING</a><a href="/us/growth-sectors/#robotics">ROBOTICS &amp; AUTOMATION</a><a href="/us/growth-sectors/#biotechnology">BIOTECHNOLOGY</a><a href="/us/growth-sectors/#ai-platforms">AI PLATFORMS</a></div></details>
@@ -9989,6 +9989,10 @@ window.addEventListener('load',addMarketEdges,{once:true});
 #live-trading-desk .tf-us-twenty-topline{display:flex;align-items:center;gap:7px;color:#a8e9e2;font-size:9px;font-weight:950;letter-spacing:.13em}
 #live-trading-desk .tf-us-twenty-pulse{width:7px;height:7px;flex:0 0 7px;border-radius:50%;background:#48e1c7;box-shadow:0 0 0 4px rgba(72,225,199,.13);animation:tfUsTwentyPulse 1.8s ease-in-out infinite}
 #live-trading-desk .tf-us-twenty-amount{display:flex;align-items:flex-start;justify-content:center;gap:2px;margin:0;color:#fff;font-size:clamp(68px,6vw,92px);font-weight:1000;line-height:.95;letter-spacing:-.075em;text-shadow:0 0 28px rgba(65,220,205,.3);font-variant-numeric:tabular-nums}
+#live-trading-desk .tf-us-twenty-amount{animation:tfUsTwentyBonusFlash 2.1s ease-in-out infinite;}
+#live-trading-desk .tf-us-wealthsimple-logo{display:block;width:min(100%,170px);height:30px;object-fit:contain;margin:0 auto 4px;filter:brightness(0) invert(1);}
+#live-trading-desk .tf-us-twenty-example strong{font-size:22px;}
+@keyframes tfUsTwentyBonusFlash{0%,100%{opacity:1;text-shadow:0 0 16px rgba(65,220,205,.24);}50%{opacity:.76;text-shadow:0 0 30px rgba(65,220,205,.65);}}
 #live-trading-desk .tf-us-currency{padding-top:8px;color:#57e0cf;font-size:.43em;letter-spacing:-.04em}
 #live-trading-desk .tf-us-twenty-subtitle{text-align:center;color:#c4d9e9;font-size:9px;font-weight:900;letter-spacing:.12em}
 #live-trading-desk .tf-us-twenty-example{display:flex;flex-direction:column;align-items:center;gap:2px;margin:2px 0 0;padding:9px 8px;border:1px solid rgba(130,207,224,.24);border-radius:10px;background:rgba(255,255,255,.055)}
@@ -10014,7 +10018,7 @@ window.addEventListener('load',addMarketEdges,{once:true});
  #live-trading-desk .tf-us-twenty-amount{font-size:76px!important}
 }
 @media(prefers-reduced-motion:reduce){
- #live-trading-desk .tf-us-twenty-pulse,#live-trading-desk .tf-us-twenty-card:after{animation:none!important}
+ #live-trading-desk .tf-us-twenty-pulse,#live-trading-desk .tf-us-twenty-card:after,#live-trading-desk .tf-us-twenty-amount{animation:none!important}
 }
 </style>
 <script id="tf-us-twenty-subscribe-handler">
