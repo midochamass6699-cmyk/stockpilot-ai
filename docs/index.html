@@ -3496,28 +3496,26 @@ html body header.topbar #tf-visitor-counter-mobile {
    <iframe class="tf-lazy-tradingview" title="S&amp;P/TSX Composite Index interactive chart" data-src="https://www.tradingview.com/widgetembed/?symbol=TSX%3ATSX&amp;interval=D&amp;theme=dark&amp;style=1&amp;timezone=America%2FToronto&amp;hide_top_toolbar=1&amp;hide_side_toolbar=1&amp;hide_legend=0&amp;hide_volume=1&amp;allow_symbol_change=0&amp;saveimage=0&amp;withdateranges=0&amp;hideideas=1&amp;locale=en" loading="lazy" referrerpolicy="origin" allowtransparency="true" allowfullscreen></iframe>
   </div>
  </div>
- <div class="tf-ca-signal-panel" id="tf-ca-signal-panel" role="region" aria-label="Top picks promotional card">
-  <div class="tf-ca-panel-heading"><strong>START WITH OUR TOP PICKS</strong><span>EXAMPLE</span></div>
-  <div class="tf-ca-promo-content">
-   <div class="tf-ca-promo-main">
-    <div class="tf-ca-promo-money">$20</div>
-    <div class="tf-ca-promo-sharebox">
-     <strong>40 <span>SHARES</span></strong>
-     <small>You would own 40 shares</small>
-     <em>At $0.50 per share</em>
+ <div class="tf-ca-signal-panel" id="tf-ca-signal-panel" role="region" aria-label="Wealthsimple cash bonus">
+    <div class="tf-ca-panel-heading"><strong>WEALTHSIMPLE CASH BONUS</strong><span>OFFER</span></div>
+    <div class="tf-ca-promo-content">
+      <div class="tf-ca-promo-main">
+        <div class="tf-ca-promo-money">$25<small>CASH BONUS</small></div>
+        <div class="tf-ca-promo-sharebox">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/3/39/Wealthsimple_2026_logo.svg" alt="Wealthsimple logo">
+          <small>For eligible new customers</small>
+          <em>$100 qualifying deposit required</em>
+        </div>
+      </div>
+      <div class="tf-ca-promo-brokers" aria-label="Wealthsimple offer">
+        <span class="tf-ca-broker">NEW CUSTOMER REWARD</span>
+      </div>
+      <button class="tf-ca-promo-subscribe" type="button" onclick="if(typeof window.stockPilotSubscribe==='function'){window.stockPilotSubscribe(this);}else{this.textContent='CONNECTING...';var s=document.getElementById('stockpilot-subscribe-status');if(s)s.textContent='The notification service is still loading. Please try again in a moment.';}">
+        <span aria-hidden="true">●</span> SUBSCRIBE FREE
+      </button>
+      <div class="tf-ca-promo-disclaimer">Eligibility applies. <a href="https://www.wealthsimple.com/en-ca/referrals" target="_blank" rel="noopener noreferrer">See offer details</a>.</div>
     </div>
-   </div>
-   <div class="tf-ca-promo-brokers" aria-label="Available brokers">
-    <span class="tf-ca-broker tf-ca-broker-ib"><b>IBKR</b></span>
-    <span class="tf-ca-broker tf-ca-broker-moo"><b>moomoo</b></span>
-    <span class="tf-ca-broker tf-ca-broker-q"><b>Q</b><b>uestrade</b></span>
-   </div>
-   <button class="tf-ca-promo-subscribe" type="button" onclick="window.stockPilotSubscribe?.(this)">
-    <span aria-hidden="true">●</span> SUBSCRIBE FREE
-   </button>
-   <div class="tf-ca-promo-disclaimer">Hypothetical example, before fees. Not a live quote or recommendation.</div>
   </div>
- </div>
 </section>
 
 <style id="tf-ca-top-picks-replacement-style">
@@ -3544,6 +3542,14 @@ html body header.topbar #tf-visitor-counter-mobile {
 @keyframes tfCaSubscribeGlow{0%,100%{box-shadow:0 0 7px rgba(0,220,195,.18);}50%{box-shadow:0 0 13px rgba(0,220,195,.48);}}
 @media(max-width:760px){#tf-ca-signal-panel .tf-ca-promo-money{font-size:clamp(40px,10vw,54px);}#tf-ca-signal-panel .tf-ca-promo-sharebox strong{font-size:25px;}#tf-ca-signal-panel .tf-ca-promo-brokers{gap:4px;}#tf-ca-signal-panel .tf-ca-broker{padding:3px 5px;font-size:8px;}}
 @media(prefers-reduced-motion:reduce){#tf-ca-signal-panel .tf-ca-promo-money,#tf-ca-signal-panel .tf-ca-promo-subscribe{animation:none!important;}}
+</style>
+<style id="tf-ca-wealthsimple-card-style">
+#tf-ca-signal-panel .tf-ca-promo-money{animation-duration:1.7s!important;}
+#tf-ca-signal-panel .tf-ca-promo-money small{display:block;margin-top:5px;font-size:10px;line-height:1;letter-spacing:.1em;color:#f4f8fc;-webkit-text-fill-color:#f4f8fc;background:none;filter:none;}
+#tf-ca-signal-panel .tf-ca-promo-sharebox img{display:block;width:100%;max-width:128px;max-height:28px;height:auto;object-fit:contain;filter:brightness(0) invert(1);}
+#tf-ca-signal-panel .tf-ca-promo-disclaimer a{color:#9fe8ff;text-decoration:underline;}
+@keyframes tfCaTwentyGlow{0%,100%{opacity:1;filter:drop-shadow(0 0 6px rgba(28,211,255,.38));}50%{opacity:.72;filter:drop-shadow(0 0 14px rgba(28,211,255,.8));}}
+@media(prefers-reduced-motion:reduce){#tf-ca-signal-panel .tf-ca-promo-money{animation:none!important;}}
 </style>
 
 <style id="tf-advanced-promo-ribbon-style">
@@ -8654,6 +8660,18 @@ html body header.topbar::after{
     const subscription = oneSignalClient.User.PushSubscription;
     const isSubscribed = subscription && subscription.optedIn === true;
 
+    // Keep every visible subscribe control in sync with the OneSignal state.
+    document.querySelectorAll(".tf-ca-promo-subscribe, #tfFrMiniSubscribe").forEach(function (extraButton) {
+      if (isSubscribed) {
+        extraButton.textContent = "✓ SUBSCRIBED";
+        extraButton.disabled = true;
+      } else if (extraButton.dataset.waitingForOneSignal === "1") {
+        extraButton.textContent = extraButton.dataset.originalLabel || "🔔 SUBSCRIBE FREE";
+        extraButton.disabled = false;
+        delete extraButton.dataset.waitingForOneSignal;
+      }
+    });
+
     if (isSubscribed) {
       button.textContent = "✓ YOU'RE SUBSCRIBED";
       button.disabled = true;
@@ -8680,7 +8698,14 @@ html body header.topbar::after{
     trigger.dataset.originalLabel = originalLabel;
 
     if (!oneSignalClient) {
+      trigger.dataset.waitingForOneSignal = "1";
       trigger.textContent = initFailed ? "SERVICE UNAVAILABLE" : "CONNECTING...";
+      window.setTimeout(function () {
+        if (trigger.isConnected && trigger.dataset.waitingForOneSignal === "1") {
+          trigger.textContent = initFailed ? "SERVICE UNAVAILABLE" : "TRY AGAIN";
+          trigger.disabled = false;
+        }
+      }, 8000);
       show(initFailed
         ? "The notification service could not start. Refresh the page and try again."
         : "The notification service is still connecting. Please try again in a moment.");
