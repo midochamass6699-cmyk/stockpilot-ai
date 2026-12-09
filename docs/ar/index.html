@@ -3802,7 +3802,71 @@ html body header.topbar #tf-visitor-counter-mobile {
 
 <section id="tf-traders-edge" lang="ar" dir="rtl" aria-labelledby="tf-traders-edge-title">
  <div class="tfe-head"><div><p class="tfe-eyebrow">مركز المعرفة بالأسواق والتداول</p><h2 id="tf-traders-edge-title">دليل المتداول</h2><p class="tfe-intro">مكتبة تعليمية عملية لفهم الأسواق ودراسة الأصول وتقييم أفكار التداول، من المبادئ الأساسية إلى آليات السوق المتقدمة.</p><p class="tfe-note">لأغراض تعليمية فقط · الأمثلة توضيحية وليست إشارات أو توصيات.</p></div><span class="tfe-label">٨ وحدات تعليمية</span></div>
- <div class="tfe-grid"><details class="tfe-topic" open><summary><span class="tfe-num">01</span><span class="tfe-topic-title">هيكل السوق والسيولة</span><span class="tfe-chevron" aria-hidden="true">＋</span></summary><div class="tfe-topic-body"><p class="tfe-lead">افهم كيف تؤثر البورصات والمشاركون والأوامر في الأسعار.</p><p>تعمل الأسواق كأنظمة مزادات. ولا يعني آخر سعر معلن بالضرورة أن الأمر الكبير سينفذ بالسعر نفسه. تعرّف إلى دور البورصات والوسطاء وصنّاع السوق ومزودي السيولة، وإلى سعر العرض والطلب والفارق بينهما.</p><p>ادرس أنواع الأوامر وعمق دفتر الأوامر والسيولة والفروق السعرية والانزلاق السعري والحجم ومتوسط السعر المرجح بالحجم VWAP وملف الحجم واتساع السوق وتناوب القطاعات. مستويات الدعم والمقاومة مناطق للمراقبة وليست حواجز مضمونة.</p></div></details>
+ <style id="tf-tfe-featured-analysis-style">
+#tf-tfe-featured-analysis{margin:18px 0 22px;padding:18px;border:1px solid #c8d5e4;border-left:4px solid #168a79;border-radius:12px;background:linear-gradient(135deg,#f8fbff,#edf4fa);color:#14243a}
+#tf-tfe-featured-analysis .tf-tfe-analysis-kicker{margin:0 0 6px;color:#087e70;font-size:11px;font-weight:900;letter-spacing:.12em}
+#tf-tfe-featured-analysis h3{margin:0 0 7px;color:#10243d;font-size:clamp(17px,2vw,22px);line-height:1.2}
+#tf-tfe-featured-analysis .tf-tfe-analysis-intro{margin:0 0 14px;color:#42546a;font-size:13px;line-height:1.55}
+#tf-tfe-featured-analysis .tf-tfe-analysis-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap}
+#tf-tfe-featured-analysis .tf-tfe-analysis-company{font-size:15px;font-weight:900;color:#10243d}
+#tf-tfe-featured-analysis .tf-tfe-analysis-symbol{font-size:11px;font-weight:800;color:#52677f;letter-spacing:.08em}
+#tf-tfe-featured-analysis .tf-tfe-analysis-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:14px 0}
+#tf-tfe-featured-analysis .tf-tfe-analysis-metric{min-width:0;padding:10px 11px;border:1px solid #d6e0eb;border-radius:9px;background:#fff}
+#tf-tfe-featured-analysis .tf-tfe-analysis-metric small{display:block;margin-bottom:5px;color:#52677f;font-size:9px;font-weight:900;letter-spacing:.07em}
+#tf-tfe-featured-analysis .tf-tfe-analysis-metric strong{display:block;color:#122b45;font-size:15px;font-weight:900;overflow-wrap:anywhere}
+#tf-tfe-featured-analysis .tf-tfe-analysis-meta{display:flex;gap:10px 18px;flex-wrap:wrap;color:#344b63;font-size:12px;line-height:1.5}
+#tf-tfe-featured-analysis .tf-tfe-analysis-meta b{color:#122b45}
+#tf-tfe-featured-analysis .tf-tfe-analysis-note{margin:12px 0 0;padding-top:10px;border-top:1px solid #d6e0eb;color:#52677f;font-size:11px;line-height:1.5}
+@media(max-width:680px){#tf-tfe-featured-analysis{padding:14px}#tf-tfe-featured-analysis .tf-tfe-analysis-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}#tf-tfe-featured-analysis .tf-tfe-analysis-metric{padding:9px}}
+</style>
+<section id="tf-tfe-featured-analysis" dir="rtl" aria-live="polite">
+  <p class="tf-tfe-analysis-kicker">السهم المميز · تحليل معمّق</p>
+  <div class="tf-tfe-analysis-head"><div><h3>THE TRADER’S EDGE — تحليل السهم المميز</h3><p class="tf-tfe-analysis-intro">تحليل قائم على البيانات للشركة نفسها المعروضة في سهم اليوم. تُعرض مؤشرات الزخم والاتجاه ونشاط التداول بشكل منفصل عن البيانات الأساسية.</p><div class="tf-tfe-analysis-company" id="tf-tfe-stock-name">Loading featured stock…</div><div class="tf-tfe-analysis-symbol" id="tf-tfe-stock-symbol">—</div></div></div>
+  <div class="tf-tfe-analysis-grid">
+    <div class="tf-tfe-analysis-metric"><small>آخر سعر</small><strong id="tf-tfe-price">—</strong></div>
+    <div class="tf-tfe-analysis-metric"><small>التغير اليومي</small><strong id="tf-tfe-day">—</strong></div>
+    <div class="tf-tfe-analysis-metric"><small>العائد خلال 5 أيام</small><strong id="tf-tfe-five">—</strong></div>
+    <div class="tf-tfe-analysis-metric"><small>العائد خلال 20 يومًا</small><strong id="tf-tfe-twenty">—</strong></div>
+    <div class="tf-tfe-analysis-metric"><small>مؤشر RSI (14)</small><strong id="tf-tfe-rsi">—</strong></div>
+    <div class="tf-tfe-analysis-metric"><small>الحجم النسبي</small><strong id="tf-tfe-volume">—</strong></div>
+    <div class="tf-tfe-analysis-metric"><small>الاتجاه</small><strong id="tf-tfe-trend">—</strong></div>
+    <div class="tf-tfe-analysis-metric"><small>التقييم الفني</small><strong id="tf-tfe-score">—</strong></div>
+  </div>
+  <div class="tf-tfe-analysis-meta"><span><b>البيانات الأساسية:</b> <span id="tf-tfe-fundamentals">غير مصنّف في البيانات الحالية</span></span><span><b>لقطة بيانات السوق:</b> <span id="tf-tfe-date">—</span></span></div>
+  <p class="tf-tfe-analysis-note">معلومات تعليمية عن السوق فقط — وليست توصية بالشراء أو البيع.</p>
+</section>
+<script id="tf-tfe-featured-analysis-data">
+(function(){
+  const root=document.getElementById('tf-tfe-featured-analysis');if(!root)return;
+  const locale="ar",market="main";
+  const labels={"above":"أعلى من","below":"أقل من","mixed":"مختلط / غير متاح","notRated":"غير مصنّف في البيانات الحالية"};
+  const el=id=>document.getElementById('tf-tfe-'+id);
+  const number=(v,d=1)=>Number.isFinite(Number(v))?Number(v).toLocaleString(locale,{minimumFractionDigits:d,maximumFractionDigits:d}):'—';
+  const pct=v=>Number.isFinite(Number(v))?((Number(v)>0?'+':'')+number(v,2)+'%'):'—';
+  fetch('/data/picks.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Market data unavailable');return r.json();}).then(d=>{
+    const arr=Array.isArray(d.main)?d.main:[];
+    let p=market==='main'?(arr[0]||null):((d.stock_of_day&&d.stock_of_day[market])||arr.find(x=>x.market===market)||arr[0]||null);
+    if(!p||!p.ticker)throw Error('Featured stock unavailable');
+    const symbol=String(p.ticker).toUpperCase(),currency=p.currency||'USD';
+    el('stock-name').textContent=p.company||symbol;
+    el('stock-symbol').textContent=symbol+' · '+String(p.exchange||'').toUpperCase()+' · '+String(p.market||'').toUpperCase();
+    el('price').textContent=Number.isFinite(Number(p.price))?new Intl.NumberFormat(locale,{style:'currency',currency,maximumFractionDigits:2}).format(Number(p.price)):'—';
+    el('day').textContent=pct(p.change_percent);
+    el('five').textContent=pct(p.return_5d);
+    el('twenty').textContent=pct(p.return_20d);
+    el('rsi').textContent=number(p.rsi,1);
+    el('volume').textContent=Number.isFinite(Number(p.volume_ratio))?number(p.volume_ratio,2)+'×':'—';
+    el('trend').textContent=p.above_20day_average===true&&p.above_50day_average===true?labels.above+' 20/50 MA':p.above_20day_average===false&&p.above_50day_average===false?labels.below+' 20/50 MA':labels.mixed;
+    el('score').textContent=Number.isFinite(Number(p.score_technical))?number(p.score_technical,1)+'/100':'—';
+    el('fundamentals').textContent=Number.isFinite(Number(p.score_fundamental))?number(p.score_fundamental,1)+'/100 · '+(p.fundamental_confidence||''):(p.fundamental_confidence==='not rated'?labels.notRated:labels.notRated);
+    el('date').textContent=p.price_date||p.quote_time||d.snapshot_time||'—';
+  }).catch(()=>{
+    el('stock-name').textContent='Featured stock data unavailable';
+    el('stock-symbol').textContent='—';
+  });
+})();
+</script>
+<div class="tfe-grid"><details class="tfe-topic" open><summary><span class="tfe-num">01</span><span class="tfe-topic-title">هيكل السوق والسيولة</span><span class="tfe-chevron" aria-hidden="true">＋</span></summary><div class="tfe-topic-body"><p class="tfe-lead">افهم كيف تؤثر البورصات والمشاركون والأوامر في الأسعار.</p><p>تعمل الأسواق كأنظمة مزادات. ولا يعني آخر سعر معلن بالضرورة أن الأمر الكبير سينفذ بالسعر نفسه. تعرّف إلى دور البورصات والوسطاء وصنّاع السوق ومزودي السيولة، وإلى سعر العرض والطلب والفارق بينهما.</p><p>ادرس أنواع الأوامر وعمق دفتر الأوامر والسيولة والفروق السعرية والانزلاق السعري والحجم ومتوسط السعر المرجح بالحجم VWAP وملف الحجم واتساع السوق وتناوب القطاعات. مستويات الدعم والمقاومة مناطق للمراقبة وليست حواجز مضمونة.</p></div></details>
 <details class="tfe-topic"><summary><span class="tfe-num">02</span><span class="tfe-topic-title">حركة السعر والتحليل الفني</span><span class="tfe-chevron" aria-hidden="true">＋</span></summary><div class="tfe-topic-body"><p class="tfe-lead">اقرأ الرسوم بوصفها سجلاً لسلوك السوق لا أداة للتنبؤ المؤكد.</p><p>تلخص الشموع سعر الافتتاح والأعلى والأدنى والإغلاق. ويتوقف معناها على الاتجاه والحجم والإطار الزمني والسياق. الشمعة أو المؤشر المنفرد دليل محدود. والمنهج المنضبط يحدد السياق والمناطق المهمة والشروط التي قد تبطل الفرضية.</p><p>تعرّف إلى الاتجاهات والنطاقات والاختراقات والاختراقات الفاشلة والفجوات والمتوسطات المتحركة وRSI وMACD وATR وتصحيحات فيبوناتشي والتحليل عبر أطر زمنية متعددة. قد تعكس مؤشرات عديدة المعلومة نفسها، فلا تكون تأكيدات مستقلة.</p></div></details>
 <details class="tfe-topic"><summary><span class="tfe-num">03</span><span class="tfe-topic-title">الحجم وتدفق الأوامر والتنفيذ</span><span class="tfe-chevron" aria-hidden="true">＋</span></summary><div class="tfe-topic-body"><p class="tfe-lead">ميّز بين إشارة على الرسم وإمكانية تنفيذ الصفقة فعلياً.</p><p>يقيس الحجم النشاط ولا يكشف النية وحده. وقد تنتج الحركة ذات الحجم المرتفع عن الشراء أو البيع أو التحوط أو المعاملات القسرية. يضيف دفتر الأوامر سياقاً، لكن يمكن إلغاء الأوامر الظاهرة وقد تختفي السيولة بسرعة.</p><p>افهم أوامر السوق والأوامر المحددة والتنفيذ الجزئي والفارق بين العرض والطلب والانزلاق وعمق دفتر الأوامر ومزادات الافتتاح والإغلاق وVWAP. ضع في الحسبان سيولة الخروج والتكاليف الإجمالية لأي سيناريو افتراضي.</p></div></details>
 <details class="tfe-topic"><summary><span class="tfe-num">04</span><span class="tfe-topic-title">تحليل الشركات والتقييم</span><span class="tfe-chevron" aria-hidden="true">＋</span></summary><div class="tfe-topic-body"><p class="tfe-lead">اربط نموذج العمل بالقوائم المالية وسعر السوق.</p><p>ابدأ بما تبيعه الشركة ومن هم عملاؤها وكيف تنافس وما الذي قد يضعف الطلب. اقرأ قائمة الدخل والميزانية العمومية والتدفقات النقدية معاً. نمو الإيرادات من دون توليد نقدي، أو ارتفاع الديون، أو إصدار أسهم متكرر قد يغير جودة فرضية النمو.</p><p>ادرس الهوامش والتدفق النقدي الحر والعائد على رأس المال والتخفيف الناتج عن إصدار الأسهم واستحقاقات الديون وجودة الأرباح وتوجيهات الإدارة. قارن مقاييس مثل مكرر الربحية وقيمة المنشأة إلى EBITDA والسعر إلى المبيعات مع شركات مماثلة، مع مراعاة النمو والمخاطر.</p></div></details>
