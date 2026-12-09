@@ -4404,7 +4404,7 @@ setInterval(loadStocks,15 * 60 * 1000);
  const kitco=document.querySelector('.kitco-banner-stack');
  if(!kitco)return;
  let wrap=document.querySelector('.tf-promo-layout');
- if(!wrap){wrap=document.createElement('div');wrap.className='tf-promo-layout';wrap.setAttribute('aria-label','Subscription and precious metals partner');}
+ if(!wrap){wrap=document.createElement('div');wrap.className='tf-promo-layout';wrap.setAttribute('role','group');wrap.setAttribute('aria-label','Subscription and precious metals partner');}
  if(bell&&!wrap.contains(bell)){reserveLayoutSlot(bell);wrap.appendChild(bell);}
  if(!wrap.contains(kitco)){reserveLayoutSlot(kitco);wrap.appendChild(kitco);}
  const ticker=document.querySelector('.sp-top-picks-ticker')||document.querySelector('.marquee')||document.querySelector('.weekly-side-ticker');
