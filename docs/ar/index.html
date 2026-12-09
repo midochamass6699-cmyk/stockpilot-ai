@@ -3858,7 +3858,7 @@ html body header.topbar #tf-visitor-counter-mobile {
     el('volume').textContent=Number.isFinite(Number(p.volume_ratio))?number(p.volume_ratio,2)+'×':'—';
     el('trend').textContent=p.above_20day_average===true&&p.above_50day_average===true?labels.above+' 20/50 MA':p.above_20day_average===false&&p.above_50day_average===false?labels.below+' 20/50 MA':labels.mixed;
     el('score').textContent=Number.isFinite(Number(p.score_technical))?number(p.score_technical,1)+'/100':'—';
-    el('fundamentals').textContent=Number.isFinite(Number(p.score_fundamental))?number(p.score_fundamental,1)+'/100 · '+(p.fundamental_confidence||''):(p.fundamental_confidence==='not rated'?labels.notRated:labels.notRated);
+    el('fundamentals').textContent=p.score_fundamental!==null&&p.score_fundamental!==undefined&&Number.isFinite(Number(p.score_fundamental))?number(p.score_fundamental,1)+'/100 · '+(p.fundamental_confidence||''):labels.notRated;
     el('date').textContent=p.price_date||p.quote_time||d.snapshot_time||'—';
   }).catch(()=>{
     el('stock-name').textContent='Featured stock data unavailable';
