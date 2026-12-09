@@ -1,8 +1,10 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-09T02:01:51.564455+00:00",
-  "updated_sections": [],
+  "fetched_at": "2026-12-09T14:18:41.292948+00:00",
+  "updated_sections": [
+    "crypto"
+  ],
   "sections": {
     "markets": [
       {
@@ -108,38 +110,87 @@
     ],
     "crypto": [
       {
-        "title": "Stocks ease as caution prevails before Nvidia earnings",
-        "url": "https://www.bendigoadvertiser.com.au/story/9404897/stocks-ease-as-caution-prevails-before-nvidia-earnings/",
-        "source": "bendigoadvertiser.com.au",
-        "published": "20261207T114500Z",
+        "title": "Gold - I CEO Says DeFi Could Expand Broker Weekend Gold Liquidity",
+        "url": "https://econotimes.com/Gold-I-CEO-Says-DeFi-Could-Expand-Brokers-Weekend-Gold-Liquidity-1784807",
+        "source": "econotimes.com",
+        "published": "20261209T063000Z",
         "language": "English"
       },
       {
-        "title": "Bitcoin crash : Deutsche Bank says watch these 3 things before the sell - off ends",
-        "url": "https://www.aol.com/articles/bitcoin-crash-deutsche-bank-says-110546000.html",
-        "source": "aol.com",
-        "published": "20261207T114500Z",
+        "title": "LatAm Expat & Nomad Daily Guide for Wednesday , December 9 , 2026",
+        "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-wednesday-december-9-2026/",
+        "source": "riotimesonline.com",
+        "published": "20261209T063000Z",
         "language": "English"
       },
       {
-        "title": "Bybit Card Setup | Bybit Code BTC9149 , Up to 58 % Off Trading Fees - web3高手的部落格",
-        "url": "http://blog.udn.com/G_109197366056535183/193248181",
-        "source": "blog.udn.com",
-        "published": "20261207T114500Z",
+        "title": "Recent Bitcoin Buyers Accounted for Most Selling in Market Decline",
+        "url": "https://econotimes.com/Recent-Bitcoin-Buyers-Accounted-for-Most-Selling-in-Market-Decline-1784816",
+        "source": "econotimes.com",
+        "published": "20261209T063000Z",
         "language": "English"
       },
       {
-        "title": "Bitcoin nine - week slide gets a quantum plot twist",
-        "url": "https://seekingalpha.com/news/4679879-bitcoins-nine-week-slide-gets-a-quantum-plot-twist",
-        "source": "seekingalpha.com",
-        "published": "20261207T114500Z",
+        "title": "Trump Media $2 . 5 billion Bitcoin bet unravels as crypto crash erases billions in market value",
+        "url": "https://www.moneycontrol.com/news/business/markets/trump-media-s-2-5-billion-bitcoin-bet-unravels-as-crypto-crash-erases-billions-in-market-value-14099521.html",
+        "source": "moneycontrol.com",
+        "published": "20261209T063000Z",
         "language": "English"
       },
       {
-        "title": "Beware of EasyEquities impersonation scams",
-        "url": "https://www.itweb.co.za/article/beware-of-easyequities-impersonation-scams/xA9PO7NEnxlvo4J8",
-        "source": "itweb.co.za",
-        "published": "20261207T114500Z",
+        "title": "San Jose Sharks overcome slow start in win over Seattle Kraken",
+        "url": "https://www.times-standard.com/2026/12/08/will-smith-scores-overtime-winner-after-sharks-huge-third-period-rally/",
+        "source": "times-standard.com",
+        "published": "20261209T063000Z",
+        "language": "English"
+      },
+      {
+        "title": "Ether Spot ETFs Log $10 . 4 Million Net Outflow on 17th Consecutive Day",
+        "url": "https://econotimes.com/Ether-Spot-ETFs-Log-10-4-Million-Net-Outflow-on-17th-Consecutive-Day-1784806",
+        "source": "econotimes.com",
+        "published": "20261209T063000Z",
+        "language": "English"
+      },
+      {
+        "title": "Bitcoin price exceeds $47 , 000 again",
+        "url": "https://en.apa.az/cryptocurrency/bitcoin-price-exceeds-47000-again-541027",
+        "source": "en.apa.az",
+        "published": "20261209T063000Z",
+        "language": "English"
+      },
+      {
+        "title": "Amber Group Explores Sale Below Previous $1 Billion - Plus Valuation",
+        "url": "https://econotimes.com/Amber-Group-Explores-Sale-Below-Previous-1-Billion-Plus-Valuation-1784809",
+        "source": "econotimes.com",
+        "published": "20261209T063000Z",
+        "language": "English"
+      },
+      {
+        "title": "Ethereum Foundation Advocates Open Scrutiny of Cryptography Work",
+        "url": "https://econotimes.com/Ethereum-Foundation-Advocates-Open-Scrutiny-of-Cryptography-Work-1784812",
+        "source": "econotimes.com",
+        "published": "20261209T063000Z",
+        "language": "English"
+      },
+      {
+        "title": "Trump family wealth declines by $700 million since beginning of year",
+        "url": "https://en.apa.az/america/trump-familys-wealth-declines-by-700-million-since-beginning-of-year-541024",
+        "source": "en.apa.az",
+        "published": "20261209T063000Z",
+        "language": "English"
+      },
+      {
+        "title": "El Salvador Pays $42 , 888 for Bitcoin in Lowest Publicly Recorded Purchase",
+        "url": "https://econotimes.com/El-Salvador-Pays-42-888-for-Bitcoin-in-Lowest-Publicly-Recorded-Purchase-1784817",
+        "source": "econotimes.com",
+        "published": "20261209T063000Z",
+        "language": "English"
+      },
+      {
+        "title": "Asia Pacific poised for resilient growth , but gains remain uneven : Mastercard Economics Institute 2027 Outlook",
+        "url": "http://www.laosnews.net/news/279492377/asia-pacific-poised-for-resilient-growth-but-gains-remain-uneven-mastercard-economics-institute-2027-outlook",
+        "source": "laosnews.net",
+        "published": "20261209T063000Z",
         "language": "English"
       }
     ]
