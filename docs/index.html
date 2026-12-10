@@ -3367,6 +3367,25 @@ html body header.topbar #tf-visitor-counter-mobile {
 }
 @media(prefers-reduced-motion:reduce){html body header.topbar .navlinks a{transition:none!important}}
 </style>
+
+<style id="tf-must-buy-header-consistency">
+@media(min-width:761px){
+ html body header.topbar .navlinks>a.tf-nav-must-buy{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  min-height:31px!important;margin:0!important;padding:7px 11px!important;
+  border:1px solid #d84a43!important;border-radius:6px!important;
+  background:linear-gradient(110deg,#7b1d16,#c83a20 55%,#7b1d16)!important;
+  color:#fff!important;font-size:10px!important;font-weight:900!important;
+  letter-spacing:.055em!important;text-decoration:none!important;
+  box-shadow:0 0 0 1px #ffb84d33,0 0 12px #c83a2033!important;
+ }
+ html body header.topbar .navlinks>a.tf-nav-must-buy:before{display:none!important}
+ html body header.topbar .navlinks>a.tf-nav-must-buy:hover{background:#a92b22!important;border-color:#f06b62!important;color:#fff!important}
+}
+@media(max-width:760px){
+ html body header.topbar .tf-nav-must-buy{background:#a92b22!important;border:1px solid #d84a43!important;color:#fff!important}
+}
+</style>
 </head>
 <body>
 <a class="sp-skip-link" href="#main-content">Skip to main content</a>
@@ -3400,7 +3419,7 @@ html body header.topbar #tf-visitor-counter-mobile {
 <details class="tf-growth-menu"><summary>GROWTH SECTORS</summary><div class="tf-growth-dropdown" aria-label="GROWTH SECTORS sections"><a href="/growth-sectors/#ai-chips">AI & SEMICONDUCTORS</a><a href="/growth-sectors/#data-centres">DATA CENTRES</a><a href="/growth-sectors/#energy">ENERGY & POWER GRIDS</a><a href="/growth-sectors/#cooling">COOLING SYSTEMS</a><a href="/growth-sectors/#networking">NETWORKING</a><a href="/growth-sectors/#robotics">ROBOTICS & AUTOMATION</a><a href="/growth-sectors/#biotechnology">BIOTECHNOLOGY</a><a href="/growth-sectors/#ai-platforms">AI PLATFORMS</a></div></details>
 <a class="nav-cta" href="/app/" aria-label="GET THE APP — Technofront.org"><img src="/app/icon.svg" alt="" width="20" height="20" style="width:20px;height:20px;vertical-align:middle;margin-right:6px;border-radius:5px"> GET THE APP</a>
 <a class="tf-nav-ask-trader" href="#tf-stocky-panel" aria-controls="tf-stocky-panel"><strong>Meet Trader</strong><small>Your Free AI Portfolio Analyst</small></a>
-<a class="tf-nav-must-buy" href="#tf-must-buy-panel" id="tf-nav-must-buy" aria-controls="tf-must-buy-panel">MARKET SIGNAL</a>
+<a class="tf-nav-must-buy" href="#tf-must-buy-panel" id="tf-nav-must-buy" aria-controls="tf-must-buy-panel">MUST BUY</a>
 </div>
 <div class="nav-bottom-row">
 <span id="tf-visitor-counter" aria-live="polite">YOU ARE VISITOR NUMBER …</span>
