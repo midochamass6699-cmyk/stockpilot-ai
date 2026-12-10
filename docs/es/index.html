@@ -2356,7 +2356,7 @@ html body header.topbar #tf-visitor-counter-mobile {
 
 
 <a class="nav-cta" href="/app/" aria-label="DESCARGAR APP — Technofront.org"><img src="/app/icon.svg" alt="" width="20" height="20" style="width:20px;height:20px;vertical-align:middle;margin-right:6px;border-radius:5px"> DESCARGAR APP</a>
-<a class="tf-nav-ask-trader" href="#tf-stocky-panel" aria-controls="tf-stocky-panel">PREGUNTAR A TRADER</a>
+<a class="tf-nav-ask-trader" href="#tf-stocky-panel" aria-controls="tf-stocky-panel"><strong>Conoce a Trader</strong><small>Tu analista de cartera con IA gratis</small></a>
 </div>
 <div aria-label="Choose language" class="language-switch">
 <a href="/" lang="en">EN</a>
@@ -5090,6 +5090,12 @@ body{font-size:16px}
 body.tf-stocky-open #tf-walking-trader{display:none!important}
 @media(max-width:600px){#tf-walking-trader{right:13px;bottom:68px;max-width:calc(100vw - 26px);min-height:44px;padding:6px 10px 6px 7px;gap:8px}#tf-walking-trader .tf-walking-trader-bot{width:31px;height:31px;flex-basis:31px;font-size:21px}#tf-walking-trader small{font-size:9px}}
 @media(prefers-reduced-motion:reduce){#tf-walking-trader .tf-walking-trader-bot{animation:none!important}}
+
+/* Full Trader message in the existing header link, compact and self-contained. */
+.tf-nav-ask-trader{display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:center!important;gap:2px!important;max-width:205px!important;min-width:0!important;padding:6px 9px!important;white-space:normal!important;line-height:1.15!important}
+.tf-nav-ask-trader strong{display:block;color:#f6d66f!important;font-size:10px!important;font-weight:950!important;letter-spacing:.035em!important}
+.tf-nav-ask-trader small{display:block;color:#f3f6fa!important;font-size:8.5px!important;font-weight:750!important;line-height:1.2!important}
+@media(max-width:760px){.tf-nav-ask-trader{max-width:190px!important;padding:5px 8px!important}.tf-nav-ask-trader strong{font-size:9.5px!important}.tf-nav-ask-trader small{font-size:8px!important}}
 </style>
 <button id="tf-walking-trader" type="button" aria-label="Conoce a Trader — tu analista de cartera con IA gratis"><span class="tf-walking-trader-bot" aria-hidden="true">🤖</span><span class="tf-walking-trader-copy"><strong>Conoce a Trader</strong><small>Tu analista de cartera con IA gratis</small></span></button>
 <button id="tf-stocky-launch" type="button" aria-expanded="false" aria-controls="tf-stocky-panel">
