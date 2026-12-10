@@ -8824,6 +8824,12 @@ html body header.topbar::after{
     status.textContent = text;
   }
 
+  function getNativeNotificationPermission() {
+    return typeof Notification !== "undefined"
+      ? Notification.permission
+      : oneSignalClient.Notifications.permissionNative;
+  }
+
   function updateSubscribeButton() {
     if (!oneSignalClient) return;
 
@@ -8852,7 +8858,7 @@ html body header.topbar::after{
     button.textContent = "🔔 GET FREE UPDATES";
     button.disabled = false;
 
-    if (oneSignalClient.Notifications.permissionNative === "denied") {
+    if (getNativeNotificationPermission() === "denied") {
       show("Notifications are blocked in this browser. Enable them in this site's browser settings, then try again.");
     } else {
       show("No email or payment required. You can turn off notifications anytime.");
@@ -8888,7 +8894,7 @@ html body header.topbar::after{
       return;
     }
 
-    if (oneSignalClient.Notifications.permissionNative === "denied") {
+    if (getNativeNotificationPermission() === "denied") {
       trigger.textContent = "ALLOW IN SETTINGS";
       show("Notifications are blocked. Open your browser's site settings for technofront.org and allow notifications.");
       return;
@@ -8899,8 +8905,20 @@ html body header.topbar::after{
     trigger.textContent = "CONNECTING...";
 
     try {
-      // This call is made directly from the real button click, not a synthetic .click().
-      show("Requesting notification permission...");
+      // Ask through the browser API on this trusted click when permission is still undecided.
+      // The browser permission is authoritative; OneSignal optIn then registers the subscription.
+      if (getNativeNotificationPermission() === "default" && typeof Notification !== "undefined" && typeof Notification.requestPermission === "function") {
+        show("Please allow notifications in your browser prompt...");
+        const permission = await Notification.requestPermission();
+        if (permission !== "granted") {
+          trigger.textContent = permission === "denied" ? "ALLOW IN SETTINGS" : originalLabel;
+          show(permission === "denied"
+            ? "Notifications are blocked by the browser. Change this site's notification permission in browser settings, then try again."
+            : "Notification permission was not granted. You can try again whenever you are ready.");
+          return;
+        }
+      }
+      show("Connecting your notification subscription to OneSignal...");
       await oneSignalClient.User.PushSubscription.optIn();
 
       if (oneSignalClient.User.PushSubscription.optedIn === true) {
