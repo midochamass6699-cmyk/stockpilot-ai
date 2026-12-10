@@ -8945,7 +8945,8 @@ html body header.topbar::after{
       show("We couldn't complete the subscription. Check browser notification permissions and try again.");
     } finally {
       clickInProgress = false;
-      if (oneSignalClient.User.PushSubscription.optedIn !== true) {
+      const finalSubscription = oneSignalClient.User.PushSubscription;
+      if (!(finalSubscription.optedIn === true && finalSubscription.id && finalSubscription.token)) {
         trigger.disabled = false;
         window.setTimeout(function () {
           if (trigger.isConnected && trigger.textContent !== "✓ SUBSCRIBED") {
