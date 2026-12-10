@@ -198,7 +198,8 @@ export default {
 
     const pagePath = url.pathname.replace(/index\.html$/i, "").replace(/\/$/, "") || "/";
 
-    // Security-camera promotion removed from the English and French homepages.\n    // Animate a restrained golden highlight travelling around the Check Any Stock input on every language homepage.
+    // Security-camera promotion removed from the English and French homepages.
+    // Animate a restrained golden highlight travelling around the Check Any Stock input on every language homepage.
     if (["/", "/fr", "/es", "/de", "/us", "/ar"].includes(pagePath) && !html.includes("tf-check-stock-gold-flow-v2")) {
       const goldInputStyle = `<style id="tf-check-stock-gold-flow-v2">
 @property --tf-stock-gold-angle {
