@@ -10529,7 +10529,7 @@ html body .topbar .language-switch .edition-link:hover {
 }
 </style>
 
-<script id="tf-us-final-entry-scroll-guard-v4">
+<script id="tf-us-final-entry-scroll-guard-v5">
 /* Keep the U.S. homepage at the top on entry, but release immediately for real user input. */
 (function(){
   var active = true;
@@ -10553,11 +10553,9 @@ html body .topbar .language-switch .edition-link:hover {
     if(event && event.isTrusted === false) return;
     if(!active) return;
     active = false;
-    window.removeEventListener("pointerdown",release,true);
     window.removeEventListener("touchstart",release,true);
     window.removeEventListener("wheel",release,true);
     window.removeEventListener("keydown",release,true);
-    window.removeEventListener("click",release,true);
     window.removeEventListener("scroll",resetUnexpectedScroll,true);
     window.removeEventListener("pageshow",onPageShow,true);
   }
@@ -10570,11 +10568,11 @@ html body .topbar .language-switch .edition-link:hover {
   }
 
   try{history.scrollRestoration = "manual";}catch(e){}
-  window.addEventListener("pointerdown",release,true);
   window.addEventListener("touchstart",release,{capture:true,passive:true});
   window.addEventListener("wheel",release,{capture:true,passive:true});
-  window.addEventListener("keydown",release,true);
-  window.addEventListener("click",release,true);
+  window.addEventListener("keydown",function(event){
+    if(["ArrowDown","PageDown"," ","End"].includes(event.key)) release(event);
+  },true);
   window.addEventListener("scroll",resetUnexpectedScroll,{capture:true,passive:true});
   window.addEventListener("pageshow",onPageShow,true);
 
