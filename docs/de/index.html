@@ -2799,6 +2799,31 @@ html body header.topbar #tf-visitor-counter-mobile {
 }
 </style>
 
+<style id="tf-must-buy-header-style">
+.tf-nav-must-buy{display:inline-flex!important;align-items:center;justify-content:center;gap:7px;margin:4px 2px;padding:9px 13px!important;border:1px solid #ffb84d!important;border-radius:999px!important;background:linear-gradient(110deg,#7b1d16,#c83a20 55%,#7b1d16)!important;color:#fff!important;font-weight:950!important;letter-spacing:.045em;text-decoration:none!important;box-shadow:0 0 0 1px #ffb84d55,0 0 15px #ff572255;animation:tfMustBuyPulse 1.8s ease-in-out infinite}
+.tf-nav-must-buy:before{content:"●";font-size:9px;color:#ffe08a;text-shadow:0 0 7px #ffe08a}
+@keyframes tfMustBuyPulse{0%,100%{box-shadow:0 0 0 1px #ffb84d55,0 0 9px #ff572244}50%{box-shadow:0 0 0 3px #ffb84d66,0 0 20px #ff572299}}
+#tf-must-buy-panel[hidden]{display:none!important}
+#tf-must-buy-panel{position:fixed;z-index:99999;inset:0;display:grid;place-items:center;padding:18px;background:#020813d9;backdrop-filter:blur(5px)}
+#tf-must-buy-panel .tf-mb-card{position:relative;width:min(540px,100%);padding:25px;border:1px solid #d6a64e;border-radius:18px;background:linear-gradient(145deg,#0b1b30,#102b49);color:#fff;box-shadow:0 22px 80px #0009}
+#tf-must-buy-panel .tf-mb-close{position:absolute;top:12px;right:14px;border:0;background:transparent;color:#fff;font-size:26px;cursor:pointer}
+#tf-must-buy-panel .tf-mb-kicker{color:#ffd27a;font-size:11px;font-weight:900;letter-spacing:.13em}
+#tf-must-buy-panel .tf-mb-name{margin:8px 35px 2px 0;font-size:clamp(22px,5vw,30px);font-weight:950}
+#tf-must-buy-panel .tf-mb-ticker{color:#b8cee4;font-size:13px;font-weight:800;letter-spacing:.08em}
+#tf-must-buy-panel .tf-mb-gauge{height:15px;margin:20px 0 8px;overflow:hidden;border-radius:20px;background:#ffffff20}
+#tf-must-buy-panel .tf-mb-gauge-fill{height:100%;width:0;border-radius:20px;background:linear-gradient(90deg,#e9a13d,#f5d36c,#55d89c);transition:width .6s ease}
+#tf-must-buy-panel .tf-mb-scoreline{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+#tf-must-buy-panel .tf-mb-score{font-size:28px;font-weight:950;font-variant-numeric:tabular-nums}
+#tf-must-buy-panel .tf-mb-label{color:#a9c2dc;font-size:10px;font-weight:850;letter-spacing:.09em}
+#tf-must-buy-panel .tf-mb-details{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}
+#tf-must-buy-panel .tf-mb-detail{padding:11px;border:1px solid #ffffff20;border-radius:10px;background:#ffffff09}
+#tf-must-buy-panel .tf-mb-detail small{display:block;color:#a9c2dc;font-size:10px;font-weight:800}
+#tf-must-buy-panel .tf-mb-detail strong{display:block;margin-top:4px;font-size:15px}
+#tf-must-buy-panel .tf-mb-reason,#tf-must-buy-panel .tf-mb-risk{margin:12px 0;color:#dce8f5;font-size:13px;line-height:1.5}
+#tf-must-buy-panel .tf-mb-disclaimer{margin:15px 0 0;padding-top:12px;border-top:1px solid #ffffff24;color:#b9c9d9;font-size:11px;line-height:1.5}
+@media(max-width:760px){.tf-nav-must-buy{padding:8px 10px!important;font-size:11px!important}#tf-must-buy-panel .tf-mb-card{padding:20px}}
+@media(prefers-reduced-motion:reduce){.tf-nav-must-buy{animation:none}#tf-must-buy-panel .tf-mb-gauge-fill{transition:none}}
+</style>
 </head>
 <body>
 <!-- NAVIGATION -->
@@ -2825,6 +2850,7 @@ html body header.topbar #tf-visitor-counter-mobile {
 
 <a class="nav-cta" href="/app/" aria-label="APP HERUNTERLADEN — Technofront.org"><img src="/app/icon.svg" alt="" width="20" height="20" style="width:20px;height:20px;vertical-align:middle;margin-right:6px;border-radius:5px"> APP HERUNTERLADEN</a>
 <a class="tf-nav-ask-trader" href="#tf-stocky-panel" aria-controls="tf-stocky-panel"><strong>Lerne Trader kennen</strong><small>Dein kostenloser KI-Portfolioanalyst</small></a>
+<a class="tf-nav-must-buy" href="#tf-must-buy-panel" id="tf-nav-must-buy" aria-controls="tf-must-buy-panel">KAUFSIGNAL</a>
 </div>
 <div aria-label="Sprache wählen" class="language-switch">
 <a href="/" lang="en-CA">EN-CA</a>
@@ -7257,6 +7283,50 @@ html body .topbar .nav-toggle span {background:#18334d !important;}
 })();
 </script>
 
+<section id="tf-must-buy-panel" hidden role="dialog" aria-modal="true" aria-labelledby="tf-mb-title">
+ <div class="tf-mb-card">
+  <button class="tf-mb-close" type="button" aria-label="Schließen">×</button>
+  <div class="tf-mb-kicker">KAUFSIGNAL</div>
+  <h2 class="tf-mb-name" id="tf-mb-name">Loading stock data…</h2>
+  <div class="tf-mb-ticker" id="tf-mb-ticker">US-Aktie — Momentum-Kandidat</div>
+  <div class="tf-mb-gauge" role="meter" aria-label="MOMENTUM-SCORE" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="tf-mb-meter"><div class="tf-mb-gauge-fill" id="tf-mb-fill"></div></div>
+  <div class="tf-mb-scoreline"><strong class="tf-mb-score" id="tf-mb-score">—/100</strong><span class="tf-mb-label">MOMENTUM-SCORE</span></div>
+  <div class="tf-mb-details">
+   <div class="tf-mb-detail"><small>Kurs</small><strong id="tf-mb-price">—</strong></div>
+   <div class="tf-mb-detail"><small>Datenstand</small><strong id="tf-mb-date">—</strong></div>
+  </div>
+  <p class="tf-mb-reason" id="tf-mb-reason"></p>
+  <p class="tf-mb-risk"><strong>Risikohinweise:</strong> <span id="tf-mb-risk">—</span></p>
+  <p class="tf-mb-disclaimer">Nur ein Research-Signal — keine Empfehlung oder Garantie. Momentum kann sich schnell umkehren. Prüfen Sie das Unternehmen und die Risiken vor einer finanziellen Entscheidung.</p>
+ </div>
+</section>
+<script id="tf-must-buy-header-script">
+(function(){
+ const panel=document.getElementById('tf-must-buy-panel'),trigger=document.getElementById('tf-nav-must-buy');if(!panel||!trigger)return;
+ const close=panel.querySelector('.tf-mb-close');
+ function hide(){panel.hidden=true;trigger.focus();}
+ function show(){panel.hidden=false;if(close)close.focus();}
+ trigger.addEventListener('click',function(e){e.preventDefault();show();});
+ close.addEventListener('click',hide);
+ panel.addEventListener('click',function(e){if(e.target===panel)hide();});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!panel.hidden)hide();});
+ fetch('/data/picks.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Market data unavailable');return r.json();}).then(d=>{
+  const p=d&&d.stock_of_day&&d.stock_of_day['US'];
+  if(!p||!p.ticker||p.selection_status!=='preferred'||p.selection_stale){document.getElementById('tf-mb-name').textContent='Derzeit ist kein passendes US-Aktiensignal verfügbar.';return;}
+  const score=Math.max(0,Math.min(100,Number(p.score_technical??p.score)||0));
+  const money=Number(p.price);
+  document.getElementById('tf-mb-name').textContent=p.company||p.ticker;
+  document.getElementById('tf-mb-ticker').textContent=String(p.ticker).toUpperCase()+' · '+String(p.exchange||p.market||'').toUpperCase()+' · '+String(p.currency||'');
+  document.getElementById('tf-mb-score').textContent=score.toFixed(1)+'/100';
+  document.getElementById('tf-mb-fill').style.width=score+'%';
+  const meter=document.getElementById('tf-mb-meter');meter.setAttribute('aria-valuenow',String(Math.round(score)));
+  document.getElementById('tf-mb-price').textContent=Number.isFinite(money)?money.toLocaleString(undefined,{style:'currency',currency:p.currency||'USD'}):'—';
+  document.getElementById('tf-mb-date').textContent=p.price_date||p.quote_time||d.snapshot_time||'—';
+  document.getElementById('tf-mb-reason').textContent=p.reason||'Momentum details unavailable.';
+  document.getElementById('tf-mb-risk').textContent=p.risk||'Review company-specific and market risks.';
+ }).catch(()=>{document.getElementById('tf-mb-name').textContent='Derzeit ist kein passendes US-Aktiensignal verfügbar.';});
+})();
+</script>
 </body>
 </html>
 <!-- WEBSITE JAVASCRIPT -->
