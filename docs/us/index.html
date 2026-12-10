@@ -8645,10 +8645,10 @@ body.tf-stocky-open #tf-walking-trader{display:none!important}
   return '<p>I am the Technofront site guide. I can currently help with stock picks, penny stocks, the terminal, the screener, and cryptocurrencies.</p><div class="tf-stocky-suggestions"><button type="button" data-stocky-prompt="Show me the top three penny stocks">Top penny stocks</button><button type="button" data-stocky-prompt="Show me the top three stocks">Top stocks</button><button type="button" data-stocky-prompt="How do I use the terminal?">Terminal</button></div>';
  }
  function followups(q){
-  const t=q.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'');
+  const t=q.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
   let items;
   if(/penny|small cap|petite capitalisation/.test(t))items=[["Show me today's top stocks","Today's stocks"],["Show me penny stocks","Penny stocks"],["Help me use the Market Terminal","Market Terminal"]];
-  else if(/terminal|graphique|indicateur|watchlist/.test(t))items=[["Show me today's top stocks","Today's stocks"],["Show me penny stocks","Penny stocks"],["Show me penny stocks","Penny stocks"]];
+  else if(/terminal|graphique|indicateur|watchlist/.test(t))items=[["Show me today's top stocks","Today's stocks"],["Show me penny stocks","Penny stocks"],["Show me cryptocurrencies","Crypto"]];
   else if(/crypto|cryptomonna/.test(t))items=[["Show me today's top stocks","Today's stocks"],["Show me penny stocks","Penny stocks"],["Help me use the Market Terminal","Market Terminal"]];
   else items=[["Show me today's top stocks","Today's stocks"],["Show me penny stocks","Penny stocks"],["Help me use the Market Terminal","Market Terminal"]];
   return '<div class="tf-stocky-suggestions">'+items.map(x=>'<button type="button" data-stocky-prompt="'+esc(x[0])+'">'+esc(x[1])+'</button>').join('')+'</div>';
