@@ -5384,6 +5384,13 @@ body.tf-stocky-open #tf-walking-trader{display:none!important}
 }
 @media (max-width:760px){#primary-navigation .tf-desktop-menus{display:none!important}}
 </style>
+
+<style id="tf-header-action-visibility-fix">
+@media (min-width:761px){
+ #primary-navigation .navlinks>a.tf-nav-ask-trader,
+ #primary-navigation .navlinks>a.tf-nav-must-buy{display:inline-flex!important;visibility:visible!important;opacity:1!important;flex:0 0 auto!important;align-items:center!important;}
+}
+</style>
 <script id="tf-desktop-hover-menus-script">
 (function(){
 var config={"market":"MERCADOS","research":"INVESTIGACIÓN","learn":"APRENDER Y HERRAMIENTAS","desc":["Explora acciones, penny stocks, criptomonedas y perfiles de empresas.","Consulta investigación, expertos y análisis de mercado.","Aprende conceptos bursátiles y descubre herramientas prácticas."],"items":{"main-picks":"Consultar las acciones destacadas y los datos diarios del mercado.","penny-picks":"Explorar la actividad y los datos de penny stocks.","crypto-picks":"Ver clasificaciones y actividad de criptomonedas.","broker-directory":"Comparar corredores en línea disponibles.","research":"Leer investigación, informes y análisis del mercado."}};
