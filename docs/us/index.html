@@ -7593,12 +7593,9 @@ html body .topbar .nav-toggle span {background:#18334d !important;}
   }
 
   function getNativeNotificationPermission() {
-    // Use OneSignal's SDK permission state after initialization; fall back to
-    // the browser API only before the SDK is ready.
-    if (oneSignalClient && oneSignalClient.Notifications) {
-      return oneSignalClient.Notifications.permissionNative;
-    }
-    return typeof Notification !== "undefined" ? Notification.permission : "default";
+    return typeof Notification !== "undefined"
+      ? Notification.permission
+      : oneSignalClient.Notifications.permissionNative;
   }
 
   function updateSubscribeButton() {
@@ -7662,15 +7659,34 @@ html body .topbar .nav-toggle span {background:#18334d !important;}
       return;
     }
 
+    if (getNativeNotificationPermission() === "denied") {
+      trigger.textContent = "ALLOW IN SETTINGS";
+      show("Notifications are blocked. Open your browser's site settings for technofront.org and allow notifications.");
+      return;
+    }
+
     clickInProgress = true;
     trigger.disabled = true;
     trigger.textContent = "CONNECTING...";
 
     try {
-      // Let OneSignal handle the native permission prompt and subscription
-      // together from this trusted click. Avoid a separate pre-check that can
-      // disagree with the SDK or prevent optIn() from running.
-      show("Requesting browser permission and connecting to OneSignal...");
+      // Use OneSignal's v16 permission API so the native browser prompt and SDK
+      // permission state stay in sync. This runs directly from the visitor's click.
+      if (getNativeNotificationPermission() === "default") {
+        show("Please allow notifications in your browser prompt...");
+        await oneSignalClient.Notifications.requestPermission();
+      }
+
+      const permission = getNativeNotificationPermission();
+      if (permission !== "granted") {
+        trigger.textContent = permission === "denied" ? "ALLOW IN SETTINGS" : originalLabel;
+        show(permission === "denied"
+          ? "Notifications are blocked by the browser. Change this site's notification permission in browser settings, then try again."
+          : "Notification permission was not granted. You can try again whenever you are ready.");
+        return;
+      }
+
+      show("Connecting your notification subscription to OneSignal...");
       await oneSignalClient.User.PushSubscription.optIn();
 
       // Do not claim success until OneSignal has supplied a real subscription ID and token.
@@ -7685,19 +7701,13 @@ html body .topbar .nav-toggle span {background:#18334d !important;}
         trigger.textContent = "✓ SUBSCRIBED";
         updateSubscribeButton();
       } else {
-        const permission = getNativeNotificationPermission();
-        trigger.textContent = permission === "denied" ? "ALLOW IN SETTINGS" : "TRY AGAIN";
-        show(permission === "denied"
-          ? "Your browser is blocking notifications for this site. The browser must allow them before a subscription can be created."
-          : "OneSignal has not confirmed the subscription yet. Please try again shortly.");
+        trigger.textContent = "TRY AGAIN";
+        show("Browser permission is allowed, but OneSignal has not confirmed the subscription yet. Please try again shortly.");
       }
     } catch (error) {
       console.error("StockPilot OneSignal subscription error:", error);
-      const permission = getNativeNotificationPermission();
-      trigger.textContent = permission === "denied" ? "ALLOW IN SETTINGS" : "TRY AGAIN";
-      show(permission === "denied"
-        ? "Your browser is blocking notifications for this site. The browser must allow them before a subscription can be created."
-        : "OneSignal could not complete the subscription. Please try again.");
+      trigger.textContent = "TRY AGAIN";
+      show("We couldn't complete the subscription. Check browser notification permissions and try again.");
     } finally {
       clickInProgress = false;
       const finalSubscription = oneSignalClient.User.PushSubscription;
