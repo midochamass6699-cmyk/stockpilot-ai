@@ -1,8 +1,10 @@
 {
   "provider": "GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-10T05:13:11.829218+00:00",
-  "updated_sections": [],
+  "fetched_at": "2026-12-10T21:11:08.162012+00:00",
+  "updated_sections": [
+    "crypto"
+  ],
   "sections": {
     "markets": [
       {
@@ -108,87 +110,59 @@
     ],
     "crypto": [
       {
-        "title": "Gold - I CEO Says DeFi Could Expand Broker Weekend Gold Liquidity",
-        "url": "https://econotimes.com/Gold-I-CEO-Says-DeFi-Could-Expand-Brokers-Weekend-Gold-Liquidity-1784807",
-        "source": "econotimes.com",
-        "published": "20261209T063000Z",
+        "title": "FBI Director  Keystone Kash  Patel Told to Testify Over Shocking Cover - Up Claim",
+        "url": "https://www.thedailybeast.com/fbi-director-keystone-kash-patel-told-to-testify-over-shocking-cover-up-claim",
+        "source": "thedailybeast.com",
+        "published": "20261210T150000Z",
         "language": "English"
       },
       {
-        "title": "LatAm Expat & Nomad Daily Guide for Wednesday , December 9 , 2026",
-        "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-wednesday-december-9-2026/",
-        "source": "riotimesonline.com",
-        "published": "20261209T063000Z",
+        "title": "Markets Digest The Fed Hawkish Stance",
+        "url": "https://www.rttnews.com/story.aspx?Id=3722160",
+        "source": "rttnews.com",
+        "published": "20261210T150000Z",
         "language": "English"
       },
       {
-        "title": "Recent Bitcoin Buyers Accounted for Most Selling in Market Decline",
-        "url": "https://econotimes.com/Recent-Bitcoin-Buyers-Accounted-for-Most-Selling-in-Market-Decline-1784816",
-        "source": "econotimes.com",
-        "published": "20261209T063000Z",
+        "title": "One held with 22 kg of ganja near Madurai",
+        "url": "https://www.thehindu.com/news/cities/Madurai/one-held-with-22-kg-of-ganja-near-madurai/article71800098.ece",
+        "source": "thehindu.com",
+        "published": "20261210T150000Z",
         "language": "English"
       },
       {
-        "title": "Trump Media $2 . 5 billion Bitcoin bet unravels as crypto crash erases billions in market value",
-        "url": "https://www.moneycontrol.com/news/business/markets/trump-media-s-2-5-billion-bitcoin-bet-unravels-as-crypto-crash-erases-billions-in-market-value-14099521.html",
-        "source": "moneycontrol.com",
-        "published": "20261209T063000Z",
+        "title": "Trump Launches Secret Crackdown on Pardon Mess of His Own Making",
+        "url": "https://www.thedailybeast.com/trump-launches-secret-crackdown-on-pardon-mess-of-his-own-making",
+        "source": "thedailybeast.com",
+        "published": "20261210T150000Z",
         "language": "English"
       },
       {
-        "title": "San Jose Sharks overcome slow start in win over Seattle Kraken",
-        "url": "https://www.times-standard.com/2026/12/08/will-smith-scores-overtime-winner-after-sharks-huge-third-period-rally/",
-        "source": "times-standard.com",
-        "published": "20261209T063000Z",
+        "title": "US stocks fall following latest reminder that inflation remains high",
+        "url": "https://www.bostonherald.com/2026/12/10/us-markets-fed-rate-hike/",
+        "source": "bostonherald.com",
+        "published": "20261210T150000Z",
         "language": "English"
       },
       {
-        "title": "Ether Spot ETFs Log $10 . 4 Million Net Outflow on 17th Consecutive Day",
-        "url": "https://econotimes.com/Ether-Spot-ETFs-Log-10-4-Million-Net-Outflow-on-17th-Consecutive-Day-1784806",
-        "source": "econotimes.com",
-        "published": "20261209T063000Z",
+        "title": "Gamestop sells entire Bitcoin position , taking $172 million loss But at least they sold at $85 , 000 instead of $45 , 000 . – Investment Watch Blog",
+        "url": "https://www.investmentwatchblog.com/gamestop-sells-entire-bitcoin-position-taking-172-million-loss-but-at-least-they-sold-at-85000-instead-of-45000/",
+        "source": "investmentwatchblog.com",
+        "published": "20261209T234500Z",
         "language": "English"
       },
       {
-        "title": "Bitcoin price exceeds $47 , 000 again",
-        "url": "https://en.apa.az/cryptocurrency/bitcoin-price-exceeds-47000-again-541027",
-        "source": "en.apa.az",
-        "published": "20261209T063000Z",
+        "title": "Crypto could soon be in your 401 ( k ) under this new Labor Department rule change",
+        "url": "https://www.aol.com/articles/crypto-could-soon-401-k-225141000.html",
+        "source": "aol.com",
+        "published": "20261209T234500Z",
         "language": "English"
       },
       {
-        "title": "Amber Group Explores Sale Below Previous $1 Billion - Plus Valuation",
-        "url": "https://econotimes.com/Amber-Group-Explores-Sale-Below-Previous-1-Billion-Plus-Valuation-1784809",
-        "source": "econotimes.com",
-        "published": "20261209T063000Z",
-        "language": "English"
-      },
-      {
-        "title": "Ethereum Foundation Advocates Open Scrutiny of Cryptography Work",
-        "url": "https://econotimes.com/Ethereum-Foundation-Advocates-Open-Scrutiny-of-Cryptography-Work-1784812",
-        "source": "econotimes.com",
-        "published": "20261209T063000Z",
-        "language": "English"
-      },
-      {
-        "title": "Trump family wealth declines by $700 million since beginning of year",
-        "url": "https://en.apa.az/america/trump-familys-wealth-declines-by-700-million-since-beginning-of-year-541024",
-        "source": "en.apa.az",
-        "published": "20261209T063000Z",
-        "language": "English"
-      },
-      {
-        "title": "El Salvador Pays $42 , 888 for Bitcoin in Lowest Publicly Recorded Purchase",
-        "url": "https://econotimes.com/El-Salvador-Pays-42-888-for-Bitcoin-in-Lowest-Publicly-Recorded-Purchase-1784817",
-        "source": "econotimes.com",
-        "published": "20261209T063000Z",
-        "language": "English"
-      },
-      {
-        "title": "Asia Pacific poised for resilient growth , but gains remain uneven : Mastercard Economics Institute 2027 Outlook",
-        "url": "http://www.laosnews.net/news/279492377/asia-pacific-poised-for-resilient-growth-but-gains-remain-uneven-mastercard-economics-institute-2027-outlook",
-        "source": "laosnews.net",
-        "published": "20261209T063000Z",
+        "title": "GTA 6 : What Actually On The Hard Drive ?",
+        "url": "https://screenrant.com/gta-6-hard-drive-story-explainer/",
+        "source": "screenrant.com",
+        "published": "20261209T234500Z",
         "language": "English"
       }
     ]
