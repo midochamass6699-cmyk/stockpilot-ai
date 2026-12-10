@@ -7602,7 +7602,7 @@ html body .topbar .nav-toggle span {background:#18334d !important;}
     if (!oneSignalClient) return;
 
     const subscription = oneSignalClient.User.PushSubscription;
-    const isSubscribed = subscription && subscription.optedIn === true;
+    const isSubscribed = subscription && subscription.optedIn === true && !!subscription.id && !!subscription.token;
 
     document.querySelectorAll(".tf-ca-promo-subscribe, #tfFrMiniSubscribe, #sp-fr-subscribe-fab").forEach(function (extraButton) {
       if (isSubscribed) {
@@ -7635,7 +7635,7 @@ html body .topbar .nav-toggle span {background:#18334d !important;}
 
   // Attach the click handler immediately, so the button always gives feedback.
   // Expose a direct, trusted-click entry point for every visible subscribe button.
-  // Calling optIn() directly from the user's click preserves the browser's user-gesture permission.
+  // OneSignal's native permission request and opt-in run from the user's click.
   window.stockPilotSubscribe = async function (trigger) {
     if (clickInProgress) return;
     const originalLabel = trigger.dataset.originalLabel || trigger.textContent.trim();
@@ -7670,28 +7670,39 @@ html body .topbar .nav-toggle span {background:#18334d !important;}
     trigger.textContent = "CONNECTING...";
 
     try {
-      // Ask through the browser API on this trusted click when permission is still undecided.
-      // The browser permission is authoritative; OneSignal optIn then registers the subscription.
-      if (getNativeNotificationPermission() === "default" && typeof Notification !== "undefined" && typeof Notification.requestPermission === "function") {
+      // Use OneSignal's v16 permission API so the native browser prompt and SDK
+      // permission state stay in sync. This runs directly from the visitor's click.
+      if (getNativeNotificationPermission() === "default") {
         show("Please allow notifications in your browser prompt...");
-        const permission = await Notification.requestPermission();
-        if (permission !== "granted") {
-          trigger.textContent = permission === "denied" ? "ALLOW IN SETTINGS" : originalLabel;
-          show(permission === "denied"
-            ? "Notifications are blocked by the browser. Change this site's notification permission in browser settings, then try again."
-            : "Notification permission was not granted. You can try again whenever you are ready.");
-          return;
-        }
+        await oneSignalClient.Notifications.requestPermission();
       }
+
+      const permission = getNativeNotificationPermission();
+      if (permission !== "granted") {
+        trigger.textContent = permission === "denied" ? "ALLOW IN SETTINGS" : originalLabel;
+        show(permission === "denied"
+          ? "Notifications are blocked by the browser. Change this site's notification permission in browser settings, then try again."
+          : "Notification permission was not granted. You can try again whenever you are ready.");
+        return;
+      }
+
       show("Connecting your notification subscription to OneSignal...");
       await oneSignalClient.User.PushSubscription.optIn();
 
-      if (oneSignalClient.User.PushSubscription.optedIn === true) {
+      // Do not claim success until OneSignal has supplied a real subscription ID and token.
+      const subscription = oneSignalClient.User.PushSubscription;
+      const registrationDeadline = Date.now() + 10000;
+      while (!(subscription.optedIn === true && subscription.id && subscription.token) &&
+             Date.now() < registrationDeadline) {
+        await new Promise(resolve => window.setTimeout(resolve, 250));
+      }
+
+      if (subscription.optedIn === true && subscription.id && subscription.token) {
         trigger.textContent = "✓ SUBSCRIBED";
         updateSubscribeButton();
       } else {
         trigger.textContent = "TRY AGAIN";
-        show("Subscription not completed. If your browser asked for permission, choose Allow. If no prompt appeared, check browser settings.");
+        show("Browser permission is allowed, but OneSignal has not confirmed the subscription yet. Please try again shortly.");
       }
     } catch (error) {
       console.error("StockPilot OneSignal subscription error:", error);
