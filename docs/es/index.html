@@ -5108,7 +5108,7 @@ body.tf-stocky-open #tf-walking-trader{display:none!important}
   <button id="tf-stocky-close" type="button" aria-label="Cerrar">×</button>
  </header>
  <div id="tf-stocky-messages" aria-live="polite">
-  <div class="tf-stocky-msg"><p>Bonjour! Je suis Trader. Je peux vous aider à trouver les sélections du jour, comprendre nos outils et naviguer sur Technofront.</p><p>¿Qué te gustaría explorar?</p><div class="tf-stocky-suggestions"><button type="button" data-stocky-prompt="Muéstrame las tres penny stocks principales">Top penny stocks</button><button type="button" data-stocky-prompt="Muéstrame las tres acciones principales">Top acciones</button><button type="button" data-stocky-prompt="¿Cómo uso el terminal?">Ayuda del terminal</button></div></div>
+  <div class="tf-stocky-msg"><p>¡Hola! Soy Trader. ¿En qué puedo ayudarte hoy? Puedo guiarte por las selecciones de acciones, penny stocks, criptomonedas y el terminal de mercado.</p><p><strong>¿Qué te gustaría explorar primero?</strong></p><div class="tf-stocky-suggestions"><button type="button" data-stocky-prompt="Muéstrame las acciones destacadas de hoy">Acciones de hoy</button><button type="button" data-stocky-prompt="Muéstrame penny stocks">Penny stocks</button><button type="button" data-stocky-prompt="Ayúdame a usar el terminal de mercado">Terminal de mercado</button><button type="button" data-stocky-prompt="Muéstrame criptomonedas">Criptomonedas</button></div></div>
  </div>
  <form id="tf-stocky-form">
   <input id="tf-stocky-input" type="text" maxlength="240" autocomplete="off" placeholder="Posez une question à Trader…" aria-label="Tu pregunta"/>
@@ -5154,7 +5154,16 @@ body.tf-stocky-open #tf-walking-trader{display:none!important}
   if(/outil|gratuit|fonction/.test(t))return '<p>Technofront ofrece selecciones de acciones, penny stocks, criptomonedas, un terminal de mercado y recursos educativos.</p><a class="tf-stocky-link" href="#market-terminal">Explorar las herramientas →</a>';
   return '<p>Soy la guía del sitio Technofront. Por ahora puedo ayudarte con selecciones de acciones, penny stocks, el terminal, el buscador y criptomonedas.</p><div class="tf-stocky-suggestions"><button type="button" data-stocky-prompt="Muéstrame las tres penny stocks principales">Top penny stocks</button><button type="button" data-stocky-prompt="Muéstrame las tres acciones principales">Top acciones</button><button type="button" data-stocky-prompt="¿Cómo uso el terminal?">Terminal</button></div>';
  }
- function send(q){const text=q.trim();if(!text)return;add('<p>'+esc(text)+'</p>','user');input.value='';const wait=document.createElement('div');wait.className='tf-stocky-msg';wait.textContent='Je consulte les informations du site…';messages.appendChild(wait);feed.then(()=>{wait.remove();add(answer(text));});}
+ function followups(q){
+  const t=q.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'');
+  let items;
+  if(/penny|small cap|petite capitalisation/.test(t))items=[["Muéstrame las acciones destacadas de hoy","Acciones de hoy"],["Muéstrame penny stocks","Penny stocks"],["Ayúdame a usar el terminal de mercado","Terminal de mercado"]];
+  else if(/terminal|graphique|indicateur|watchlist/.test(t))items=[["Muéstrame las acciones destacadas de hoy","Acciones de hoy"],["Muéstrame penny stocks","Penny stocks"],["Muéstrame penny stocks","Penny stocks"]];
+  else if(/crypto|cryptomonna/.test(t))items=[["Muéstrame las acciones destacadas de hoy","Acciones de hoy"],["Muéstrame penny stocks","Penny stocks"],["Ayúdame a usar el terminal de mercado","Terminal de mercado"]];
+  else items=[["Muéstrame las acciones destacadas de hoy","Acciones de hoy"],["Muéstrame penny stocks","Penny stocks"],["Ayúdame a usar el terminal de mercado","Terminal de mercado"]];
+  return '<div class="tf-stocky-suggestions">'+items.map(x=>'<button type="button" data-stocky-prompt="'+esc(x[0])+'">'+esc(x[1])+'</button>').join('')+'</div>';
+ }
+ function send(q){const text=q.trim();if(!text)return;add('<p>'+esc(text)+'</p>','user');input.value='';const wait=document.createElement('div');wait.className='tf-stocky-msg';wait.textContent="Estoy consultando la información del sitio…";messages.appendChild(wait);feed.then(()=>{wait.remove();const reply=answer(text);add(reply);if(!reply.includes('tf-stocky-suggestions'))add(followups(text));});}
  document.querySelectorAll('.tf-nav-ask-trader').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();launch.click();}));
  const walker=document.getElementById('tf-walking-trader');if(walker)walker.addEventListener('click',()=>launch.click());
  launch.addEventListener('click',()=>{const open=panel.getAttribute('aria-hidden')==='true';panel.setAttribute('aria-hidden',String(!open));launch.setAttribute('aria-expanded',String(open));document.body.classList.toggle('tf-stocky-open',open);if(open)input.focus();});
