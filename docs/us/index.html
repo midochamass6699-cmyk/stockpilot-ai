@@ -3091,6 +3091,7 @@ html body header.topbar #tf-visitor-counter-mobile {
 
 
 <a class="nav-cta" href="/app/" aria-label="GET THE APP — Technofront.org"><img src="/app/icon.svg" alt="" width="20" height="20" style="width:20px;height:20px;vertical-align:middle;margin-right:6px;border-radius:5px"> GET THE APP</a>
+<a class="tf-nav-ask-trader" href="#tf-stocky-panel" aria-controls="tf-stocky-panel">ASK TRADER</a>
 </div>
 <div class="nav-bottom-row">
 <span id="tf-visitor-counter" aria-live="polite">YOU ARE VISITOR NUMBER …</span>
@@ -8565,7 +8566,22 @@ body{font-size:16px}
 #tf-stocky-send{border:0;border-radius:11px;padding:0 14px;background:#e8c75d;color:#182331;font-weight:900;cursor:pointer}
 #tf-stocky-note{padding:0 13px 10px;background:#101b2a;color:#8397ad;font-size:9px}
 @media(max-width:600px){#tf-stocky-launch{right:13px;bottom:14px;padding:9px 12px;font-size:12px}#tf-stocky-panel{right:10px;bottom:68px;width:calc(100vw - 20px);height:min(570px,calc(100dvh - 88px))}}
+
+/* Isolated Trader discovery controls: fixed overlays never participate in page layout. */
+.tf-nav-ask-trader{display:inline-flex!important;align-items:center;justify-content:center;padding:7px 10px!important;margin-left:3px;border:1px solid #e7c75b!important;border-radius:7px!important;background:#14283b!important;color:#f6d66f!important;font-weight:900!important;letter-spacing:.025em;text-decoration:none!important;white-space:nowrap!important}
+.tf-nav-ask-trader:hover,.tf-nav-ask-trader:focus-visible{background:#203c57!important;color:#fff!important;outline:2px solid #e7c75b!important;outline-offset:2px}
+#tf-walking-trader{position:fixed;right:22px;bottom:78px;z-index:99979;display:flex;align-items:center;gap:10px;width:max-content;max-width:min(285px,calc(100vw - 32px));min-height:48px;padding:7px 13px 7px 8px;border:1px solid #e7c75b;border-radius:14px;background:linear-gradient(120deg,#14283b,#091522);color:#fff;box-shadow:0 8px 26px #0008;font:700 12px/1.25 Arial,sans-serif;text-align:left;cursor:pointer}
+#tf-walking-trader .tf-walking-trader-bot{display:grid;place-items:center;flex:0 0 35px;width:35px;height:35px;border-radius:10px;background:#f1d477;color:#172638;font-size:23px;transform-origin:50% 85%;animation:tf-trader-walk .72s ease-in-out infinite}
+#tf-walking-trader .tf-walking-trader-copy{display:flex;flex-direction:column;gap:2px;min-width:0}
+#tf-walking-trader strong{color:#f6d779;font-size:12px;font-weight:900}
+#tf-walking-trader small{color:#e5edf7;font-size:10px;font-weight:700;line-height:1.25}
+#tf-walking-trader:hover{border-color:#fff;filter:brightness(1.08)}
+@keyframes tf-trader-walk{0%,100%{transform:translateY(0) rotate(-7deg)}25%{transform:translateY(-3px) rotate(5deg)}50%{transform:translateY(0) rotate(-4deg)}75%{transform:translateY(-2px) rotate(7deg)}}
+body.tf-stocky-open #tf-walking-trader{display:none!important}
+@media(max-width:600px){#tf-walking-trader{right:13px;bottom:68px;max-width:calc(100vw - 26px);min-height:44px;padding:6px 10px 6px 7px;gap:8px}#tf-walking-trader .tf-walking-trader-bot{width:31px;height:31px;flex-basis:31px;font-size:21px}#tf-walking-trader small{font-size:9px}}
+@media(prefers-reduced-motion:reduce){#tf-walking-trader .tf-walking-trader-bot{animation:none!important}}
 </style>
+<button id="tf-walking-trader" type="button" aria-label="Meet Trader — your free AI portfolio analyst"><span class="tf-walking-trader-bot" aria-hidden="true">🤖</span><span class="tf-walking-trader-copy"><strong>Meet Trader</strong><small>Your Free AI Portfolio Analyst</small></span></button>
 <button id="tf-stocky-launch" type="button" aria-expanded="false" aria-controls="tf-stocky-panel">
  <span class="tf-stocky-mark" aria-hidden="true">🤖</span><span>Ask Trader</span>
 </button>
@@ -8623,11 +8639,13 @@ body{font-size:16px}
   return '<p>I am the Technofront site guide. I can currently help with stock picks, penny stocks, the terminal, the screener, and cryptocurrencies.</p><div class="tf-stocky-suggestions"><button type="button" data-stocky-prompt="Show me the top three penny stocks">Top penny stocks</button><button type="button" data-stocky-prompt="Show me the top three stocks">Top stocks</button><button type="button" data-stocky-prompt="How do I use the terminal?">Terminal</button></div>';
  }
  function send(q){const text=q.trim();if(!text)return;add('<p>'+esc(text)+'</p>','user');input.value='';const wait=document.createElement('div');wait.className='tf-stocky-msg';wait.textContent='Je consulte les informations du site…';messages.appendChild(wait);feed.then(()=>{wait.remove();add(answer(text));});}
- launch.addEventListener('click',()=>{const open=panel.getAttribute('aria-hidden')==='true';panel.setAttribute('aria-hidden',String(!open));launch.setAttribute('aria-expanded',String(open));if(open)input.focus();});
- close.addEventListener('click',()=>{panel.setAttribute('aria-hidden','true');launch.setAttribute('aria-expanded','false');launch.focus();});
+ document.querySelectorAll('.tf-nav-ask-trader').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();launch.click();}));
+ const walker=document.getElementById('tf-walking-trader');if(walker)walker.addEventListener('click',()=>launch.click());
+ launch.addEventListener('click',()=>{const open=panel.getAttribute('aria-hidden')==='true';panel.setAttribute('aria-hidden',String(!open));launch.setAttribute('aria-expanded',String(open));document.body.classList.toggle('tf-stocky-open',open);if(open)input.focus();});
+ close.addEventListener('click',()=>{panel.setAttribute('aria-hidden','true');launch.setAttribute('aria-expanded','false');document.body.classList.remove('tf-stocky-open');launch.focus();});
  form.addEventListener('submit',e=>{e.preventDefault();send(input.value);});
  messages.addEventListener('click',e=>{const b=e.target.closest('[data-stocky-prompt]');if(b)send(b.dataset.stockyPrompt);});
- document.addEventListener('keydown',e=>{if(e.key==='Escape'&&panel.getAttribute('aria-hidden')==='false'){panel.setAttribute('aria-hidden','true');launch.setAttribute('aria-expanded','false');}});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&panel.getAttribute('aria-hidden')==='false'){panel.setAttribute('aria-hidden','true');launch.setAttribute('aria-expanded','false');document.body.classList.remove('tf-stocky-open');}});
 })();
 </script>
 
