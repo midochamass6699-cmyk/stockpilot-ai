@@ -5161,7 +5161,7 @@ body.tf-stocky-open #tf-walking-trader{display:none!important}
   else if(/terminal|graphique|indicateur|watchlist/.test(t))items=[["Muéstrame las acciones destacadas de hoy","Acciones de hoy"],["Muéstrame penny stocks","Penny stocks"],["Muéstrame criptomonedas","Criptomonedas"]];
   else if(/crypto|cryptomonna/.test(t))items=[["Muéstrame las acciones destacadas de hoy","Acciones de hoy"],["Muéstrame penny stocks","Penny stocks"],["Ayúdame a usar el terminal de mercado","Terminal de mercado"]];
   else items=[["Muéstrame las acciones destacadas de hoy","Acciones de hoy"],["Muéstrame penny stocks","Penny stocks"],["Ayúdame a usar el terminal de mercado","Terminal de mercado"]];
-  return '<div class="tf-stocky-suggestions">'+items.map(x=>'<button type="button" data-stocky-prompt="'+esc(x[0])+'">'+esc(x[1])+'</button>').join('')+'</div>';
+  return '<div class="tf-stocky-suggestions">'+items.map(x=>'<button type="button" data-stocky-prompt="'+esc(x[0])+'">'+esc(x[1])+'</button>').join('')+'<button type="button" data-stocky-prompt="portfolio">Analizar mi cartera</button></div>';
  }
 
  const portfolio={active:false,step:'',positions:[],holding:{}};
@@ -5173,7 +5173,7 @@ body.tf-stocky-open #tf-walking-trader{display:none!important}
   portfolio.positions.forEach(p=>{const g=groups[p.currency]||(groups[p.currency]={cost:0,value:0,rows:[]});g.cost+=p.shares*p.buy;g.value+=p.shares*p.current;g.rows.push(p);});
   let html='<p><strong>'+esc(portfolioText.done)+'</strong></p>';
   Object.keys(groups).forEach(currency=>{const g=groups[currency],gain=g.value-g.cost,pct=g.cost?gain/g.cost*100:0;html+='<div class="tf-stocky-stock"><strong>'+esc(currency)+'</strong><div>'+esc(portfolioText.invested)+': '+fmt(g.cost,currency)+'</div><div>'+esc(portfolioText.value)+': '+fmt(g.value,currency)+'</div><div>'+esc(portfolioText.gain)+': <span style="color:'+(gain>=0?'#67dfa7':'#ff9292')+'">'+fmt(gain,currency)+' ('+(pct>=0?'+':'')+pct.toFixed(2)+'%)</span></div><small>'+g.rows.map(p=>esc(p.ticker)+' · '+p.shares+' shares · '+esc(p.date)+' · '+esc(p.horizon)).join('<br>')+'</small><p><strong>'+esc(portfolioText.scenario)+'</strong></p>';
-   [-10,0,10].forEach(rate=>{html+='<div>'+(rate>0?'+':'')+rate+'%: '+fmt(g.value*(1+rate/100),currency)+'</div>';});html+='</div>';});
+   [-5,0,5].forEach(monthly=>{[1,2,3].forEach(months=>{const rate=(Math.pow(1+monthly/100,months)-1)*100;html+='<div>'+[30,60,90][months-1]+' days · '+(monthly>0?'+':'')+monthly+'% monthly assumption: '+fmt(g.value*Math.pow(1+monthly/100,months),currency)+' ('+(rate>=0?'+':'')+rate.toFixed(2)+'%)</div>';});});html+='</div>';});
   html+='<p>'+esc(portfolioText.disclaimer)+'</p><div class="tf-stocky-suggestions"><button type="button" data-stocky-prompt="portfolio">'+esc(portfolioText.restart)+'</button></div>';
   portfolio.active=false;portfolio.step='';return html;
  }
