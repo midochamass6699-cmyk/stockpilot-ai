@@ -7487,16 +7487,19 @@ html body .topbar .nav-toggle span {background:#18334d !important;}
   }
 
   function getNativeNotificationPermission() {
-    return typeof Notification !== "undefined"
-      ? Notification.permission
-      : oneSignalClient.Notifications.permissionNative;
+    // Use OneSignal's native permission state once its SDK is initialized.
+    // This keeps the permission check aligned with the same SDK that performs opt-in.
+    if (oneSignalClient && oneSignalClient.Notifications) {
+      return oneSignalClient.Notifications.permissionNative;
+    }
+    return typeof Notification !== "undefined" ? Notification.permission : "default";
   }
 
   function updateSubscribeButton() {
     if (!oneSignalClient) return;
 
     const subscription = oneSignalClient.User.PushSubscription;
-    const isSubscribed = subscription && subscription.optedIn === true && !!subscription.id && !!subscription.token;
+    const isSubscribed = subscription && subscription.optedIn === true;
 
     document.querySelectorAll(".tf-ca-promo-subscribe, #tfFrMiniSubscribe, #sp-fr-subscribe-fab").forEach(function (extraButton) {
       if (isSubscribed) {
@@ -7560,34 +7563,18 @@ html body .topbar .nav-toggle span {background:#18334d !important;}
     trigger.textContent = "CONNECTING...";
 
     try {
-      // Use OneSignal's v16 permission API so the native browser prompt and SDK
-      // permission state stay in sync. This runs directly from the visitor's click.
-      if (getNativeNotificationPermission() === "default") {
-        show("Please allow notifications in your browser prompt...");
-        await oneSignalClient.Notifications.requestPermission();
-      }
-
-      const permission = getNativeNotificationPermission();
-      if (permission !== "granted") {
-        trigger.textContent = permission === "denied" ? "ALLOW IN SETTINGS" : originalLabel;
-        show(permission === "denied"
-          ? "Notifications are blocked by the browser. Change this site's notification permission in browser settings, then try again."
-          : "Notification permission was not granted. You can try again whenever you are ready.");
-        return;
-      }
-
-      show("Connecting your notification subscription to OneSignal...");
+      // Keep the original OneSignal v16 flow: optIn() is called directly
+      // from the visitor's click and triggers the native browser prompt when needed.
+      show("Requesting notification permission...");
       await oneSignalClient.User.PushSubscription.optIn();
 
-      // Do not claim success until OneSignal has supplied a real subscription ID and token.
       const subscription = oneSignalClient.User.PushSubscription;
       const registrationDeadline = Date.now() + 10000;
-      while (!(subscription.optedIn === true && subscription.id && subscription.token) &&
-             Date.now() < registrationDeadline) {
+      while (subscription.optedIn !== true && Date.now() < registrationDeadline) {
         await new Promise(resolve => window.setTimeout(resolve, 250));
       }
 
-      if (subscription.optedIn === true && subscription.id && subscription.token) {
+      if (subscription.optedIn === true) {
         trigger.textContent = "✓ SUBSCRIBED";
         updateSubscribeButton();
       } else {
@@ -7601,7 +7588,7 @@ html body .topbar .nav-toggle span {background:#18334d !important;}
     } finally {
       clickInProgress = false;
       const finalSubscription = oneSignalClient.User.PushSubscription;
-      if (!(finalSubscription.optedIn === true && finalSubscription.id && finalSubscription.token)) {
+      if (finalSubscription.optedIn !== true) {
         trigger.disabled = false;
         window.setTimeout(function () {
           if (trigger.isConnected && trigger.textContent !== "✓ SUBSCRIBED") {
