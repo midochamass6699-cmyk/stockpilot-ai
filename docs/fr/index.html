@@ -7469,6 +7469,15 @@ html body .topbar .nav-toggle span {background:#18334d !important;}
   const status = document.getElementById("stockpilot-subscribe-status");
   if (!button || !status) return;
 
+  // Do not let visitors click before OneSignal has finished initializing.
+  // optIn() must run directly from a real click to preserve browser permission prompts.
+  button.disabled = true;
+  document.querySelectorAll(".tf-ca-promo-subscribe, #tfFrMiniSubscribe, #sp-fr-subscribe-fab").forEach(function (extraButton) {
+    extraButton.dataset.originalLabel = extraButton.dataset.originalLabel || extraButton.textContent.trim();
+    extraButton.dataset.waitingForOneSignal = "1";
+    extraButton.disabled = true;
+  });
+
   let oneSignalClient = null;
   let initFailed = false;
   let clickInProgress = false;
@@ -7482,6 +7491,18 @@ html body .topbar .nav-toggle span {background:#18334d !important;}
 
     const subscription = oneSignalClient.User.PushSubscription;
     const isSubscribed = subscription && subscription.optedIn === true;
+
+    document.querySelectorAll(".tf-ca-promo-subscribe, #tfFrMiniSubscribe, #sp-fr-subscribe-fab").forEach(function (extraButton) {
+      if (isSubscribed) {
+        extraButton.textContent = "✓ SUBSCRIBED";
+        extraButton.disabled = true;
+        delete extraButton.dataset.waitingForOneSignal;
+      } else if (extraButton.dataset.waitingForOneSignal === "1") {
+        extraButton.textContent = extraButton.dataset.originalLabel || "🔔 SUBSCRIBE FREE";
+        extraButton.disabled = false;
+        delete extraButton.dataset.waitingForOneSignal;
+      }
+    });
 
     if (isSubscribed) {
       button.textContent = "✓ ABONNEMENT ACTIVÉ";
@@ -7588,6 +7609,11 @@ html body .topbar .nav-toggle span {background:#18334d !important;}
       updateSubscribeButton();
     } catch (error) {
       initFailed = true;
+      button.disabled = false;
+      document.querySelectorAll(".tf-ca-promo-subscribe, #tfFrMiniSubscribe, #sp-fr-subscribe-fab").forEach(function (extraButton) {
+        extraButton.disabled = false;
+        delete extraButton.dataset.waitingForOneSignal;
+      });
       console.error("StockPilot OneSignal initialization error:", error);
       show("The notification service could not start. Please refresh and try again.");
     }
