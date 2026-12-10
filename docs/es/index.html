@@ -5155,10 +5155,10 @@ body.tf-stocky-open #tf-walking-trader{display:none!important}
   return '<p>Soy la guía del sitio Technofront. Por ahora puedo ayudarte con selecciones de acciones, penny stocks, el terminal, el buscador y criptomonedas.</p><div class="tf-stocky-suggestions"><button type="button" data-stocky-prompt="Muéstrame las tres penny stocks principales">Top penny stocks</button><button type="button" data-stocky-prompt="Muéstrame las tres acciones principales">Top acciones</button><button type="button" data-stocky-prompt="¿Cómo uso el terminal?">Terminal</button></div>';
  }
  function followups(q){
-  const t=q.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'');
+  const t=q.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
   let items;
   if(/penny|small cap|petite capitalisation/.test(t))items=[["Muéstrame las acciones destacadas de hoy","Acciones de hoy"],["Muéstrame penny stocks","Penny stocks"],["Ayúdame a usar el terminal de mercado","Terminal de mercado"]];
-  else if(/terminal|graphique|indicateur|watchlist/.test(t))items=[["Muéstrame las acciones destacadas de hoy","Acciones de hoy"],["Muéstrame penny stocks","Penny stocks"],["Muéstrame penny stocks","Penny stocks"]];
+  else if(/terminal|graphique|indicateur|watchlist/.test(t))items=[["Muéstrame las acciones destacadas de hoy","Acciones de hoy"],["Muéstrame penny stocks","Penny stocks"],["Muéstrame criptomonedas","Criptomonedas"]];
   else if(/crypto|cryptomonna/.test(t))items=[["Muéstrame las acciones destacadas de hoy","Acciones de hoy"],["Muéstrame penny stocks","Penny stocks"],["Ayúdame a usar el terminal de mercado","Terminal de mercado"]];
   else items=[["Muéstrame las acciones destacadas de hoy","Acciones de hoy"],["Muéstrame penny stocks","Penny stocks"],["Ayúdame a usar el terminal de mercado","Terminal de mercado"]];
   return '<div class="tf-stocky-suggestions">'+items.map(x=>'<button type="button" data-stocky-prompt="'+esc(x[0])+'">'+esc(x[1])+'</button>').join('')+'</div>';
