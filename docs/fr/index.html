@@ -7028,7 +7028,7 @@ body.tf-stocky-open #tf-walking-trader{display:none!important}
   return '';
  }
  function send(q){
-  const text=q.trim();if(!text)return;add('<p>'+esc(text)+'</p>','user');input.value='';
+  const text=q.trim();if(!text)return;const internal=/^(portfolio|portfolio-yes|portfolio-no)$/i.test(text);if(!internal)add('<p>'+esc(text)+'</p>','user');input.value='';
   if(text.toLowerCase()==='portfolio'){portfolioStart();return;}
   if(portfolio.active){const result=portfolioHandle(text);if(result)add(result);return;}
   const wait=document.createElement('div');wait.className='tf-stocky-msg';wait.textContent="Je consulte les informations du site…";messages.appendChild(wait);
