@@ -8807,6 +8807,15 @@ html body header.topbar::after{
   const status = document.getElementById("stockpilot-subscribe-status");
   if (!button || !status) return;
 
+  // Do not let visitors click before OneSignal has finished initializing.
+  // optIn() must run directly from a real click to preserve browser permission prompts.
+  button.disabled = true;
+  document.querySelectorAll(".tf-ca-promo-subscribe, #tfFrMiniSubscribe, #sp-fr-subscribe-fab").forEach(function (extraButton) {
+    extraButton.dataset.originalLabel = extraButton.dataset.originalLabel || extraButton.textContent.trim();
+    extraButton.dataset.waitingForOneSignal = "1";
+    extraButton.disabled = true;
+  });
+
   let oneSignalClient = null;
   let initFailed = false;
   let clickInProgress = false;
@@ -8822,7 +8831,7 @@ html body header.topbar::after{
     const isSubscribed = subscription && subscription.optedIn === true;
 
     // Keep every visible subscribe control in sync with the OneSignal state.
-    document.querySelectorAll(".tf-ca-promo-subscribe, #tfFrMiniSubscribe").forEach(function (extraButton) {
+    document.querySelectorAll(".tf-ca-promo-subscribe, #tfFrMiniSubscribe, #sp-fr-subscribe-fab").forEach(function (extraButton) {
       if (isSubscribed) {
         extraButton.textContent = "✓ SUBSCRIBED";
         extraButton.disabled = true;
@@ -8945,6 +8954,11 @@ html body header.topbar::after{
       updateSubscribeButton();
     } catch (error) {
       initFailed = true;
+      button.disabled = false;
+      document.querySelectorAll(".tf-ca-promo-subscribe, #tfFrMiniSubscribe, #sp-fr-subscribe-fab").forEach(function (extraButton) {
+        extraButton.disabled = false;
+        delete extraButton.dataset.waitingForOneSignal;
+      });
       console.error("StockPilot OneSignal initialization error:", error);
       show("The notification service could not start. Please refresh and try again.");
     }
