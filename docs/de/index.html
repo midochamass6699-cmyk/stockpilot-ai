@@ -2824,6 +2824,51 @@ html body header.topbar #tf-visitor-counter-mobile {
 @media(max-width:760px){.tf-nav-must-buy{padding:8px 10px!important;font-size:11px!important}#tf-must-buy-panel .tf-mb-card{padding:20px}}
 @media(prefers-reduced-motion:reduce){.tf-nav-must-buy{animation:none}#tf-must-buy-panel .tf-mb-gauge-fill{transition:none}}
 </style>
+
+<style id="tf-professional-header-refresh-v1">
+/* Professional navigation refresh — header only; preserves all existing destinations and page content. */
+@media (min-width:761px){
+ html body header.topbar .nav{align-items:center!important;gap:14px!important;flex-wrap:wrap!important}
+ html body header.topbar .nav-menu{flex:1 1 auto!important;min-width:0!important}
+ html body header.topbar .navlinks{display:flex!important;align-items:center!important;justify-content:flex-start!important;flex-wrap:nowrap!important;gap:clamp(12px,1.25vw,20px)!important;padding:2px 0!important;border:0!important}
+ html body header.topbar .tf-desktop-menus{gap:clamp(14px,1.5vw,22px)!important}
+ html body header.topbar .tf-desktop-trigger{padding:10px 0!important;background:transparent!important;border:0!important;border-radius:0!important;color:#dce4ee!important;font-size:11px!important;font-weight:700!important;letter-spacing:.055em!important}
+ html body header.topbar .tf-desktop-trigger:after{color:#9aaabd!important;margin-left:5px!important}
+ html body header.topbar .tf-desktop-menu:hover>.tf-desktop-trigger,
+ html body header.topbar .tf-desktop-menu:focus-within>.tf-desktop-trigger{color:#fff!important}
+ html body header.topbar .tf-desktop-dropdown{top:calc(100% + 8px)!important;background:#101923!important;border:1px solid #334252!important;border-radius:9px!important;box-shadow:0 16px 36px #0008!important}
+ html body header.topbar .tf-desktop-dropdown>a{border-radius:6px!important;font-size:11px!important}
+ html body header.topbar .tf-desktop-dropdown>a:hover,
+ html body header.topbar .tf-desktop-dropdown>a:focus{background:#1c2b3b!important;color:#fff!important}
+ html body header.topbar .navlinks .nav-cta{display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:6px!important;min-height:32px!important;padding:7px 11px!important;border:1px solid #60758b!important;border-radius:6px!important;background:#263648!important;color:#f4f7fb!important;box-shadow:none!important;font-size:10px!important;font-weight:750!important;letter-spacing:.045em!important}
+ html body header.topbar .navlinks .nav-cta img{width:16px!important;height:16px!important;margin-right:1px!important}
+ html body header.topbar .navlinks>a.tf-nav-ask-trader{display:inline-flex!important;flex:0 0 auto!important;align-items:center!important;justify-content:center!important;max-width:none!important;min-width:0!important;margin:0!important;padding:7px 9px!important;border:1px solid #52677d!important;border-radius:6px!important;background:transparent!important;color:#e7edf5!important;text-decoration:none!important;white-space:nowrap!important;box-shadow:none!important}
+ html body header.topbar .navlinks>a.tf-nav-ask-trader strong{display:inline!important;color:#e7edf5!important;font-size:10px!important;font-weight:750!important;letter-spacing:.025em!important}
+ html body header.topbar .navlinks>a.tf-nav-ask-trader small{display:none!important}
+ html body header.topbar .navlinks>a.tf-nav-ask-trader:hover{background:#1d2c3c!important;border-color:#8397ad!important;color:#fff!important}
+ html body header.topbar .navlinks>a.tf-nav-must-buy{display:inline-flex!important;flex:0 0 auto!important;align-items:center!important;justify-content:center!important;min-height:31px!important;margin:0!important;padding:7px 9px!important;border:1px solid #52677d!important;border-radius:6px!important;background:transparent!important;color:#dce5ef!important;font-size:10px!important;font-weight:750!important;letter-spacing:.035em!important;text-decoration:none!important;box-shadow:none!important;animation:none!important}
+ html body header.topbar .navlinks>a.tf-nav-must-buy:before{display:none!important}
+ html body header.topbar .navlinks>a.tf-nav-must-buy:hover{background:#1d2c3c!important;border-color:#8397ad!important;color:#fff!important}
+ html body header.topbar .nav-bottom-row{display:flex!important;align-items:center!important;justify-content:flex-end!important;flex:1 0 100%!important;min-height:25px!important;height:25px!important;margin:0!important;padding:0 1px!important;border:0!important;background:transparent!important}
+ html body header.topbar #tf-visitor-counter,
+ html body header.topbar #tf-visitor-counter-mobile{display:none!important}
+ html body header.topbar .language-switch{display:flex!important;align-items:center!important;justify-content:flex-end!important;gap:7px!important;margin:0 0 0 auto!important;padding:0!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+ html body header.topbar .language-switch a{padding:4px 6px!important;border:1px solid transparent!important;border-radius:4px!important;background:transparent!important;color:#b9c6d5!important;font-size:10px!important;font-weight:700!important;letter-spacing:.035em!important;text-decoration:none!important}
+ html body header.topbar .language-switch a[aria-current="page"]{border-color:#586b80!important;background:#202d3b!important;color:#fff!important}
+ html body header.topbar .language-switch a:hover{background:#202d3b!important;color:#fff!important}
+ html body header.topbar .language-switch>span{color:#657589!important}
+}
+@media(max-width:760px){
+ html body header.topbar #tf-visitor-counter,
+ html body header.topbar #tf-visitor-counter-mobile{display:none!important}
+ html body header.topbar .nav-bottom-row{justify-content:flex-end!important;min-height:34px!important;padding-top:5px!important;border-top:1px solid #ffffff18!important}
+ html body header.topbar .language-switch{justify-content:flex-end!important;margin-left:auto!important;padding:0!important;border:0!important;background:transparent!important;box-shadow:none!important}
+ html body header.topbar .language-switch a{border-radius:4px!important;font-weight:750!important}
+ html body header.topbar .tf-nav-must-buy{animation:none!important}
+ html body header.topbar .tf-nav-must-buy:before{display:none!important}
+}
+@media(prefers-reduced-motion:reduce){html body header.topbar .navlinks a{transition:none!important}}
+</style>
 </head>
 <body>
 <!-- NAVIGATION -->
@@ -2850,7 +2895,7 @@ html body header.topbar #tf-visitor-counter-mobile {
 
 <a class="nav-cta" href="/app/" aria-label="APP HERUNTERLADEN — Technofront.org"><img src="/app/icon.svg" alt="" width="20" height="20" style="width:20px;height:20px;vertical-align:middle;margin-right:6px;border-radius:5px"> APP HERUNTERLADEN</a>
 <a class="tf-nav-ask-trader" href="#tf-stocky-panel" aria-controls="tf-stocky-panel"><strong>Lerne Trader kennen</strong><small>Dein kostenloser KI-Portfolioanalyst</small></a>
-<a class="tf-nav-must-buy" href="#tf-must-buy-panel" id="tf-nav-must-buy" aria-controls="tf-must-buy-panel">KAUFSIGNAL</a>
+<a class="tf-nav-must-buy" href="#tf-must-buy-panel" id="tf-nav-must-buy" aria-controls="tf-must-buy-panel">MARKTSIGNAL</a>
 </div>
 <div aria-label="Sprache wählen" class="language-switch">
 <a href="/" lang="en-CA">EN-CA</a>
