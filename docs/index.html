@@ -9871,7 +9871,7 @@ body.tf-stocky-open #tf-walking-trader{display:none!important}
   <button id="tf-stocky-close" type="button" aria-label="Schließen">×</button>
  </header>
  <div id="tf-stocky-messages" aria-live="polite">
-  <div class="tf-stocky-msg"><p>Hi! I'm Trader. What would you like help with today? I can guide you through the latest stock picks, penny stocks, crypto, and the Market Terminal.</p><p><strong>What would you like to explore first?</strong></p><div class="tf-stocky-suggestions"><button type="button" data-stocky-prompt="Show me today's top stocks">Today's stocks</button><button type="button" data-stocky-prompt="Show me penny stocks">Penny stocks</button><button type="button" data-stocky-prompt="Help me use the Market Terminal">Market Terminal</button><button type="button" data-stocky-prompt="Show me cryptocurrencies">Crypto</button></div></div>
+  <div class="tf-stocky-msg"><p>Hi! I'm Trader. What would you like help with today? I can guide you through the latest stock picks, penny stocks, crypto, and the Market Terminal.</p><p><strong>What would you like to explore first?</strong></p><div class="tf-stocky-suggestions"><button type="button" data-stocky-prompt="portfolio">Analyse my portfolio</button><button type="button" data-stocky-prompt="Show me today's top stocks">Today's stocks</button><button type="button" data-stocky-prompt="Show me penny stocks">Penny stocks</button><button type="button" data-stocky-prompt="Help me use the Market Terminal">Market Terminal</button><button type="button" data-stocky-prompt="Show me cryptocurrencies">Crypto</button></div></div>
  </div>
  <form id="tf-stocky-form">
   <input id="tf-stocky-input" type="text" maxlength="240" autocomplete="off" placeholder="Posez une question à Trader…" aria-label="Posez une question à Trader"/>
@@ -9926,7 +9926,40 @@ body.tf-stocky-open #tf-walking-trader{display:none!important}
   else items=[["Show me today's top stocks","Today's stocks"],["Show me penny stocks","Penny stocks"],["Help me use the Market Terminal","Market Terminal"]];
   return '<div class="tf-stocky-suggestions">'+items.map(x=>'<button type="button" data-stocky-prompt="'+esc(x[0])+'">'+esc(x[1])+'</button>').join('')+'</div>';
  }
- function send(q){const text=q.trim();if(!text)return;add('<p>'+esc(text)+'</p>','user');input.value='';const wait=document.createElement('div');wait.className='tf-stocky-msg';wait.textContent="I'm checking the site's information…";messages.appendChild(wait);feed.then(()=>{wait.remove();const reply=answer(text);add(reply);if(!reply.includes('tf-stocky-suggestions'))add(followups(text));});}
+
+ const portfolio={active:false,step:'',positions:[],holding:{}};
+ const portfolioText={"start":"Let's map your portfolio. Enter a stock or ETF ticker (for example, AAPL or VFV). You can add more holdings afterward.","button":"Analyse my portfolio","ticker":"Which stock or ETF ticker do you hold?","shares":"How many shares do you own?","buy":"What was your average purchase price per share?","current":"What is the current price per share? Enter the latest quote you see; I won't invent live prices.","currency":"Which currency are these prices in: CAD or USD?","date":"When did you buy it? Enter a date or approximate period.","horizon":"How long do you plan to hold it: weeks, months, or years?","more":"Holding added. Would you like to add another stock or ETF?","yes":"Add another holding","no":"Finish analysis","invalid":"Please enter a positive number, such as 12 or 45.50.","done":"Portfolio snapshot","invested":"Invested","value":"Estimated current value","gain":"Unrealized gain/loss","scenario":"Illustrative scenarios from the entered value (not predictions)","disclaimer":"These are simple sensitivity examples, not forecasts or personalized investment advice. You entered the current prices; check their timestamp and currency. No live quote was retrieved for these holdings.","restart":"Start portfolio analysis again","currencyError":"Please enter CAD or USD."};
+ function portfolioAsk(key){add('<p>'+esc(portfolioText[key])+'</p>');}
+ function portfolioStart(){portfolio.active=true;portfolio.step='ticker';portfolio.positions=[];portfolio.holding={};add('<p>'+esc(portfolioText.start)+'</p>');portfolioAsk('ticker');}
+ function portfolioSummary(){
+  const groups={};
+  portfolio.positions.forEach(p=>{const g=groups[p.currency]||(groups[p.currency]={cost:0,value:0,rows:[]});g.cost+=p.shares*p.buy;g.value+=p.shares*p.current;g.rows.push(p);});
+  let html='<p><strong>'+esc(portfolioText.done)+'</strong></p>';
+  Object.keys(groups).forEach(currency=>{const g=groups[currency],gain=g.value-g.cost,pct=g.cost?gain/g.cost*100:0;html+='<div class="tf-stocky-stock"><strong>'+esc(currency)+'</strong><div>'+esc(portfolioText.invested)+': '+fmt(g.cost,currency)+'</div><div>'+esc(portfolioText.value)+': '+fmt(g.value,currency)+'</div><div>'+esc(portfolioText.gain)+': <span style="color:'+(gain>=0?'#67dfa7':'#ff9292')+'">'+fmt(gain,currency)+' ('+(pct>=0?'+':'')+pct.toFixed(2)+'%)</span></div><small>'+g.rows.map(p=>esc(p.ticker)+' · '+p.shares+' shares · '+esc(p.date)+' · '+esc(p.horizon)).join('<br>')+'</small><p><strong>'+esc(portfolioText.scenario)+'</strong></p>';
+   [-10,0,10].forEach(rate=>{html+='<div>'+(rate>0?'+':'')+rate+'%: '+fmt(g.value*(1+rate/100),currency)+'</div>';});html+='</div>';});
+  html+='<p>'+esc(portfolioText.disclaimer)+'</p><div class="tf-stocky-suggestions"><button type="button" data-stocky-prompt="portfolio">'+esc(portfolioText.restart)+'</button></div>';
+  portfolio.active=false;portfolio.step='';return html;
+ }
+ function portfolioHandle(q){
+  const v=q.trim(),n=Number(v.replace(',','.'));
+  if(portfolio.step==='ticker'){if(!v)return '';portfolio.holding={ticker:v.toUpperCase()};portfolio.step='shares';portfolioAsk('shares');return '';}
+  if(['shares','buy','current'].includes(portfolio.step)&&(!Number.isFinite(n)||n<=0)){return '<p>'+esc(portfolioText.invalid)+'</p><p>'+esc(portfolioText[portfolio.step])+'</p>';}
+  if(portfolio.step==='shares'){portfolio.holding.shares=n;portfolio.step='buy';portfolioAsk('buy');return '';}
+  if(portfolio.step==='buy'){portfolio.holding.buy=n;portfolio.step='current';portfolioAsk('current');return '';}
+  if(portfolio.step==='current'){portfolio.holding.current=n;portfolio.step='currency';portfolioAsk('currency');return '';}
+  if(portfolio.step==='currency'){const cur=v.toUpperCase();if(!['CAD','USD'].includes(cur))return '<p>'+esc(portfolioText.currencyError)+'</p>';portfolio.holding.currency=cur;portfolio.step='date';portfolioAsk('date');return '';}
+  if(portfolio.step==='date'){portfolio.holding.date=v||'—';portfolio.step='horizon';portfolioAsk('horizon');return '';}
+  if(portfolio.step==='horizon'){portfolio.holding.horizon=v;portfolio.positions.push(portfolio.holding);portfolio.step='more';return '<p>'+esc(portfolioText.more)+'</p><div class="tf-stocky-suggestions"><button type="button" data-stocky-prompt="portfolio-yes">'+esc(portfolioText.yes)+'</button><button type="button" data-stocky-prompt="portfolio-no">'+esc(portfolioText.no)+'</button></div>';}
+  if(portfolio.step==='more'){if(/^(yes|y|oui|ja|si|sí|add|another)$/i.test(v)||v==='portfolio-yes'){portfolio.holding={};portfolio.step='ticker';portfolioAsk('ticker');return '';}return portfolioSummary();}
+  return '';
+ }
+ function send(q){
+  const text=q.trim();if(!text)return;add('<p>'+esc(text)+'</p>','user');input.value='';
+  if(text.toLowerCase()==='portfolio'){portfolioStart();return;}
+  if(portfolio.active){const result=portfolioHandle(text);if(result)add(result);return;}
+  const wait=document.createElement('div');wait.className='tf-stocky-msg';wait.textContent="I'm checking the site's information…";messages.appendChild(wait);
+  feed.then(()=>{wait.remove();const reply=answer(text);add(reply);if(!reply.includes('tf-stocky-suggestions'))add(followups(text));});
+ }
  document.querySelectorAll('.tf-nav-ask-trader').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();launch.click();}));
  const walker=document.getElementById('tf-walking-trader');if(walker)walker.addEventListener('click',()=>launch.click());
  launch.addEventListener('click',()=>{const open=panel.getAttribute('aria-hidden')==='true';panel.setAttribute('aria-hidden',String(!open));launch.setAttribute('aria-expanded',String(open));document.body.classList.toggle('tf-stocky-open',open);if(open)input.focus();});
