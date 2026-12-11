@@ -3404,6 +3404,7 @@ html body header.topbar #tf-visitor-counter-mobile {
 <a href="/">HOME</a>
 <a href="#main-picks">STOCKS</a>
 <a href="/stocks/">STOCK PROFILES</a>
+<a href="/stocks/most-traded/">TOP TRADED RESEARCH</a>
 <a href="#penny-picks">PENNY</a>
 <a href="#crypto-picks">CRYPTO</a>
 <a href="/research.html">RESEARCH</a>
@@ -5375,6 +5376,24 @@ toggle.dataset.openLabel="EXPAND TERMINAL";toggle.dataset.closeLabel="COLLAPSE T
 <div class="empty">Loading main stock picks…</div>
 </div>
 </section>
+<section class="tf-top-traded-home" aria-labelledby="tf-top-traded-title">
+  <div class="tf-top-traded-copy">
+    <div class="tf-top-traded-kicker">TECHNOFRONT · STOCKPILOT AI RESEARCH</div>
+    <h2 id="tf-top-traded-title">Explore the 10 Most-Traded Stocks</h2>
+    <p>Go beyond the daily movers. Open dedicated U.S. and Canadian company research covering business fundamentals, trading activity, technical analysis, options and gamma concepts, futures context and risk management.</p>
+    <a class="tf-top-traded-button" href="/stocks/most-traded/">OPEN THE STOCK RESEARCH CENTRE <span aria-hidden="true">→</span></a>
+  </div>
+  <div class="tf-top-traded-markets" aria-label="Research coverage">
+    <span>5 U.S. companies</span><span>5 Canadian companies</span><span>Monthly research updates</span>
+  </div>
+</section>
+<style>
+.tf-top-traded-home{margin:24px 0;padding:clamp(20px,3vw,30px);border:1px solid #d9e1eb;border-left:5px solid #e1bd45;border-radius:14px;background:linear-gradient(120deg,#09182a 0%,#183451 100%);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:wrap}
+.tf-top-traded-copy{max-width:760px}.tf-top-traded-kicker{font-size:11px;font-weight:900;letter-spacing:.13em;color:#f2d36c}.tf-top-traded-home h2{font-size:clamp(22px,3vw,30px);line-height:1.2;margin:7px 0;color:#fff}.tf-top-traded-home p{max-width:760px;margin:0 0 16px;color:#e0e9f2;font-size:14px;line-height:1.65}
+.tf-top-traded-button{display:inline-flex;gap:12px;align-items:center;padding:11px 16px;border-radius:7px;background:#f2d36c;color:#101c2a!important;font-weight:900;font-size:12px;text-decoration:none;letter-spacing:.035em}.tf-top-traded-button:hover{background:#ffe48a}
+.tf-top-traded-markets{display:flex;flex-direction:column;gap:8px}.tf-top-traded-markets span{font-size:12px;color:#e4edf7;border:1px solid #49627a;border-radius:20px;padding:6px 11px;white-space:nowrap}
+@media(max-width:640px){.tf-top-traded-home{align-items:flex-start}.tf-top-traded-markets{flex-direction:row;flex-wrap:wrap}.tf-top-traded-markets span{white-space:normal}}
+</style>
 <div class="expedia-banner-slot" style="width:100%;max-width:100%;margin:22px auto;text-align:center;overflow:hidden;">
 <div class="eg-affiliate-banners" data-program="ca-expedia" data-network="pz" data-layout="leaderboard" data-image="beach" data-message="search-hotels-flights-cars-activities-more" data-camref="1101l5v4EX" data-pubref="" data-link="packages"></div>
 </div>
