@@ -10,7 +10,7 @@
   const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const safeUrl=s=>{try{const u=new URL(s);return /^https?:$/.test(u.protocol)&&/(^|\.)bloomberg\.com$/i.test(u.hostname)?u.href:feed}catch(e){return feed}};
   const host=document.createElement('div');host.className='tf-bloomberg-reel';
-  host.innerHTML='<div class="tf-bloomberg-kicker"><span><i class="tf-bloomberg-dot"></i>'+words.kicker+'</span><span>LIVE FEED</span></div><div class="tf-bloomberg-fallback">'+words.loading+'</div><div class="tf-bloomberg-bottom"><span>'+words.source+'</span><a href="'+feed+'" target="_blank" rel="noopener noreferrer">'+words.read+'</a></div>';
+  host.innerHTML='<div class="tf-bloomberg-kicker"><span><i class="tf-bloomberg-dot"></i>'+words.kicker+'</span><span>' + (fr?'MISE À JOUR AUTO':'AUTO UPDATING') + '</span></div><div class="tf-bloomberg-fallback">'+words.loading+'</div><div class="tf-bloomberg-bottom"><span>'+words.source+'</span><a href="'+feed+'" target="_blank" rel="noopener noreferrer">'+words.read+'</a></div>';
   viewport.replaceChildren(host);
   let stories=[],index=0,timer=0;
   function show(){
