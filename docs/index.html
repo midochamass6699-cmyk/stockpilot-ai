@@ -3588,28 +3588,20 @@ html body header.topbar #tf-visitor-counter-mobile {
    <iframe class="tf-lazy-tradingview" title="S&amp;P/TSX Composite Index interactive chart" data-src="https://www.tradingview.com/widgetembed/?symbol=TSX%3ATSX&amp;interval=D&amp;theme=dark&amp;style=1&amp;timezone=America%2FToronto&amp;hide_top_toolbar=1&amp;hide_side_toolbar=1&amp;hide_legend=0&amp;hide_volume=1&amp;allow_symbol_change=0&amp;saveimage=0&amp;withdateranges=0&amp;hideideas=1&amp;locale=en" loading="lazy" referrerpolicy="origin" allowtransparency="true" allowfullscreen></iframe>
   </div>
  </div>
- <div class="tf-ca-signal-panel" id="tf-ca-signal-panel" role="region" aria-label="Wealthsimple cash bonus">
-    <div class="tf-ca-panel-heading"><strong>WEALTHSIMPLE CASH BONUS</strong><span>OFFER</span></div>
-    <div class="tf-ca-promo-content">
-      <div class="tf-ca-promo-main">
-        <div class="tf-ca-promo-money">$25<small>CASH BONUS</small></div>
-        <div class="tf-ca-promo-sharebox">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/3/39/Wealthsimple_2026_logo.svg" alt="Wealthsimple logo">
-          <small>For eligible new customers</small>
-          <em>$100 qualifying deposit required</em>
-        </div>
-      </div>
-      <div class="tf-ca-promo-brokers" aria-label="Wealthsimple offer">
-        <span class="tf-ca-broker">NEW CUSTOMER REWARD</span>
-      </div>
-      <button class="tf-ca-promo-subscribe" type="button" onclick="if(typeof window.stockPilotSubscribe==='function'){window.stockPilotSubscribe(this);}else{this.textContent='CONNECTING...';var s=document.getElementById('stockpilot-subscribe-status');if(s)s.textContent='The notification service is still loading. Please try again in a moment.';}">
-        <span aria-hidden="true">●</span> SUBSCRIBE FREE
-      </button>
-      <div class="tf-ca-promo-disclaimer">Eligibility applies. <a href="https://www.wealthsimple.com/en-ca/referrals" target="_blank" rel="noopener noreferrer">See offer details</a>.</div>
-    </div>
-  </div>
+ <div class="tf-ca-signal-panel" id="tf-ca-signal-panel" role="region" aria-label="Advance Funds Network business financing">
+  <a class="tf-ca-afn-card-link" href="https://www.awin1.com/cread.php?awinmid=128135&amp;awinaffid=3074803" target="_blank" rel="sponsored noopener noreferrer" aria-label="Apply now with Advance Funds Network">
+   <img src="/assets/afn-business-funding-card.webp" alt="Advance Funds Network business funding promotion with Apply Now">
+  </a>
+ </div>
 </section>
 
+
+<style id="tf-ca-afn-card-style">
+/* AFN artwork replaces only the existing Wealthsimple promo content; preserve the signal-panel slot. */
+#tf-ca-signal-panel{align-items:stretch!important;justify-content:center!important;background:#eaf4ff!important;padding:8px!important;}
+#tf-ca-signal-panel .tf-ca-afn-card-link{display:flex;flex:1 1 auto;min-width:0;min-height:0;width:100%;height:100%;align-items:center;justify-content:center;overflow:hidden;border-radius:7px;text-decoration:none;}
+#tf-ca-signal-panel .tf-ca-afn-card-link img{display:block;width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain;}
+</style>
 <style id="tf-ca-top-picks-replacement-style">
 /* Replace only the contents of the existing Canadian signal panel; preserve its grid slot and dimensions. */
 #tf-ca-signal-panel .tf-ca-promo-content{display:flex;flex:1;min-height:0;flex-direction:column;justify-content:space-between;gap:5px;width:100%;}
