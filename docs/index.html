@@ -6375,8 +6375,15 @@ async function loadCrypto() {
         failures.push(provider + ': ' + (error && error.message ? error.message : 'request failed'));
       }
     }
+    if (!ranked.length) {
+      try {
+        const saved = JSON.parse(localStorage.getItem('tf-last-good-crypto-v1') || 'null');
+        if (Array.isArray(saved) && saved.length) { ranked = saved; source = 'saved last-known-good snapshot'; }
+      } catch (cacheError) {}
+    }
     if (!ranked.length) throw new Error(failures.join(' | ') || 'No crypto providers returned data');
 
+    try { localStorage.setItem('tf-last-good-crypto-v1', JSON.stringify(ranked)); } catch (cacheError) {}
     cards.innerHTML = ranked.map((coin,i) => renderCrypto(coin,i)).join('');
     setMarketPreview('previewCrypto', ranked, 'crypto');
     setMarketPreview('deskCrypto', ranked, 'crypto');
@@ -6386,8 +6393,23 @@ async function loadCrypto() {
       'Last updated: ' + new Date().toLocaleString() +
       ' · Ranked by short-term momentum and market activity · Source: ' + source;
   } catch(error) {
+    let savedCrypto = [];
+    try { savedCrypto = JSON.parse(localStorage.getItem('tf-last-good-crypto-v1') || '[]'); } catch (cacheError) {}
+    if (Array.isArray(savedCrypto) && savedCrypto.length) {
+      cards.innerHTML = savedCrypto.map((coin,i) => renderCrypto(coin,i)).join('');
+      window.__stockpilotCryptoPicks = savedCrypto;
+      window.dispatchEvent(new CustomEvent('stockpilot:crypto-updated',{detail:savedCrypto}));
+      updated.textContent = 'Showing last verified crypto snapshot · Live provider reconnecting.';
+      console.warn('StockPilot crypto using saved snapshot:',error);
+      return;
+    }
+    if (cards.children.length) {
+      updated.textContent = 'Live crypto refresh failed · Keeping the last displayed data.';
+      console.warn('StockPilot crypto refresh retained existing cards:',error);
+      return;
+    }
     cards.innerHTML =
-      '<div class="empty">Live cryptocurrency data is temporarily unavailable. Please refresh later.</div>';
+      '<div class="empty">Live crypto feed is reconnecting. No verified snapshot is stored on this device yet.</div>';
     setMarketPreview('previewCrypto', [], 'crypto');
     setMarketPreview('deskCrypto', [], 'crypto');
     window.__stockpilotCryptoPicks = [];
@@ -6597,6 +6619,11 @@ async function loadStocks() {
     setMarketPreview('previewPennyStocks', filteredPenny.slice(0,3), 'stock', 'penny');
     setMarketPreview('deskPennyStocks', filteredPenny.slice(0,3), 'stock', 'penny');
 
+    try {
+      localStorage.setItem('tf-last-good-main-html-v1', main.innerHTML);
+      localStorage.setItem('tf-last-good-penny-html-v1', penny.innerHTML);
+      localStorage.setItem('tf-last-good-stock-updated-v1', data.updated_at || data.generated_at_utc || '');
+    } catch (cacheError) {}
     const stamp = data.updated_at || data.generated_at_utc;
 
     updated.textContent =
@@ -6612,6 +6639,19 @@ async function loadStocks() {
     }
 
   } catch(error) {
+    let cachedMain = '', cachedPenny = '', cachedStamp = '';
+    try {
+      cachedMain = localStorage.getItem('tf-last-good-main-html-v1') || '';
+      cachedPenny = localStorage.getItem('tf-last-good-penny-html-v1') || '';
+      cachedStamp = localStorage.getItem('tf-last-good-stock-updated-v1') || '';
+    } catch (cacheError) {}
+    if (cachedMain || cachedPenny) {
+      if (cachedMain) main.innerHTML = cachedMain;
+      if (cachedPenny) penny.innerHTML = cachedPenny;
+      updated.textContent = 'Showing last verified stock snapshot · Live feed reconnecting' + (cachedStamp ? ' · Snapshot: ' + new Date(cachedStamp).toLocaleString() : '');
+      console.warn('StockPilot using saved stock snapshot:', error);
+      return;
+    }
 
     main.innerHTML =
       '<div class="empty">Main stock data is temporarily unavailable. Please check back later.</div>';
@@ -9755,12 +9795,7 @@ document.getElementById('contactForm')
 document.getElementById('year').textContent =
   new Date().getFullYear();
 
-loadCrypto();
-loadStocks();
-
-/* AUTOMATIC REFRESH */
-setInterval(loadCrypto,5 * 60 * 1000);
-setInterval(loadStocks,15 * 60 * 1000);
+/* Duplicate second startup removed; the primary loaders above own refresh scheduling. */
 
 </script>
 <!-- Removed abandoned Google Sheets voting script. -->
