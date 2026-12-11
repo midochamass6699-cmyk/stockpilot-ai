@@ -647,11 +647,23 @@ def main():
     main_ranked = sorted([x for x in results if eligible(x, False)], key=lambda x: x["score"], reverse=True)
     penny_ranked = sorted([x for x in results if eligible(x, True)], key=lambda x: x["score"], reverse=True)
 
+    # A softer, still liquidity-screened penny watchlist fallback prevents an
+    # empty regional section when no names have positive five-session momentum.
+    # These are explicitly labelled watchlist candidates, never promoted as
+    # strict momentum signals and never assigned fabricated prices.
+    penny_fallback_ranked = sorted([
+        x for x in results
+        if PENNY_MIN_PRICE <= x.get("price", 0) <= PENNY_MAX_PRICE
+        and x.get("average_dollar_volume_20d", 0) >= 50_000
+        and x.get("average_volume_20d", 0) >= 20_000
+    ], key=lambda x: x["score"], reverse=True)
+
     # Select each market independently. The website editions filter by market,
     # so a combined global top-three would leave one edition with too few picks.
     main_picks = []
     penny_picks = []
     selected_main_tickers = set()
+    selected_penny_tickers = set()
     market_pick_counts = {}
     for market in ("US", "Canada"):
         market_main_ranked = [x for x in main_ranked if x["market"] == market]
@@ -664,15 +676,47 @@ def main():
             if x["market"] == market and x["ticker"] not in selected_main_tickers
         ]
         market_penny_picks = choose_diversified(market_penny_ranked, 3)
+        strict_count = len(market_penny_picks)
+        if strict_count < 3:
+            already = {x["ticker"] for x in market_penny_picks}
+            fallback_pool = [
+                x for x in penny_fallback_ranked
+                if x["market"] == market
+                and x["ticker"] not in selected_main_tickers
+                and x["ticker"] not in selected_penny_tickers
+                and x["ticker"] not in already
+            ]
+            for candidate in fallback_pool:
+                if len(market_penny_picks) >= 3:
+                    break
+                candidate = dict(candidate)
+                candidate["selection_type"] = "liquid penny watchlist fallback"
+                candidate["selection_status"] = "watchlist"
+                candidate["reason"] = (
+                    "Liquid penny-stock watchlist candidate; did not meet the "
+                    "strict positive five-session momentum filter."
+                )
+                candidate["risk"] = (
+                    "HIGH RISK — penny-stock volatility. Watchlist fallback; "
+                    + str(candidate.get("risk", "review liquidity and volatility"))
+                )
+                market_penny_picks.append(candidate)
         penny_picks.extend(market_penny_picks)
+        selected_penny_tickers.update(x["ticker"] for x in market_penny_picks)
         market_pick_counts[market] = {
             "main": len(market_main_picks),
             "penny": len(market_penny_picks),
+            "penny_strict_momentum": strict_count,
+            "penny_liquid_fallback": len(market_penny_picks) - strict_count,
             "main_eligible": len(market_main_ranked),
             "penny_eligible": len(market_penny_ranked),
+            "penny_fallback_eligible": len([
+                x for x in penny_fallback_ranked
+                if x["market"] == market and x["ticker"] not in selected_main_tickers
+            ]),
         }
 
-    # Exclude every selected main ticker from the detailed penny watchlist too.
+    # Exclude selected main names from both penny lists.
     penny_ranked = [x for x in penny_ranked if x["ticker"] not in selected_main_tickers]
 
     # One featured candidate per market. Use a graduated fallback:
