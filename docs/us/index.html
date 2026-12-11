@@ -3170,6 +3170,44 @@ html body header.topbar #tf-visitor-counter-mobile {
 @media(max-width:700px){.sp-advanced-ribbon,.sp-fr-advanced-ribbon{overflow:hidden!important}.sp-advanced-ribbon-window,.sp-fr-advanced-ribbon-window{height:43px;flex:1 1 100%;min-width:0}.sp-advanced-ribbon-run,.sp-fr-advanced-ribbon-run{gap:13px;padding:0 12px;font-size:11px}.tf-picks-ribbon-title{font-size:10px}.tf-picks-ribbon-category,.tf-picks-ribbon-item{font-size:10px}}
 @media(prefers-reduced-motion:reduce){.sp-advanced-ribbon-track,.sp-fr-advanced-ribbon-track{animation:none}}
 </style>
+
+<style id="tf-us-navigation-layout-repair">
+/* Keep U.S. desktop navigation controls compact and in one horizontal row. */
+@media (min-width:761px){
+  html body header.topbar .nav{
+    display:flex!important;align-items:center!important;justify-content:space-between!important;
+    flex-wrap:nowrap!important;gap:14px!important;
+    width:calc(100% - 32px)!important;max-width:1480px!important;
+    margin-left:auto!important;margin-right:auto!important;
+  }
+  html body header.topbar .nav-menu{
+    display:flex!important;flex:1 1 auto!important;min-width:0!important;width:auto!important;
+  }
+  html body header.topbar #primary-navigation .navlinks{
+    display:flex!important;flex-direction:row!important;align-items:center!important;
+    justify-content:flex-start!important;flex-wrap:nowrap!important;
+    gap:clamp(8px,.8vw,14px)!important;width:auto!important;min-width:0!important;
+  }
+  html body header.topbar #primary-navigation .tf-desktop-menus{
+    display:flex!important;flex:0 0 auto!important;flex-direction:row!important;
+    flex-wrap:nowrap!important;align-items:center!important;width:auto!important;max-width:100%!important;
+  }
+  html body header.topbar #primary-navigation .tf-desktop-menu{
+    display:flex!important;flex:0 0 auto!important;align-items:center!important;width:auto!important;
+  }
+  html body header.topbar #primary-navigation .tf-desktop-trigger{
+    display:inline-flex!important;align-items:center!important;justify-content:center!important;
+    flex:0 0 auto!important;width:auto!important;min-width:max-content!important;
+    white-space:nowrap!important;line-height:1.2!important;
+  }
+  html body header.topbar #primary-navigation .navlinks>a.nav-cta,
+  html body header.topbar #primary-navigation .navlinks>a.tf-nav-ask-trader,
+  html body header.topbar #primary-navigation .navlinks>a.tf-nav-must-buy{
+    display:inline-flex!important;flex:0 0 auto!important;width:auto!important;white-space:nowrap!important;
+  }
+}
+</style>
+
 </head>
 <body>
 <!-- NAVIGATION -->
