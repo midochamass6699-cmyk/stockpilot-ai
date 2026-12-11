@@ -5810,15 +5810,27 @@ setInterval(loadStocks,15 * 60 * 1000);
   </div>
 </aside>
 <!-- Legacy sidebar loader disabled; consolidated loader below updates every banner target. -->
-<aside aria-label="Next Frontier Bloomberg financial news" class="free-side-banner tf-edge-banner" id="free-right-banner">
+<style id="tf-bloomberg-live-video">
+#free-right-banner .tf-bloomberg-live-viewport{display:flex!important;align-items:center!important;justify-content:center!important;background:#000!important;mask-image:none!important;-webkit-mask-image:none!important;overflow:hidden!important}
+#free-right-banner .tf-bloomberg-live-viewport iframe{display:block!important;width:100%!important;height:100%!important;min-height:100%!important;max-width:100%!important;border:0!important;background:#000!important}
+</style>
+<aside aria-label="Next Frontier Bloomberg live video" class="free-side-banner tf-edge-banner" id="free-right-banner">
   <div class="tf-edge-inner">
     <header class="tf-edge-heading">
       <span class="tf-edge-market">U.S.</span>
       <h2>NEXT FRONTIER</h2>
-      <p>BLOOMBERG FINANCIAL NEWS</p>
+      <p>LIVE FINANCIAL NEWS</p>
     </header>
-    <div class="tf-edge-viewport" aria-live="polite"><div class="tf-bloomberg-loading">Loading Bloomberg headlines…</div></div>
-    <div class="tf-edge-foot">BLOOMBERG <span>·</span> GLOBAL MARKETS</div>
+    <div class="tf-edge-viewport tf-bloomberg-live-viewport">
+      <iframe
+        title="Bloomberg Television live"
+        src="https://www.youtube.com/embed/live_stream?channel=UCIALMKvObZNtJ6AmdCLP7Lg&autoplay=1&mute=1&controls=0&playsinline=1&rel=0&modestbranding=1"
+        allow="autoplay; encrypted-media; picture-in-picture"
+        allowfullscreen
+        loading="eager"
+        referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+    <div class="tf-edge-foot">BLOOMBERG <span>·</span> LIVE MARKETS</div>
   </div>
 </aside>
 <!-- FULL MARGIN ACCOUNT ARTICLE: EXPANDS ON THIS HOMEPAGE -->
@@ -9766,8 +9778,6 @@ window.addEventListener('load',addMarketEdges,{once:true});
 }
 </style>
 
-<link rel="stylesheet" href="/assets/bloomberg-news-reel.css">
-<script defer src="/assets/bloomberg-news-reel.js"></script>
 </body>
 </html>
 <style id="sp-terminal-promo-style">
