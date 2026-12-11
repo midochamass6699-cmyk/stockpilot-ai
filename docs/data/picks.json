@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-11T21:05:45.538519+00:00",
+  "updated_at": "2026-12-11T21:06:54.270805+00:00",
   "snapshot_time": "2026-12-11",
   "data_source": "Yahoo Finance public screeners and daily prices (via yfinance); SEC EDGAR Company Facts through StockPilot SEC Worker where an exact US filing match exists",
   "data_note": "Candidate scan uses Yahoo Finance activity/gainer screeners plus a maintained Canadian TSX/TSXV symbol seed list. This is not an exhaustive scan of every listing. Every seed candidate must still return real daily price history and pass the same liquidity and price filters. Yahoo endpoints are unofficial and data may be delayed. SEC annual fundamentals are included only when an exact SEC ticker match is available; other issuers are explicitly marked market-data-only. Prices use local trading currencies.",
@@ -25,9 +25,9 @@
         "penny": 3,
         "penny_strict_momentum": 3,
         "penny_liquid_fallback": 0,
-        "main_eligible": 27,
+        "main_eligible": 26,
         "penny_eligible": 12,
-        "penny_fallback_eligible": 30
+        "penny_fallback_eligible": 31
       },
       "Canada": {
         "main": 3,
@@ -39,10 +39,10 @@
         "penny_fallback_eligible": 10
       }
     },
-    "unique_candidates_queued": 158,
+    "unique_candidates_queued": 157,
     "history_symbols_returned": 149,
-    "sec_fundamentals_returned": 60,
-    "sec_fundamentals_coverage": 85.7,
+    "sec_fundamentals_returned": 59,
+    "sec_fundamentals_coverage": 84.3,
     "penny_price_cap_local_currency": 10.0,
     "exhaustive_market_scan": false
   },
@@ -603,7 +603,7 @@
         "source": "SEC EDGAR Company Facts",
         "company": "SHOPIFY INC.",
         "cik": "0001594805",
-        "retrieved_at": "2026-12-11T21:05:30.760Z",
+        "retrieved_at": "2026-12-11T21:06:39.137Z",
         "fiscal_year": 2023,
         "revenue_growth_percent": 26.07,
         "metrics": {
@@ -2237,7 +2237,7 @@
         "source": "SEC EDGAR Company Facts",
         "company": "Stitch Fix, Inc.",
         "cik": "0001576942",
-        "retrieved_at": "2026-12-11T21:05:40.177Z",
+        "retrieved_at": "2026-12-11T21:06:50.980Z",
         "fiscal_year": 2026,
         "revenue_growth_percent": 6.39,
         "metrics": {
@@ -2737,7 +2737,7 @@
         "source": "SEC EDGAR Company Facts",
         "company": "Qfin Holdings, Inc.",
         "cik": "0001741530",
-        "retrieved_at": "2026-12-11T21:05:41.717Z",
+        "retrieved_at": "2026-12-11T21:06:50.428Z",
         "fiscal_year": 2025,
         "revenue_growth_percent": 16.78,
         "metrics": {
@@ -3208,7 +3208,7 @@
         "source": "SEC EDGAR Company Facts",
         "company": "BioAge Labs, Inc.",
         "cik": "0001709941",
-        "retrieved_at": "2026-12-11T21:05:41.120Z",
+        "retrieved_at": "2026-12-11T21:06:48.118Z",
         "fiscal_year": 2025,
         "revenue_growth_percent": null,
         "metrics": {
@@ -5466,7 +5466,7 @@
         "source": "SEC EDGAR Company Facts",
         "company": "SHOPIFY INC.",
         "cik": "0001594805",
-        "retrieved_at": "2026-12-11T21:05:30.760Z",
+        "retrieved_at": "2026-12-11T21:06:39.137Z",
         "fiscal_year": 2023,
         "revenue_growth_percent": 26.07,
         "metrics": {
@@ -7388,7 +7388,7 @@
         "source": "SEC EDGAR Company Facts",
         "company": "SHOPIFY INC.",
         "cik": "0001594805",
-        "retrieved_at": "2026-12-11T21:05:30.760Z",
+        "retrieved_at": "2026-12-11T21:06:39.137Z",
         "fiscal_year": 2023,
         "revenue_growth_percent": 26.07,
         "metrics": {
@@ -8444,7 +8444,7 @@
         "source": "SEC EDGAR Company Facts",
         "company": "Agility Robotics, Inc.",
         "cik": "0002074973",
-        "retrieved_at": "2026-12-11T21:05:33.923Z",
+        "retrieved_at": "2026-12-11T21:06:41.331Z",
         "fiscal_year": null,
         "revenue_growth_percent": null,
         "metrics": {
@@ -8808,7 +8808,7 @@
         "source": "SEC EDGAR Company Facts",
         "company": "Criteo S.A.",
         "cik": "0001576427",
-        "retrieved_at": "2026-12-11T21:05:42.622Z",
+        "retrieved_at": "2026-12-11T21:06:54.099Z",
         "fiscal_year": 2025,
         "revenue_growth_percent": 0.6,
         "metrics": {
@@ -9347,7 +9347,7 @@
         "source": "SEC EDGAR Company Facts",
         "company": "LATAM AIRLINES GROUP S.A.",
         "cik": "0001047716",
-        "retrieved_at": "2026-12-11T21:05:35.016Z",
+        "retrieved_at": "2026-12-11T21:06:42.388Z",
         "fiscal_year": null,
         "revenue_growth_percent": null,
         "metrics": {
@@ -9975,7 +9975,7 @@
         "source": "SEC EDGAR Company Facts",
         "company": "Ethos Technologies Inc.",
         "cik": "0001788451",
-        "retrieved_at": "2026-12-11T21:05:36.644Z",
+        "retrieved_at": "2026-12-11T21:06:44.982Z",
         "fiscal_year": 2025,
         "revenue_growth_percent": 52.05,
         "metrics": {
@@ -10455,7 +10455,7 @@
         "source": "SEC EDGAR Company Facts",
         "company": "Arcutis Biotherapeutics, Inc.",
         "cik": "0001787306",
-        "retrieved_at": "2026-12-11T21:05:35.252Z",
+        "retrieved_at": "2026-12-11T21:06:43.405Z",
         "fiscal_year": 2025,
         "revenue_growth_percent": 91.34,
         "metrics": {
@@ -10974,7 +10974,7 @@
         "source": "SEC EDGAR Company Facts",
         "company": "Broadcom Inc.",
         "cik": "0001730168",
-        "retrieved_at": "2026-12-11T21:05:33.092Z",
+        "retrieved_at": "2026-12-11T21:06:40.879Z",
         "fiscal_year": 2025,
         "revenue_growth_percent": 23.87,
         "metrics": {
@@ -11513,7 +11513,7 @@
         "source": "SEC EDGAR Company Facts",
         "company": "United Airlines Holdings, Inc.",
         "cik": "0000100517",
-        "retrieved_at": "2026-12-11T21:05:34.182Z",
+        "retrieved_at": "2026-12-11T21:06:41.822Z",
         "fiscal_year": 2025,
         "revenue_growth_percent": 3.52,
         "metrics": {
@@ -12300,7 +12300,7 @@
         "source": "SEC EDGAR Company Facts",
         "company": "LATTICE SEMICONDUCTOR CORP",
         "cik": "0000855658",
-        "retrieved_at": "2026-12-11T21:05:36.529Z",
+        "retrieved_at": "2026-12-11T21:06:43.896Z",
         "fiscal_year": 2026,
         "revenue_growth_percent": 2.72,
         "metrics": {
@@ -13126,7 +13126,7 @@
         "source": "SEC EDGAR Company Facts",
         "company": "ALASKA AIR GROUP, INC.",
         "cik": "0000766421",
-        "retrieved_at": "2026-12-11T21:05:34.283Z",
+        "retrieved_at": "2026-12-11T21:06:41.740Z",
         "fiscal_year": 2025,
         "revenue_growth_percent": 21.34,
         "metrics": {
@@ -13625,7 +13625,7 @@
         "source": "SEC EDGAR Company Facts",
         "company": "Allegiant Travel CO",
         "cik": "0001362468",
-        "retrieved_at": "2026-12-11T21:05:34.493Z",
+        "retrieved_at": "2026-12-11T21:06:42.195Z",
         "fiscal_year": 2025,
         "revenue_growth_percent": 4.84,
         "metrics": {
@@ -14144,7 +14144,7 @@
         "source": "SEC EDGAR Company Facts",
         "company": "American Airlines Group Inc.",
         "cik": "0000006201",
-        "retrieved_at": "2026-12-11T21:05:28.518Z",
+        "retrieved_at": "2026-12-11T21:06:36.959Z",
         "fiscal_year": 2025,
         "revenue_growth_percent": 0.78,
         "metrics": {
@@ -14931,7 +14931,7 @@
         "source": "SEC EDGAR Company Facts",
         "company": "Affirm Holdings, Inc.",
         "cik": "0001820953",
-        "retrieved_at": "2026-12-11T21:05:38.042Z",
+        "retrieved_at": "2026-12-11T21:06:45.540Z",
         "fiscal_year": 2026,
         "revenue_growth_percent": 29.62,
         "metrics": {
@@ -15411,7 +15411,7 @@
         "source": "SEC EDGAR Company Facts",
         "company": "CORCEPT THERAPEUTICS INC",
         "cik": "0001088856",
-        "retrieved_at": "2026-12-11T21:05:36.340Z",
+        "retrieved_at": "2026-12-11T21:06:44.998Z",
         "fiscal_year": 2025,
         "revenue_growth_percent": 12.79,
         "metrics": {
@@ -15929,7 +15929,7 @@
         "source": "SEC EDGAR Company Facts",
         "company": "Sezzle Inc.",
         "cik": "0001662991",
-        "retrieved_at": "2026-12-11T21:05:34.817Z",
+        "retrieved_at": "2026-12-11T21:06:43.451Z",
         "fiscal_year": 2025,
         "revenue_growth_percent": 69.21,
         "metrics": {
@@ -16409,7 +16409,7 @@
         "source": "SEC EDGAR Company Facts",
         "company": "OXFORD INDUSTRIES INC",
         "cik": "0000075288",
-        "retrieved_at": "2026-12-11T21:05:42.030Z",
+        "retrieved_at": "2026-12-11T21:06:51.069Z",
         "fiscal_year": 2026,
         "revenue_growth_percent": -2.56,
         "metrics": {
@@ -16909,7 +16909,7 @@
         "source": "SEC EDGAR Company Facts",
         "company": "SITIME Corp",
         "cik": "0001451809",
-        "retrieved_at": "2026-12-11T21:05:36.368Z",
+        "retrieved_at": "2026-12-11T21:06:44.291Z",
         "fiscal_year": 2025,
         "revenue_growth_percent": 61.16,
         "metrics": {
@@ -17429,7 +17429,7 @@
         "source": "SEC EDGAR Company Facts",
         "company": "NETFLIX INC",
         "cik": "0001065280",
-        "retrieved_at": "2026-12-11T21:05:31.780Z",
+        "retrieved_at": "2026-12-11T21:06:40.373Z",
         "fiscal_year": 2025,
         "revenue_growth_percent": 15.85,
         "metrics": {
@@ -17949,7 +17949,7 @@
         "source": "SEC EDGAR Company Facts",
         "company": "Li Auto Inc.",
         "cik": "0001791706",
-        "retrieved_at": "2026-12-11T21:05:37.419Z",
+        "retrieved_at": "2026-12-11T21:06:44.624Z",
         "fiscal_year": 2025,
         "revenue_growth_percent": -18.85,
         "metrics": {
@@ -18469,7 +18469,7 @@
         "source": "SEC EDGAR Company Facts",
         "company": "TheRealReal, Inc.",
         "cik": "0001573221",
-        "retrieved_at": "2026-12-11T21:05:42.262Z",
+        "retrieved_at": "2026-12-11T21:06:51.848Z",
         "fiscal_year": 2025,
         "revenue_growth_percent": 15.38,
         "metrics": {
@@ -18710,545 +18710,6 @@
       "volume": 4027921,
       "score_basis": "short-term market momentum; SEC fundamentals displayed separately",
       "score_fundamental": 53.4,
-      "fundamental_coverage": [
-        "revenue_growth",
-        "gross_margin",
-        "operating_margin",
-        "net_margin",
-        "liabilities_to_assets",
-        "equity_ratio",
-        "operating_cash_flow",
-        "cash_vs_debt"
-      ],
-      "fundamental_confidence": "higher"
-    },
-    {
-      "ticker": "MU",
-      "company": "Micron Technology, Inc.",
-      "exchange": "NasdaqGS",
-      "market": "US",
-      "sector": "Unclassified",
-      "currency": "USD",
-      "quote_time": "2026-12-11 (daily close)",
-      "reason": "short-term momentum: 1-day +6.62%, 5-day +4.1%, 20-day -5.2%; relative volume 1.1x its 20-day average; trend: above 20-day average and below 50-day average; 20-day average dollar volume $26,320,656,756.",
-      "risk": "high recent volatility; price below 50-day average; negative 20-day momentum.",
-      "price_history_3mo": [
-        {
-          "date": "2026-09-15",
-          "close": 927.454041
-        },
-        {
-          "date": "2026-09-16",
-          "close": 926.404175
-        },
-        {
-          "date": "2026-09-17",
-          "close": 977.346191
-        },
-        {
-          "date": "2026-09-18",
-          "close": 1015.640137
-        },
-        {
-          "date": "2026-09-21",
-          "close": 1043.795654
-        },
-        {
-          "date": "2026-09-22",
-          "close": 1095.987549
-        },
-        {
-          "date": "2026-09-23",
-          "close": 1071.711304
-        },
-        {
-          "date": "2026-09-24",
-          "close": 1080.359985
-        },
-        {
-          "date": "2026-09-25",
-          "close": 1082.109741
-        },
-        {
-          "date": "2026-09-28",
-          "close": 1053.814087
-        },
-        {
-          "date": "2026-09-29",
-          "close": 1064.912354
-        },
-        {
-          "date": "2026-09-30",
-          "close": 1064.942383
-        },
-        {
-          "date": "2026-10-01",
-          "close": 1097.217285
-        },
-        {
-          "date": "2026-10-02",
-          "close": 1074.720825
-        },
-        {
-          "date": "2026-10-05",
-          "close": 1063.79248
-        },
-        {
-          "date": "2026-10-06",
-          "close": 1045.395508
-        },
-        {
-          "date": "2026-10-07",
-          "close": 1087.828857
-        },
-        {
-          "date": "2026-10-08",
-          "close": 1035.677002
-        },
-        {
-          "date": "2026-10-09",
-          "close": 1028.838135
-        },
-        {
-          "date": "2026-10-12",
-          "close": 988.884338
-        },
-        {
-          "date": "2026-10-13",
-          "close": 953.040039
-        },
-        {
-          "date": "2026-10-14",
-          "close": 914.130005
-        },
-        {
-          "date": "2026-10-15",
-          "close": 931.23999
-        },
-        {
-          "date": "2026-10-16",
-          "close": 878.840027
-        },
-        {
-          "date": "2026-10-19",
-          "close": 904.900024
-        },
-        {
-          "date": "2026-10-20",
-          "close": 896.070007
-        },
-        {
-          "date": "2026-10-21",
-          "close": 913.669983
-        },
-        {
-          "date": "2026-10-22",
-          "close": 856.48999
-        },
-        {
-          "date": "2026-10-23",
-          "close": 877.549988
-        },
-        {
-          "date": "2026-10-26",
-          "close": 903.700012
-        },
-        {
-          "date": "2026-10-27",
-          "close": 928.76001
-        },
-        {
-          "date": "2026-10-28",
-          "close": 983.22998
-        },
-        {
-          "date": "2026-10-29",
-          "close": 934.27002
-        },
-        {
-          "date": "2026-10-30",
-          "close": 884.73999
-        },
-        {
-          "date": "2026-11-02",
-          "close": 833.590027
-        },
-        {
-          "date": "2026-11-03",
-          "close": 855.099976
-        },
-        {
-          "date": "2026-11-04",
-          "close": 795.22998
-        },
-        {
-          "date": "2026-11-05",
-          "close": 656.390015
-        },
-        {
-          "date": "2026-11-06",
-          "close": 690.0
-        },
-        {
-          "date": "2026-11-09",
-          "close": 733.150024
-        },
-        {
-          "date": "2026-11-10",
-          "close": 725.109985
-        },
-        {
-          "date": "2026-11-11",
-          "close": 811.299988
-        },
-        {
-          "date": "2026-11-12",
-          "close": 798.440002
-        },
-        {
-          "date": "2026-11-13",
-          "close": 778.309998
-        },
-        {
-          "date": "2026-11-16",
-          "close": 719.02002
-        },
-        {
-          "date": "2026-11-17",
-          "close": 712.419983
-        },
-        {
-          "date": "2026-11-18",
-          "close": 705.27002
-        },
-        {
-          "date": "2026-11-19",
-          "close": 690.440002
-        },
-        {
-          "date": "2026-11-20",
-          "close": 594.51001
-        },
-        {
-          "date": "2026-11-23",
-          "close": 707.700012
-        },
-        {
-          "date": "2026-11-24",
-          "close": 629.789978
-        },
-        {
-          "date": "2026-11-25",
-          "close": 601.25
-        },
-        {
-          "date": "2026-11-27",
-          "close": 646.950012
-        },
-        {
-          "date": "2026-11-30",
-          "close": 690.460022
-        },
-        {
-          "date": "2026-12-01",
-          "close": 731.580017
-        },
-        {
-          "date": "2026-12-02",
-          "close": 719.51001
-        },
-        {
-          "date": "2026-12-03",
-          "close": 761.099976
-        },
-        {
-          "date": "2026-12-04",
-          "close": 727.080017
-        },
-        {
-          "date": "2026-12-07",
-          "close": 678.119995
-        },
-        {
-          "date": "2026-12-08",
-          "close": 665.150024
-        },
-        {
-          "date": "2026-12-09",
-          "close": 739.080017
-        },
-        {
-          "date": "2026-12-10",
-          "close": 709.77002
-        },
-        {
-          "date": "2026-12-11",
-          "close": 756.75
-        }
-      ],
-      "fundamentals": {
-        "source": "SEC EDGAR Company Facts",
-        "company": "MICRON TECHNOLOGY INC",
-        "cik": "0000723125",
-        "retrieved_at": "2026-12-11T21:05:45.240Z",
-        "fiscal_year": 2026,
-        "revenue_growth_percent": 256.33,
-        "metrics": {
-          "revenue": 133188000000,
-          "grossProfit": 107504000000,
-          "operatingIncome": 99340000000,
-          "netIncome": 84969000000,
-          "assets": 195888000000,
-          "liabilities": 57510000000,
-          "equity": 138378000000,
-          "cash": 38364000000,
-          "operatingCashFlow": 89675000000,
-          "currentDebt": 224000000,
-          "longTermDebt": 3038000000
-        },
-        "periods": {
-          "revenue": [
-            {
-              "periodEnd": "2026-09-03",
-              "fiscalYear": 2026,
-              "value": 133188000000,
-              "unit": "USD",
-              "filed": "2026-10-09",
-              "form": "10-K",
-              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
-            },
-            {
-              "periodEnd": "2025-08-28",
-              "fiscalYear": 2025,
-              "value": 37378000000,
-              "unit": "USD",
-              "filed": "2026-10-09",
-              "form": "10-K",
-              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
-            }
-          ],
-          "grossProfit": [
-            {
-              "periodEnd": "2026-09-03",
-              "fiscalYear": 2026,
-              "value": 107504000000,
-              "unit": "USD",
-              "filed": "2026-10-09",
-              "form": "10-K",
-              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
-            },
-            {
-              "periodEnd": "2025-08-28",
-              "fiscalYear": 2025,
-              "value": 14873000000,
-              "unit": "USD",
-              "filed": "2026-10-09",
-              "form": "10-K",
-              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
-            }
-          ],
-          "operatingIncome": [
-            {
-              "periodEnd": "2026-09-03",
-              "fiscalYear": 2026,
-              "value": 99340000000,
-              "unit": "USD",
-              "filed": "2026-10-09",
-              "form": "10-K",
-              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
-            },
-            {
-              "periodEnd": "2025-08-28",
-              "fiscalYear": 2025,
-              "value": 9770000000,
-              "unit": "USD",
-              "filed": "2026-10-09",
-              "form": "10-K",
-              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
-            }
-          ],
-          "netIncome": [
-            {
-              "periodEnd": "2026-09-03",
-              "fiscalYear": 2026,
-              "value": 84969000000,
-              "unit": "USD",
-              "filed": "2026-10-09",
-              "form": "10-K",
-              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
-            },
-            {
-              "periodEnd": "2025-08-28",
-              "fiscalYear": 2025,
-              "value": 8539000000,
-              "unit": "USD",
-              "filed": "2026-10-09",
-              "form": "10-K",
-              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
-            }
-          ],
-          "assets": [
-            {
-              "periodEnd": "2026-09-03",
-              "fiscalYear": 2026,
-              "value": 195888000000,
-              "unit": "USD",
-              "filed": "2026-10-09",
-              "form": "10-K",
-              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
-            },
-            {
-              "periodEnd": "2025-08-28",
-              "fiscalYear": 2025,
-              "value": 82798000000,
-              "unit": "USD",
-              "filed": "2026-10-09",
-              "form": "10-K",
-              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
-            }
-          ],
-          "liabilities": [
-            {
-              "periodEnd": "2026-09-03",
-              "fiscalYear": 2026,
-              "value": 57510000000,
-              "unit": "USD",
-              "filed": "2026-10-09",
-              "form": "10-K",
-              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
-            },
-            {
-              "periodEnd": "2025-08-28",
-              "fiscalYear": 2025,
-              "value": 28633000000,
-              "unit": "USD",
-              "filed": "2026-10-09",
-              "form": "10-K",
-              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
-            }
-          ],
-          "equity": [
-            {
-              "periodEnd": "2026-09-03",
-              "fiscalYear": 2026,
-              "value": 138378000000,
-              "unit": "USD",
-              "filed": "2026-10-09",
-              "form": "10-K",
-              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
-            },
-            {
-              "periodEnd": "2025-08-28",
-              "fiscalYear": 2025,
-              "value": 54165000000,
-              "unit": "USD",
-              "filed": "2026-10-09",
-              "form": "10-K",
-              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
-            }
-          ],
-          "cash": [
-            {
-              "periodEnd": "2026-09-03",
-              "fiscalYear": 2026,
-              "value": 38364000000,
-              "unit": "USD",
-              "filed": "2026-10-09",
-              "form": "10-K",
-              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
-            },
-            {
-              "periodEnd": "2025-08-28",
-              "fiscalYear": 2025,
-              "value": 9642000000,
-              "unit": "USD",
-              "filed": "2026-10-09",
-              "form": "10-K",
-              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
-            }
-          ],
-          "operatingCashFlow": [
-            {
-              "periodEnd": "2026-09-03",
-              "fiscalYear": 2026,
-              "value": 89675000000,
-              "unit": "USD",
-              "filed": "2026-10-09",
-              "form": "10-K",
-              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
-            },
-            {
-              "periodEnd": "2025-08-28",
-              "fiscalYear": 2025,
-              "value": 17525000000,
-              "unit": "USD",
-              "filed": "2026-10-09",
-              "form": "10-K",
-              "sourceUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
-            }
-          ],
-          "currentDebt": [
-            {
-              "periodEnd": "2012-08-30",
-              "fiscalYear": 2012,
-              "value": 224000000,
-              "unit": "USD",
-              "filed": "2012-10-29",
-              "form": "10-K",
-              "sourceUrl": null
-            },
-            {
-              "periodEnd": "2011-09-01",
-              "fiscalYear": 2011,
-              "value": 140000000,
-              "unit": "USD",
-              "filed": "2012-10-29",
-              "form": "10-K",
-              "sourceUrl": null
-            }
-          ],
-          "longTermDebt": [
-            {
-              "periodEnd": "2012-08-30",
-              "fiscalYear": 2012,
-              "value": 3038000000,
-              "unit": "USD",
-              "filed": "2012-10-29",
-              "form": "10-K",
-              "sourceUrl": null
-            },
-            {
-              "periodEnd": "2011-09-01",
-              "fiscalYear": 2011,
-              "value": 1861000000,
-              "unit": "USD",
-              "filed": "2012-10-29",
-              "form": "10-K",
-              "sourceUrl": null
-            }
-          ]
-        }
-      },
-      "score_technical": 61.7,
-      "score": 61.7,
-      "return_5d": 4.08,
-      "return_20d": -5.22,
-      "return_50d": -31.03,
-      "change_percent": 6.62,
-      "rsi": 62.5,
-      "volume_ratio": 1.11,
-      "average_volume_20d": 37927949,
-      "average_dollar_volume_20d": 26320656755.72,
-      "volatility_20d": 7.73,
-      "above_20day_average": true,
-      "above_50day_average": false,
-      "ma20": 698.213,
-      "ma50": 818.9667,
-      "price_date": "2026-12-11",
-      "price": 756.75,
-      "volume": 42135779,
-      "score_basis": "short-term market momentum; SEC fundamentals displayed separately",
-      "score_fundamental": 92.0,
       "fundamental_coverage": [
         "revenue_growth",
         "gross_margin",
@@ -20971,7 +20432,7 @@
         "source": "SEC EDGAR Company Facts",
         "company": "Stitch Fix, Inc.",
         "cik": "0001576942",
-        "retrieved_at": "2026-12-11T21:05:40.177Z",
+        "retrieved_at": "2026-12-11T21:06:50.980Z",
         "fiscal_year": 2026,
         "revenue_growth_percent": 6.39,
         "metrics": {
@@ -21471,7 +20932,7 @@
         "source": "SEC EDGAR Company Facts",
         "company": "Qfin Holdings, Inc.",
         "cik": "0001741530",
-        "retrieved_at": "2026-12-11T21:05:41.717Z",
+        "retrieved_at": "2026-12-11T21:06:50.428Z",
         "fiscal_year": 2025,
         "revenue_growth_percent": 16.78,
         "metrics": {
@@ -21942,7 +21403,7 @@
         "source": "SEC EDGAR Company Facts",
         "company": "BioAge Labs, Inc.",
         "cik": "0001709941",
-        "retrieved_at": "2026-12-11T21:05:41.120Z",
+        "retrieved_at": "2026-12-11T21:06:48.118Z",
         "fiscal_year": 2025,
         "revenue_growth_percent": null,
         "metrics": {
@@ -22460,7 +21921,7 @@
         "source": "SEC EDGAR Company Facts",
         "company": "Frontier Group Holdings, Inc.",
         "cik": "0001670076",
-        "retrieved_at": "2026-12-11T21:05:33.880Z",
+        "retrieved_at": "2026-12-11T21:06:41.763Z",
         "fiscal_year": 2025,
         "revenue_growth_percent": -1.35,
         "metrics": {
@@ -22979,7 +22440,7 @@
         "source": "SEC EDGAR Company Facts",
         "company": "PepGen Inc.",
         "cik": "0001835597",
-        "retrieved_at": "2026-12-11T21:05:41.224Z",
+        "retrieved_at": "2026-12-11T21:06:50.144Z",
         "fiscal_year": null,
         "revenue_growth_percent": null,
         "metrics": {
@@ -23725,7 +23186,7 @@
         "source": "SEC EDGAR Company Facts",
         "company": "B&G Foods, Inc.",
         "cik": "0001278027",
-        "retrieved_at": "2026-12-11T21:05:42.313Z",
+        "retrieved_at": "2026-12-11T21:06:51.638Z",
         "fiscal_year": 2026,
         "revenue_growth_percent": -5.37,
         "metrics": {
@@ -24552,7 +24013,7 @@
         "source": "SEC EDGAR Company Facts",
         "company": "iQIYI, Inc.",
         "cik": "0001722608",
-        "retrieved_at": "2026-12-11T21:05:39.448Z",
+        "retrieved_at": "2026-12-11T21:06:46.187Z",
         "fiscal_year": 2025,
         "revenue_growth_percent": -2.53,
         "metrics": {
@@ -25032,7 +24493,7 @@
         "source": "SEC EDGAR Company Facts",
         "company": "NIO Inc.",
         "cik": "0001736541",
-        "retrieved_at": "2026-12-11T21:05:29.881Z",
+        "retrieved_at": "2026-12-11T21:06:37.527Z",
         "fiscal_year": 2025,
         "revenue_growth_percent": 38.93,
         "metrics": {
@@ -25551,7 +25012,7 @@
         "source": "SEC EDGAR Company Facts",
         "company": "TripAdvisor, Inc.",
         "cik": "0001526520",
-        "retrieved_at": "2026-12-11T21:05:39.551Z",
+        "retrieved_at": "2026-12-11T21:06:47.669Z",
         "fiscal_year": 2025,
         "revenue_growth_percent": 3.05,
         "metrics": {
@@ -26051,7 +25512,7 @@
         "source": "SEC EDGAR Company Facts",
         "company": "StubHub Holdings, Inc.",
         "cik": "0001337634",
-        "retrieved_at": "2026-12-11T21:05:41.132Z",
+        "retrieved_at": "2026-12-11T21:06:49.792Z",
         "fiscal_year": 2025,
         "revenue_growth_percent": -1.44,
         "metrics": {
@@ -26880,13 +26341,12 @@
     }
   ],
   "main_candidates_scanned": 149,
-  "main_candidates_eligible": 33,
+  "main_candidates_eligible": 32,
   "penny_candidates_scanned": 149,
   "penny_candidates_eligible": 14,
   "errors": [
     "ANT: only 16 daily rows; need 55",
     "AES: only 1 daily rows; need 55",
-    "WULF: only 0 daily rows; need 55",
     "BITF.TO: only 0 daily rows; need 55",
     "GLXY.TO: only 0 daily rows; need 55",
     "CTS.TO: only 0 daily rows; need 55",
