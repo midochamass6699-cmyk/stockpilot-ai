@@ -56,6 +56,9 @@ jobs:
             echo "No picks data changes to commit."
           else
             git commit -m 'Update daily StockPilot picks'
+            # Homepage edits can land while the scanner is running; rebase the
+            # generated data commit on the latest main branch before pushing.
+            git pull --rebase origin main
             git push
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
