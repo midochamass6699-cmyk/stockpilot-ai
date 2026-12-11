@@ -3204,6 +3204,49 @@ html body header.topbar #tf-visitor-counter-mobile {
   </form>
 </div>
 
+<script id="sp-fr-live-picks-ribbon">
+(function(){
+  const ribbon=document.querySelector('.sp-fr-advanced-ribbon');
+  if(!ribbon||ribbon.dataset.picksBound==='1')return;
+  ribbon.dataset.picksBound='1';
+  const runs=Array.from(ribbon.querySelectorAll('.sp-fr-advanced-ribbon-run'));
+  if(!runs.length)return;
+  const esc=value=>String(value??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+  const money=(item)=>{const value=Number(item.price??item.current_price);if(!Number.isFinite(value))return '';const currency=String(item.currency||'USD').toUpperCase();try{return new Intl.NumberFormat('fr-CA',{style:'currency',currency,maximumFractionDigits:value<1?4:2}).format(value)}catch(e){return value.toFixed(2)+' '+currency}};
+  function stockLink(item,category){
+    const ticker=String(item.ticker||item.symbol||'').trim(),name=String(item.company||item.name||ticker).trim();
+    if(!ticker)return '';
+    const change=Number(item.change_percent??item.price_change_percentage_24h);
+    const move=Number.isFinite(change)?' · '+(change>0?'+':'')+change.toFixed(2)+'%':'';
+    return '<a class="tf-picks-ribbon-item" href="/stock-explorer.html?symbol='+encodeURIComponent(ticker)+'" title="'+esc(name)+'">'+esc(ticker)+' '+esc(money(item))+esc(move)+'</a>';
+  }
+  function cryptoLink(item){
+    const ticker=String(item.symbol||item.ticker||'').trim().toUpperCase(),name=String(item.name||ticker).trim();
+    if(!ticker)return '';
+    const price=money(item),change=Number(item.price_change_percentage_24h??item.change_percent);
+    return '<a class="tf-picks-ribbon-item" href="/stock-explorer.html?symbol='+encodeURIComponent(ticker)+'" title="'+esc(name)+'">'+esc(ticker)+(price?' '+esc(price):'')+(Number.isFinite(change)?' · '+(change>0?'+':'')+change.toFixed(2)+'%':'')+'</a>';
+  }
+  function render(data){
+    if(!data||data.status!=='ok')return;
+    const main=(Array.isArray(data.main)?data.main:[]).filter(x=>String(x.market||'').toLowerCase()==='canada').slice(0,3);
+    const penny=(Array.isArray(data.penny)?data.penny:[]).filter(x=>String(x.market||'').toLowerCase()==='canada').slice(0,3);
+    const crypto=Array.isArray(window.__stockpilotCryptoPicks)?window.__stockpilotCryptoPicks.slice(0,3):[];
+    const parts=[
+      '<span class="tf-picks-ribbon-title">TECHNOFRONT · MARCHÉ EN DIRECT</span>',
+      '<span class="tf-picks-ribbon-category">TOP 3 ACTIONS</span>',...main.map(x=>stockLink(x,'main')),
+      '<span class="tf-picks-ribbon-separator">✦</span><span class="tf-picks-ribbon-category">TOP 3 PENNY STOCKS</span>',...penny.map(x=>stockLink(x,'penny')),
+      '<span class="tf-picks-ribbon-separator">✦</span><span class="tf-picks-ribbon-category">TOP 3 CRYPTOS</span>',...crypto.map(cryptoLink),
+      '<span class="tf-picks-ribbon-separator">✦</span>'
+    ];
+    const html=parts.join('');
+    runs.forEach(run=>{run.innerHTML=html;});
+    ribbon.dataset.picksReady='1';
+  }
+  window.addEventListener('stockpilot:crypto-updated',()=>{if(window.__spFrRibbonData)render(window.__spFrRibbonData);});
+  fetch('/data/picks.json?t='+Date.now(),{cache:'no-store'}).then(response=>{if(!response.ok)throw new Error('Flux des sélections indisponible');return response.json();}).then(data=>{window.__spFrRibbonData=data;render(data);}).catch(error=>console.warn('Ruban des sélections françaises indisponible:',error));
+})();
+</script>
+
 <section id="tf-global-market-sources" aria-label="Sources de données et outils de marché">
  <span class="tf-gms-label">SOURCES DE DONNÉES ET OUTILS</span>
  <div class="tf-gms-links">
