@@ -6431,6 +6431,23 @@ section:empty, article:empty, aside:empty { display:none!important; }
 #tf-stocky-send{border:0;border-radius:11px;padding:0 14px;background:#e8c75d;color:#182331;font-weight:900;cursor:pointer}
 #tf-stocky-note{padding:0 13px 10px;background:#101b2a;color:#8397ad;font-size:9px}
 @media(max-width:600px){#tf-stocky-launch{right:13px;bottom:14px;padding:9px 12px;font-size:12px}#tf-stocky-panel{right:10px;bottom:68px;width:calc(100vw - 20px);height:min(570px,calc(100dvh - 88px))}}
+
+/* Trader readability: stronger contrast for both Ask Trader and Meet Trader prompts. */
+#tf-stocky-panel{color:#f7f9fc!important}
+#tf-stocky-head strong{color:#ffffff!important}
+#tf-stocky-head small{color:#e2eaf3!important}
+.tf-stocky-msg,.tf-stocky-msg p,.tf-stocky-msg li{color:#f4f7fb!important}
+.tf-stocky-msg.user{color:#ffffff!important}
+.tf-stocky-suggestions button{color:#f4f7fb!important}
+.tf-stocky-suggestions button:hover{color:#ffffff!important}
+#tf-stocky-input{color:#ffffff!important;background:#07111e!important;border-color:#71849a!important}
+#tf-stocky-input::placeholder{color:#d5dfeb!important;opacity:1!important}
+#tf-stocky-input:focus{border-color:#f1d47d!important;box-shadow:0 0 0 2px rgba(241,212,125,.22)!important}
+#tf-stocky-note{color:#cbd5e1!important}
+#tf-stocky-close{color:#e5edf7!important}
+.tf-nav-ask-trader strong{color:#ffffff!important}
+.tf-nav-ask-trader small{color:#ffffff!important}
+#tf-walking-trader strong,#tf-walking-trader small{color:#ffffff!important}
 </style>
 <button id="tf-stocky-launch" type="button" aria-expanded="false" aria-controls="tf-stocky-panel">
  <span class="tf-stocky-mark" aria-hidden="true">🤖</span><span>Ask Trader</span>
