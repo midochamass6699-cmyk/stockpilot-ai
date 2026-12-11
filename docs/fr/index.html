@@ -3307,26 +3307,10 @@ html body header.topbar #tf-visitor-counter-mobile {
       @keyframes tfFrMoneyGlow{from{filter:drop-shadow(0 0 5px rgba(0,195,255,.35))}to{filter:drop-shadow(0 0 13px rgba(0,220,255,.8))}}
       @media(max-width:600px){.tf-fr-mini-promo{max-width:100%}.tf-fr-mini-money{font-size:clamp(42px,13vw,48px)}}
     </style>
-    <div class="tf-fr-mini-promo" aria-label="Promotion éducative des sélections">
-      <div class="tf-fr-mini-top">
-        <div>
-          <div class="tf-fr-mini-title">COMMENCEZ AVEC NOS MEILLEURES SÉLECTIONS</div>
-          <div class="tf-fr-mini-money">$20</div>
-        </div>
-        <div class="tf-fr-mini-result">
-          <div class="tf-fr-mini-price">0,50 $ / ACTION</div>
-          <div class="tf-fr-mini-shares">40 <small>ACTIONS</small></div>
-          <div class="tf-fr-mini-own">Vous auriez 40 actions</div>
-        </div>
-      </div>
-      <div class="tf-fr-mini-brokers-label">COURTIERS DISPONIBLES</div>
-      <div class="tf-fr-mini-brokers" aria-label="Interactive Brokers, moomoo et Questrade">
-        <span class="tf-fr-mini-ib">IBKR</span>
-        <span class="tf-fr-mini-moo">moomoo</span>
-        <span class="tf-fr-mini-q">Questrade</span>
-      </div>
-      <button class="tf-fr-mini-subscribe" id="tfFrMiniSubscribe" type="button">🔔 S’ABONNER GRATUITEMENT</button>
-      <div class="tf-fr-mini-note">Exemple hypothétique avant frais. Ni cours en direct ni recommandation.</div>
+    <div class="tf-fr-mini-promo tf-fr-afn-promo" aria-label="Financement commercial Advance Funds Network">
+      <a class="tf-fr-afn-card-link" href="https://www.awin1.com/cread.php?awinmid=128135&amp;awinaffid=3074803" target="_blank" rel="sponsored noopener noreferrer" aria-label="Faire une demande auprès d’Advance Funds Network">
+        <img src="/assets/afn-business-funding-card.webp?v=3" alt="Promotion de financement commercial Advance Funds Network – Faire une demande">
+      </a>
     </div>
     <script id="tf-fr-mini-onesignal-bridge">
       (function(){
@@ -9711,6 +9695,14 @@ html body .tf-fr-opening-row > article.tf-fr-check-panel > form#tf-fr-company-fo
 html body .tf-fr-opening-row > article.tf-fr-check-panel > .tf-fr-feature-links-wrap{
  display:block!important;position:static!important;width:100%!important;max-width:none!important;min-width:0!important;margin:12px 0 0!important;padding:0!important;box-sizing:border-box!important;
 }
+</style>
+
+
+<style id="tf-fr-afn-card-final-size">
+/* Replace only the existing French mini-promo artwork; preserve its place in the welcome card. */
+.tf-fr-afn-promo{width:min(100%,330px)!important;max-width:330px!important;height:auto!important;aspect-ratio:1.91/1!important;min-height:0!important;max-height:175px!important;padding:0!important;overflow:hidden!important;box-sizing:border-box!important;}
+.tf-fr-afn-promo .tf-fr-afn-card-link{display:block!important;position:relative!important;width:100%!important;height:100%!important;min-width:0!important;min-height:0!important;overflow:hidden!important;border-radius:8px!important;}
+.tf-fr-afn-promo .tf-fr-afn-card-link img{display:block!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain!important;object-position:center!important;}
 </style>
 
 </body>
