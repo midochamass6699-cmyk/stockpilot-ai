@@ -3386,6 +3386,23 @@ html body header.topbar #tf-visitor-counter-mobile {
  html body header.topbar .tf-nav-must-buy{background:#a92b22!important;border:1px solid #d84a43!important;color:#fff!important}
 }
 </style>
+<style id="tf-navigation-five-category-fix">
+@media(min-width:761px){
+ #primary-navigation .tf-growth-menu-desktop-merged{display:none!important}
+ #primary-navigation .tf-desktop-menus{display:flex;align-items:center;gap:clamp(9px,1.05vw,16px);min-width:0}
+ #primary-navigation .tf-desktop-menu{position:relative;display:flex;align-items:center}
+ #primary-navigation .tf-desktop-trigger{appearance:none;border:0;background:transparent;color:#dce4ee;font:700 10px/1.2 inherit;letter-spacing:.045em;padding:10px 0;white-space:nowrap;cursor:pointer}
+ #primary-navigation .tf-desktop-trigger:after{content:"⌄";margin-left:5px;color:#9aaabd}
+ #primary-navigation .tf-desktop-menu:hover>.tf-desktop-trigger,#primary-navigation .tf-desktop-menu:focus-within>.tf-desktop-trigger{color:#fff}
+ #primary-navigation .tf-desktop-dropdown{display:none;position:absolute;z-index:9999;top:100%;left:0;width:300px;max-height:min(70vh,520px);overflow:auto;padding:9px;background:#101923;border:1px solid #334252;border-radius:9px;box-shadow:0 16px 36px #0008}
+ #primary-navigation .tf-desktop-menu:hover>.tf-desktop-dropdown,#primary-navigation .tf-desktop-menu:focus-within>.tf-desktop-dropdown{display:grid;gap:4px}
+ #primary-navigation .tf-desktop-dropdown-note{padding:8px 10px;color:#9fb5cd;font-size:10px;line-height:1.4;border-bottom:1px solid #29415d;margin-bottom:3px}
+ #primary-navigation .tf-desktop-dropdown>a{display:grid;gap:4px;padding:9px 10px;border-radius:6px;color:#f5f8fc;text-decoration:none;font-size:11px;font-weight:850;line-height:1.25}
+ #primary-navigation .tf-desktop-dropdown>a:hover,#primary-navigation .tf-desktop-dropdown>a:focus{background:#1c2b3b;color:#f5d17d;outline:none}
+ #primary-navigation .tf-desktop-dropdown>a small{display:block;color:#b8c9dc;font-size:9px;font-weight:500;line-height:1.35;white-space:normal}
+}
+@media(max-width:760px){#primary-navigation .tf-desktop-menus{display:none!important}}
+</style>
 </head>
 <body>
 <a class="sp-skip-link" href="#main-content">Skip to main content</a>
@@ -10845,39 +10862,60 @@ var sc_security="58d29d99";
 </style>
 <script id="tf-desktop-hover-menus-script">
 (function(){
-var config={"market":"MARKETS","research":"RESEARCH","learn":"LEARN & TOOLS","desc":["Explore stocks, penny stocks, crypto and company profiles.","Find market research, expert content and advanced analysis.","Learn trading concepts and explore practical tools."],"items":{"main-picks":"Browse stock selections and daily market highlights.","penny-picks":"Explore penny-stock activity and market data.","crypto-picks":"View cryptocurrency rankings and market activity.","stocks/":"Open detailed company and stock profiles.","research":"Read market research, reports and analysis.","experts":"Explore expert discussions and perspectives.","advanced":"Open advanced market-intelligence guides.","education":"Learn investing and financial concepts.","options":"Understand options and their fundamentals.","ai-assisted":"Explore AI-assisted market research.","margin":"Read the guide to margin accounts."}};
 var nav=document.querySelector('#primary-navigation .navlinks');
 if(!nav||nav.querySelector('.tf-desktop-menus'))return;
-var links=Array.from(nav.querySelectorAll(':scope>a:not(.nav-cta)'));
-if(!links.length)return;
+var originals=Array.from(nav.querySelectorAll(':scope>a:not(.nav-cta):not(.tf-nav-ask-trader):not(.tf-nav-must-buy)'));
+var growth=nav.querySelector('.tf-growth-menu');
 var wrap=document.createElement('div');wrap.className='tf-desktop-menus';
 var groups=[
-{name:config.market,description:config.desc[0],test:function(a){var s=(a.getAttribute('href')||'')+' '+a.textContent.toLowerCase();return /main-picks|penny-picks|crypto-picks|stocks\/|actions\/|market-coverage|broker-directory|#top|\b(home|startseite|accueil|inicio|stocks|actions|penny|crypto|cripto|aktien|marchés)\b/i.test(s);}},
-{name:config.research,description:config.desc[1],test:function(a){var s=(a.getAttribute('href')||'')+' '+a.textContent.toLowerCase();return /research|recherche|investigación|experts|expert|advanced|intelligence|report|rapport/i.test(s);}},
-{name:config.learn,description:config.desc[2],test:function(a){var s=(a.getAttribute('href')||'')+' '+a.textContent.toLowerCase();return /education|éducation|bildung|opti|ai-assisted|trading-assiste|ki-analyse|margin|marge/i.test(s);}}
+{name:'MARKETS',desc:'Explore U.S. and Canadian markets, daily movers and major asset classes.',match:/#main-picks|#penny-picks|#crypto-picks|#market-coverage|#broker-directory|(^|\/)us\/$|(^|\/)index\.html$|^\/$|home|accueil|inicio|startseite|aktien|acciones|marchés/i},
+{name:'STOCK RESEARCH',desc:'Company profiles, high-activity stocks, growth sectors and independent market research.',match:/stocks\/|actions\/|most-traded|top traded|stock profiles|fiches actions|research|recherche|investigación|experts|expert|growth|secteurs|wachstum|sectores/i},
+{name:'SCREENERS & TOOLS',desc:'Practical market scanners and research tools for U.S. and Canadian stocks.',match:/^__tools__$/i,extra:true},
+{name:'TRADING',desc:'Understand trading strategies, options, margin and AI-assisted analysis.',match:/options|optionen|ai-assisted|trading-assiste|ki-analyse|margin|marge|financial-report|rapport-financier|advanced|intelligence/i},
+{name:'LEARN',desc:'Build investing knowledge with beginner education, guides and articles.',match:/education|éducation|bildung|blog|learn|apprendre|finanzbildung/i}
 ];
 var assigned=new Set();
+function addLink(panel,source,description){
+var a=source.cloneNode(true);a.removeAttribute('id');
+a.querySelectorAll('small').forEach(function(n){n.remove()});
+var small=document.createElement('small');small.textContent=description; a.appendChild(small);panel.appendChild(a);
+}
 groups.forEach(function(group){
-var matches=links.filter(function(a){return !assigned.has(a)&&group.test(a);});
-
 var item=document.createElement('div');item.className='tf-desktop-menu';
 var trigger=document.createElement('button');trigger.type='button';trigger.className='tf-desktop-trigger';trigger.textContent=group.name;trigger.setAttribute('aria-haspopup','true');trigger.setAttribute('aria-expanded','false');
-var panel=document.createElement('div');panel.className='tf-desktop-dropdown';
-var note=document.createElement('div');note.className='tf-desktop-dropdown-note';note.textContent=group.description;panel.appendChild(note);panel.setAttribute('role','group');panel.setAttribute('aria-label',group.name+' — '+group.description);
-matches.forEach(function(original){
-assigned.add(original);
-var link=original.cloneNode(true);link.removeAttribute('id');
-var href=(original.getAttribute('href')||'').toLowerCase();
-var key=Object.keys(config.items).find(function(k){return href.indexOf(k)>=0;});
-var detail=document.createElement('small');detail.textContent=key?config.items[key]:group.description;link.appendChild(detail);panel.appendChild(link);
+var panel=document.createElement('div');panel.className='tf-desktop-dropdown';panel.setAttribute('role','group');panel.setAttribute('aria-label',group.name);
+var note=document.createElement('div');note.className='tf-desktop-dropdown-note';note.textContent=group.desc;panel.appendChild(note);
+if(group.extra){
+[
+['Unusual Stock Volume','/trading-tools/unusual-volume/','Find stocks trading above their recent average volume.'],
+['Technical Indicators','/trading-tools/technical-indicators/','Review RSI, MACD and moving-average context.'],
+['Market Sentiment','/trading-tools/market-sentiment/','Explore U.S. and Canadian market breadth.'],
+['Entry & Exit Strategies','/trading-tools/entry-exit-strategies/','Learn risk/reward and trade-planning methods.'],
+['Stock Seasonality','/trading-tools/stock-seasonality/','Compare historical monthly stock patterns.'],
+['All Trading Tools','/trading-tools/','Open the complete market-tools centre.']
+].forEach(function(x){var a=document.createElement('a');a.href=x[1];a.textContent=x[0];var small=document.createElement('small');small.textContent=x[2];a.appendChild(small);panel.appendChild(a)});
+}else{
+originals.forEach(function(a){
+var href=(a.getAttribute('href')||'').toLowerCase();var label=a.textContent.trim();
+var key=href+' '+label;
+if(!assigned.has(a)&&group.match.test(key)){
+assigned.add(a);
+var desc=/penny/i.test(key)?'Explore penny-stock activity and risk research.':/crypto/i.test(key)?'View cryptocurrency rankings and market research.':/most-traded|top traded/i.test(key)?'Open the most-traded stock research collection.':/stocks\/|actions\//i.test(key)?'Read individual company and stock profiles.':/research|recherche|investigación/i.test(key)?'Browse market research, analysis and reports.':/education|éducation|bildung|blog/i.test(key)?'Explore investing education and articles.':group.desc;
+addLink(panel,a,desc);
+}
 });
+if(group.name==='STOCK RESEARCH'&&growth){
+Array.from(growth.querySelectorAll('a')).forEach(function(a){addLink(panel,a,'Explore research on this growth industry.')});
+}
+}
 item.appendChild(trigger);item.appendChild(panel);wrap.appendChild(item);
-item.addEventListener('mouseenter',function(){trigger.setAttribute('aria-expanded','true');});
-item.addEventListener('mouseleave',function(){trigger.setAttribute('aria-expanded','false');});
-trigger.addEventListener('focus',function(){trigger.setAttribute('aria-expanded','true');});
-trigger.addEventListener('blur',function(){if(!item.contains(document.activeElement))trigger.setAttribute('aria-expanded','false');});
+item.addEventListener('mouseenter',function(){trigger.setAttribute('aria-expanded','true')});
+item.addEventListener('mouseleave',function(){trigger.setAttribute('aria-expanded','false')});
+trigger.addEventListener('focus',function(){trigger.setAttribute('aria-expanded','true')});
+trigger.addEventListener('blur',function(){if(!item.contains(document.activeElement))trigger.setAttribute('aria-expanded','false')});
 });
-if(wrap.children.length)nav.insertBefore(wrap,nav.firstChild);
+nav.insertBefore(wrap,nav.firstChild);
+if(growth)growth.classList.add('tf-growth-menu-desktop-merged');
 })();
 </script>
 
