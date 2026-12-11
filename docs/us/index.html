@@ -5811,17 +5811,25 @@ setInterval(loadStocks,15 * 60 * 1000);
 </aside>
 <!-- Legacy sidebar loader disabled; consolidated loader below updates every banner target. -->
 <style id="tf-bloomberg-live-video">
-/* Full-bleed portrait crop: enlarge the 16:9 stream to banner height and crop only its sides. */
-#free-right-banner.tf-edge-banner{overflow:hidden!important;background:#000!important}
-#free-right-banner .tf-edge-inner{position:relative!important;padding:0!important;overflow:hidden!important}
-#free-right-banner .tf-bloomberg-live-viewport{position:absolute!important;inset:0!important;display:block!important;margin:0!important;overflow:hidden!important;background:#000!important;mask-image:none!important;-webkit-mask-image:none!important}
+/* Keep the existing banner footprint; split it into a large live-TV screen and a live market desk. */
+#free-right-banner.tf-edge-banner{overflow:hidden!important;background:#05080d!important}
+#free-right-banner .tf-edge-inner{position:relative!important;height:100%!important;min-height:inherit!important;padding:0!important;overflow:hidden!important;background:#05080d!important}
+#free-right-banner .tf-bloomberg-live-viewport{position:absolute!important;top:0!important;left:0!important;right:0!important;height:61%!important;display:block!important;margin:0!important;overflow:hidden!important;background:#000!important;mask-image:none!important;-webkit-mask-image:none!important}
 #free-right-banner .tf-bloomberg-live-viewport iframe{position:absolute!important;top:0!important;left:50%!important;display:block!important;width:177.78%!important;height:100%!important;min-height:100%!important;max-width:none!important;transform:translateX(-50%)!important;border:0!important;background:#000!important}
-#free-right-banner .tf-edge-heading{position:absolute!important;z-index:2!important;top:0!important;left:0!important;right:0!important;padding:12px 8px 10px!important;background:linear-gradient(180deg,rgba(0,0,0,.78),rgba(0,0,0,0))!important;border:0!important}
+#free-right-banner .tf-edge-heading{position:absolute!important;z-index:3!important;top:0!important;left:0!important;right:0!important;padding:10px 8px 8px!important;background:linear-gradient(180deg,rgba(0,0,0,.82),rgba(0,0,0,0))!important;border:0!important}
 #free-right-banner .tf-edge-heading h2{margin:4px 0!important;text-shadow:0 2px 8px #000!important}
-#free-right-banner .tf-edge-heading p{ text-shadow:0 1px 6px #000!important}
-#free-right-banner .tf-edge-foot{position:absolute!important;z-index:2!important;left:0!important;right:0!important;bottom:0!important;padding:12px 5px 9px!important;background:linear-gradient(0deg,rgba(0,0,0,.8),rgba(0,0,0,0))!important;border:0!important;color:#fff!important;text-shadow:0 1px 5px #000!important}
+#free-right-banner .tf-edge-heading p{text-shadow:0 1px 6px #000!important}
+#free-right-banner .tf-edge-foot{display:none!important}
+#free-right-banner .tf-market-watch{position:absolute!important;left:0!important;right:0!important;bottom:0!important;height:39%!important;display:flex!important;flex-direction:column!important;overflow:hidden!important;background:#07111d!important;border-top:2px solid #25a8e0!important;color:#fff!important}
+#free-right-banner .tf-market-watch-title{flex:0 0 auto!important;padding:6px 9px 3px!important;font-size:12px!important;line-height:1.2!important;font-weight:800!important;letter-spacing:1.2px!important;color:#7dd3fc!important;text-transform:uppercase!important}
+#free-right-banner .tf-market-ticker{flex:0 0 42px!important;width:100%!important;min-height:42px!important;overflow:hidden!important}
+#free-right-banner .tf-market-ticker .tradingview-widget-container__widget{height:100%!important;width:100%!important}
+#free-right-banner .tf-market-news{flex:1 1 auto!important;min-height:0!important;width:100%!important;overflow:hidden!important}
+#free-right-banner .tf-market-news .tradingview-widget-container__widget{height:100%!important;width:100%!important}
+#free-right-banner .tf-market-watch .tradingview-widget-container{width:100%!important;max-width:100%!important}
+#free-right-banner .tf-market-watch iframe{max-width:none!important}
 </style>
-<aside aria-label="Next Frontier Bloomberg live video" class="free-side-banner tf-edge-banner" id="free-right-banner">
+<aside aria-label="Next Frontier Bloomberg and live market news" class="free-side-banner tf-edge-banner" id="free-right-banner">
   <div class="tf-edge-inner">
     <header class="tf-edge-heading">
       <span class="tf-edge-market">U.S.</span>
@@ -5837,7 +5845,21 @@ setInterval(loadStocks,15 * 60 * 1000);
         loading="eager"
         referrerpolicy="strict-origin-when-cross-origin"></iframe>
     </div>
-    <div class="tf-edge-foot">BLOOMBERG <span>·</span> LIVE MARKETS</div>
+    <section class="tf-market-watch" aria-label="Live market prices and financial headlines">
+      <div class="tf-market-watch-title">LIVE MARKET WATCH</div>
+      <div class="tradingview-widget-container tf-market-ticker">
+        <div class="tradingview-widget-container__widget"></div>
+        <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js" async>
+        {"symbols":[{"proName":"FOREXCOM:SPXUSD","title":"S&P 500"},{"proName":"NASDAQ:NDX","title":"NASDAQ 100"},{"proName":"DJ:DJI","title":"DOW"},{"proName":"TSX:TSX","title":"TSX"},{"proName":"BITSTAMP:BTCUSD","title":"BITCOIN"},{"proName":"BITSTAMP:ETHUSD","title":"ETHEREUM"}],"showSymbolLogo":false,"colorTheme":"dark","isTransparent":false,"displayMode":"adaptive","locale":"en"}
+        </script>
+      </div>
+      <div class="tradingview-widget-container tf-market-news">
+        <div class="tradingview-widget-container__widget"></div>
+        <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-timeline.js" async>
+        {"colorTheme":"dark","isTransparent":false,"displayMode":"regular","width":"100%","height":"100%","locale":"en","feedMode":"all_symbols"}
+        </script>
+      </div>
+    </section>
   </div>
 </aside>
 <!-- FULL MARGIN ACCOUNT ARTICLE: EXPANDS ON THIS HOMEPAGE -->
