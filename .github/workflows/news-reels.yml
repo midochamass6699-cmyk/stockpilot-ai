@@ -8,7 +8,7 @@ on:
       - scripts/update_news.py
       - .github/workflows/news-reels.yml
   schedule:
-    - cron: '*/30 * * * *'
+    - cron: '*/15 * * * *'
   workflow_dispatch:
 
 permissions:
