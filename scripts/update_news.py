@@ -8,6 +8,7 @@ import json
 import os
 import tempfile
 import time
+import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
@@ -16,6 +17,7 @@ from urllib.error import HTTPError, URLError
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "docs", "data", "news.json")
 API = "https://api.gdeltproject.org/api/v2/doc/doc"
+BLOOMBERG_RSS = "https://feeds.bloomberg.com/markets/news.rss"
 QUERIES = {
     "penny": [
         '("small cap stocks" OR "penny stocks" OR microcap OR "small-cap stocks") sourcelang:english',
@@ -111,11 +113,55 @@ def fetch_category(queries):
             time.sleep(8)
     raise RuntimeError(str(last_error or "No matching English articles"))
 
+
+def fetch_bloomberg():
+    """Fetch Bloomberg Markets RSS metadata; link readers to Bloomberg originals."""
+    req = Request(
+        BLOOMBERG_RSS,
+        headers={
+            "User-Agent": "TechnoFront-News/1.0 (+https://technofront.org/)",
+            "Accept": "application/rss+xml, application/xml, text/xml",
+        },
+    )
+    with urlopen(req, timeout=25) as response:
+        if response.status != 200:
+            raise RuntimeError("Bloomberg RSS HTTP status " + str(response.status))
+        body = response.read()
+    root = ET.fromstring(body)
+    rows = []
+    seen = set()
+    for item in root.findall(".//item"):
+        title = (item.findtext("title") or "").strip()
+        url = (item.findtext("link") or "").strip()
+        published = (item.findtext("pubDate") or "").strip()
+        if not title or not url.startswith("https://") or "bloomberg.com" not in url.lower():
+            continue
+        if url in seen:
+            continue
+        seen.add(url)
+        rows.append({
+            "title": title[:300],
+            "url": url,
+            "source": "Bloomberg",
+            "published": published[:100],
+        })
+        if len(rows) >= 20:
+            break
+    if not rows:
+        raise RuntimeError("Bloomberg RSS returned no usable stories")
+    return rows
+
 def main():
     previous = load_previous()
     old_sections = previous.get("sections", {}) if isinstance(previous.get("sections"), dict) else {}
     sections = dict(old_sections)
     updated = []
+    try:
+        sections["bloomberg"] = fetch_bloomberg()
+        updated.append("bloomberg")
+        print("Updated Bloomberg Markets with", len(sections["bloomberg"]), "headlines")
+    except Exception as exc:
+        print("Keeping cached Bloomberg headlines:", str(exc)[:300])
     for index, (key, queries) in enumerate(QUERIES.items()):
         if index:
             time.sleep(8)  # GDELT asks clients to leave at least five seconds between requests.
@@ -127,9 +173,10 @@ def main():
         except Exception as exc:
             print("Keeping cached", key, "headlines:", str(exc)[:300])
     payload = {
-        "provider": "GDELT Project",
+        "provider": "Bloomberg Markets RSS + GDELT Project",
         "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
         "fetched_at": datetime.now(timezone.utc).isoformat(),
+        "bloomberg_feed": BLOOMBERG_RSS,
         "updated_sections": updated,
         "sections": sections,
     }
