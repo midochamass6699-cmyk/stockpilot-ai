@@ -5517,6 +5517,7 @@ async function loadCrypto() {
 
     cards.innerHTML = ranked.map((coin,i) => renderCrypto(coin,i,rate)).join('');
     setMarketPreview('previewCrypto', ranked, 'crypto', rate);
+    window.__stockpilotCryptoPicks = ranked;
     window.dispatchEvent(new CustomEvent('stockpilot:crypto-updated',{detail:ranked}));
     updated.textContent =
       'Last updated: ' + new Date().toLocaleString() +
@@ -5525,6 +5526,7 @@ async function loadCrypto() {
     cards.innerHTML =
       '<div class="empty">Live cryptocurrency data is temporarily unavailable. Please refresh later.</div>';
     setMarketPreview('previewCrypto', [], 'crypto');
+    window.__stockpilotCryptoPicks = [];
     window.dispatchEvent(new CustomEvent('stockpilot:crypto-updated',{detail:[]}));
     updated.textContent = 'Cryptocurrency data temporarily unavailable.';
     console.error('StockPilot crypto data:',error);
@@ -9136,6 +9138,7 @@ body{font-size:16px}
   group.append(updated);root.replaceChildren(group);
  }
  root.innerHTML='<div class="tf-live-state">'+copy.loading+'</div>';
+ crypto=Array.isArray(window.__stockpilotCryptoPicks)?window.__stockpilotCryptoPicks:[];
  window.addEventListener('stockpilot:crypto-updated',event=>{
   crypto=Array.isArray(event.detail)?event.detail:[];
   render();
