@@ -3033,6 +3033,23 @@ html body header.topbar #tf-visitor-counter-mobile {
 }
 @media(prefers-reduced-motion:reduce){html body header.topbar .navlinks a{transition:none!important}}
 </style>
+
+<style id="tf-live-top-picks-ribbon-style">
+.sp-advanced-ribbon,.sp-fr-advanced-ribbon{overflow:hidden!important}
+.sp-advanced-ribbon-label,.sp-fr-advanced-ribbon-label{display:none!important}
+.sp-advanced-ribbon-window,.sp-fr-advanced-ribbon-window{min-width:0;flex:1 1 auto;overflow:hidden;height:100%}
+.sp-advanced-ribbon-track,.sp-fr-advanced-ribbon-track{display:flex;align-items:center;width:max-content;min-width:max-content;height:100%;animation:spResearchRibbon 52s linear infinite}
+.sp-fr-advanced-ribbon-track{animation-name:spFrResearchRibbon}
+.sp-advanced-ribbon:hover .sp-advanced-ribbon-track,.sp-fr-advanced-ribbon:hover .sp-fr-advanced-ribbon-track{animation-play-state:running}
+.sp-advanced-ribbon-run,.sp-fr-advanced-ribbon-run{display:flex;align-items:center;gap:18px;padding:0 20px;white-space:nowrap;color:#f7fbff;font-size:13px;font-weight:850}
+.tf-picks-ribbon-title{color:#fff;font-size:12px;font-weight:950;letter-spacing:.07em}
+.tf-picks-ribbon-category{color:#75e3c1;font-size:11px;font-weight:950;letter-spacing:.045em}
+.tf-picks-ribbon-separator{color:#65e0ba;font-size:17px}
+.tf-picks-ribbon-item{color:#fff!important;text-decoration:none!important;font-size:12px;font-weight:800;border-bottom:1px solid #ffffff55}
+.tf-picks-ribbon-item:hover{color:#9dd7ff!important;border-color:#9dd7ff}
+@media(max-width:700px){.sp-advanced-ribbon,.sp-fr-advanced-ribbon{overflow:hidden!important}.sp-advanced-ribbon-window,.sp-fr-advanced-ribbon-window{height:43px;flex:1 1 100%;min-width:0}.sp-advanced-ribbon-run,.sp-fr-advanced-ribbon-run{gap:13px;padding:0 12px;font-size:11px}.tf-picks-ribbon-title{font-size:10px}.tf-picks-ribbon-category,.tf-picks-ribbon-item{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.sp-advanced-ribbon-track,.sp-fr-advanced-ribbon-track{animation:none}}
+</style>
 </head>
 <body>
 
@@ -3175,24 +3192,10 @@ html body header.topbar #tf-visitor-counter-mobile {
 @media(max-width:760px){.sp-fr-advanced-ribbon{width:calc(100% - 24px);flex-wrap:wrap}.sp-fr-advanced-ribbon-label{min-height:42px;padding:0 11px;font-size:10px}.sp-fr-advanced-ribbon-window{height:42px;flex:1 1 calc(100% - 155px)}.sp-fr-advanced-ribbon-run{gap:15px;padding:0 12px;font-size:11px}.sp-fr-advanced-ribbon-search{flex:1 1 100%;padding:0 8px 8px}.sp-fr-advanced-ribbon-search input{flex:1}}
 @media(prefers-reduced-motion:reduce){.sp-fr-advanced-ribbon-track{animation:none}}
 </style>
-<div class="sp-fr-advanced-ribbon" role="region" aria-label="Ressources de recherche avancée">
-  <div class="sp-fr-advanced-ribbon-label">RECHERCHE AVANCÉE</div>
-  <div class="sp-fr-advanced-ribbon-window">
-    <div class="sp-fr-advanced-ribbon-track">
-      <div class="sp-fr-advanced-ribbon-run">
-        <span>Allez au-delà des simples aperçus du marché</span><span class="sp-fr-advanced-ribbon-dot">✦</span>
-        <a href="/fr/echange-experts.html">Échange d’experts</a><span class="sp-fr-advanced-ribbon-dot">✦</span>
-        <span>Microstructure du marché · Dérivés quantitatifs · Valorisation · Liquidité macroéconomique · Mécanique des actifs</span><span class="sp-fr-advanced-ribbon-dot">✦</span>
-        <span>VPIN · Exposition gamma (GEX) · Lambda de Kyle · Vanna et Charm · Exposant de Hurst · Carry-to-risk</span>
-      </div>
-      <div class="sp-fr-advanced-ribbon-run" aria-hidden="true">
-        <span>Allez au-delà des simples aperçus du marché</span><span class="sp-fr-advanced-ribbon-dot">✦</span>
-        <span>Échange d’experts</span><span class="sp-fr-advanced-ribbon-dot">✦</span>
-        <span>Microstructure du marché · Dérivés quantitatifs · Valorisation · Liquidité macroéconomique · Mécanique des actifs</span><span class="sp-fr-advanced-ribbon-dot">✦</span>
-        <span>VPIN · Exposition gamma (GEX) · Lambda de Kyle · Vanna et Charm · Exposant de Hurst · Carry-to-risk</span>
-      </div>
-    </div>
-  </div>
+<div class="sp-fr-advanced-ribbon" role="region" aria-label="Sélections de marché en continu">
+  <div class="sp-fr-advanced-ribbon-window"><div class="sp-fr-advanced-ribbon-track">
+    <div class="sp-fr-advanced-ribbon-run"></div><div class="sp-fr-advanced-ribbon-run" aria-hidden="true"></div>
+  </div></div>
   <form class="sp-fr-advanced-ribbon-search" action="/fr/echange-experts.html" method="get" aria-label="Rechercher une entreprise ou un symbole boursier">
     <input type="hidden" name="market" value="CA">
     <input type="search" name="asset" minlength="2" required autocomplete="off" placeholder="Entreprise ou symbole…" aria-label="Nom de l’entreprise ou symbole boursier" aria-autocomplete="list" aria-controls="sp-fr-ribbon-options">
@@ -7827,6 +7830,71 @@ html body .tf-fr-opening-row > article.tf-fr-check-panel > form#tf-fr-company-fo
   document.getElementById('tf-mb-reason').textContent=p.reason||'Momentum details unavailable.';
   document.getElementById('tf-mb-risk').textContent=p.risk||'Review company-specific and market risks.';
  }).catch(()=>{document.getElementById('tf-mb-name').textContent='Aucun signal canadien admissible n’est disponible actuellement.';});
+})();
+</script>
+
+<script id="tf-live-top-picks-ribbon">
+(function(){
+  const root=document.querySelector('.sp-advanced-ribbon, .sp-fr-advanced-ribbon');
+  if(!root)return;
+  const track=root.querySelector('.sp-advanced-ribbon-track');
+  if(!track)return;
+  const first=track.querySelector('.sp-advanced-ribbon-run');
+  if(!first)return;
+  const fr=location.pathname.indexOf('/fr/')===0;
+  const words=fr?{title:'RECHERCHE AVANCÉE',stocks:'TOP 3 ACTIONS',pennies:'TOP 3 PENNY STOCKS',crypto:'TOP 3 CRYPTOMONNAIES',waiting:'Données en cours de chargement'}:{title:'ADVANCED RESEARCH',stocks:'TOP 3 STOCKS',pennies:'TOP 3 PENNY STOCKS',crypto:'TOP 3 CRYPTO',waiting:'Market data loading'};
+  const make=(tag,cls,text)=>{const el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;return el;};
+  function collect(id,crypto){
+    const grid=document.getElementById(id);if(!grid)return [];
+    if(crypto){
+      return Array.from(grid.querySelectorAll('.sp-market-name')).slice(0,3).map(node=>{
+        const card=node.closest('a')||node.closest('.sp-market-card')||node.parentElement;
+        const name=node.querySelector('strong')?.textContent.trim()||'';
+        const symbol=node.querySelector('small')?.textContent.trim()||'';
+        const price=card?.querySelector('.sp-market-values strong')?.textContent.trim()||'';
+        return {name,symbol,price,url:card?.getAttribute('href')||'#crypto-picks'};
+      }).filter(x=>x.name||x.symbol);
+    }
+    return Array.from(grid.querySelectorAll('article.stock-card')).slice(0,3).map(card=>({
+      name:card.querySelector('h3')?.textContent.trim()||'',
+      symbol:card.querySelector('.ticker-symbol-link')?.textContent.trim()||'',
+      price:card.querySelector('.stock-price-row .price')?.textContent.trim()||'',
+      url:card.querySelector('h3 a')?.getAttribute('href')||card.querySelector('.ticker-symbol-link')?.getAttribute('href')||'#main-picks'
+    })).filter(x=>x.name||x.symbol);
+  }
+  function addCategory(run,label,items,anchor){
+    run.appendChild(make('span','tf-picks-ribbon-category',label));
+    if(!items.length){run.appendChild(make('span','tf-picks-ribbon-item',words.waiting));return;}
+    items.forEach(item=>{
+      const a=make('a','tf-picks-ribbon-item');
+      a.href=item.url||anchor;
+      a.textContent=(item.name||item.symbol)+(item.symbol?' ('+item.symbol+')':'')+(item.price?' · '+item.price:'');
+      run.appendChild(a);
+    });
+  }
+  function renderRun(run){
+    run.replaceChildren();
+    run.appendChild(make('strong','tf-picks-ribbon-title',words.title));
+    run.appendChild(make('span','tf-picks-ribbon-separator','✦'));
+    addCategory(run,words.stocks,collect('mainStocks',false),'#main-picks');
+    run.appendChild(make('span','tf-picks-ribbon-separator','✦'));
+    addCategory(run,words.pennies,collect('pennyStocks',false),'#penny-picks');
+    run.appendChild(make('span','tf-picks-ribbon-separator','✦'));
+    addCategory(run,words.crypto,collect('cryptoCards',true),'#crypto-picks');
+  }
+  function refresh(){
+    renderRun(first);
+    const second=track.querySelector('.sp-advanced-ribbon-run[aria-hidden="true"]')||make('div','sp-advanced-ribbon-run');
+    second.className='sp-advanced-ribbon-run';second.setAttribute('aria-hidden','true');
+    renderRun(second);
+    if(second.parentNode!==track)track.appendChild(second);
+  }
+  refresh();
+  ['mainStocks','pennyStocks','cryptoCards'].forEach(id=>{
+    const grid=document.getElementById(id);
+    if(grid)new MutationObserver(refresh).observe(grid,{childList:true,subtree:true,characterData:true});
+  });
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh();});
 })();
 </script>
 </body>
