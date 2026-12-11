@@ -9079,46 +9079,71 @@ body{font-size:16px}
  if(!root||root.dataset.loaded==='1')return;
  root.dataset.loaded='1';
  const market="Canada";
- const labels={"main":"ACTIONS EN TENDANCE","penny":"PETITES CAPITALISATIONS","loading":"Chargement des données du marché…","unavailable":"Données temporairement indisponibles","volume":"Volume relatif","updated":"Fichier de données mis à jour"};
- const locale="fr-CA";
- const money=(n,currency)=>new Intl.NumberFormat(locale,{style:'currency',currency:currency||(market==='US'?'USD':'CAD'),maximumFractionDigits:Number(n)<1?3:2}).format(Number(n));
- const pct=n=>(Number(n)>0?'+':'')+Number(n).toFixed(2)+'%';
- function card(x,kind){
-  const a=document.createElement('a');a.className='tf-live-card';
-  const ticker=String(x.ticker||'').toUpperCase();
-  a.href='#sp-stock-'+kind+'-'+ticker.replace(/[^A-Z0-9_-]/g,'-');
+ const lang="fr";
+ const copy=lang==='fr'
+  ? {main:'TOP 3 ACTIONS',penny:'TOP 3 PENNY STOCKS',crypto:'TOP 3 CRYPTOS',loading:'Chargement des données…',empty:'Données temporairement indisponibles',updated:'Mis à jour'}
+  : {main:'TOP 3 STOCKS',penny:'TOP 3 PENNY STOCKS',crypto:'TOP 3 CRYPTOS',loading:'Loading live picks…',empty:'Live data temporarily unavailable',updated:'Updated'};
+ const locale=lang==='fr'?'fr-CA':'en-CA';
+ const money=(n,currency)=>{const value=Number(n);if(!Number.isFinite(value))return '—';try{return new Intl.NumberFormat(locale,{style:'currency',currency:currency||(market==='US'?'USD':'CAD'),maximumFractionDigits:value<1?4:2}).format(value)}catch(e){return value.toFixed(2)}};
+ const pct=n=>{const v=Number(n);return Number.isFinite(v)?(v>0?'+':'')+v.toFixed(2)+'%':'—'};
+ let picks=null,crypto=[];
+ function row({symbol,name,price,currency,change,href,kind}){
+  const a=document.createElement('a');a.className='tf-live-card';a.href=href||'#';
+  if(href&&/^https?:/.test(href)){a.target='_blank';a.rel='noopener noreferrer'}
   const top=document.createElement('div');top.className='tf-live-top';
-  const sym=document.createElement('strong');sym.className='tf-live-symbol';sym.textContent=ticker;
-  const change=document.createElement('span');change.className='tf-live-change '+(Number(x.change_percent)>=0?'up':'down');change.textContent=pct(x.change_percent);
-  top.append(sym,change);
-  const price=document.createElement('div');price.className='tf-live-price';price.textContent=money(x.price,x.currency);
-  const company=document.createElement('div');company.className='tf-live-company';company.textContent=String(x.company||'');
-  const meta=document.createElement('div');meta.className='tf-live-meta';
-  const ratio=Number(x.volume_ratio);
-  meta.textContent=(Number.isFinite(ratio)?labels.volume+': '+ratio.toFixed(1)+'×':'')+(x.quote_time?' · '+x.quote_time:'');
-  a.append(top,price,company,meta);return a;
+  const sym=document.createElement('strong');sym.className='tf-live-symbol';sym.textContent=symbol||name||'—';
+  const val=document.createElement('span');val.className='tf-live-price';val.textContent=money(price,currency);
+  top.append(sym,val);
+  const bottom=document.createElement('div');bottom.className='tf-live-bottom';
+  const company=document.createElement('span');company.className='tf-live-company';company.textContent=name||'';
+  const pctNode=document.createElement('span');pctNode.className='tf-live-change '+(Number(change)>=0?'up':'down');pctNode.textContent=pct(change);
+  bottom.append(company,pctNode);a.append(top,bottom);return a;
  }
- function render(data){
-  const inMarket=x=>market==='US'?x.market==='US':x.market==='Canada';
-  const main=(Array.isArray(data.main)?data.main:[]).filter(inMarket);
-  const used=new Set(main.map(x=>String(x.ticker||'').toUpperCase()));
-  const penny=(Array.isArray(data.penny)?data.penny:[]).filter(inMarket).filter(x=>!used.has(String(x.ticker||'').toUpperCase()));
+ function stockRows(items,kind){
+  return (Array.isArray(items)?items:[]).slice(0,3).map(x=>row({
+   symbol:String(x.ticker||'').toUpperCase(),name:x.company||'',
+   price:x.price,currency:x.currency,change:x.change_percent,
+   href:'#sp-stock-'+kind+'-'+String(x.ticker||'').toUpperCase().replace(/[^A-Z0-9_-]/g,'-')
+  }));
+ }
+ function cryptoRows(){
+  return crypto.slice(0,3).map(x=>row({
+   symbol:String(x.symbol||'').toUpperCase(),name:x.name||'',
+   price:x.current_price,currency:'USD',change:x.price_change_percentage_24h,
+   href:x.source_url||'https://www.coingecko.com/'
+  }));
+ }
+ function render(){
+  if(!picks)return;
+  const belongs=x=>market==='US'?x.market==='US':x.market==='Canada';
+  const main=(picks.main||[]).filter(belongs).slice(0,3);
+  const mainSymbols=new Set(main.map(x=>String(x.ticker||'').toUpperCase()));
+  const penny=(picks.penny||[]).filter(belongs).filter(x=>!mainSymbols.has(String(x.ticker||'').toUpperCase())).slice(0,3);
   const group=document.createElement('div');group.className='tf-live-group';
-  const addSection=(label,items,kind)=>{const h=document.createElement('h3');h.className='tf-live-section';h.textContent=label;group.append(h);items.slice(0,5).forEach(x=>group.append(card(x,kind)));};
-  addSection(labels.main,main,'main');addSection(labels.penny,penny,'penny');
+  function section(label,items){
+   const part=document.createElement('section');part.className='tf-live-section-group';
+   const heading=document.createElement('h3');heading.className='tf-live-section';heading.textContent=label;part.append(heading);
+   if(items.length)items.forEach(x=>part.append(x));
+   else {const empty=document.createElement('div');empty.className='tf-live-state';empty.textContent=copy.empty;part.append(empty)}
+   group.append(part);
+  }
+  section(copy.main,stockRows(main,'main'));
+  section(copy.penny,stockRows(penny,'penny'));
+  section(copy.crypto,cryptoRows());
   const updated=document.createElement('div');updated.className='tf-live-updated';
-  const stamp=data.updated_at?new Date(data.updated_at):null;
-  updated.textContent=stamp&&!isNaN(stamp)?labels.updated+': '+stamp.toLocaleString(locale,{month:'short',day:'numeric',hour:'numeric',minute:'2-digit',timeZone:'America/Toronto'}):'';
-  group.append(updated);
-  const clone=group.cloneNode(true);clone.setAttribute('aria-hidden','true');clone.querySelectorAll('a').forEach(a=>a.tabIndex=-1);
-  const track=document.createElement('div');track.className='tf-edge-track';track.append(group,clone);
-  root.replaceChildren(track);
+  const stamp=picks.updated_at?new Date(picks.updated_at):null;
+  updated.textContent=stamp&&!isNaN(stamp)?copy.updated+': '+stamp.toLocaleString(locale,{month:'short',day:'numeric',hour:'numeric',minute:'2-digit',timeZone:'America/Toronto'}):'';
+  group.append(updated);root.replaceChildren(group);
  }
- root.innerHTML='<div class="tf-live-state">'+labels.loading+'</div>';
- fetch('/data/picks.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('picks feed');return r.json();}).then(data=>{
+ root.innerHTML='<div class="tf-live-state">'+copy.loading+'</div>';
+ window.addEventListener('stockpilot:crypto-updated',event=>{
+  crypto=Array.isArray(event.detail)?event.detail:[];
+  render();
+ });
+ fetch('/data/picks.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('picks feed');return r.json()}).then(data=>{
   if(!data||data.status!=='ok')throw Error('invalid picks');
-  render(data);
- }).catch(()=>{root.innerHTML='<div class="tf-live-state">'+labels.unavailable+'</div>';});
+  picks=data;render();
+ }).catch(()=>{root.innerHTML='<div class="tf-live-state">'+copy.empty+'</div>'});
 })();
 </script>
 
@@ -9785,6 +9810,26 @@ html body .tf-fr-opening-row > article.tf-fr-check-panel > .tf-fr-feature-links-
 .tf-fr-afn-promo .tf-fr-afn-card-link img{display:block!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain!important;object-position:center!important;}
 </style>
 
+<style id="tf-static-top-nine-left-banner">
+/* Show all nine market picks at once; no vertical ticker or hidden second copy. */
+#free-left-banner .tf-edge-inner{min-height:0!important}
+#free-left-banner .tf-edge-viewport{flex:1 1 auto!important;min-height:0!important;overflow:hidden!important;margin:7px 0 5px!important;mask-image:none!important;-webkit-mask-image:none!important}
+#free-left-banner .tf-live-group{display:flex!important;flex-direction:column!important;gap:5px!important;padding:0!important;animation:none!important;transform:none!important}
+#free-left-banner .tf-live-section-group{display:flex!important;flex-direction:column!important;gap:3px!important;min-width:0}
+#free-left-banner .tf-live-section{margin:1px 0 1px!important;color:#9CCBFF!important;font-size:9px!important;line-height:1.15!important;font-weight:900!important;letter-spacing:.09em!important}
+#free-left-banner .tf-live-card{display:flex!important;flex-direction:column!important;gap:1px!important;min-width:0!important;padding:4px 6px!important;border:1px solid rgba(133,174,222,.25)!important;border-radius:5px!important;background:rgba(255,255,255,.055)!important;text-decoration:none!important}
+#free-left-banner .tf-live-top{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:5px!important;min-width:0!important}
+#free-left-banner .tf-live-symbol{min-width:0!important;overflow:hidden!important;text-overflow:ellipsis!important;white-space:nowrap!important;color:#fff!important;font-size:11px!important;line-height:1.15!important;font-weight:900!important}
+#free-left-banner .tf-live-price{flex:0 0 auto!important;margin:0!important;color:#DCE9F8!important;font-size:10px!important;line-height:1.15!important;font-weight:800!important;white-space:nowrap!important}
+#free-left-banner .tf-live-bottom{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:5px!important;min-width:0!important}
+#free-left-banner .tf-live-company{min-width:0!important;overflow:hidden!important;text-overflow:ellipsis!important;white-space:nowrap!important;margin:0!important;color:#B7CBE1!important;font-size:8px!important;line-height:1.15!important}
+#free-left-banner .tf-live-change{flex:0 0 auto!important;font-size:9px!important;line-height:1.15!important;font-weight:900!important;white-space:nowrap!important}
+#free-left-banner .tf-live-change.up{color:#65D6A1!important}
+#free-left-banner .tf-live-change.down{color:#FF8B93!important}
+#free-left-banner .tf-live-state{padding:3px 4px!important;border:0!important;background:transparent!important;color:#C3D4E8!important;font-size:8px!important;line-height:1.15!important;text-align:left!important}
+#free-left-banner .tf-live-updated{margin-top:auto!important;padding-top:4px!important;color:#91A9C5!important;font-size:7px!important;line-height:1.2!important;text-align:center!important}
+@media(prefers-reduced-motion:reduce){#free-left-banner .tf-live-group{animation:none!important}}
+</style>
 </body>
 </html>
 
