@@ -5830,8 +5830,15 @@ setInterval(loadStocks,15 * 60 * 1000);
 @media(prefers-reduced-motion:reduce){#free-left-banner .sp-watch-track{animation:none}}
 </style>
 <style id="tf-bloomberg-live-video">
-#free-right-banner .tf-bloomberg-live-viewport{display:flex!important;align-items:center!important;justify-content:center!important;background:#000!important;mask-image:none!important;-webkit-mask-image:none!important;overflow:hidden!important}
-#free-right-banner .tf-bloomberg-live-viewport iframe{display:block!important;width:100%!important;height:100%!important;min-height:100%!important;max-width:100%!important;border:0!important;background:#000!important}
+/* Full-bleed portrait crop: enlarge the 16:9 stream to banner height and crop only its sides. */
+#free-right-banner.tf-edge-banner{overflow:hidden!important;background:#000!important}
+#free-right-banner .tf-edge-inner{position:relative!important;padding:0!important;overflow:hidden!important}
+#free-right-banner .tf-bloomberg-live-viewport{position:absolute!important;inset:0!important;display:block!important;margin:0!important;overflow:hidden!important;background:#000!important;mask-image:none!important;-webkit-mask-image:none!important}
+#free-right-banner .tf-bloomberg-live-viewport iframe{position:absolute!important;top:0!important;left:50%!important;display:block!important;width:177.78%!important;height:100%!important;min-height:100%!important;max-width:none!important;transform:translateX(-50%)!important;border:0!important;background:#000!important}
+#free-right-banner .tf-edge-heading{position:absolute!important;z-index:2!important;top:0!important;left:0!important;right:0!important;padding:12px 8px 10px!important;background:linear-gradient(180deg,rgba(0,0,0,.78),rgba(0,0,0,0))!important;border:0!important}
+#free-right-banner .tf-edge-heading h2{margin:4px 0!important;text-shadow:0 2px 8px #000!important}
+#free-right-banner .tf-edge-heading p{ text-shadow:0 1px 6px #000!important}
+#free-right-banner .tf-edge-foot{position:absolute!important;z-index:2!important;left:0!important;right:0!important;bottom:0!important;padding:12px 5px 9px!important;background:linear-gradient(0deg,rgba(0,0,0,.8),rgba(0,0,0,0))!important;border:0!important;color:#fff!important;text-shadow:0 1px 5px #000!important}
 </style>
 <aside aria-label="Next Frontier Bloomberg live video" class="free-side-banner tf-edge-banner" id="free-right-banner">
   <div class="tf-edge-inner">
