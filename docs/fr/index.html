@@ -8143,6 +8143,30 @@ html body .tf-fr-opening-row > article.tf-fr-check-panel > form#tf-fr-company-fo
   document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh();});
 })();
 </script>
+
+<style id="tf-sitewide-contrast-audit-2026-12">
+/* Accessibility correction: trader-toolkit buttons sit on a dark navy panel. */
+.tf-trader-toolkit .tf-toolkit-link,
+.tf-trader-toolkit .tf-toolkit-link:hover,
+.tf-trader-toolkit .tf-toolkit-link:focus-visible,
+.tf-trader-toolkit .tf-toolkit-link > span:last-child {
+  color:#f4f7fb!important;
+}
+.tf-trader-toolkit .tf-toolkit-link:hover {
+  background:rgba(241,212,122,.16)!important;
+  border-color:#f1d47a!important;
+}
+.tf-trader-toolkit .tf-toolkit-link:focus-visible {
+  outline:2px solid #f1d47a!important;
+  outline-offset:2px!important;
+}
+/* Preserve the gold toolkit icons while keeping their labels bright. */
+.tf-trader-toolkit .tf-toolkit-icon,
+.tf-trader-toolkit .tf-toolkit-icon svg {
+  color:#f1d47a!important;
+  stroke:currentColor;
+}
+</style>
 </body>
 
 <style id="tf-fr-opening-card-layout-final-correction">
