@@ -5325,7 +5325,7 @@ function renderCrypto(c,index) {
     <article id="sp-crypto-${String(c.id || c.symbol || index).toLowerCase().replace(/[^a-z0-9_-]/g, '-')}" class="stock-card crypto-card">
 
       <span class="crypto-rank">
-        #${index+1} BY MOMENTUM SCORE
+        #${index+1} BY ${c.ranking_basis === 'market activity fallback' ? 'MARKET ACTIVITY' : 'MOMENTUM SCORE'}
       </span>
 
       ${image}
@@ -5435,18 +5435,34 @@ async function loadCrypto() {
     const change = Number(coin.price_change_percentage_24h);
     return Number.isFinite(price) && price > 0 && price < 10000000
       && Number.isFinite(volume) && volume > 0 && volume < 100000000000
-      && Number.isFinite(marketCap) && marketCap > 0
-      && Number.isInteger(rank) && rank > 0
+      && (!Number.isFinite(marketCap) || marketCap > 0)
+      && (!Number.isFinite(rank) || (Number.isInteger(rank) && rank > 0))
       && (!Number.isFinite(change) || Math.abs(change) <= 1000)
       && String(coin.id || '').toLowerCase() !== 'polygold'
       && String(coin.symbol || '').toUpperCase() !== 'POLYGOLD';
   };
 
-  const rankCoins = coins => coins
-    .filter(qualityFilter)
-    .filter(coin => cryptoMomentumScore(coin) > 50)
-    .sort((a,b) => cryptoMomentumScore(b) - cryptoMomentumScore(a))
-    .slice(0,3);
+  const rankCoins = coins => {
+    const verified = coins.filter(qualityFilter);
+    const momentum = verified
+      .filter(coin => cryptoMomentumScore(coin) > 50)
+      .sort((a,b) => cryptoMomentumScore(b) - cryptoMomentumScore(a));
+    const selected = momentum.slice(0,3).map(coin => ({
+      ...coin,
+      ranking_basis: 'short-term momentum'
+    }));
+    if (selected.length < 3) {
+      const used = new Set(selected.map(coin => String(coin.id || coin.symbol).toLowerCase()));
+      const activityFallback = verified
+        .filter(coin => !used.has(String(coin.id || coin.symbol).toLowerCase()))
+        .sort((a,b) => Number(b.total_volume || 0) - Number(a.total_volume || 0));
+      for (const coin of activityFallback) {
+        if (selected.length >= 3) break;
+        selected.push({...coin, ranking_basis: 'market activity fallback'});
+      }
+    }
+    return selected.slice(0,3);
+  };
 
   async function fromCoinGecko() {
     const response = await fetch(
