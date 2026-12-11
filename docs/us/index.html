@@ -9762,6 +9762,15 @@ window.addEventListener('load',addMarketEdges,{once:true});
  });
 })();
 </script>
+
+<style id="tf-us-afn-card-containment-hotfix">
+/* Lock the AFN artwork to the former promo-card footprint; never let intrinsic image size affect the header grid. */
+#live-trading-desk .tf-us-twenty-card{position:relative!important;display:block!important;width:100%!important;height:300px!important;min-height:300px!important;max-height:300px!important;min-width:0!important;box-sizing:border-box!important;overflow:hidden!important;padding:0!important;}
+#live-trading-desk .tf-us-afn-card-link{position:absolute!important;inset:0!important;display:block!important;width:100%!important;height:100%!important;min-width:0!important;min-height:0!important;max-width:100%!important;max-height:100%!important;overflow:hidden!important;box-sizing:border-box!important;}
+#live-trading-desk .tf-us-afn-card-link img{position:absolute!important;inset:0!important;display:block!important;width:100%!important;height:100%!important;min-width:0!important;min-height:0!important;max-width:100%!important;max-height:100%!important;object-fit:contain!important;object-position:center!important;margin:0!important;flex:none!important;}
+@media(max-width:760px){#live-trading-desk .tf-us-twenty-card{height:auto!important;min-height:0!important;max-height:220px!important;aspect-ratio:1.91/1!important;}#live-trading-desk .tf-us-afn-card-link img{width:100%!important;height:100%!important;max-height:100%!important;}}
+</style>
+
 </body>
 </html>
 <style id="sp-terminal-promo-style">
