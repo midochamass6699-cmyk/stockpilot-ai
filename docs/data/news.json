@@ -1,7 +1,7 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-13T16:25:27.590738+00:00",
+  "fetched_at": "2026-12-14T06:39:52.619788+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
     "bloomberg",
@@ -112,147 +112,133 @@
     ],
     "crypto": [
       {
-        "title": "Bitcoin Quantum Dilemma : Who Protects The Right To Own ? - OpEd",
-        "url": "https://www.eurasiareview.com/13122026-bitcoins-quantum-dilemma-who-protects-the-right-to-own-oped/",
-        "source": "eurasiareview.com",
-        "published": "20261213T030000Z",
-        "language": "English"
-      },
-      {
-        "title": "Bitcoin Bear Market Could Bottom Between $18 , 930 and $31 , 550 if History Repeats",
-        "url": "https://www.fool.com/investing/2026/12/12/bitcoin-bear-market-could-bottom-between-usd18-930-and-usd31-550-if-history-repeats/?source=iedfolrf0000001",
-        "source": "fool.com",
-        "published": "20261213T030000Z",
-        "language": "English"
-      },
-      {
-        "title": "Every Oil Shock Like This One Ended With Demand Breaking - And The Fed Just Hiked Into Another",
-        "url": "https://www.zerohedge.com/markets/every-oil-shock-one-ended-demand-breaking-and-fed-just-hiked-another",
-        "source": "zerohedge.com",
-        "published": "20261213T030000Z",
+        "title": "Android users warned of malware impersonating united kingdom banks",
+        "url": "https://www.swindonadvertiser.co.uk/news/26814206.android-users-warned-malware-impersonating-uk-banks/",
+        "source": "swindonadvertiser.co.uk",
+        "published": "20261213T164500Z",
         "language": "English"
       }
     ],
     "bloomberg": [
       {
-        "title": "Bookmarked: News Stories On Our Reading List",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-13/bookmarked-news-stories-on-our-reading-list-video",
+        "title": "Takaichi Says Bond Issuance ‘Reasonable’ as Sales Tax Approved",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-14/japan-sales-tax-cut-plan-approved-by-parliament-aiding-takaichi",
         "source": "Bloomberg",
-        "published": "Sun, 13 Dec 2026 16:00:11 GMT"
+        "published": "Mon, 14 Dec 2026 05:16:28 GMT"
       },
       {
-        "title": "Wall Street Fears Deeper ‘Washout’ Is Needed for Stocks Rebound",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-13/wall-street-fears-deeper-washout-is-needed-for-stocks-rebound",
+        "title": "Stocks Start Busy Week With Cautious Gains, Oil Up: Markets Wrap",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-13/stock-market-today-dow-s-p-live-updates",
         "source": "Bloomberg",
-        "published": "Sun, 13 Dec 2026 16:00:00 GMT"
+        "published": "Sun, 13 Dec 2026 22:06:20 GMT"
       },
       {
-        "title": "Mamdani Pushes for Higher Taxes on NYC Millionaires",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-13/mamdani-pushes-for-higher-taxes-on-nyc-millionaires-video",
+        "title": "Hedge Funds’ Basis Trades Risk More Scrutiny Under FSB Proposals",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-14/hedge-funds-basis-trades-risk-more-scrutiny-under-fsb-proposals",
         "source": "Bloomberg",
-        "published": "Sun, 13 Dec 2026 15:54:55 GMT"
+        "published": "Mon, 14 Dec 2026 06:00:00 GMT"
       },
       {
-        "title": "Vance’s Globalism Remarks Set Tone for G20 Summit",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-13/vance-s-globalism-remarks-set-tone-for-g20-summit-video",
+        "title": "Netanyahu Vows to Fight On as Right-Wing Protest Rocks Tel Aviv",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-14/right-wing-protest-rocks-tel-aviv-video",
         "source": "Bloomberg",
-        "published": "Sun, 13 Dec 2026 15:40:17 GMT"
+        "published": "Mon, 14 Dec 2026 05:56:23 GMT"
       },
       {
-        "title": "Tech Turbulence Is Set to Fuel More Volatility Spikes in 2027",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-13/tech-turbulence-is-set-to-fuel-more-volatility-spikes-in-2027",
+        "title": "Sagar Defence Is Said to Plan $369 Million India IPO Next Week",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-14/sagar-defence-is-said-to-plan-369-million-india-ipo-next-week",
         "source": "Bloomberg",
-        "published": "Sun, 13 Dec 2026 15:00:00 GMT"
+        "published": "Mon, 14 Dec 2026 05:55:33 GMT"
       },
       {
-        "title": "Burns Warns Chip Curbs Could Trigger China Retaliation",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-13/burns-warns-chip-curbs-could-trigger-china-retaliation-video",
+        "title": "Anthropic Shares Drop on Lockup Jitters, New OpenAI Model",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model",
         "source": "Bloomberg",
-        "published": "Sun, 13 Dec 2026 14:05:23 GMT"
+        "published": "Mon, 14 Dec 2026 05:54:44 GMT"
       },
       {
-        "title": "Israel’s New Government Faces Netanyahu Protests",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-13/israel-s-new-government-faces-netanyahu-protests-video",
+        "title": "Taiwan Dollar Tests Decade-Long Link to Greenback on Stock Rout",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-14/taiwan-dollar-tests-decade-long-link-to-greenback-on-stock-rout",
         "source": "Bloomberg",
-        "published": "Sun, 13 Dec 2026 13:34:01 GMT"
+        "published": "Mon, 14 Dec 2026 05:44:36 GMT"
       },
       {
-        "title": "Mastercard’s Meyer Sees Global Growth Accelerating in 2027",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-13/mastercard-s-meyer-sees-global-growth-accelerating-video",
+        "title": "Aftermath of Deadly Blast At Explosives Maker in Serbia",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-14/aftermath-of-deadly-blast-at-explosives-maker-in-serbia-video",
         "source": "Bloomberg",
-        "published": "Sun, 13 Dec 2026 13:23:25 GMT"
+        "published": "Mon, 14 Dec 2026 05:22:24 GMT"
       },
       {
-        "title": "San Francisco Rents Surge 22% Amid AI Boom",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-13/san-francisco-rents-surge-22-amid-ai-boom-video",
+        "title": "Latest Oil Market News and Analysis for Dec. 14",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-13/latest-oil-market-news-and-analysis-for-dec-14",
         "source": "Bloomberg",
-        "published": "Sun, 13 Dec 2026 13:22:03 GMT"
+        "published": "Sun, 13 Dec 2026 23:02:04 GMT"
       },
       {
-        "title": "G20 Summit Faces Low Expectations for Progress",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-13/g20-summit-faces-low-expectations-for-progress-video",
+        "title": "BP Investors Set Out Wish Lists Before Oil Major’s Strategy Day",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-14/bp-investors-set-out-wish-lists-before-oil-major-strategy-day",
         "source": "Bloomberg",
-        "published": "Sun, 13 Dec 2026 13:06:38 GMT"
+        "published": "Mon, 14 Dec 2026 05:05:00 GMT"
       },
       {
-        "title": "Emerging-Market Rally Has Room to Run, Wall Street Banks Say",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-13/emerging-market-rally-has-room-to-run-wall-street-banks-say",
+        "title": "Wheat Extends Drop on Argentina Outlook, Ukraine ‘Holiday’ Truce",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-14/wheat-extends-drop-on-argentina-outlook-ukraine-holiday-truce",
         "source": "Bloomberg",
-        "published": "Sun, 13 Dec 2026 13:00:00 GMT"
+        "published": "Mon, 14 Dec 2026 05:03:38 GMT"
       },
       {
-        "title": "Fermat Gains 10% as Bets on Catastrophe Bonds Defy Market Turmoil",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-13/fermat-gains-10-as-bets-on-catastrophe-bonds-defy-market-turmoil",
+        "title": "Turf Wars and Price Cuts: Euronext and Euroclear Tussle Over Settlement",
+        "url": "https://www.bloomberg.com/news/features/2026-12-14/turf-wars-and-price-cuts-euronext-and-euroclear-tussle-over-settlement",
         "source": "Bloomberg",
-        "published": "Sun, 13 Dec 2026 12:15:00 GMT"
+        "published": "Mon, 14 Dec 2026 05:00:19 GMT"
       },
       {
-        "title": "Russia Has Sarmat Missile System on Combat Duty, Putin Says",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-13/russia-now-has-sarmat-missile-system-on-combat-duty-putin-says",
+        "title": "Xi Arrives in Florida for G20 Amid US-China Chip Tensions",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-14/the-china-show-12-14-2026-video",
         "source": "Bloomberg",
-        "published": "Sun, 13 Dec 2026 09:38:39 GMT"
+        "published": "Mon, 14 Dec 2026 04:55:58 GMT"
       },
       {
-        "title": "Europe’s Turbulent Week in Power Markets Is a Warning for Winter",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-13/europe-s-turbulent-week-in-power-markets-is-a-warning-for-winter",
+        "title": "Asian Stocks Rise on Tech Rebound",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-14/the-asia-trade-12-14-2026-video",
         "source": "Bloomberg",
-        "published": "Sun, 13 Dec 2026 08:00:00 GMT"
+        "published": "Mon, 14 Dec 2026 04:34:14 GMT"
       },
       {
-        "title": "Tanker Hit in Hormuz Had 19 Indian Sailors Aboard, Ministry Says",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-13/tanker-hit-in-hormuz-had-19-indian-sailors-aboard-ministry-says",
+        "title": "Amundi, William Blair Bet on More Gains in Africa’s Local Debt Markets",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-14/amundi-william-blair-bet-on-more-gains-in-africa-s-local-debt-markets",
         "source": "Bloomberg",
-        "published": "Sun, 13 Dec 2026 05:46:45 GMT"
+        "published": "Mon, 14 Dec 2026 04:00:00 GMT"
       },
       {
-        "title": "China’s Xi Leaves for G20 Summit in US, CCTV Reports",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-13/china-s-xi-leaves-for-g20-summit-in-us-cctv-reports",
+        "title": "Chinese Electric Vehicle Stocks Rise on Bets for More Subsidies",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-14/chinese-electric-vehicle-stocks-rise-on-bets-for-more-subsidies",
         "source": "Bloomberg",
-        "published": "Sun, 13 Dec 2026 02:46:00 GMT"
+        "published": "Mon, 14 Dec 2026 03:13:40 GMT"
       },
       {
-        "title": "India’s $814 Billion Comeback Faces a Test Beyond AI in 2027",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-13/india-s-814-billion-comeback-faces-a-test-beyond-ai-in-2027",
+        "title": "Carlsberg India Sets IPO Price Range to Raise Up to $397 Million",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-14/carlsberg-india-sets-ipo-price-range-to-raise-up-to-397-million",
         "source": "Bloomberg",
-        "published": "Sun, 13 Dec 2026 02:00:00 GMT"
+        "published": "Mon, 14 Dec 2026 03:56:37 GMT"
       },
       {
-        "title": "Most Australian Homes Go Unsold at Auction for Fifth Week in Row",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-13/most-australian-homes-go-unsold-at-auction-for-fifth-week-in-row",
+        "title": "Developer Vista Land Downgraded as It Seeks to Avert Default",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-13/billionaire-villar-s-vista-land-downgraded-as-debt-stress-rises",
         "source": "Bloomberg",
-        "published": "Sun, 13 Dec 2026 01:30:07 GMT"
+        "published": "Sun, 13 Dec 2026 23:00:44 GMT"
       },
       {
-        "title": "AI Boom’s Biggest Leveraged ETF Bet Ends in Crash and Reckoning",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning",
+        "title": "Aluminum Falls for Fourth Day as Supply Outlook Tempers Squeeze",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-14/aluminum-falls-for-fourth-day-as-supply-outlook-tempers-squeeze",
         "source": "Bloomberg",
-        "published": "Sun, 13 Dec 2026 00:00:00 GMT"
+        "published": "Mon, 14 Dec 2026 03:27:12 GMT"
       },
       {
-        "title": "Peru Ends Informal Miners’ Permit With One-Year Grace Period",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-12/peru-ends-informal-miners-permit-with-one-year-grace-period",
+        "title": "Xi Arrives G20 in Miami Amid Low Expectations",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-14/xi-arrives-g20-in-miami-amid-low-expectations-video",
         "source": "Bloomberg",
-        "published": "Sat, 12 Dec 2026 20:45:47 GMT"
+        "published": "Mon, 14 Dec 2026 03:12:04 GMT"
       }
     ]
   }
