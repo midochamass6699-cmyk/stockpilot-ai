@@ -8145,26 +8145,33 @@ html body .tf-fr-opening-row > article.tf-fr-check-panel > form#tf-fr-company-fo
 </script>
 
 <style id="tf-sitewide-contrast-audit-2026-12">
-/* Accessibility correction: trader-toolkit buttons sit on a dark navy panel. */
+/* Six-button toolkit: solid dark buttons ensure readable labels on every edition. */
 .tf-trader-toolkit .tf-toolkit-link,
-.tf-trader-toolkit .tf-toolkit-link:hover,
-.tf-trader-toolkit .tf-toolkit-link:focus-visible,
+.tf-trader-toolkit .tf-toolkit-link:visited {
+  color:#ffffff!important;
+  background:#29445f!important;
+  border:1px solid #6f89a2!important;
+  text-decoration:none!important;
+}
+.tf-trader-toolkit .tf-toolkit-link > span,
 .tf-trader-toolkit .tf-toolkit-link > span:last-child {
-  color:#f4f7fb!important;
+  color:#ffffff!important;
+  opacity:1!important;
 }
-.tf-trader-toolkit .tf-toolkit-link:hover {
-  background:rgba(241,212,122,.16)!important;
-  border-color:#f1d47a!important;
-}
+.tf-trader-toolkit .tf-toolkit-link:hover,
+.tf-trader-toolkit .tf-toolkit-link:focus,
 .tf-trader-toolkit .tf-toolkit-link:focus-visible {
+  color:#ffffff!important;
+  background:#385d7d!important;
+  border-color:#f1d47a!important;
   outline:2px solid #f1d47a!important;
   outline-offset:2px!important;
 }
-/* Preserve the gold toolkit icons while keeping their labels bright. */
 .tf-trader-toolkit .tf-toolkit-icon,
 .tf-trader-toolkit .tf-toolkit-icon svg {
   color:#f1d47a!important;
-  stroke:currentColor;
+  stroke:currentColor!important;
+  opacity:1!important;
 }
 </style>
 </body>
