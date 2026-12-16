@@ -1,7 +1,7 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-16T09:52:44.489022+00:00",
+  "fetched_at": "2026-12-16T19:49:21.715111+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
     "bloomberg",
@@ -119,20 +119,6 @@
         "language": "English"
       },
       {
-        "title": "Cypriot businesses face increasing fraud risks during holiday shopping season",
-        "url": "https://cyprus-mail.com/2026/12/16/cypriot-businesses-face-increasing-fraud-risks-during-holiday-shopping-season",
-        "source": "cyprus-mail.com",
-        "published": "20261216T073000Z",
-        "language": "English"
-      },
-      {
-        "title": "How Is CTBC Bank Embedding Banking Into Enterprise Workflows",
-        "url": "https://gfmag.com/award/winner-insights/ctbc-titan-chia-erp-interoperability-digital-asset-custody/",
-        "source": "gfmag.com",
-        "published": "20261216T073000Z",
-        "language": "English"
-      },
-      {
         "title": "Bitmine buys 7 , 578 ETH ; Tom Lee sees selloff ending",
         "url": "https://www.forexcrunch.com/blog/2026/12/16/bitmine-buys-7578-eth-repurchases-121m-in-shares-tom-lee-says-selloff-largely-behind-us/",
         "source": "forexcrunch.com",
@@ -154,23 +140,9 @@
         "language": "English"
       },
       {
-        "title": "Triple - A receives full VARA licence for Broker - Dealer Services in Dubai",
-        "url": "https://www.prnewswire.com/news-releases/triple-a-receives-full-vara-licence-for-broker-dealer-services-in-dubai-302968485.html",
-        "source": "prnewswire.com",
-        "published": "20261216T053000Z",
-        "language": "English"
-      },
-      {
         "title": "Bitcoin Price Below $45K : Binance Loss Inflows Hit 14 , 600 BTC",
         "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-binance-loss-inflows/",
         "source": "newsbtc.com",
-        "published": "20261216T053000Z",
-        "language": "English"
-      },
-      {
-        "title": "Beyond the gadgets and OTPs : making your wealth accessible to your heirs",
-        "url": "https://www.livemint.com/money/personal-finance/inheritance-planning-wealth-for-heirs-financial-assets-succession-planning-11796904342472.html",
-        "source": "livemint.com",
         "published": "20261216T053000Z",
         "language": "English"
       },
@@ -191,64 +163,40 @@
     ],
     "bloomberg": [
       {
-        "title": "US Futures Rise as Tech Leads Fresh Recovery Bid: Markets Wrap",
+        "title": "AstraZeneca Finds Obesity Niche With $11B Rhythm Deal",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-16/astrazeneca-finds-obesity-niche-with-11b-rhythm-deal-video",
+        "source": "Bloomberg",
+        "published": "Wed, 16 Dec 2026 19:28:03 GMT"
+      },
+      {
+        "title": "Default Rates Up As 2028 ‘Maturity Wall’ Nears: Yoseloff",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-16/default-rates-up-as-2028-maturity-wall-nears-yoseloff-video",
+        "source": "Bloomberg",
+        "published": "Wed, 16 Dec 2026 19:22:11 GMT"
+      },
+      {
+        "title": "Defense Spending Bill Faces 'Tough Road' to Passage, Says Rep. Mike Flood",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-16/ndaa-faces-tough-road-to-passage-says-rep-mike-flood-video",
+        "source": "Bloomberg",
+        "published": "Wed, 16 Dec 2026 19:21:41 GMT"
+      },
+      {
+        "title": "Shrinking Number of Targets In The ‘Deals Oil Patch’",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-16/shrinking-number-of-targets-in-the-deals-oil-patch-video",
+        "source": "Bloomberg",
+        "published": "Wed, 16 Dec 2026 19:17:21 GMT"
+      },
+      {
+        "title": "US Stocks Extend Gains; Treasuries Decline: Markets Wrap",
         "url": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
         "source": "Bloomberg",
         "published": "Tue, 15 Dec 2026 22:06:31 GMT"
       },
       {
-        "title": "Global Stocks on Brink of Losing 2026 Gains as AI Trade Unravels",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-16/global-stocks-on-brink-of-losing-2026-gains-as-ai-trade-unravels",
+        "title": "Dollar Jumps to Highest Since Trump’s 2025 Tariffs Unveiled",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-16/dollar-inches-closer-to-erasing-losses-from-2025-trump-tariffs",
         "source": "Bloomberg",
-        "published": "Wed, 16 Dec 2026 04:19:45 GMT"
-      },
-      {
-        "title": "US and Mideast Oil States Discuss Unlocking Sanctioned Tankers",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-16/us-talks-to-gulf-oil-states-on-ways-to-unlock-sanctioned-tankers",
-        "source": "Bloomberg",
-        "published": "Wed, 16 Dec 2026 09:20:23 GMT"
-      },
-      {
-        "title": "Guggenheim, Walter’s Insurers No Longer Subject of DOJ Probe",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-16/mark-walter-s-insurance-firms-no-longer-subject-of-doj-probe",
-        "source": "Bloomberg",
-        "published": "Wed, 16 Dec 2026 07:37:29 GMT"
-      },
-      {
-        "title": "New Blocs, AI and Ukraine: G20 Highlights",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-16/new-blocs-ai-and-ukraine-g20-highlights-video",
-        "source": "Bloomberg",
-        "published": "Wed, 16 Dec 2026 08:36:39 GMT"
-      },
-      {
-        "title": "Imperial Gains as Tobacco Firm Holds Out for a Better Offer",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-16/japan-tobacco-shares-fall-after-imperial-rejects-initial-bid",
-        "source": "Bloomberg",
-        "published": "Wed, 16 Dec 2026 00:50:24 GMT"
-      },
-      {
-        "title": "Strong Stocks Rebound Is No Green Light: Market Analysis",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-16/strong-stocks-rebound-is-no-green-light-3-minutes-mliv-video",
-        "source": "Bloomberg",
-        "published": "Wed, 16 Dec 2026 08:25:35 GMT"
-      },
-      {
-        "title": "Zara Owner Tops LVMH in Market Value for First Time Since 2017",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-16/zara-owner-tops-lvmh-in-market-value-for-first-time-since-2017",
-        "source": "Bloomberg",
-        "published": "Wed, 16 Dec 2026 08:16:48 GMT"
-      },
-      {
-        "title": "Pimco Says Bonds Signal Confidence in Fed’s Inflation Fight",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-16/pimco-bonds-signal-confidence-in-fed-s-inflation-fight-video",
-        "source": "Bloomberg",
-        "published": "Wed, 16 Dec 2026 08:00:34 GMT"
-      },
-      {
-        "title": "Pound Falls After UK Inflation Comes in Cooler Than Forecast",
-        "url": "https://www.bloomberg.com/news/newsletters/2026-12-16/pound-falls-after-uk-inflation-comes-in-cooler-than-forecast",
-        "source": "Bloomberg",
-        "published": "Wed, 16 Dec 2026 07:56:50 GMT"
+        "published": "Wed, 16 Dec 2026 17:00:12 GMT"
       },
       {
         "title": "Copper Rebounds From One-Year Low on Risks to Chinese Imports",
@@ -257,58 +205,82 @@
         "published": "Wed, 16 Dec 2026 03:22:41 GMT"
       },
       {
-        "title": "Hedge Funds Bet on Deeper Slide in Aussie From 18-Month Low",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-16/hedge-funds-bet-on-deeper-slide-in-aussie-from-16-month-low",
+        "title": "Tradings ganham ferramenta contra inadimplência rural",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-16/tradings-ganham-nova-ferramenta-contra-inadimplencia-rural",
         "source": "Bloomberg",
-        "published": "Wed, 16 Dec 2026 04:35:33 GMT"
+        "published": "Wed, 16 Dec 2026 13:01:20 GMT"
       },
       {
-        "title": "Trump-Xi Talks Yield Little Progress on Trade & AI",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-16/insight-with-haslinda-amin-12-16-26-video",
+        "title": "Brazil Ag Traders Get New Tool to Offset Farm Defaults",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-16/brazil-commodity-traders-get-new-tool-to-fend-off-farm-defaults",
         "source": "Bloomberg",
-        "published": "Wed, 16 Dec 2026 07:05:21 GMT"
+        "published": "Wed, 16 Dec 2026 13:00:00 GMT"
       },
       {
-        "title": "Taiwan Stocks Bounce Back on Suspected Buying by Government Fund",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-16/taiwan-stocks-bounce-back-on-suspected-buying-by-government-fund",
+        "title": "Oro argentino enviado a Londres se vuelve un lastre para Milei",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-16/oro-argentino-enviado-a-londres-se-vuelve-un-lastre-para-milei-mxqf94ua",
         "source": "Bloomberg",
-        "published": "Wed, 16 Dec 2026 05:34:55 GMT"
+        "published": "Wed, 16 Dec 2026 17:46:07 GMT"
       },
       {
-        "title": "French Stocks, Bonds Tempt Bargain Hunters Looking for a Bounce",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-16/french-stocks-bonds-tempt-bargain-hunters-looking-for-a-bounce",
+        "title": "Amex’s Exclusive $5,000 Black Card to Get Enhanced Perks in 2027",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-16/amex-s-exclusive-5-000-black-card-to-get-enhanced-perks-video",
         "source": "Bloomberg",
-        "published": "Wed, 16 Dec 2026 07:00:00 GMT"
+        "published": "Wed, 16 Dec 2026 17:43:39 GMT"
       },
       {
-        "title": "FTSE 100 Live: Pound Hits 20-Month Low as Traders Trim BOE Hike Bets",
-        "url": "https://www.bloomberg.com/news/live-blog/2026-12-16/ftse-100-live-updates-inflation-cpi-data-ai-stocks-pound-bonds-nvidia-g20-bitcoin-what-s-moving-uk-markets-right-now-markets-today",
+        "title": "Soldier’s $400,000 Maduro Bet Profit Dwarfed Others’, US Says",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-16/soldier-s-400-000-maduro-bet-profit-dwarfed-others-us-says",
         "source": "Bloomberg",
-        "published": "Wed, 16 Dec 2026 06:48:18 GMT"
+        "published": "Wed, 16 Dec 2026 17:36:37 GMT"
       },
       {
-        "title": "DP World's Potential Stake Sale in London Terminal",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-16/dp-world-s-potential-stake-sale-in-london-terminal-video",
+        "title": "Iran Broadens Tanker Attacks But Oil Flows Are Holding Strong",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-16/iran-broadens-tanker-attacks-but-oil-flows-are-holding-strong",
         "source": "Bloomberg",
-        "published": "Wed, 16 Dec 2026 06:21:16 GMT"
+        "published": "Wed, 16 Dec 2026 17:26:50 GMT"
       },
       {
-        "title": "Putin Tells Aides He’ll Take All of Ukraine’s Donbas by June",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-16/putin-sees-donbas-capture-by-june-sources-say-video",
+        "title": "Avantor CEO Addresses Investor Concerns",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-16/avantor-ceo-addresses-investor-concerns-video",
         "source": "Bloomberg",
-        "published": "Wed, 16 Dec 2026 05:54:39 GMT"
+        "published": "Wed, 16 Dec 2026 17:15:46 GMT"
       },
       {
-        "title": "Trump Warns Against Pushing Nvidia’s Huang to China",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-16/the-asia-trade-12-16-2026-video",
+        "title": "The Biggest M&A Drivers for 2027",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-16/the-biggest-m-a-drivers-for-2027-video",
         "source": "Bloomberg",
-        "published": "Wed, 16 Dec 2026 05:35:09 GMT"
+        "published": "Wed, 16 Dec 2026 17:12:11 GMT"
       },
       {
-        "title": "Brussels' Latest Startup Lobby Wants One European Market",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-15/brussels-latest-startup-lobby-wants-one-european-market-video",
+        "title": "Qatar Seeks Older LNG Ships to Boost Flows Through Hormuz",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-16/qatar-seeks-older-lng-ships-to-boost-flows-through-hormuz",
         "source": "Bloomberg",
-        "published": "Tue, 15 Dec 2026 09:14:12 GMT"
+        "published": "Wed, 16 Dec 2026 17:08:23 GMT"
+      },
+      {
+        "title": "US Stock Rally Steadies With Technology Shares Leading Gains",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-16/us-stock-futures-climb-as-anthropic-rally-energizes-ai-trade",
+        "source": "Bloomberg",
+        "published": "Wed, 16 Dec 2026 12:57:58 GMT"
+      },
+      {
+        "title": "Raizen Launches $1.7 Billion Local Bond Sale in Debt Overhaul",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-16/raizen-launches-1-7-billion-local-bond-sale-in-debt-overhaul",
+        "source": "Bloomberg",
+        "published": "Wed, 16 Dec 2026 16:53:38 GMT"
+      },
+      {
+        "title": "Venezuela Creditors Holding $26 Billion in Bonds Seek Debt Talks",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-16/venezuela-creditors-holding-26-billion-in-bonds-seek-debt-talks",
+        "source": "Bloomberg",
+        "published": "Wed, 16 Dec 2026 16:49:43 GMT"
+      },
+      {
+        "title": "Zara Owner Tops LVMH as Europe’s Most Valuable Fashion Stock",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-16/zara-owner-tops-lvmh-in-market-value-for-first-time-since-2017",
+        "source": "Bloomberg",
+        "published": "Wed, 16 Dec 2026 08:16:48 GMT"
       }
     ]
   }
