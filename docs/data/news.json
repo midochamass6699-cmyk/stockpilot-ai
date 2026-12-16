@@ -1,7 +1,7 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-15T22:15:47.576624+00:00",
+  "fetched_at": "2026-12-16T09:52:44.489022+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
     "bloomberg",
@@ -112,196 +112,203 @@
     ],
     "crypto": [
       {
-        "title": "NextGen Provides Corporate Update on Recent Business Operations and Centi Transaction",
-        "url": "https://www.northernnews.ca/press-releases/globe-newswire/nextgen-provides-corporate-update-on-recent-business-operations-and-centi-transaction/",
-        "source": "northernnews.ca",
-        "published": "20261215T043000Z",
+        "title": "美國 「 政 、 經 」 備忘錄 – 開欄文 - 時事論壇",
+        "url": "https://city.udn.com/2976/7295372?raid=7301531",
+        "source": "city.udn.com",
+        "published": "20261216T073000Z",
         "language": "English"
       },
       {
-        "title": "Trump media firm shifts focus again , this time to nuclear fusion , after huge drop in stock",
-        "url": "https://www.orovillemr.com/2026/12/14/trump-media-merger/",
-        "source": "orovillemr.com",
-        "published": "20261215T043000Z",
+        "title": "Cypriot businesses face increasing fraud risks during holiday shopping season",
+        "url": "https://cyprus-mail.com/2026/12/16/cypriot-businesses-face-increasing-fraud-risks-during-holiday-shopping-season",
+        "source": "cyprus-mail.com",
+        "published": "20261216T073000Z",
         "language": "English"
       },
       {
-        "title": "Trump Truth Social venture is merging with a nuclear fusion company",
-        "url": "https://www.klcc.org/npr-business-money/2026-12-14/trumps-truth-social-venture-is-merging-with-a-nuclear-fusion-company",
-        "source": "klcc.org",
-        "published": "20261215T043000Z",
+        "title": "How Is CTBC Bank Embedding Banking Into Enterprise Workflows",
+        "url": "https://gfmag.com/award/winner-insights/ctbc-titan-chia-erp-interoperability-digital-asset-custody/",
+        "source": "gfmag.com",
+        "published": "20261216T073000Z",
         "language": "English"
       },
       {
-        "title": "Trump media firm shifts focus to nuclear fusion after drop in stock",
-        "url": "https://www.wjcl.com/article/trumps-media-focus-nuclear-fusion-stock-market/74702810",
-        "source": "wjcl.com",
-        "published": "20261215T043000Z",
+        "title": "Bitmine buys 7 , 578 ETH ; Tom Lee sees selloff ending",
+        "url": "https://www.forexcrunch.com/blog/2026/12/16/bitmine-buys-7578-eth-repurchases-121m-in-shares-tom-lee-says-selloff-largely-behind-us/",
+        "source": "forexcrunch.com",
+        "published": "20261216T073000Z",
         "language": "English"
       },
       {
-        "title": "Polymarket Operators Pay CA$825 , 000 in Ontario Settlement",
-        "url": "https://insidebitcoins.com/news/polymarket-operators-pay-ca825000-over-ontario-marketing-breaches",
-        "source": "insidebitcoins.com",
-        "published": "20261215T043000Z",
+        "title": "ProphetX Referral Code ROTOWIRE : Get $40 Sign Up Bonus from ProphetX",
+        "url": "https://www.rotowire.com/news/prophetx-referral-code-extended-rotowire-gets-40-bonus-today-december-15-151837",
+        "source": "rotowire.com",
+        "published": "20261216T053000Z",
         "language": "English"
       },
       {
-        "title": "Bitcoin weakens as macro headwinds compound security concerns",
-        "url": "https://www.thehindubusinessline.com/money-and-banking/cryptocurrency/bitcoin-weakens-as-macro-headwinds-compound-security-concerns/article71816408.ece",
-        "source": "thehindubusinessline.com",
-        "published": "20261215T043000Z",
+        "title": "Listen to me : Trump rages at G20 as corruption questions hit home",
+        "url": "https://www.theage.com.au/world/north-america/listen-to-me-trump-rages-at-g20-as-corruption-questions-hit-home-20261216-p61n0t.html",
+        "source": "theage.com.au",
+        "published": "20261216T053000Z",
         "language": "English"
       },
       {
-        "title": "Asian stocks near three - week low amid AI worries",
-        "url": "https://www.dailyliberal.com.au/story/9409603/asian-stocks-near-three-week-low-amid-ai-worries/",
-        "source": "dailyliberal.com.au",
-        "published": "20261215T043000Z",
+        "title": "Triple - A receives full VARA licence for Broker - Dealer Services in Dubai",
+        "url": "https://www.prnewswire.com/news-releases/triple-a-receives-full-vara-licence-for-broker-dealer-services-in-dubai-302968485.html",
+        "source": "prnewswire.com",
+        "published": "20261216T053000Z",
         "language": "English"
       },
       {
-        "title": "Bitcoin output type proposal pairs P - 521 with SHRINCS",
-        "url": "https://techreport.com/news/software/p521-shrincs-bitcoin-output-type/",
-        "source": "techreport.com",
-        "published": "20261215T043000Z",
+        "title": "Bitcoin Price Below $45K : Binance Loss Inflows Hit 14 , 600 BTC",
+        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-binance-loss-inflows/",
+        "source": "newsbtc.com",
+        "published": "20261216T053000Z",
         "language": "English"
       },
       {
-        "title": "Asian stocks near 3 - week low as Oracle offers little relief to AI worries",
-        "url": "https://www.freemalaysiatoday.com/category/business/2026/12/15/asian-stocks-near-3-week-low-as-oracle-offers-little-relief-to-ai-worries",
-        "source": "freemalaysiatoday.com",
-        "published": "20261215T043000Z",
+        "title": "Beyond the gadgets and OTPs : making your wealth accessible to your heirs",
+        "url": "https://www.livemint.com/money/personal-finance/inheritance-planning-wealth-for-heirs-financial-assets-succession-planning-11796904342472.html",
+        "source": "livemint.com",
+        "published": "20261216T053000Z",
         "language": "English"
       },
       {
-        "title": "Giancarlo Devasini , the Tether billionaire who became Italy richest man",
-        "url": "https://www.repubblica.it/en/europe/people/2026/12/14/news/giancarlo_devasini_tether_bitcoin_juventus_richest_italian-425793725/",
-        "source": "repubblica.it",
-        "published": "20261215T033000Z",
+        "title": "Extortion  | Inside Trump plan to sell off Cuba oil , land",
+        "url": "https://www.spokesman.com/stories/2026/dec/14/extortion-inside-trumps-plan-to-sell-off-cubas-oil/",
+        "source": "spokesman.com",
+        "published": "20261216T053000Z",
+        "language": "English"
+      },
+      {
+        "title": "Oobit expands bank deposits for US dollar stablecoins",
+        "url": "https://cfotech.news/story/oobit-expands-bank-deposits-for-us-dollar-stablecoins",
+        "source": "cfotech.news",
+        "published": "20261216T053000Z",
         "language": "English"
       }
     ],
     "bloomberg": [
       {
-        "title": "One Rock Weighs Potential Bid for Gerresheimer",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-15/one-rock-weighs-potential-bid-for-gerresheimer",
+        "title": "US Futures Rise as Tech Leads Fresh Recovery Bid: Markets Wrap",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
         "source": "Bloomberg",
-        "published": "Tue, 15 Dec 2026 12:12:43 GMT"
+        "published": "Tue, 15 Dec 2026 22:06:31 GMT"
       },
       {
-        "title": "Goldman Sued by Pension Fund Over ‘VIP’ Shareholder Voting",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-15/goldman-sued-by-pension-fund-over-vip-shareholder-voting-plan",
+        "title": "Global Stocks on Brink of Losing 2026 Gains as AI Trade Unravels",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-16/global-stocks-on-brink-of-losing-2026-gains-as-ai-trade-unravels",
         "source": "Bloomberg",
-        "published": "Tue, 15 Dec 2026 20:20:46 GMT"
+        "published": "Wed, 16 Dec 2026 04:19:45 GMT"
       },
       {
-        "title": "US Stocks Tumble on Rate Hike Fears; Oracle Up on Earnings",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-15/us-stock-futures-rise-as-oracle-boosts-ai-trade-optimism",
+        "title": "US and Mideast Oil States Discuss Unlocking Sanctioned Tankers",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-16/us-talks-to-gulf-oil-states-on-ways-to-unlock-sanctioned-tankers",
         "source": "Bloomberg",
-        "published": "Tue, 15 Dec 2026 12:43:59 GMT"
+        "published": "Wed, 16 Dec 2026 09:20:23 GMT"
       },
       {
-        "title": "Foreign Holdings of US Treasuries Climb to Highest Since June",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-15/foreign-holdings-of-us-treasuries-climb-to-highest-since-june",
+        "title": "Guggenheim, Walter’s Insurers No Longer Subject of DOJ Probe",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-16/mark-walter-s-insurance-firms-no-longer-subject-of-doj-probe",
         "source": "Bloomberg",
-        "published": "Tue, 15 Dec 2026 21:32:22 GMT"
+        "published": "Wed, 16 Dec 2026 07:37:29 GMT"
       },
       {
-        "title": "US Stocks Drop for Second Day on Fed, AI Concerns: Markets Wrap",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates",
+        "title": "New Blocs, AI and Ukraine: G20 Highlights",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-16/new-blocs-ai-and-ukraine-g20-highlights-video",
         "source": "Bloomberg",
-        "published": "Mon, 14 Dec 2026 22:19:53 GMT"
+        "published": "Wed, 16 Dec 2026 08:36:39 GMT"
       },
       {
-        "title": "The Big Switcheroo in Markets This Year",
-        "url": "https://www.bloomberg.com/news/newsletters/2026-12-15/the-big-switcheroo-in-markets-this-year",
+        "title": "Imperial Gains as Tobacco Firm Holds Out for a Better Offer",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-16/japan-tobacco-shares-fall-after-imperial-rejects-initial-bid",
         "source": "Bloomberg",
-        "published": "Tue, 15 Dec 2026 21:22:03 GMT"
+        "published": "Wed, 16 Dec 2026 00:50:24 GMT"
       },
       {
-        "title": "Millennium to Establish New Team in Physical Energy Trading Push",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-15/millennium-to-establish-new-team-in-physical-energy-trading-push",
+        "title": "Strong Stocks Rebound Is No Green Light: Market Analysis",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-16/strong-stocks-rebound-is-no-green-light-3-minutes-mliv-video",
         "source": "Bloomberg",
-        "published": "Tue, 15 Dec 2026 21:11:46 GMT"
+        "published": "Wed, 16 Dec 2026 08:25:35 GMT"
       },
       {
-        "title": "How An Energy Squeeze Led The US To Overhaul Building",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-15/how-an-energy-squeeze-led-the-us-to-overhaul-building-video",
+        "title": "Zara Owner Tops LVMH in Market Value for First Time Since 2017",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-16/zara-owner-tops-lvmh-in-market-value-for-first-time-since-2017",
         "source": "Bloomberg",
-        "published": "Tue, 15 Dec 2026 21:04:43 GMT"
+        "published": "Wed, 16 Dec 2026 08:16:48 GMT"
       },
       {
-        "title": "Radiant World Executive Admits Fabricating Emails From Glencore",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-15/radiant-world-executive-admits-fabricating-emails-from-glencore",
+        "title": "Pimco Says Bonds Signal Confidence in Fed’s Inflation Fight",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-16/pimco-bonds-signal-confidence-in-fed-s-inflation-fight-video",
         "source": "Bloomberg",
-        "published": "Tue, 15 Dec 2026 20:48:26 GMT"
+        "published": "Wed, 16 Dec 2026 08:00:34 GMT"
       },
       {
-        "title": "US Pens Trade Deal With Vietnam at G20",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-15/us-pens-trade-deal-with-vietnam-at-g20-video",
+        "title": "Pound Falls After UK Inflation Comes in Cooler Than Forecast",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-16/pound-falls-after-uk-inflation-comes-in-cooler-than-forecast",
         "source": "Bloomberg",
-        "published": "Tue, 15 Dec 2026 20:33:58 GMT"
+        "published": "Wed, 16 Dec 2026 07:56:50 GMT"
       },
       {
-        "title": "Latest Oil Market News and Analysis for Dec. 15",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-14/latest-oil-market-news-and-analysis-for-dec-15",
+        "title": "Copper Rebounds From One-Year Low on Risks to Chinese Imports",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-16/copper-rebounds-from-one-year-low-on-risks-to-chinese-imports",
         "source": "Bloomberg",
-        "published": "Mon, 14 Dec 2026 23:02:31 GMT"
+        "published": "Wed, 16 Dec 2026 03:22:41 GMT"
       },
       {
-        "title": "BP CEO: Hard To Envision a World With Less Volatility",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-15/bp-ceo-hard-to-envision-a-world-with-less-volatility-video",
+        "title": "Hedge Funds Bet on Deeper Slide in Aussie From 18-Month Low",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-16/hedge-funds-bet-on-deeper-slide-in-aussie-from-16-month-low",
         "source": "Bloomberg",
-        "published": "Tue, 15 Dec 2026 20:11:03 GMT"
+        "published": "Wed, 16 Dec 2026 04:35:33 GMT"
       },
       {
-        "title": "US Bank Regulators ‘Grappling’ With Evolving Threats as AI Booms",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-15/us-bank-regulators-grappling-with-evolving-threats-as-ai-booms",
+        "title": "Trump-Xi Talks Yield Little Progress on Trade & AI",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-16/insight-with-haslinda-amin-12-16-26-video",
         "source": "Bloomberg",
-        "published": "Tue, 15 Dec 2026 20:07:06 GMT"
+        "published": "Wed, 16 Dec 2026 07:05:21 GMT"
       },
       {
-        "title": "Absci Plunges After Hair-Loss Drug Made with AI Disappoints",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-15/absci-plunges-after-ai-made-hair-loss-drug-disappoints-video",
+        "title": "Taiwan Stocks Bounce Back on Suspected Buying by Government Fund",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-16/taiwan-stocks-bounce-back-on-suspected-buying-by-government-fund",
         "source": "Bloomberg",
-        "published": "Tue, 15 Dec 2026 19:52:58 GMT"
+        "published": "Wed, 16 Dec 2026 05:34:55 GMT"
       },
       {
-        "title": "US Natural Gas Futures Fall After Midday Forecasts Shift Warmer",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-15/us-natural-gas-wavers-on-cold-outlook-expected-storage-overhang",
+        "title": "French Stocks, Bonds Tempt Bargain Hunters Looking for a Bounce",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-16/french-stocks-bonds-tempt-bargain-hunters-looking-for-a-bounce",
         "source": "Bloomberg",
-        "published": "Tue, 15 Dec 2026 16:45:08 GMT"
+        "published": "Wed, 16 Dec 2026 07:00:00 GMT"
       },
       {
-        "title": "Oracle’s Cloud Boom Meets Nvidia’s AI Jitters",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-15/bloomberg-open-interest-12-15-2026-video",
+        "title": "FTSE 100 Live: Pound Hits 20-Month Low as Traders Trim BOE Hike Bets",
+        "url": "https://www.bloomberg.com/news/live-blog/2026-12-16/ftse-100-live-updates-inflation-cpi-data-ai-stocks-pound-bonds-nvidia-g20-bitcoin-what-s-moving-uk-markets-right-now-markets-today",
         "source": "Bloomberg",
-        "published": "Tue, 15 Dec 2026 19:45:09 GMT"
+        "published": "Wed, 16 Dec 2026 06:48:18 GMT"
       },
       {
-        "title": "Mercuria Loses Key Tanker Rates Ruling Despite Court Rebuke of Baltic CEO",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-15/mercuria-loses-case-over-baltic-exchange-iran-war-tanker-rates",
+        "title": "DP World's Potential Stake Sale in London Terminal",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-16/dp-world-s-potential-stake-sale-in-london-terminal-video",
         "source": "Bloomberg",
-        "published": "Tue, 15 Dec 2026 14:14:25 GMT"
+        "published": "Wed, 16 Dec 2026 06:21:16 GMT"
       },
       {
-        "title": "Short-Term Treasuries Advance as S&P 500 Slide Spurs Haven Bids",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-15/short-term-treasuries-advance-as-s-p-500-slide-spurs-haven-bids",
+        "title": "Putin Tells Aides He’ll Take All of Ukraine’s Donbas by June",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-16/putin-sees-donbas-capture-by-june-sources-say-video",
         "source": "Bloomberg",
-        "published": "Tue, 15 Dec 2026 19:31:05 GMT"
+        "published": "Wed, 16 Dec 2026 05:54:39 GMT"
       },
       {
-        "title": "JPMorgan Slashes 2027 S&P 500 Target to 7,700 on AI Risks",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-15/jpmorgan-slashes-s-p-500-target-to-street-low-7-700-for-2027",
+        "title": "Trump Warns Against Pushing Nvidia’s Huang to China",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-16/the-asia-trade-12-16-2026-video",
         "source": "Bloomberg",
-        "published": "Tue, 15 Dec 2026 16:18:47 GMT"
+        "published": "Wed, 16 Dec 2026 05:35:09 GMT"
       },
       {
-        "title": "Icahn Enterprises Downgraded by Moody’s On ‘Key Person Risk’",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-15/icahn-enterprises-downgraded-by-moody-s-on-key-person-risk",
+        "title": "Brussels' Latest Startup Lobby Wants One European Market",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-15/brussels-latest-startup-lobby-wants-one-european-market-video",
         "source": "Bloomberg",
-        "published": "Tue, 15 Dec 2026 17:06:16 GMT"
+        "published": "Tue, 15 Dec 2026 09:14:12 GMT"
       }
     ]
   }
