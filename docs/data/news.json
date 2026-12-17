@@ -1,10 +1,11 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-17T01:19:41.373541+00:00",
+  "fetched_at": "2026-12-17T07:33:47.003859+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
-    "bloomberg"
+    "bloomberg",
+    "crypto"
   ],
   "sections": {
     "markets": [
@@ -111,61 +112,150 @@
     ],
     "crypto": [
       {
-        "title": "美國 「 政 、 經 」 備忘錄 – 開欄文 - 時事論壇",
-        "url": "https://city.udn.com/2976/7295372?raid=7301531",
-        "source": "city.udn.com",
-        "published": "20261216T073000Z",
+        "title": "Applied Digital Is Down 55 % This Year , Even With Wells Fargo Keeping an Overweight Rating . What Will It Take to Get APLD Stock Back to $18 ?",
+        "url": "https://247wallst.com/investing/2026/12/16/applied-digital-is-down-55-this-year-even-with-wells-fargo-keeping-an-overweight-rating-what-will-it-take-to-get-apld-stock-back-to-18/",
+        "source": "247wallst.com",
+        "published": "20261216T211500Z",
         "language": "English"
       },
       {
-        "title": "Bitmine buys 7 , 578 ETH ; Tom Lee sees selloff ending",
-        "url": "https://www.forexcrunch.com/blog/2026/12/16/bitmine-buys-7578-eth-repurchases-121m-in-shares-tom-lee-says-selloff-largely-behind-us/",
-        "source": "forexcrunch.com",
-        "published": "20261216T073000Z",
+        "title": "Gold to recover to $4 , 100 in 2027 , silver to outperform and hit $50 – Commerzbank",
+        "url": "http://www.kitco.com/news/article/2026-12-16/gold-recover-4100-2027-silver-outperform-and-hit-50-commerzbank",
+        "source": "kitco.com",
+        "published": "20261216T211500Z",
         "language": "English"
       },
       {
-        "title": "ProphetX Referral Code ROTOWIRE : Get $40 Sign Up Bonus from ProphetX",
-        "url": "https://www.rotowire.com/news/prophetx-referral-code-extended-rotowire-gets-40-bonus-today-december-15-151837",
-        "source": "rotowire.com",
-        "published": "20261216T053000Z",
+        "title": "SRXH Investors Have Opportunity to Lead SRX Global Inc . f / k / a SRx Health Solutions , Inc . Securities Lawsuit",
+        "url": "https://www.prnewswire.com/news-releases/srxh-investors-have-opportunity-to-lead-srx-global-inc-fka-srx-health-solutions-inc-securities-lawsuit-302969666.html",
+        "source": "prnewswire.com",
+        "published": "20261216T211500Z",
         "language": "English"
       },
       {
-        "title": "Listen to me : Trump rages at G20 as corruption questions hit home",
-        "url": "https://www.theage.com.au/world/north-america/listen-to-me-trump-rages-at-g20-as-corruption-questions-hit-home-20261216-p61n0t.html",
-        "source": "theage.com.au",
-        "published": "20261216T053000Z",
+        "title": "UBS forecast sees gold back above $5 , 500 / oz in 2027 if AI bet fails and economy falters",
+        "url": "http://www.kitco.com/news/article/2026-12-16/ubs-forecast-sees-gold-back-above-5500oz-2027-if-ai-bet-fails-and-economy",
+        "source": "kitco.com",
+        "published": "20261216T211500Z",
         "language": "English"
       },
       {
-        "title": "Bitcoin Price Below $45K : Binance Loss Inflows Hit 14 , 600 BTC",
-        "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-binance-loss-inflows/",
-        "source": "newsbtc.com",
-        "published": "20261216T053000Z",
+        "title": "Sam George gives government agencies December 31 deadline to migrate websites to . gov . gh – Ghanamma . com",
+        "url": "https://www.ghanamma.com/2026/12/16/sam-george-gives-government-agencies-december-31-deadline-to-migrate-websites-to-gov-gh-4/",
+        "source": "ghanamma.com",
+        "published": "20261216T211500Z",
         "language": "English"
       },
       {
-        "title": "Extortion  | Inside Trump plan to sell off Cuba oil , land",
-        "url": "https://www.spokesman.com/stories/2026/dec/14/extortion-inside-trumps-plan-to-sell-off-cubas-oil/",
-        "source": "spokesman.com",
-        "published": "20261216T053000Z",
-        "language": "English"
-      },
-      {
-        "title": "Oobit expands bank deposits for US dollar stablecoins",
-        "url": "https://cfotech.news/story/oobit-expands-bank-deposits-for-us-dollar-stablecoins",
-        "source": "cfotech.news",
-        "published": "20261216T053000Z",
+        "title": "Griffintown drug lab : Carfentanil sold on dark web",
+        "url": "https://www.cp24.com/news/canada/2026/12/16/carfentanil-produced-in-griffintown-condo-was-sold-around-the-world-on-dark-web-rcmp/",
+        "source": "cp24.com",
+        "published": "20261216T211500Z",
         "language": "English"
       }
     ],
     "bloomberg": [
       {
-        "title": "Australian Unemployment Unexpectedly Falls Despite RBA Hikes",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-17/australian-unemployment-unexpectedly-falls-even-after-rate-hikes",
+        "title": "Young: Oil Oversupply Contingent on Mideast Security (Video)",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-17/young-oil-oversupply-contingent-on-mideast-security-video",
         "source": "Bloomberg",
-        "published": "Thu, 17 Dec 2026 00:31:51 GMT"
+        "published": "Thu, 17 Dec 2026 07:28:35 GMT"
+      },
+      {
+        "title": "Italian Stocks Need New Drivers After Doubling in Four Years",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-17/italian-stocks-need-new-drivers-after-doubling-in-four-years",
+        "source": "Bloomberg",
+        "published": "Thu, 17 Dec 2026 07:21:03 GMT"
+      },
+      {
+        "title": "Stocks Rally on Wave of AI Deals, Bonds Slide: Markets Wrap",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
+        "source": "Bloomberg",
+        "published": "Wed, 16 Dec 2026 22:13:27 GMT"
+      },
+      {
+        "title": "Indian Banks Face Worst Cash Crunch in 21 Months on Tax Outflows",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-17/indian-banks-face-worst-cash-crunch-in-21-months-on-tax-outflows",
+        "source": "Bloomberg",
+        "published": "Thu, 17 Dec 2026 06:58:45 GMT"
+      },
+      {
+        "title": "FTSE 100 Live: Pound Rises Ahead of Bank of England Decision",
+        "url": "https://www.bloomberg.com/news/live-blog/2026-12-17/ftse-100-live-updates-boe-rate-decision-pound-bonds-bailey-burnham-speech-ai-stocks-ecb-what-s-moving-uk-markets-right-now-markets-today",
+        "source": "Bloomberg",
+        "published": "Thu, 17 Dec 2026 06:53:22 GMT"
+      },
+      {
+        "title": "Southeast Asia Stocks Set for Bear Market on Chip Curbs, Dollar",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-17/southeast-asia-stocks-set-for-bear-market-on-chip-curbs-dollar",
+        "source": "Bloomberg",
+        "published": "Thu, 17 Dec 2026 01:08:40 GMT"
+      },
+      {
+        "title": "What to Expect From Today's Knife-Edge BOE Decision",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-17/what-to-expect-from-today-s-knife-edge-boe-decision-video",
+        "source": "Bloomberg",
+        "published": "Thu, 17 Dec 2026 06:31:26 GMT"
+      },
+      {
+        "title": "Anthropic Seeks $17B Financing Deal for Nvidia Chips",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-17/the-asia-trade-12-17-2026-video",
+        "source": "Bloomberg",
+        "published": "Thu, 17 Dec 2026 06:30:25 GMT"
+      },
+      {
+        "title": "European Pharma Stock Rally Faces a Patent-Cliff Reality Check",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-17/european-pharma-stock-patent-cliff-reality-check",
+        "source": "Bloomberg",
+        "published": "Thu, 17 Dec 2026 06:30:00 GMT"
+      },
+      {
+        "title": "ECB Expected to Hike for Third Time This Year",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-17/ecb-expected-to-hike-for-third-time-this-year-video",
+        "source": "Bloomberg",
+        "published": "Thu, 17 Dec 2026 06:29:10 GMT"
+      },
+      {
+        "title": "Canada's Banks Have Their Eyes on Europe",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-17/canada-s-banks-have-their-eyes-on-europe",
+        "source": "Bloomberg",
+        "published": "Thu, 17 Dec 2026 06:13:35 GMT"
+      },
+      {
+        "title": "Hedge Funds Boost Yen Shorts as Intervention Risks Mount",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-17/hedge-funds-boost-yen-shorts-as-intervention-risks-mount",
+        "source": "Bloomberg",
+        "published": "Thu, 17 Dec 2026 02:14:07 GMT"
+      },
+      {
+        "title": "Lutnick Strikes Combative Tone Ahead of Chips Hearing",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-17/the-china-show-12-17-2026-video",
+        "source": "Bloomberg",
+        "published": "Thu, 17 Dec 2026 06:08:11 GMT"
+      },
+      {
+        "title": "Treasuries Extend Slide as Stock Rebound Saps Haven Demand",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-17/treasuries-ust-bonds-stocks-markets-safe-haven-demand",
+        "source": "Bloomberg",
+        "published": "Thu, 17 Dec 2026 05:53:45 GMT"
+      },
+      {
+        "title": "India Tech Stocks’ Lead Over Asian Peers Faces Accenture Earnings Test",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-17/india-tech-s-widest-lead-in-asia-since-2000-faces-accenture-test",
+        "source": "Bloomberg",
+        "published": "Thu, 17 Dec 2026 01:00:00 GMT"
+      },
+      {
+        "title": "Gold Rises as Rally in Tech Stocks Tempers Fed Rate-Hike Bets",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-16/gold-edges-higher-on-dip-buying-after-falling-on-dollar-strength",
+        "source": "Bloomberg",
+        "published": "Wed, 16 Dec 2026 23:54:50 GMT"
+      },
+      {
+        "title": "Iran Broadens Tanker Attacks But Oil Flows Holding",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-17/iran-broadens-tanker-attacks-but-oil-flows-holding-video",
+        "source": "Bloomberg",
+        "published": "Thu, 17 Dec 2026 05:16:01 GMT"
       },
       {
         "title": "Latest Oil Market News and Analysis for Dec. 17",
@@ -174,112 +264,16 @@
         "published": "Wed, 16 Dec 2026 23:01:30 GMT"
       },
       {
-        "title": "Wave of AI Deals Spark Asian Stocks Rally, Oil Up: Markets Wrap",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
+        "title": "Former NATO Chief on War, Putin and Trump",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-17/former-nato-chief-on-war-putin-and-trump-video",
         "source": "Bloomberg",
-        "published": "Wed, 16 Dec 2026 22:13:27 GMT"
+        "published": "Thu, 17 Dec 2026 05:02:02 GMT"
       },
       {
-        "title": "How Japan Plans to Unlock Investment With a Bigger Corporate Bond Market",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-17/how-japan-plans-to-unlock-investment-with-a-bigger-corporate-bond-market",
+        "title": "Tourists Chasing Santa and Northern Lights Push One City to Its Limit",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-17/tourists-chasing-santa-and-northern-lights-push-one-city-to-its-limit",
         "source": "Bloomberg",
-        "published": "Thu, 17 Dec 2026 01:03:58 GMT"
-      },
-      {
-        "title": "Gold Steadies After Falling on Strong Dollar and Rate-Hike Bets",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-16/gold-edges-higher-on-dip-buying-after-falling-on-dollar-strength",
-        "source": "Bloomberg",
-        "published": "Wed, 16 Dec 2026 23:54:50 GMT"
-      },
-      {
-        "title": "Nidec Rises on Profit Outlook Despite Lack of Auditor Sign-Off",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-17/nidec-rises-on-profit-outlook-despite-lack-of-auditor-sign-off",
-        "source": "Bloomberg",
-        "published": "Thu, 17 Dec 2026 00:26:30 GMT"
-      },
-      {
-        "title": "Global Funds Favor Japan Stocks as 2027 Playbooks Move Beyond AI",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-17/global-funds-favor-japan-stocks-as-2027-playbooks-move-beyond-ai",
-        "source": "Bloomberg",
-        "published": "Thu, 17 Dec 2026 00:07:42 GMT"
-      },
-      {
-        "title": "Pipeline Firms Push Congress to Overhaul US Transport Rules",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-16/pipeline-firms-push-congress-to-overhaul-us-transport-rules",
-        "source": "Bloomberg",
-        "published": "Wed, 16 Dec 2026 23:36:41 GMT"
-      },
-      {
-        "title": "Chinese Bonds Set to Smash Records After Yields Dip Below 1.5%",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-16/chinese-bonds-set-to-smash-more-records-in-2027-with-easing-eyed",
-        "source": "Bloomberg",
-        "published": "Wed, 16 Dec 2026 23:00:00 GMT"
-      },
-      {
-        "title": "Philippines Set to Hike Rate to Tame Inflation Despite Weak Growth, Uncertainty",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-16/philippines-set-to-hike-rate-to-tame-inflation-despite-weak-growth-uncertainty",
-        "source": "Bloomberg",
-        "published": "Wed, 16 Dec 2026 23:00:00 GMT"
-      },
-      {
-        "title": "Texas Pipeline Raises $300 Million in Private Debt for Expansion",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-16/texas-pipeline-raises-300-million-in-private-debt-for-expansion",
-        "source": "Bloomberg",
-        "published": "Wed, 16 Dec 2026 22:46:09 GMT"
-      },
-      {
-        "title": "Marriott Vacations Worldwide CEO on 2027 Outlook",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-16/marriott-vacations-worldwide-ceo-on-2027-outlook-video",
-        "source": "Bloomberg",
-        "published": "Wed, 16 Dec 2026 22:46:09 GMT"
-      },
-      {
-        "title": "27 Best Places in the World to Visit in 2027",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-16/27-best-places-in-the-world-to-visit-in-2027-video",
-        "source": "Bloomberg",
-        "published": "Wed, 16 Dec 2026 22:16:43 GMT"
-      },
-      {
-        "title": "US Sentinel Nuclear Missile Program Delayed by Five Years",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-16/us-sentinel-nuclear-missile-program-delayed-by-five-years",
-        "source": "Bloomberg",
-        "published": "Wed, 16 Dec 2026 20:23:27 GMT"
-      },
-      {
-        "title": "Dollar Jumps to Highest Since Trump’s 2025 Tariffs Unveiled",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-16/dollar-inches-closer-to-erasing-losses-from-2025-trump-tariffs",
-        "source": "Bloomberg",
-        "published": "Wed, 16 Dec 2026 17:00:12 GMT"
-      },
-      {
-        "title": "Gold Retreats as Dollar Extends Rally and US Rate Concerns Mount",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-15/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation",
-        "source": "Bloomberg",
-        "published": "Tue, 15 Dec 2026 23:44:58 GMT"
-      },
-      {
-        "title": "US Stocks Snap Two Days of Declines on AI Optimism: Markets Wrap",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
-        "source": "Bloomberg",
-        "published": "Tue, 15 Dec 2026 22:06:31 GMT"
-      },
-      {
-        "title": "Micron Surges 8% on $8.5 Billion Apple Partnership as Chip Stocks Rally | Closing Bell",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-16/micron-jumps-on-8-5b-apple-deal-closing-bell-video",
-        "source": "Bloomberg",
-        "published": "Wed, 16 Dec 2026 21:24:24 GMT"
-      },
-      {
-        "title": "US Stocks Soar as Improved AI Sentiment Boosts Tech Shares",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-16/us-stock-futures-climb-as-anthropic-rally-energizes-ai-trade",
-        "source": "Bloomberg",
-        "published": "Wed, 16 Dec 2026 12:57:58 GMT"
-      },
-      {
-        "title": "Hedge Funds Bet on Deeper Slide in Aussie From 18-Month Low",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-16/hedge-funds-bet-on-deeper-slide-in-aussie-from-16-month-low",
-        "source": "Bloomberg",
-        "published": "Wed, 16 Dec 2026 04:35:33 GMT"
+        "published": "Thu, 17 Dec 2026 05:00:12 GMT"
       }
     ]
   }
