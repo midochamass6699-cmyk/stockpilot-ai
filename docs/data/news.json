@@ -1,7 +1,7 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-17T22:58:52.413713+00:00",
+  "fetched_at": "2026-12-18T01:57:18.425965+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
     "bloomberg",
@@ -156,10 +156,94 @@
     ],
     "bloomberg": [
       {
-        "title": "Asian Stocks Set to Rise on AI Revival, Bonds Drop: Markets Wrap",
+        "title": "Asian Stocks Gain as AI Trade Builds, Yen Climbs: Markets Wrap",
         "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
         "source": "Bloomberg",
         "published": "Thu, 17 Dec 2026 22:19:55 GMT"
+      },
+      {
+        "title": "Latest Oil Market News and Analysis for Dec. 18",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-17/latest-oil-market-news-and-analysis-for-dec-18",
+        "source": "Bloomberg",
+        "published": "Thu, 17 Dec 2026 23:01:58 GMT"
+      },
+      {
+        "title": "Gold Holds Gain as Dollar Softens and Risk Appetite Returns",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-18/gold-holds-gain-as-dollar-softens-and-risk-appetite-returns",
+        "source": "Bloomberg",
+        "published": "Fri, 18 Dec 2026 00:00:50 GMT"
+      },
+      {
+        "title": "Bondi Terror Attack Report Urges New Push to Tackle Antisemitism",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-18/bondi-terror-attack-report-urges-new-push-to-tackle-antisemitism",
+        "source": "Bloomberg",
+        "published": "Fri, 18 Dec 2026 00:45:22 GMT"
+      },
+      {
+        "title": "Toyota Looks to China Rivals to Revamp Production",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-18/toyota-looks-to-china-rivals-to-revamp-production-video",
+        "source": "Bloomberg",
+        "published": "Fri, 18 Dec 2026 00:37:51 GMT"
+      },
+      {
+        "title": "US Curbs on Chip Access Put Banner Year for Thai Stocks at Risk",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-curbs-on-chip-access-put-banner-year-for-thai-stocks-at-risk",
+        "source": "Bloomberg",
+        "published": "Fri, 18 Dec 2026 00:30:00 GMT"
+      },
+      {
+        "title": "Japan’s Listed Company Count Set for Biggest Drop Since 2013",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-17/japan-s-listed-companies-set-for-biggest-decline-since-2013",
+        "source": "Bloomberg",
+        "published": "Thu, 17 Dec 2026 22:50:26 GMT"
+      },
+      {
+        "title": "SMBC Nikko Set to Regain Top Yen Bond Ranking After Six Years",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-18/smbc-nikko-set-to-regain-top-yen-bond-ranking-after-six-years",
+        "source": "Bloomberg",
+        "published": "Fri, 18 Dec 2026 00:09:03 GMT"
+      },
+      {
+        "title": "Japan’s Inflation Picks Up on Electricity Costs Ahead of BOJ",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-17/japan-s-inflation-picks-up-on-electricity-costs-ahead-of-boj",
+        "source": "Bloomberg",
+        "published": "Thu, 17 Dec 2026 23:33:05 GMT"
+      },
+      {
+        "title": "Philippine Short-End Bonds Set for Catch-Up Rally as Oil Falls",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-18/philippine-short-end-bonds-set-for-catch-up-rally-as-oil-falls",
+        "source": "Bloomberg",
+        "published": "Fri, 18 Dec 2026 00:00:59 GMT"
+      },
+      {
+        "title": "Prime Tokyo Condo Prices Fall as BOJ Rate Hike Outlook Weighs",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-17/prime-tokyo-condo-prices-fall-as-boj-rate-hike-outlook-weighs",
+        "source": "Bloomberg",
+        "published": "Thu, 17 Dec 2026 23:47:15 GMT"
+      },
+      {
+        "title": "Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-17/yen-jumps-ahead-of-boj-as-traders-mull-intervention-risk",
+        "source": "Bloomberg",
+        "published": "Thu, 17 Dec 2026 13:13:48 GMT"
+      },
+      {
+        "title": "Investors Look Beyond BOJ Hike for Ueda’s Signals on Next Moves",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-17/investors-look-beyond-boj-hike-for-ueda-s-signals-on-next-moves",
+        "source": "Bloomberg",
+        "published": "Thu, 17 Dec 2026 23:04:06 GMT"
+      },
+      {
+        "title": "Hong Kong Finance Elite Snap Up Luxury Homes After Deal Boom",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-17/hong-kong-finance-elite-snap-up-luxury-homes-after-deal-boom",
+        "source": "Bloomberg",
+        "published": "Thu, 17 Dec 2026 23:00:00 GMT"
+      },
+      {
+        "title": "HKMA’s New Yuan Liquidity Facility Faces Cost, Setup Hurdles",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-17/hkma-s-new-yuan-liquidity-facility-faces-cost-setup-hurdles",
+        "source": "Bloomberg",
+        "published": "Thu, 17 Dec 2026 23:00:00 GMT"
       },
       {
         "title": "New York or Nowhere Co-Founder on Growth Strategy",
@@ -190,90 +274,6 @@
         "url": "https://www.bloomberg.com/news/articles/2026-12-16/pipeline-firms-push-congress-to-overhaul-us-transport-rules",
         "source": "Bloomberg",
         "published": "Wed, 16 Dec 2026 23:36:41 GMT"
-      },
-      {
-        "title": "Gold Advances as Dollar Retreats and Risk Appetite Returns",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-16/gold-edges-higher-on-dip-buying-after-falling-on-dollar-strength",
-        "source": "Bloomberg",
-        "published": "Wed, 16 Dec 2026 23:54:50 GMT"
-      },
-      {
-        "title": "Stocks Notch Best Day Since Huang’s Reinstatement: Markets Wrap",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
-        "source": "Bloomberg",
-        "published": "Wed, 16 Dec 2026 22:13:27 GMT"
-      },
-      {
-        "title": "Tech Stocks Surge as AI Optimism Returns and Nvidia Shares Soar",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-17/us-stock-futures-rally-as-tech-rebound-gathers-fresh-momentum",
-        "source": "Bloomberg",
-        "published": "Thu, 17 Dec 2026 12:46:48 GMT"
-      },
-      {
-        "title": "Micron Slides Despite Record Earnings as Chip Stocks Stage Historic Rally | Closing Bell",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-17/micron-slides-despite-record-earnings-closing-bell-video",
-        "source": "Bloomberg",
-        "published": "Thu, 17 Dec 2026 21:29:10 GMT"
-      },
-      {
-        "title": "US Treasuries Plunge as Haven Demand Wanes and Stocks Climb",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-17/treasuries-ust-bonds-stocks-markets-safe-haven-demand",
-        "source": "Bloomberg",
-        "published": "Thu, 17 Dec 2026 05:53:45 GMT"
-      },
-      {
-        "title": "ETFs Just Had Their Biggest Year Ever",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-17/etfs-just-had-their-biggest-year-ever",
-        "source": "Bloomberg",
-        "published": "Thu, 17 Dec 2026 20:48:01 GMT"
-      },
-      {
-        "title": "Yardeni Sees Bull Market Continuing Into 2027",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-17/yardeni-sees-bull-market-continuing-into-2027-video",
-        "source": "Bloomberg",
-        "published": "Thu, 17 Dec 2026 20:47:40 GMT"
-      },
-      {
-        "title": "Epstein Veto, Lutnick Hearing Show Rifts Between Trump, GOP",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-17/epstein-veto-shows-rift-between-trump-gop-video",
-        "source": "Bloomberg",
-        "published": "Thu, 17 Dec 2026 20:42:00 GMT"
-      },
-      {
-        "title": "Senators Probe ‘Favored’ SpaceX Treatment in Broadband Program",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-17/senators-probe-favored-spacex-treatment-in-broadband-program",
-        "source": "Bloomberg",
-        "published": "Thu, 17 Dec 2026 20:40:34 GMT"
-      },
-      {
-        "title": "Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-17/yen-jumps-ahead-of-boj-as-traders-mull-intervention-risk",
-        "source": "Bloomberg",
-        "published": "Thu, 17 Dec 2026 13:13:48 GMT"
-      },
-      {
-        "title": "Citi Hires RBC’s Rosenbaum to Run Industrials Investment Banking",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-17/citi-hires-rbc-s-rosenbaum-to-run-industrials-investment-banking",
-        "source": "Bloomberg",
-        "published": "Thu, 17 Dec 2026 20:02:41 GMT"
-      },
-      {
-        "title": "BlackRock (BLK) Hawks POWR Coffee Beans, SOXX Potato Chips in New York Pop-Up",
-        "url": "https://www.bloomberg.com/news/newsletters/2026-12-17/blackrock-blk-hawks-powr-coffee-beans-soxx-potato-chips-in-new-york-pop-up",
-        "source": "Bloomberg",
-        "published": "Thu, 17 Dec 2026 19:57:09 GMT"
-      },
-      {
-        "title": "A Classic Victim of the “Big K”",
-        "url": "https://www.bloomberg.com/news/newsletters/2026-12-17/a-classic-victim-of-the-big-k",
-        "source": "Bloomberg",
-        "published": "Thu, 17 Dec 2026 19:43:25 GMT"
-      },
-      {
-        "title": "Brazil Seeks to Move Master-Linked Liabilities Off BRB Books",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-17/brazil-seeks-to-move-master-linked-liabilities-off-brb-s-books",
-        "source": "Bloomberg",
-        "published": "Thu, 17 Dec 2026 15:25:00 GMT"
       }
     ]
   }
