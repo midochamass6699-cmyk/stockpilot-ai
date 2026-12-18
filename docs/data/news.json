@@ -1,7 +1,7 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-18T14:27:51.225940+00:00",
+  "fetched_at": "2026-12-18T19:12:55.495112+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
     "bloomberg"
@@ -155,82 +155,106 @@
     ],
     "bloomberg": [
       {
-        "title": "Fed’s Williams Says Rates Likely Have to Move Higher",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-18/fed-s-williams-says-interest-rates-likely-have-to-move-higher",
+        "title": "Popular Treasuries Trade Targets 10-Year Yields Falling Below 4%",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-18/popular-treasuries-trade-targets-10-year-yields-falling-below-4",
         "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 13:51:03 GMT"
+        "published": "Fri, 18 Dec 2026 18:45:28 GMT"
       },
       {
-        "title": "Wall Street’s Value Trade Faces Shakeup in Best Year Since 2000",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-s-value-trade-faces-shakeup-in-best-year-since-2000",
+        "title": "Something Weird Is Going On in Money Markets",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-18/something-weird-is-going-on-in-money-markets",
         "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 14:00:00 GMT"
+        "published": "Fri, 18 Dec 2026 18:40:17 GMT"
       },
       {
-        "title": "Nuclear Buildout to Slow as Projects Face Delays, BNEF Says",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-18/nuclear-buildout-to-slow-as-projects-face-delays-bnef-says",
+        "title": "Abu Dhabi Royal’s Firm Eyes ‘Untapped Potential’ in Venezuela Gold Mines",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-18/abu-dhabi-royal-s-firm-eyes-untapped-potential-in-venezuela-gold-mines",
         "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 14:00:00 GMT"
+        "published": "Fri, 18 Dec 2026 18:20:23 GMT"
       },
       {
-        "title": "Canada Retail Sales Cool as Autos Fall, Gas Prices Ease",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-18/canada-retail-sales-set-to-cool-as-autos-fall-gas-prices-ease",
+        "title": "Where Real Estate Investors See Opportunity",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-18/where-real-estate-investors-see-opportunity-video",
         "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 13:30:02 GMT"
+        "published": "Fri, 18 Dec 2026 18:12:05 GMT"
       },
       {
-        "title": "Latest Oil Market News and Analysis for Dec. 18",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-17/latest-oil-market-news-and-analysis-for-dec-18",
+        "title": "Why BC Partners Walked Away from Liv Golf Deal",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-18/why-bc-partners-walked-away-from-liv-golf-deal-video",
         "source": "Bloomberg",
-        "published": "Thu, 17 Dec 2026 23:01:58 GMT"
+        "published": "Fri, 18 Dec 2026 17:39:27 GMT"
       },
       {
-        "title": "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap",
+        "title": "Prediction Market Plan Stirs Alarm in Derivatives Industry",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-18/cftc-prediction-market-plan-stirs-alarm-in-derivatives-industry",
+        "source": "Bloomberg",
+        "published": "Fri, 18 Dec 2026 17:00:21 GMT"
+      },
+      {
+        "title": "Stocks Rise With S&P 500 on Broadest Rally of 2026: Markets Wrap",
         "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
         "source": "Bloomberg",
         "published": "Thu, 17 Dec 2026 22:19:55 GMT"
       },
       {
-        "title": "Blackstone’s Head of European Infrastructure Lending Leaves Firm",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-18/blackstone-s-head-of-european-infrastructure-lending-leaves-firm",
-        "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 13:47:28 GMT"
-      },
-      {
-        "title": "BOJ Unlikely to Deliver Back-to-Back Hikes, Evercore’s Guha Says",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-18/boj-unlikely-to-deliver-back-to-back-hikes-evercore-video",
-        "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 13:40:29 GMT"
-      },
-      {
-        "title": "Treasuries Trail Cash in Worst Stretch in More Than Four Decades",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-18/treasuries-trail-cash-in-worst-stretch-in-more-than-four-decades",
-        "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 13:30:00 GMT"
-      },
-      {
-        "title": "Wall Street Discovers Haven Status of Once-Riskiest Stocks",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-discovers-haven-status-of-once-riskiest-stocks",
-        "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 13:29:45 GMT"
-      },
-      {
-        "title": "Klarna Faces Jump in Regulatory Burden on Swedish Deposit Growth",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-18/klarna-faces-jump-in-regulatory-burden-on-swedish-deposit-growth",
-        "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 13:26:16 GMT"
-      },
-      {
-        "title": "US Stock Futures Slip as Micron’s Outlook Cools AI Fervor",
+        "title": "Tech Drives Broad Rally in US Stocks as Rebound Powers Ahead",
         "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
         "source": "Bloomberg",
         "published": "Fri, 18 Dec 2026 13:04:10 GMT"
       },
       {
-        "title": "Markets May Have Priced-in Too Much on Fed Hikes, Says Rabobank’s Foley",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-18/markets-may-have-priced-in-too-much-on-fed-hikes-foley-video",
+        "title": "Venezuela estrena su primer fondo de capital de riesgo tecnológico",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-18/venezuela-estrena-su-primer-fondo-de-capital-de-riesgo-tecnologico-mxtaaz97",
         "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 13:03:08 GMT"
+        "published": "Fri, 18 Dec 2026 17:50:53 GMT"
+      },
+      {
+        "title": "US Senate Passes Long-Delayed Farm Bill in Win for Biofuels",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-senate-passes-long-delayed-farm-bill-in-win-for-biofuels",
+        "source": "Bloomberg",
+        "published": "Fri, 18 Dec 2026 15:50:10 GMT"
+      },
+      {
+        "title": "Czechs Fear JPMorgan Upgrade Would Backfire and Sink Bonds",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-18/czechs-fear-jpmorgan-upgrade-would-backfire-and-spur-bond-losses",
+        "source": "Bloomberg",
+        "published": "Fri, 18 Dec 2026 05:15:00 GMT"
+      },
+      {
+        "title": "Guggenheim to Cut New York Staff as Museum Expands in Abu Dhabi",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-18/guggenheim-to-cut-new-york-staff-as-museum-expands-in-abu-dhabi",
+        "source": "Bloomberg",
+        "published": "Fri, 18 Dec 2026 17:48:58 GMT"
+      },
+      {
+        "title": "Chapel Hill Plans to Admit Fewer Out-of-State Freshmen Next Year",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-18/chapel-hill-plans-to-admit-fewer-out-of-state-freshmen-video",
+        "source": "Bloomberg",
+        "published": "Fri, 18 Dec 2026 17:34:38 GMT"
+      },
+      {
+        "title": "On Books: The Classic Western Finding A New Audience",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-18/on-books-the-classic-western-finding-a-new-audience-video",
+        "source": "Bloomberg",
+        "published": "Fri, 18 Dec 2026 17:30:31 GMT"
+      },
+      {
+        "title": "How Burnham Should Handle Donald Trump",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-18/how-burnham-should-handle-donald-trump-video",
+        "source": "Bloomberg",
+        "published": "Fri, 18 Dec 2026 17:18:46 GMT"
+      },
+      {
+        "title": "Quebec Asks Banks to Review Processes After Alphabet, Amazon Bond Deals",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-18/quebec-asks-banks-to-review-processes-after-alphabet-amazon-bond-deals",
+        "source": "Bloomberg",
+        "published": "Fri, 18 Dec 2026 17:15:09 GMT"
+      },
+      {
+        "title": "Why Chicken Tikka Is The New Signature Dish Of Dallas",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-18/why-chicken-tikka-is-the-new-signature-dish-of-dallas-video",
+        "source": "Bloomberg",
+        "published": "Fri, 18 Dec 2026 17:12:10 GMT"
       },
       {
         "title": "ECB’s Wunsch Says More Tightening May Be Needed to Hit 2% Target",
@@ -239,40 +263,16 @@
         "published": "Fri, 18 Dec 2026 12:00:00 GMT"
       },
       {
-        "title": "India’s RBI Frontloaded Hikes to Cool Prices, Minutes Show",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-18/india-s-rbi-frontloaded-rate-hikes-to-cool-prices-minutes-show",
+        "title": "Wall Street on Track for Winning Week on the Back of Tech-Fueled Gains",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-18/bloomberg-surveillance-12-18-2026-video",
         "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 11:55:54 GMT"
+        "published": "Fri, 18 Dec 2026 16:46:23 GMT"
       },
       {
-        "title": "Consumers Hunt Bargains Before Christmas",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-18/consumers-hunt-bargains-before-christmas-video",
+        "title": "Venezuela Venture Fund Draws Investors in IPO With $1 Entry",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-18/venezuela-venture-fund-draws-investors-in-ipo-with-1-entry",
         "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 12:29:29 GMT"
-      },
-      {
-        "title": "Impala Buys Sibanye Stake in Zimbabwe Mine for $220 Million",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-18/impala-buys-sibanye-stake-in-zimbabwe-mine-for-220-million",
-        "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 12:24:46 GMT"
-      },
-      {
-        "title": "Big Short in US Gas Runs Risk of Winter Surprise",
-        "url": "https://www.bloomberg.com/news/newsletters/2026-12-18/big-short-in-us-gas-runs-risk-of-winter-surprise",
-        "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 12:18:59 GMT"
-      },
-      {
-        "title": "Canada Has Pledged $250 Billion Investment in India, Goyal Says",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-18/canada-has-pledged-250-billion-investment-in-india-goyal-says",
-        "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 12:11:57 GMT"
-      },
-      {
-        "title": "Ethanol Firms Push India to Import Record Corn as Shortage Looms",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-18/ethanol-firms-push-india-to-import-record-corn-as-shortage-looms",
-        "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 12:09:45 GMT"
+        "published": "Fri, 18 Dec 2026 16:43:08 GMT"
       }
     ]
   }
