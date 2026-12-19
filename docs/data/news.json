@@ -1,10 +1,11 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-19T17:40:25.837795+00:00",
+  "fetched_at": "2026-12-19T20:32:08.744853+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
-    "bloomberg"
+    "bloomberg",
+    "crypto"
   ],
   "sections": {
     "markets": [
@@ -141,6 +142,42 @@
     ],
     "bloomberg": [
       {
+        "title": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
+        "source": "Bloomberg",
+        "published": "Sat, 19 Dec 2026 20:00:00 GMT"
+      },
+      {
+        "title": "Anglo Ordered to Shut Chile Mine for 10 Days After New Spill",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-19/anglo-faces-copper-mine-shutdown-after-fresh-spill-in-chile",
+        "source": "Bloomberg",
+        "published": "Sat, 19 Dec 2026 14:01:45 GMT"
+      },
+      {
+        "title": "Gensler Sees Office Demand Returning in 2027",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-19/gensler-sees-office-demand-returning-in-2027-video",
+        "source": "Bloomberg",
+        "published": "Sat, 19 Dec 2026 18:33:05 GMT"
+      },
+      {
+        "title": "Pointed! Bloomberg’s Weekly News Quiz For Risk-Takers",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-19/pointed-bloomberg-s-weekly-news-quiz-for-risk-takers-video",
+        "source": "Bloomberg",
+        "published": "Sat, 19 Dec 2026 18:06:37 GMT"
+      },
+      {
+        "title": "Sofar Sounds Looks to Expand Global Concert Footprint",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-19/sofar-sounds-looks-to-expand-global-concert-footprint-video",
+        "source": "Bloomberg",
+        "published": "Sat, 19 Dec 2026 17:41:45 GMT"
+      },
+      {
+        "title": "Trump’s Asia Policy, Luigi Mangione Sentenced, ‘Dunes-Day’ Arrives",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-19/bloomberg-this-weekend-12-19-2026-video",
+        "source": "Bloomberg",
+        "published": "Sat, 19 Dec 2026 17:20:22 GMT"
+      },
+      {
         "title": "Esiri Brothers Bring Virginia Woolf to Nigeria",
         "url": "https://www.bloomberg.com/news/videos/2026-12-19/esiri-brothers-bring-virginia-woolf-to-nigeria-video",
         "source": "Bloomberg",
@@ -151,12 +188,6 @@
         "url": "https://www.bloomberg.com/news/videos/2026-12-19/by-the-way-headlines-you-may-have-missed",
         "source": "Bloomberg",
         "published": "Sat, 19 Dec 2026 16:58:10 GMT"
-      },
-      {
-        "title": "Anglo Ordered to Shut Chile Mine for 10 Days After New Spill",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-19/anglo-faces-copper-mine-shutdown-after-fresh-spill-in-chile",
-        "source": "Bloomberg",
-        "published": "Sat, 19 Dec 2026 14:01:45 GMT"
       },
       {
         "title": "How Struggling Cities Become Investable Again",
@@ -229,36 +260,6 @@
         "url": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-november-power-use-rises-at-second-half-s-fastest-pace",
         "source": "Bloomberg",
         "published": "Sat, 19 Dec 2026 07:40:51 GMT"
-      },
-      {
-        "title": "Guangdong Authorities Say Huafa Payment Plan Shows Commitment",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-19/guangdong-authorities-say-huafa-payment-plan-shows-commitment",
-        "source": "Bloomberg",
-        "published": "Sat, 19 Dec 2026 06:17:45 GMT"
-      },
-      {
-        "title": "First Brands’ Trustee Objects to Weil’s $165 Million Fees",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-19/first-brands-trustee-objects-to-weil-s-165-million-case-fees",
-        "source": "Bloomberg",
-        "published": "Sat, 19 Dec 2026 03:45:46 GMT"
-      },
-      {
-        "title": "VietJet to Take Delivery of 14 New Aircraft After Legal Dispute",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-19/vietjet-to-take-delivery-of-14-new-aircraft-after-legal-dispute",
-        "source": "Bloomberg",
-        "published": "Sat, 19 Dec 2026 02:11:55 GMT"
-      },
-      {
-        "title": "China Returns to Fiscal Austerity With Growth Goal in Reach",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-18/china-returns-to-fiscal-austerity-with-2026-growth-goal-in-reach",
-        "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 10:39:25 GMT"
-      },
-      {
-        "title": "Blackstone Mortgage Trust Foreclosing on Debt of NYC’s Terminal Warehouse",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-19/blackstone-mortgage-trust-foreclosing-on-debt-of-nyc-s-terminal-warehouse",
-        "source": "Bloomberg",
-        "published": "Sat, 19 Dec 2026 01:42:53 GMT"
       }
     ]
   }
