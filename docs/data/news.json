@@ -1,7 +1,7 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-19T13:05:30.919689+00:00",
+  "fetched_at": "2026-12-19T17:40:25.837795+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
     "bloomberg"
@@ -141,6 +141,72 @@
     ],
     "bloomberg": [
       {
+        "title": "Esiri Brothers Bring Virginia Woolf to Nigeria",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-19/esiri-brothers-bring-virginia-woolf-to-nigeria-video",
+        "source": "Bloomberg",
+        "published": "Sat, 19 Dec 2026 17:13:35 GMT"
+      },
+      {
+        "title": "By The Way: Headlines You May Have Missed",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-19/by-the-way-headlines-you-may-have-missed",
+        "source": "Bloomberg",
+        "published": "Sat, 19 Dec 2026 16:58:10 GMT"
+      },
+      {
+        "title": "Anglo Ordered to Shut Chile Mine for 10 Days After New Spill",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-19/anglo-faces-copper-mine-shutdown-after-fresh-spill-in-chile",
+        "source": "Bloomberg",
+        "published": "Sat, 19 Dec 2026 14:01:45 GMT"
+      },
+      {
+        "title": "How Struggling Cities Become Investable Again",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-19/how-struggling-cities-become-investable-again-video",
+        "source": "Bloomberg",
+        "published": "Sat, 19 Dec 2026 15:04:35 GMT"
+      },
+      {
+        "title": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics",
+        "source": "Bloomberg",
+        "published": "Sat, 19 Dec 2026 15:00:00 GMT"
+      },
+      {
+        "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour",
+        "source": "Bloomberg",
+        "published": "Sat, 19 Dec 2026 14:56:56 GMT"
+      },
+      {
+        "title": "‘Avengers’ and ‘Dune’ Eye Box Office Records",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-19/-avengers-and-dune-eye-box-office-records-video",
+        "source": "Bloomberg",
+        "published": "Sat, 19 Dec 2026 14:17:35 GMT"
+      },
+      {
+        "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market",
+        "source": "Bloomberg",
+        "published": "Sat, 19 Dec 2026 14:00:00 GMT"
+      },
+      {
+        "title": "Burnham Faces Questions Over Sweeping UK Reforms",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-19/burnham-faces-questions-over-sweeping-uk-reforms-video",
+        "source": "Bloomberg",
+        "published": "Sat, 19 Dec 2026 13:50:36 GMT"
+      },
+      {
+        "title": "Luigi Mangione Sentenced to 35 Years in Prison",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-19/luigi-mangione-sentenced-to-35-years-in-prison-video",
+        "source": "Bloomberg",
+        "published": "Sat, 19 Dec 2026 13:28:53 GMT"
+      },
+      {
+        "title": "Can Trump Sustain His Embrace of Xi?",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-19/can-trump-sustain-his-embrace-of-xi-video",
+        "source": "Bloomberg",
+        "published": "Sat, 19 Dec 2026 13:03:07 GMT"
+      },
+      {
         "title": "IMF Boosts Congo Loan Programs by $530 Million to Fight Ebola",
         "url": "https://www.bloomberg.com/news/articles/2026-12-19/imf-boosts-congo-loan-programs-by-530-million-to-fight-ebola",
         "source": "Bloomberg",
@@ -163,12 +229,6 @@
         "url": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-november-power-use-rises-at-second-half-s-fastest-pace",
         "source": "Bloomberg",
         "published": "Sat, 19 Dec 2026 07:40:51 GMT"
-      },
-      {
-        "title": "China Summons Harbin Leadership Over Sick-Pig Meat Scandal",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-19/china-summons-harbin-leadership-over-sick-pig-meat-scandal",
-        "source": "Bloomberg",
-        "published": "Sat, 19 Dec 2026 06:20:39 GMT"
       },
       {
         "title": "Guangdong Authorities Say Huafa Payment Plan Shows Commitment",
@@ -199,66 +259,6 @@
         "url": "https://www.bloomberg.com/news/articles/2026-12-19/blackstone-mortgage-trust-foreclosing-on-debt-of-nyc-s-terminal-warehouse",
         "source": "Bloomberg",
         "published": "Sat, 19 Dec 2026 01:42:53 GMT"
-      },
-      {
-        "title": "Soldier Found Guilty of Wire Fraud in Maduro Betting Case",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-18/soldier-found-guilty-of-wire-fraud-in-maduro-betting-case",
-        "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 22:42:28 GMT"
-      },
-      {
-        "title": "Wall Street Regulator Scraps Equities Trade-Through Rule",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-regulator-scraps-equities-trade-through-rule",
-        "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 23:14:46 GMT"
-      },
-      {
-        "title": "The Mystery Firm Behind a Record $6.3 Billion Heist at Binance",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-18/the-mystery-firm-behind-a-record-6-3-billion-heist-at-binance",
-        "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 19:00:09 GMT"
-      },
-      {
-        "title": "Wall Street Week | Making Cities Investable, Milk Tea Goes Global, AI’s Year in Review",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-19/wall-street-week-investable-cities-ai-year-in-review-video",
-        "source": "Bloomberg",
-        "published": "Sat, 19 Dec 2026 00:12:55 GMT"
-      },
-      {
-        "title": "Sanofi-Backed Biotech Diagonal Therapeutics Files for US IPO",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-18/sanofi-backed-biotech-diagonal-therapeutics-files-for-us-ipo",
-        "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 23:56:31 GMT"
-      },
-      {
-        "title": "Mangione Gets 35 Years in Prison for Killing Healthcare CEO",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-18/mangione-gets-35-years-for-killing-healthcare-ceo-video",
-        "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 23:28:20 GMT"
-      },
-      {
-        "title": "Mark Walter Insurers Hit by Downgrades From Credit Rater AM Best",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-18/mark-walter-s-insurers-get-credit-ratings-downgraded-by-am-best",
-        "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 22:19:41 GMT"
-      },
-      {
-        "title": "Michaels CEO on Seasonal Crafts and Analog Experiences",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-18/michaels-ceo-on-seasonal-crafts-and-analog-experiences-video",
-        "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 23:15:50 GMT"
-      },
-      {
-        "title": "Paul Dergarabedian on Box Office Outlook for “Dunesday”",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-18/paul-dergarabedian-on-box-office-outlook-for-dunesday-video",
-        "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 22:56:20 GMT"
-      },
-      {
-        "title": "Gopuff CEO on Partnership With Influencer IShowSpeed",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-18/gopuff-ceo-on-partnership-with-influencer-ishowspeed-video",
-        "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 22:50:14 GMT"
       }
     ]
   }
