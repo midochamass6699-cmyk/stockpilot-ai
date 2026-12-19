@@ -1,10 +1,11 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-18T19:12:55.495112+00:00",
+  "fetched_at": "2026-12-19T01:44:59.715609+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
-    "bloomberg"
+    "bloomberg",
+    "crypto"
   ],
   "sections": {
     "markets": [
@@ -111,168 +112,154 @@
     ],
     "crypto": [
       {
-        "title": "US , united kingdom discuss narrower G20 finance agenda",
-        "url": "http://www.londonmercury.com/news/279508932/us-uk-discuss-narrower-g20-finance-agenda",
-        "source": "londonmercury.com",
-        "published": "20261217T100000Z",
+        "title": "Op - Ed : Software vs Bootware",
+        "url": "https://www.mining.com/op-ed-software-vs-bootware/",
+        "source": "mining.com",
+        "published": "20261219T010000Z",
         "language": "English"
       },
       {
-        "title": "Former Beijing official sentenced to 11 years in prison for bribery and money laundering involving Bitcoin",
-        "url": "https://www.globaltimes.cn/page/202612/1376434.shtml",
-        "source": "globaltimes.cn",
-        "published": "20261217T100000Z",
+        "title": "County - Sited $10 Billion Data Center Passes Major ERCOT Hurdle",
+        "url": "https://sanangelolive.com/news/business/2026-12-18/county-sited-10-billion-data-center-passes-major-ercot-hurdle",
+        "source": "sanangelolive.com",
+        "published": "20261219T010000Z",
         "language": "English"
       },
       {
-        "title": "Asian stocks rally as AI trades roar back , central banks loom",
-        "url": "https://www.thestar.com.my/business/business-news/2026/12/17/asian-stocks-rally-as-ai-trades-roar-back-central-banks-loom",
-        "source": "thestar.com.my",
-        "published": "20261217T100000Z",
+        "title": "Soldier who bet on Maduro capture is found guilty of wire fraud – NBC10 Philadelphia",
+        "url": "https://www.nbcphiladelphia.com/news/national-international/soldier-polymarket-maduro-capture-verdict/4514890/",
+        "source": "nbcphiladelphia.com",
+        "published": "20261219T010000Z",
         "language": "English"
       },
       {
-        "title": "Did You Buy SpaceX Near Its $225 Peak ? Here How Long Past Mega - IPOs Took to Get Back to Even .",
-        "url": "https://www.fool.com/investing/2026/12/17/did-you-buy-spacex-near-its-225-peak-heres-how-long-past-mega-ipos-took-to-get-back-to-even/",
-        "source": "fool.com",
-        "published": "20261217T100000Z",
-        "language": "English"
-      },
-      {
-        "title": "Viet Nam investigators strengthen response in a new era of financial crime",
-        "url": "http://www.philippinetimes.com/news/279508650/viet-nam-investigators-strengthen-response-in-a-new-era-of-financial-crime",
-        "source": "philippinetimes.com",
-        "published": "20261217T100000Z",
-        "language": "English"
-      },
-      {
-        "title": "Dow Jones Top Energy Headlines at 4 AM ET : Oil Rises ; Recent Selling Appears Overdone | Santos , ...",
-        "url": "https://www.morningstar.com/news/dow-jones/202612171632/dow-jones-top-energy-headlines-at-4-am-et-oil-rises-recent-selling-appears-overdone-santos",
-        "source": "morningstar.com",
-        "published": "20261217T100000Z",
+        "title": "Smiling , well spoken fake vicar in nappy tucked into full English in pub after murder",
+        "url": "https://www.liverpoolecho.co.uk/news/liverpool-news/smiling-well-spoken-fake-vicar-35066911",
+        "source": "liverpoolecho.co.uk",
+        "published": "20261219T010000Z",
         "language": "English"
       }
     ],
     "bloomberg": [
       {
-        "title": "Popular Treasuries Trade Targets 10-Year Yields Falling Below 4%",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-18/popular-treasuries-trade-targets-10-year-yields-falling-below-4",
+        "title": "Soldier Found Guilty of Wire Fraud in Maduro Betting Case",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-18/soldier-found-guilty-of-wire-fraud-in-maduro-betting-case",
         "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 18:45:28 GMT"
+        "published": "Fri, 18 Dec 2026 22:42:28 GMT"
       },
       {
-        "title": "Something Weird Is Going On in Money Markets",
-        "url": "https://www.bloomberg.com/news/newsletters/2026-12-18/something-weird-is-going-on-in-money-markets",
+        "title": "Wall Street Regulator Scraps Equities Trade-Through Rule",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-regulator-scraps-equities-trade-through-rule",
         "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 18:40:17 GMT"
+        "published": "Fri, 18 Dec 2026 23:14:46 GMT"
       },
       {
-        "title": "Abu Dhabi Royal’s Firm Eyes ‘Untapped Potential’ in Venezuela Gold Mines",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-18/abu-dhabi-royal-s-firm-eyes-untapped-potential-in-venezuela-gold-mines",
+        "title": "The Mystery Firm Behind a Record $6.3 Billion Heist at Binance",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-18/the-mystery-firm-behind-a-record-6-3-billion-heist-at-binance",
         "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 18:20:23 GMT"
+        "published": "Fri, 18 Dec 2026 19:00:09 GMT"
       },
       {
-        "title": "Where Real Estate Investors See Opportunity",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-18/where-real-estate-investors-see-opportunity-video",
+        "title": "Wall Street Week | Making Cities Investable, Milk Tea Goes Global, AI’s Year in Review",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-19/wall-street-week-investable-cities-ai-year-in-review-video",
         "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 18:12:05 GMT"
+        "published": "Sat, 19 Dec 2026 00:12:55 GMT"
       },
       {
-        "title": "Why BC Partners Walked Away from Liv Golf Deal",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-18/why-bc-partners-walked-away-from-liv-golf-deal-video",
+        "title": "Sanofi-Backed Biotech Diagonal Therapeutics Files for US IPO",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-18/sanofi-backed-biotech-diagonal-therapeutics-files-for-us-ipo",
         "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 17:39:27 GMT"
+        "published": "Fri, 18 Dec 2026 23:56:31 GMT"
       },
       {
-        "title": "Prediction Market Plan Stirs Alarm in Derivatives Industry",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-18/cftc-prediction-market-plan-stirs-alarm-in-derivatives-industry",
+        "title": "Mangione Gets 35 Years in Prison for Killing Healthcare CEO",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-18/mangione-gets-35-years-for-killing-healthcare-ceo-video",
         "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 17:00:21 GMT"
+        "published": "Fri, 18 Dec 2026 23:28:20 GMT"
       },
       {
-        "title": "Stocks Rise With S&P 500 on Broadest Rally of 2026: Markets Wrap",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
+        "title": "Mark Walter Insurers Hit by Downgrades From Credit Rater AM Best",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-18/mark-walter-s-insurers-get-credit-ratings-downgraded-by-am-best",
         "source": "Bloomberg",
-        "published": "Thu, 17 Dec 2026 22:19:55 GMT"
+        "published": "Fri, 18 Dec 2026 22:19:41 GMT"
       },
       {
-        "title": "Tech Drives Broad Rally in US Stocks as Rebound Powers Ahead",
+        "title": "Michaels CEO on Seasonal Crafts and Analog Experiences",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-18/michaels-ceo-on-seasonal-crafts-and-analog-experiences-video",
+        "source": "Bloomberg",
+        "published": "Fri, 18 Dec 2026 23:15:50 GMT"
+      },
+      {
+        "title": "Paul Dergarabedian on Box Office Outlook for “Dunesday”",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-18/paul-dergarabedian-on-box-office-outlook-for-dunesday-video",
+        "source": "Bloomberg",
+        "published": "Fri, 18 Dec 2026 22:56:20 GMT"
+      },
+      {
+        "title": "Gopuff CEO on Partnership With Influencer IShowSpeed",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-18/gopuff-ceo-on-partnership-with-influencer-ishowspeed-video",
+        "source": "Bloomberg",
+        "published": "Fri, 18 Dec 2026 22:50:14 GMT"
+      },
+      {
+        "title": "Closing Out 2026, Riding Out Volatility, ‘Cash-Maxxxing’",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-18/bloomberg-money-12-18-2026-video",
+        "source": "Bloomberg",
+        "published": "Fri, 18 Dec 2026 22:37:50 GMT"
+      },
+      {
+        "title": "Goldman’s Top Analysts on Why They Expect Lower Inflation in 2027",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-18/goldman-s-top-analysts-on-why-they-expect-lower-inflation-in-2027",
+        "source": "Bloomberg",
+        "published": "Fri, 18 Dec 2026 22:25:39 GMT"
+      },
+      {
+        "title": "Magnolia Bakery's Recipe for Success",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-18/magnolia-bakery-s-recipe-for-success-video",
+        "source": "Bloomberg",
+        "published": "Fri, 18 Dec 2026 22:17:14 GMT"
+      },
+      {
+        "title": "Japan's Trillion Dollar Asset Manager: Masters in Business with Shawn Lytle",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-18/masters-in-business-with-shawn-lytle-video",
+        "source": "Bloomberg",
+        "published": "Fri, 18 Dec 2026 22:01:08 GMT"
+      },
+      {
+        "title": "Anthropic Surges 13% to Record High as Wall Street Extends Three-Day Rally | Closing Bell",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-18/anthropic-surges-13-to-record-high-closing-bell-video",
+        "source": "Bloomberg",
+        "published": "Fri, 18 Dec 2026 21:42:43 GMT"
+      },
+      {
+        "title": "US Stock Futures Dip as Micron Outlook Weighs on AI-Driven Rally",
         "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
         "source": "Bloomberg",
         "published": "Fri, 18 Dec 2026 13:04:10 GMT"
       },
       {
-        "title": "Venezuela estrena su primer fondo de capital de riesgo tecnológico",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-18/venezuela-estrena-su-primer-fondo-de-capital-de-riesgo-tecnologico-mxtaaz97",
+        "title": "US Stocks Rally for Third Day on AI Ebullience: Markets Wrap",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
         "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 17:50:53 GMT"
+        "published": "Thu, 17 Dec 2026 22:19:55 GMT"
       },
       {
-        "title": "US Senate Passes Long-Delayed Farm Bill in Win for Biofuels",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-senate-passes-long-delayed-farm-bill-in-win-for-biofuels",
+        "title": "Goldman’s Chief Economist on Navigating Volatility",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-18/goldman-s-chief-economist-on-navigating-volatility-video",
         "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 15:50:10 GMT"
+        "published": "Fri, 18 Dec 2026 21:29:36 GMT"
       },
       {
-        "title": "Czechs Fear JPMorgan Upgrade Would Backfire and Sink Bonds",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-18/czechs-fear-jpmorgan-upgrade-would-backfire-and-spur-bond-losses",
+        "title": "Wall Street Playbooks Unravel in Year of Reversals, Rotations",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-playbooks-unravel-in-year-of-reversals-rotations",
         "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 05:15:00 GMT"
+        "published": "Fri, 18 Dec 2026 21:23:53 GMT"
       },
       {
-        "title": "Guggenheim to Cut New York Staff as Museum Expands in Abu Dhabi",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-18/guggenheim-to-cut-new-york-staff-as-museum-expands-in-abu-dhabi",
+        "title": "What It Takes to Mint Millionaire Entrepreneurs",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-18/what-it-takes-to-mint-millionaire-entrepreneurs-video",
         "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 17:48:58 GMT"
-      },
-      {
-        "title": "Chapel Hill Plans to Admit Fewer Out-of-State Freshmen Next Year",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-18/chapel-hill-plans-to-admit-fewer-out-of-state-freshmen-video",
-        "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 17:34:38 GMT"
-      },
-      {
-        "title": "On Books: The Classic Western Finding A New Audience",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-18/on-books-the-classic-western-finding-a-new-audience-video",
-        "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 17:30:31 GMT"
-      },
-      {
-        "title": "How Burnham Should Handle Donald Trump",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-18/how-burnham-should-handle-donald-trump-video",
-        "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 17:18:46 GMT"
-      },
-      {
-        "title": "Quebec Asks Banks to Review Processes After Alphabet, Amazon Bond Deals",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-18/quebec-asks-banks-to-review-processes-after-alphabet-amazon-bond-deals",
-        "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 17:15:09 GMT"
-      },
-      {
-        "title": "Why Chicken Tikka Is The New Signature Dish Of Dallas",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-18/why-chicken-tikka-is-the-new-signature-dish-of-dallas-video",
-        "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 17:12:10 GMT"
-      },
-      {
-        "title": "ECB’s Wunsch Says More Tightening May Be Needed to Hit 2% Target",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-18/ecb-s-wunsch-says-more-tightening-may-be-needed-to-hit-2-target",
-        "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 12:00:00 GMT"
-      },
-      {
-        "title": "Wall Street on Track for Winning Week on the Back of Tech-Fueled Gains",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-18/bloomberg-surveillance-12-18-2026-video",
-        "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 16:46:23 GMT"
-      },
-      {
-        "title": "Venezuela Venture Fund Draws Investors in IPO With $1 Entry",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-18/venezuela-venture-fund-draws-investors-in-ipo-with-1-entry",
-        "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 16:43:08 GMT"
+        "published": "Fri, 18 Dec 2026 21:19:08 GMT"
       }
     ]
   }
