@@ -1,7 +1,7 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-19T20:32:08.744853+00:00",
+  "fetched_at": "2026-12-19T23:34:37.969619+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
     "bloomberg",
@@ -111,13 +111,6 @@
       }
     ],
     "crypto": [
-      {
-        "title": "Op - Ed : Software vs Bootware",
-        "url": "https://www.mining.com/op-ed-software-vs-bootware/",
-        "source": "mining.com",
-        "published": "20261219T010000Z",
-        "language": "English"
-      },
       {
         "title": "County - Sited $10 Billion Data Center Passes Major ERCOT Hurdle",
         "url": "https://sanangelolive.com/news/business/2026-12-18/county-sited-10-billion-data-center-passes-major-ercot-hurdle",
