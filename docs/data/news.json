@@ -1,11 +1,10 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-19T07:02:39.591991+00:00",
+  "fetched_at": "2026-12-19T13:05:30.919689+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
-    "bloomberg",
-    "crypto"
+    "bloomberg"
   ],
   "sections": {
     "markets": [
@@ -142,6 +141,30 @@
     ],
     "bloomberg": [
       {
+        "title": "IMF Boosts Congo Loan Programs by $530 Million to Fight Ebola",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-19/imf-boosts-congo-loan-programs-by-530-million-to-fight-ebola",
+        "source": "Bloomberg",
+        "published": "Sat, 19 Dec 2026 10:57:43 GMT"
+      },
+      {
+        "title": "Zimbabwe’s CBZ Says It Voluntarily Pulled S. Africa Bank License",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-19/zimbabwe-s-cbz-says-it-voluntarily-pulled-s-africa-bank-license",
+        "source": "Bloomberg",
+        "published": "Sat, 19 Dec 2026 09:53:24 GMT"
+      },
+      {
+        "title": "Burnham’s UK Plan Left Out a Key Postcode: The City of London",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-19/burnham-s-uk-plan-left-out-a-key-postcode-the-city-of-london",
+        "source": "Bloomberg",
+        "published": "Sat, 19 Dec 2026 08:00:00 GMT"
+      },
+      {
+        "title": "China’s November Power Use Rises at Second Half’s Fastest Pace",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-november-power-use-rises-at-second-half-s-fastest-pace",
+        "source": "Bloomberg",
+        "published": "Sat, 19 Dec 2026 07:40:51 GMT"
+      },
+      {
         "title": "China Summons Harbin Leadership Over Sick-Pig Meat Scandal",
         "url": "https://www.bloomberg.com/news/articles/2026-12-19/china-summons-harbin-leadership-over-sick-pig-meat-scandal",
         "source": "Bloomberg",
@@ -236,30 +259,6 @@
         "url": "https://www.bloomberg.com/news/videos/2026-12-18/gopuff-ceo-on-partnership-with-influencer-ishowspeed-video",
         "source": "Bloomberg",
         "published": "Fri, 18 Dec 2026 22:50:14 GMT"
-      },
-      {
-        "title": "Closing Out 2026, Riding Out Volatility, ‘Cash-Maxxxing’",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-18/bloomberg-money-12-18-2026-video",
-        "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 22:37:50 GMT"
-      },
-      {
-        "title": "Goldman’s Top Analysts on Why They Expect Lower Inflation in 2027",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-18/goldman-s-top-analysts-on-why-they-expect-lower-inflation-in-2027",
-        "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 22:25:39 GMT"
-      },
-      {
-        "title": "Magnolia Bakery's Recipe for Success",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-18/magnolia-bakery-s-recipe-for-success-video",
-        "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 22:17:14 GMT"
-      },
-      {
-        "title": "Japan's Trillion Dollar Asset Manager: Masters in Business with Shawn Lytle",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-18/masters-in-business-with-shawn-lytle-video",
-        "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 22:01:08 GMT"
       }
     ]
   }
