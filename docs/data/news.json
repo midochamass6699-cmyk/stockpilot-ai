@@ -1,7 +1,7 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-19T01:44:59.715609+00:00",
+  "fetched_at": "2026-12-19T07:02:39.591991+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
     "bloomberg",
@@ -142,6 +142,42 @@
     ],
     "bloomberg": [
       {
+        "title": "China Summons Harbin Leadership Over Sick-Pig Meat Scandal",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-19/china-summons-harbin-leadership-over-sick-pig-meat-scandal",
+        "source": "Bloomberg",
+        "published": "Sat, 19 Dec 2026 06:20:39 GMT"
+      },
+      {
+        "title": "Guangdong Authorities Say Huafa Payment Plan Shows Commitment",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-19/guangdong-authorities-say-huafa-payment-plan-shows-commitment",
+        "source": "Bloomberg",
+        "published": "Sat, 19 Dec 2026 06:17:45 GMT"
+      },
+      {
+        "title": "First Brands’ Trustee Objects to Weil’s $165 Million Fees",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-19/first-brands-trustee-objects-to-weil-s-165-million-case-fees",
+        "source": "Bloomberg",
+        "published": "Sat, 19 Dec 2026 03:45:46 GMT"
+      },
+      {
+        "title": "VietJet to Take Delivery of 14 New Aircraft After Legal Dispute",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-19/vietjet-to-take-delivery-of-14-new-aircraft-after-legal-dispute",
+        "source": "Bloomberg",
+        "published": "Sat, 19 Dec 2026 02:11:55 GMT"
+      },
+      {
+        "title": "China Returns to Fiscal Austerity With Growth Goal in Reach",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-18/china-returns-to-fiscal-austerity-with-2026-growth-goal-in-reach",
+        "source": "Bloomberg",
+        "published": "Fri, 18 Dec 2026 10:39:25 GMT"
+      },
+      {
+        "title": "Blackstone Mortgage Trust Foreclosing on Debt of NYC’s Terminal Warehouse",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-19/blackstone-mortgage-trust-foreclosing-on-debt-of-nyc-s-terminal-warehouse",
+        "source": "Bloomberg",
+        "published": "Sat, 19 Dec 2026 01:42:53 GMT"
+      },
+      {
         "title": "Soldier Found Guilty of Wire Fraud in Maduro Betting Case",
         "url": "https://www.bloomberg.com/news/articles/2026-12-18/soldier-found-guilty-of-wire-fraud-in-maduro-betting-case",
         "source": "Bloomberg",
@@ -224,42 +260,6 @@
         "url": "https://www.bloomberg.com/news/videos/2026-12-18/masters-in-business-with-shawn-lytle-video",
         "source": "Bloomberg",
         "published": "Fri, 18 Dec 2026 22:01:08 GMT"
-      },
-      {
-        "title": "Anthropic Surges 13% to Record High as Wall Street Extends Three-Day Rally | Closing Bell",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-18/anthropic-surges-13-to-record-high-closing-bell-video",
-        "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 21:42:43 GMT"
-      },
-      {
-        "title": "US Stock Futures Dip as Micron Outlook Weighs on AI-Driven Rally",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
-        "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 13:04:10 GMT"
-      },
-      {
-        "title": "US Stocks Rally for Third Day on AI Ebullience: Markets Wrap",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
-        "source": "Bloomberg",
-        "published": "Thu, 17 Dec 2026 22:19:55 GMT"
-      },
-      {
-        "title": "Goldman’s Chief Economist on Navigating Volatility",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-18/goldman-s-chief-economist-on-navigating-volatility-video",
-        "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 21:29:36 GMT"
-      },
-      {
-        "title": "Wall Street Playbooks Unravel in Year of Reversals, Rotations",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-playbooks-unravel-in-year-of-reversals-rotations",
-        "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 21:23:53 GMT"
-      },
-      {
-        "title": "What It Takes to Mint Millionaire Entrepreneurs",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-18/what-it-takes-to-mint-millionaire-entrepreneurs-video",
-        "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 21:19:08 GMT"
       }
     ]
   }
