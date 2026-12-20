@@ -1,11 +1,10 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-19T23:34:37.969619+00:00",
+  "fetched_at": "2026-12-20T02:26:47.589563+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
-    "bloomberg",
-    "crypto"
+    "bloomberg"
   ],
   "sections": {
     "markets": [
@@ -135,6 +134,18 @@
     ],
     "bloomberg": [
       {
+        "title": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
+        "source": "Bloomberg",
+        "published": "Sun, 20 Dec 2026 01:00:00 GMT"
+      },
+      {
+        "title": "Japan Lays Groundwork for Revival of Its Tiny Options Market",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-20/japan-lays-groundwork-for-revival-of-its-tiny-options-market",
+        "source": "Bloomberg",
+        "published": "Sun, 20 Dec 2026 00:00:00 GMT"
+      },
+      {
         "title": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly",
         "url": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
         "source": "Bloomberg",
@@ -241,18 +252,6 @@
         "url": "https://www.bloomberg.com/news/articles/2026-12-19/zimbabwe-s-cbz-says-it-voluntarily-pulled-s-africa-bank-license",
         "source": "Bloomberg",
         "published": "Sat, 19 Dec 2026 09:53:24 GMT"
-      },
-      {
-        "title": "Burnham’s UK Plan Left Out a Key Postcode: The City of London",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-19/burnham-s-uk-plan-left-out-a-key-postcode-the-city-of-london",
-        "source": "Bloomberg",
-        "published": "Sat, 19 Dec 2026 08:00:00 GMT"
-      },
-      {
-        "title": "China’s November Power Use Rises at Second Half’s Fastest Pace",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-november-power-use-rises-at-second-half-s-fastest-pace",
-        "source": "Bloomberg",
-        "published": "Sat, 19 Dec 2026 07:40:51 GMT"
       }
     ]
   }
