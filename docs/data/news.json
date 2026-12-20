@@ -1,7 +1,7 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-20T19:02:45.222175+00:00",
+  "fetched_at": "2026-12-20T22:14:09.433079+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
     "bloomberg",
@@ -135,6 +135,24 @@
     ],
     "bloomberg": [
       {
+        "title": "Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-20/two-tankers-hit-off-iraq-as-attacks-on-mideast-ships-intensify",
+        "source": "Bloomberg",
+        "published": "Sun, 20 Dec 2026 20:36:26 GMT"
+      },
+      {
+        "title": "Israel Gives Hamas Three Months to Disarm or Face Action",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-20/israel-gives-hamas-three-months-to-disarm-or-face-action",
+        "source": "Bloomberg",
+        "published": "Sun, 20 Dec 2026 20:23:06 GMT"
+      },
+      {
+        "title": "Bond Traders Look to January Data With 2027 Fed Bets at Stake",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-20/bond-traders-look-to-january-data-with-2027-fed-bets-at-stake",
+        "source": "Bloomberg",
+        "published": "Sun, 20 Dec 2026 20:00:00 GMT"
+      },
+      {
         "title": "Bookmarked: News Stories On Our Reading List",
         "url": "https://www.bloomberg.com/news/videos/2026-12-20/bookmarked-news-stories-on-our-reading-list-video",
         "source": "Bloomberg",
@@ -235,24 +253,6 @@
         "url": "https://www.bloomberg.com/news/videos/2026-12-20/how-china-s-milk-tea-wars-sparked-an-export-boom",
         "source": "Bloomberg",
         "published": "Sun, 20 Dec 2026 13:03:43 GMT"
-      },
-      {
-        "title": "Trump Enters 2027 as a Lame Duck With His GOP Pushing Back",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-20/trump-enters-2027-as-lame-duck-with-his-gop-pushing-back-video",
-        "source": "Bloomberg",
-        "published": "Sun, 20 Dec 2026 12:54:51 GMT"
-      },
-      {
-        "title": "China Approves Arrests in Sick-Pig Meat Probe, Report Says",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-20/china-approves-arrests-in-sick-pig-meat-probe-report-says",
-        "source": "Bloomberg",
-        "published": "Sun, 20 Dec 2026 11:31:22 GMT"
-      },
-      {
-        "title": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
-        "source": "Bloomberg",
-        "published": "Sun, 20 Dec 2026 01:00:00 GMT"
       }
     ]
   }
