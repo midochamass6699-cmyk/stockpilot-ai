@@ -1,10 +1,11 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-20T14:53:52.070163+00:00",
+  "fetched_at": "2026-12-20T19:02:45.222175+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
-    "bloomberg"
+    "bloomberg",
+    "crypto"
   ],
   "sections": {
     "markets": [
@@ -111,28 +112,82 @@
     ],
     "crypto": [
       {
-        "title": "County - Sited $10 Billion Data Center Passes Major ERCOT Hurdle",
-        "url": "https://sanangelolive.com/news/business/2026-12-18/county-sited-10-billion-data-center-passes-major-ercot-hurdle",
-        "source": "sanangelolive.com",
-        "published": "20261219T010000Z",
+        "title": "A new Android phone is a gift for your parents and scammers ( until you turn on 4 scam settings )",
+        "url": "https://www.androidpolice.com/scam-proof-new-android-phone/",
+        "source": "androidpolice.com",
+        "published": "20261220T174500Z",
         "language": "English"
       },
       {
-        "title": "Soldier who bet on Maduro capture is found guilty of wire fraud – NBC10 Philadelphia",
-        "url": "https://www.nbcphiladelphia.com/news/national-international/soldier-polymarket-maduro-capture-verdict/4514890/",
-        "source": "nbcphiladelphia.com",
-        "published": "20261219T010000Z",
+        "title": "Top Tory Brands Nigel Farage A  Nasty Venal Little Man",
+        "url": "https://www.huffingtonpost.co.uk/entry/tory-nigel-farage-nasty-venal-little-man_uk_6b280336e4b0246dde092518",
+        "source": "huffingtonpost.co.uk",
+        "published": "20261220T174500Z",
         "language": "English"
       },
       {
-        "title": "Smiling , well spoken fake vicar in nappy tucked into full English in pub after murder",
-        "url": "https://www.liverpoolecho.co.uk/news/liverpool-news/smiling-well-spoken-fake-vicar-35066911",
-        "source": "liverpoolecho.co.uk",
-        "published": "20261219T010000Z",
+        "title": "Drum - Tidbit - Post Courier",
+        "url": "https://www.postcourier.com.pg/drum21-12-26/",
+        "source": "postcourier.com.pg",
+        "published": "20261220T174500Z",
         "language": "English"
       }
     ],
     "bloomberg": [
+      {
+        "title": "Bookmarked: News Stories On Our Reading List",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-20/bookmarked-news-stories-on-our-reading-list-video",
+        "source": "Bloomberg",
+        "published": "Sun, 20 Dec 2026 17:01:56 GMT"
+      },
+      {
+        "title": "JD Vance Criticized for Midterm Losses, Market Looking Ahead for 2027",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-20/bloomberg-this-weekend-12-20-2026-video",
+        "source": "Bloomberg",
+        "published": "Sun, 20 Dec 2026 17:00:29 GMT"
+      },
+      {
+        "title": "Treasury Needs Better Leadership, Lutnick ‘Needs to Go,’ says Rep. Ivey",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-20/lutnick-needs-to-go-says-rep-ivey-video",
+        "source": "Bloomberg",
+        "published": "Sun, 20 Dec 2026 16:41:45 GMT"
+      },
+      {
+        "title": "US Employers Rethink Spousal Health Benefits",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-20/us-employers-rethink-spousal-health-benefits-video",
+        "source": "Bloomberg",
+        "published": "Sun, 20 Dec 2026 16:20:42 GMT"
+      },
+      {
+        "title": "South East Water Mulls Funding Options Including New Investors",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-20/south-east-water-mulls-funding-options-including-new-investors",
+        "source": "Bloomberg",
+        "published": "Sun, 20 Dec 2026 16:05:59 GMT"
+      },
+      {
+        "title": "What It Takes to Rebuild Black Wall Street",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-20/what-it-takes-to-rebuild-black-wall-street-video",
+        "source": "Bloomberg",
+        "published": "Sun, 20 Dec 2026 16:02:45 GMT"
+      },
+      {
+        "title": "PIMCO Sees Strong Outlook for Bonds in 2027",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-20/pimco-sees-strong-outlook-for-bonds-in-2027-video",
+        "source": "Bloomberg",
+        "published": "Sun, 20 Dec 2026 15:48:04 GMT"
+      },
+      {
+        "title": "Jeeves of New York on the Hidden Cost of Luxury Fashion",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-20/jeeves-of-new-york-on-the-hidden-cost-of-luxury-fashion-video",
+        "source": "Bloomberg",
+        "published": "Sun, 20 Dec 2026 15:30:29 GMT"
+      },
+      {
+        "title": "What We Learned About AI in 2026",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-20/what-we-learned-about-ai-in-2026-video",
+        "source": "Bloomberg",
+        "published": "Sun, 20 Dec 2026 15:04:11 GMT"
+      },
       {
         "title": "US Senate Confirms New Wall Street Regulators, CFPB Director",
         "url": "https://www.bloomberg.com/news/articles/2026-12-20/us-senate-confirms-new-wall-street-regulators-cfpb-director",
@@ -198,60 +253,6 @@
         "url": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
         "source": "Bloomberg",
         "published": "Sun, 20 Dec 2026 01:00:00 GMT"
-      },
-      {
-        "title": "Japan Lays Groundwork for Revival of Its Tiny Options Market",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-20/japan-lays-groundwork-for-revival-of-its-tiny-options-market",
-        "source": "Bloomberg",
-        "published": "Sun, 20 Dec 2026 00:00:00 GMT"
-      },
-      {
-        "title": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
-        "source": "Bloomberg",
-        "published": "Sat, 19 Dec 2026 20:00:00 GMT"
-      },
-      {
-        "title": "Anglo Ordered to Shut Chile Mine for 10 Days After New Spill",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-19/anglo-faces-copper-mine-shutdown-after-fresh-spill-in-chile",
-        "source": "Bloomberg",
-        "published": "Sat, 19 Dec 2026 14:01:45 GMT"
-      },
-      {
-        "title": "Gensler Sees Office Demand Returning in 2027",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-19/gensler-sees-office-demand-returning-in-2027-video",
-        "source": "Bloomberg",
-        "published": "Sat, 19 Dec 2026 18:33:05 GMT"
-      },
-      {
-        "title": "Pointed! Bloomberg’s Weekly News Quiz For Risk-Takers",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-19/pointed-bloomberg-s-weekly-news-quiz-for-risk-takers-video",
-        "source": "Bloomberg",
-        "published": "Sat, 19 Dec 2026 18:06:37 GMT"
-      },
-      {
-        "title": "Sofar Sounds Looks to Expand Global Concert Footprint",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-19/sofar-sounds-looks-to-expand-global-concert-footprint-video",
-        "source": "Bloomberg",
-        "published": "Sat, 19 Dec 2026 17:41:45 GMT"
-      },
-      {
-        "title": "Trump’s Asia Policy, Luigi Mangione Sentenced, ‘Dunes-Day’ Arrives",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-19/bloomberg-this-weekend-12-19-2026-video",
-        "source": "Bloomberg",
-        "published": "Sat, 19 Dec 2026 17:20:22 GMT"
-      },
-      {
-        "title": "Esiri Brothers Bring Virginia Woolf to Nigeria",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-19/esiri-brothers-bring-virginia-woolf-to-nigeria-video",
-        "source": "Bloomberg",
-        "published": "Sat, 19 Dec 2026 17:13:35 GMT"
-      },
-      {
-        "title": "By The Way: Headlines You May Have Missed",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-19/by-the-way-headlines-you-may-have-missed",
-        "source": "Bloomberg",
-        "published": "Sat, 19 Dec 2026 16:58:10 GMT"
       }
     ]
   }
