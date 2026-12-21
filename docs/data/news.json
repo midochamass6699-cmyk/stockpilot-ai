@@ -1,10 +1,11 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-21T01:20:32.612157+00:00",
+  "fetched_at": "2026-12-21T07:37:20.306093+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
-    "bloomberg"
+    "bloomberg",
+    "crypto"
   ],
   "sections": {
     "markets": [
@@ -111,17 +112,17 @@
     ],
     "crypto": [
       {
-        "title": "A new Android phone is a gift for your parents and scammers ( until you turn on 4 scam settings )",
-        "url": "https://www.androidpolice.com/scam-proof-new-android-phone/",
-        "source": "androidpolice.com",
-        "published": "20261220T174500Z",
+        "title": "The AI productivity drag",
+        "url": "https://www.businesstimes.com.sg/opinion-features/ai-productivity-drag",
+        "source": "businesstimes.com.sg",
+        "published": "20261221T061500Z",
         "language": "English"
       },
       {
-        "title": "Top Tory Brands Nigel Farage A  Nasty Venal Little Man",
-        "url": "https://www.huffingtonpost.co.uk/entry/tory-nigel-farage-nasty-venal-little-man_uk_6b280336e4b0246dde092518",
-        "source": "huffingtonpost.co.uk",
-        "published": "20261220T174500Z",
+        "title": "Gold , silver prices today , 21 December : Check retail rates of 24K , 22K , 18K gold , 999 fine silver Chennai , Mumbai , Delhi",
+        "url": "https://www.livemint.com/money/gold-24k-22k-18k-999-fine-silver-prices-today-21-dec-retail-rate-city-chennai-mumbai-delhi-bangalore-coimbatore-kolkata-11797825411206.html",
+        "source": "livemint.com",
+        "published": "20261221T061500Z",
         "language": "English"
       },
       {
@@ -134,40 +135,94 @@
     ],
     "bloomberg": [
       {
-        "title": "Asian Stocks Track US Peers Higher, Oil Advances: Markets Wrap",
+        "title": "Hong Kong Forms Quantum Finance Expert Group to Tackle Risks",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/hkma-orders-banks-to-review-cybersecurity-defenses-says-report",
+        "source": "Bloomberg",
+        "published": "Mon, 21 Dec 2026 03:33:16 GMT"
+      },
+      {
+        "title": "Asian Stocks Advance After Wall Street Tech Rally: Markets Wrap",
         "url": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates",
         "source": "Bloomberg",
         "published": "Sun, 20 Dec 2026 22:04:44 GMT"
       },
       {
-        "title": "Vanguard Australia Names Smith to Lead Asia-Pacific Business",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-21/vanguard-australia-names-smith-to-lead-asia-pacific-business",
+        "title": "Africa’s Top Hoteliers Eye $200 Billion Tourism Opportunity",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/africa-s-top-hoteliers-eye-200-billion-tourism-opportunity",
         "source": "Bloomberg",
-        "published": "Mon, 21 Dec 2026 00:58:35 GMT"
+        "published": "Mon, 21 Dec 2026 07:14:49 GMT"
       },
       {
-        "title": "Australia Is Already in a ‘Mild Recession,’ AMP’s Mousina Says",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-21/australia-is-already-in-a-mild-recession-amp-s-mousina-says",
+        "title": "Two Tankers Hit Off Iraq, Houthi Strikes Target Saudi Energy Sites",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-21/horizons-middle-east-africa-12-21-2026-video",
         "source": "Bloomberg",
-        "published": "Mon, 21 Dec 2026 00:54:38 GMT"
+        "published": "Mon, 21 Dec 2026 07:12:07 GMT"
       },
       {
-        "title": "Brad Jacobs, CKX Said to Near $1.5 Billion Private Placement",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-21/brad-jacobs-ckx-said-to-near-1-5-billion-private-placement",
+        "title": "Altria, Japan Tobacco Sweeten Bid for Imperial to £38.50 a Share",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/altria-japan-tobacco-sweeten-bid-for-imperial-to-38-50-a-share",
         "source": "Bloomberg",
-        "published": "Mon, 21 Dec 2026 00:05:31 GMT"
+        "published": "Mon, 21 Dec 2026 07:11:27 GMT"
       },
       {
-        "title": "Slump in China Tech Triggers Record Options Trading in Hong Kong",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-21/slump-in-china-tech-triggers-record-options-trading-in-hong-kong",
+        "title": "Kering Takes €1.2 Billion Impairment on Its 30% Valentino Stake",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/kering-takes-1-2-billion-impairment-on-its-30-valentino-stake",
         "source": "Bloomberg",
-        "published": "Mon, 21 Dec 2026 00:00:00 GMT"
+        "published": "Mon, 21 Dec 2026 07:02:14 GMT"
       },
       {
-        "title": "Gold Steadies as Traders Track Higher Dollar Ahead of Key Data",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-20/gold-steadies-as-traders-track-higher-dollar-ahead-of-key-data",
+        "title": "FTSE 100 Live: UK Stocks Set to Dip and Miss Out on Broader Rally",
+        "url": "https://www.bloomberg.com/news/live-blog/2026-12-21/ftse-100-live-updates-pound-bonds-burnham-ai-stocks-oil-prices-what-s-moving-uk-markets-right-now-markets-today",
         "source": "Bloomberg",
-        "published": "Sun, 20 Dec 2026 23:44:11 GMT"
+        "published": "Mon, 21 Dec 2026 06:54:18 GMT"
+      },
+      {
+        "title": "From Pimco to BlackRock, the Top Emerging-Market Trades for 2027",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-20/from-pimco-to-blackrock-the-top-emerging-market-trades-for-2027",
+        "source": "Bloomberg",
+        "published": "Sun, 20 Dec 2026 13:30:00 GMT"
+      },
+      {
+        "title": "US Senate Passes AI Chip Controls Aimed at China",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-21/the-asia-trade-12-21-2026-video",
+        "source": "Bloomberg",
+        "published": "Mon, 21 Dec 2026 06:46:38 GMT"
+      },
+      {
+        "title": "Mahdi: No Significant Shift of Wealth Out of UAE",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-21/mahdi-no-significant-shift-of-wealth-out-of-uae-video",
+        "source": "Bloomberg",
+        "published": "Mon, 21 Dec 2026 06:40:02 GMT"
+      },
+      {
+        "title": "US, China Begin Trade Talks in New York",
+        "url": "https://www.bloomberg.com/news/videos/2026-09-21/the-asia-trade-9-21-2026-video",
+        "source": "Bloomberg",
+        "published": "Mon, 21 Sep 2026 04:25:15 GMT"
+      },
+      {
+        "title": "OYO Parent PRISM Sees Growth in India, Southeast Asia",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-21/oyo-parent-prism-sees-growth-in-india-southeast-asia-video",
+        "source": "Bloomberg",
+        "published": "Mon, 21 Dec 2026 06:11:30 GMT"
+      },
+      {
+        "title": "Black Box CEO Expects Stronger Fiscal 2028",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-21/black-box-ceo-expects-stronger-fiscal-2028-video",
+        "source": "Bloomberg",
+        "published": "Mon, 21 Dec 2026 06:10:55 GMT"
+      },
+      {
+        "title": "Malaysia’s Palm Oil Glut Squeezes Growers as Mills Cut Buying",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/malaysia-s-palm-oil-glut-squeezes-growers-as-mills-cut-buying",
+        "source": "Bloomberg",
+        "published": "Mon, 21 Dec 2026 06:00:20 GMT"
+      },
+      {
+        "title": "No. 1 Stock Market in 2026 Gets Surprise Lift From Euro Adoption",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/no-1-stock-market-in-2026-gets-surprise-lift-from-euro-adoption",
+        "source": "Bloomberg",
+        "published": "Mon, 21 Dec 2026 06:00:00 GMT"
       },
       {
         "title": "Latest Oil Market News and Analysis for Dec. 21",
@@ -176,82 +231,28 @@
         "published": "Sun, 20 Dec 2026 23:05:12 GMT"
       },
       {
-        "title": "Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-20/two-tankers-hit-off-iraq-as-attacks-on-mideast-ships-intensify",
+        "title": "Barisan to Quit Malaysia’s Government, Blaming PM Anwar",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/malaysia-s-barisan-nasional-pulls-support-for-anwar-government",
         "source": "Bloomberg",
-        "published": "Sun, 20 Dec 2026 20:36:26 GMT"
+        "published": "Mon, 21 Dec 2026 01:50:57 GMT"
       },
       {
-        "title": "Israel Gives Hamas Three Months to Disarm or Face Action",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-20/israel-gives-hamas-three-months-to-disarm-or-face-action",
+        "title": "Huafa Offshore Bonds Jump as Guangdong Authorities Calm Fears",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/huafa-offshore-bonds-jump-as-guangdong-authorities-calm-fears",
         "source": "Bloomberg",
-        "published": "Sun, 20 Dec 2026 20:23:06 GMT"
+        "published": "Mon, 21 Dec 2026 04:27:36 GMT"
       },
       {
-        "title": "Bond Traders Look to January Data With 2027 Fed Bets at Stake",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-20/bond-traders-look-to-january-data-with-2027-fed-bets-at-stake",
+        "title": "IMAX on \"Dunesday\" Opening in APAC",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-21/imax-on-dunesday-opening-in-apac-video",
         "source": "Bloomberg",
-        "published": "Sun, 20 Dec 2026 20:00:00 GMT"
+        "published": "Mon, 21 Dec 2026 04:11:02 GMT"
       },
       {
-        "title": "Bookmarked: News Stories On Our Reading List",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-20/bookmarked-news-stories-on-our-reading-list-video",
+        "title": "China Becomes Even More Dependent on US Ethane Due to Iran War",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/china-becomes-even-more-dependent-on-us-ethane-due-to-iran-war",
         "source": "Bloomberg",
-        "published": "Sun, 20 Dec 2026 17:01:56 GMT"
-      },
-      {
-        "title": "JD Vance Criticized for Midterm Losses, Market Looking Ahead for 2027",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-20/bloomberg-this-weekend-12-20-2026-video",
-        "source": "Bloomberg",
-        "published": "Sun, 20 Dec 2026 17:00:29 GMT"
-      },
-      {
-        "title": "Treasury Needs Better Leadership, Lutnick ‘Needs to Go,’ says Rep. Ivey",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-20/lutnick-needs-to-go-says-rep-ivey-video",
-        "source": "Bloomberg",
-        "published": "Sun, 20 Dec 2026 16:41:45 GMT"
-      },
-      {
-        "title": "US Employers Rethink Spousal Health Benefits",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-20/us-employers-rethink-spousal-health-benefits-video",
-        "source": "Bloomberg",
-        "published": "Sun, 20 Dec 2026 16:20:42 GMT"
-      },
-      {
-        "title": "South East Water Mulls Funding Options Including New Investors",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-20/south-east-water-mulls-funding-options-including-new-investors",
-        "source": "Bloomberg",
-        "published": "Sun, 20 Dec 2026 16:05:59 GMT"
-      },
-      {
-        "title": "What It Takes to Rebuild Black Wall Street",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-20/what-it-takes-to-rebuild-black-wall-street-video",
-        "source": "Bloomberg",
-        "published": "Sun, 20 Dec 2026 16:02:45 GMT"
-      },
-      {
-        "title": "PIMCO Sees Strong Outlook for Bonds in 2027",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-20/pimco-sees-strong-outlook-for-bonds-in-2027-video",
-        "source": "Bloomberg",
-        "published": "Sun, 20 Dec 2026 15:48:04 GMT"
-      },
-      {
-        "title": "Jeeves of New York on the Hidden Cost of Luxury Fashion",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-20/jeeves-of-new-york-on-the-hidden-cost-of-luxury-fashion-video",
-        "source": "Bloomberg",
-        "published": "Sun, 20 Dec 2026 15:30:29 GMT"
-      },
-      {
-        "title": "What We Learned About AI in 2026",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-20/what-we-learned-about-ai-in-2026-video",
-        "source": "Bloomberg",
-        "published": "Sun, 20 Dec 2026 15:04:11 GMT"
-      },
-      {
-        "title": "US Senate Confirms New Wall Street Regulators, CFPB Director",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-20/us-senate-confirms-new-wall-street-regulators-cfpb-director",
-        "source": "Bloomberg",
-        "published": "Sun, 20 Dec 2026 14:33:51 GMT"
+        "published": "Mon, 21 Dec 2026 03:58:53 GMT"
       }
     ]
   }
