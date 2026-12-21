@@ -1,11 +1,10 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-20T22:14:09.433079+00:00",
+  "fetched_at": "2026-12-21T01:20:32.612157+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
-    "bloomberg",
-    "crypto"
+    "bloomberg"
   ],
   "sections": {
     "markets": [
@@ -135,6 +134,48 @@
     ],
     "bloomberg": [
       {
+        "title": "Asian Stocks Track US Peers Higher, Oil Advances: Markets Wrap",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates",
+        "source": "Bloomberg",
+        "published": "Sun, 20 Dec 2026 22:04:44 GMT"
+      },
+      {
+        "title": "Vanguard Australia Names Smith to Lead Asia-Pacific Business",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/vanguard-australia-names-smith-to-lead-asia-pacific-business",
+        "source": "Bloomberg",
+        "published": "Mon, 21 Dec 2026 00:58:35 GMT"
+      },
+      {
+        "title": "Australia Is Already in a ‘Mild Recession,’ AMP’s Mousina Says",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/australia-is-already-in-a-mild-recession-amp-s-mousina-says",
+        "source": "Bloomberg",
+        "published": "Mon, 21 Dec 2026 00:54:38 GMT"
+      },
+      {
+        "title": "Brad Jacobs, CKX Said to Near $1.5 Billion Private Placement",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/brad-jacobs-ckx-said-to-near-1-5-billion-private-placement",
+        "source": "Bloomberg",
+        "published": "Mon, 21 Dec 2026 00:05:31 GMT"
+      },
+      {
+        "title": "Slump in China Tech Triggers Record Options Trading in Hong Kong",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/slump-in-china-tech-triggers-record-options-trading-in-hong-kong",
+        "source": "Bloomberg",
+        "published": "Mon, 21 Dec 2026 00:00:00 GMT"
+      },
+      {
+        "title": "Gold Steadies as Traders Track Higher Dollar Ahead of Key Data",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-20/gold-steadies-as-traders-track-higher-dollar-ahead-of-key-data",
+        "source": "Bloomberg",
+        "published": "Sun, 20 Dec 2026 23:44:11 GMT"
+      },
+      {
+        "title": "Latest Oil Market News and Analysis for Dec. 21",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-20/latest-oil-market-news-and-analysis-for-dec-21",
+        "source": "Bloomberg",
+        "published": "Sun, 20 Dec 2026 23:05:12 GMT"
+      },
+      {
         "title": "Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify",
         "url": "https://www.bloomberg.com/news/articles/2026-12-20/two-tankers-hit-off-iraq-as-attacks-on-mideast-ships-intensify",
         "source": "Bloomberg",
@@ -211,48 +252,6 @@
         "url": "https://www.bloomberg.com/news/articles/2026-12-20/us-senate-confirms-new-wall-street-regulators-cfpb-director",
         "source": "Bloomberg",
         "published": "Sun, 20 Dec 2026 14:33:51 GMT"
-      },
-      {
-        "title": "BTW: Headlines You May Have Missed",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-20/btw-headlines-you-may-have-missed-video",
-        "source": "Bloomberg",
-        "published": "Sun, 20 Dec 2026 14:10:22 GMT"
-      },
-      {
-        "title": "Chastened Stock Watchers Sees Rocky Path to Eventual Gains in 2027",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-20/chastened-stock-watchers-sees-rocky-path-to-eventual-gains-in-2027",
-        "source": "Bloomberg",
-        "published": "Sun, 20 Dec 2026 14:00:01 GMT"
-      },
-      {
-        "title": "Freshly-Ousted Netanyahu Vows to Fight On as Right-Wing Protest Rocks Tel Aviv",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-20/netanyahu-vows-to-fight-on-as-protest-rocks-tel-aviv-video",
-        "source": "Bloomberg",
-        "published": "Sun, 20 Dec 2026 13:41:47 GMT"
-      },
-      {
-        "title": "De Pimco a BlackRock: las mejores apuestas en los mercados emergentes para 2027",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-20/de-pimco-a-blackrock-las-mejores-apuestas-en-los-mercados-emergentes-para-2027-mxvvvfeu",
-        "source": "Bloomberg",
-        "published": "Sun, 20 Dec 2026 13:30:12 GMT"
-      },
-      {
-        "title": "From Pimco to BlackRock, the Top Emerging-Market Trades for 2027",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-20/from-pimco-to-blackrock-the-top-emerging-market-trades-for-2027",
-        "source": "Bloomberg",
-        "published": "Sun, 20 Dec 2026 13:30:00 GMT"
-      },
-      {
-        "title": "Miami’s Luxury Condo Boom Squeezes the Middle Class",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-20/miami-s-luxury-condo-boom-squeezes-the-middle-class-video",
-        "source": "Bloomberg",
-        "published": "Sun, 20 Dec 2026 13:10:00 GMT"
-      },
-      {
-        "title": "How China’s Milk Tea Wars Sparked an Export Boom",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-20/how-china-s-milk-tea-wars-sparked-an-export-boom",
-        "source": "Bloomberg",
-        "published": "Sun, 20 Dec 2026 13:03:43 GMT"
       }
     ]
   }
