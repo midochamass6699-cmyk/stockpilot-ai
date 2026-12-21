@@ -1,12 +1,11 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-21T17:15:42.693744+00:00",
+  "fetched_at": "2026-12-21T23:38:41.875422+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
     "bloomberg",
-    "penny",
-    "crypto"
+    "penny"
   ],
   "sections": {
     "markets": [
@@ -97,24 +96,10 @@
     ],
     "penny": [
       {
-        "title": "AGF Investments Announces Estimated December Cash Distributions for AGF Investments ETFs for 2026",
-        "url": "https://www.owensoundsuntimes.com/press-releases/globe-newswire/agf-investments-announces-estimated-december-cash-distributions-for-agf-investments-etfs-for-2026/",
-        "source": "owensoundsuntimes.com",
-        "published": "20261221T131500Z",
-        "language": "English"
-      },
-      {
         "title": "Stocks to buy in 2027 : HDFC Bank , Nestle India among Nirmal Bang top six bets for New Year ; sees up to 36 % upside",
         "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-buy-in-2027-hdfc-bank-nestle-india-among-nirmal-bang-s-top-six-bets-for-new-year-sees-up-to-36-upside-14108612.html",
         "source": "moneycontrol.com",
         "published": "20261221T131500Z",
-        "language": "English"
-      },
-      {
-        "title": "Rajiv Jain GQG faces test of conviction after $41 billion exodus",
-        "url": "https://www.business-standard.com/companies/news/rajiv-jain-s-gqg-faces-test-of-conviction-after-41-billion-exodus-126122100114_1.html",
-        "source": "business-standard.com",
-        "published": "20261221T061500Z",
         "language": "English"
       }
     ],
@@ -206,19 +191,67 @@
     ],
     "bloomberg": [
       {
-        "title": "Anthropic Plunges as Investors Sell Nasdaq 100 Inclusion Rally",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak",
+        "title": "Asian Tech Stocks May Decline as AI Rally Wavers: Markets Wrap",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
         "source": "Bloomberg",
-        "published": "Mon, 21 Dec 2026 15:30:52 GMT"
+        "published": "Mon, 21 Dec 2026 22:06:56 GMT"
       },
       {
-        "title": "How AI Could Transform America’s Infrastructure",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-21/how-ai-could-transform-america-s-infrastructure-video",
+        "title": "Latest Oil Market News and Analysis for Dec. 22",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/latest-oil-market-news-and-analysis-for-dec-22",
         "source": "Bloomberg",
-        "published": "Mon, 21 Dec 2026 16:45:42 GMT"
+        "published": "Mon, 21 Dec 2026 23:02:32 GMT"
       },
       {
-        "title": "S&P 500 Set for Longest Winning Run Since October: Markets Wrap",
+        "title": "Korea Turns to CEO Behind 1,800% Rally to Fix Its Stock Market",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/korea-turns-to-ceo-behind-1-800-rally-to-fix-its-stock-market",
+        "source": "Bloomberg",
+        "published": "Mon, 21 Dec 2026 23:00:00 GMT"
+      },
+      {
+        "title": "Chinese-Built Railway Offers Hope to Malaysia’s Poor East Coast",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/chinese-built-railway-offers-hope-to-malaysia-s-poor-east-coast",
+        "source": "Bloomberg",
+        "published": "Mon, 21 Dec 2026 23:00:00 GMT"
+      },
+      {
+        "title": "LNG Glut Fears Resurface With $300 Billion Investment Splurge",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/lng-glut-fears-resurface-with-300-billion-investment-splurge",
+        "source": "Bloomberg",
+        "published": "Mon, 21 Dec 2026 23:00:00 GMT"
+      },
+      {
+        "title": "Netflix Conquered Everything But What’s Next?",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-21/netflix-conquered-everything-but-what-s-next-video",
+        "source": "Bloomberg",
+        "published": "Mon, 21 Dec 2026 22:32:30 GMT"
+      },
+      {
+        "title": "Best of Bloomberg Women, Money & Power 2026",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-21/best-of-bloomberg-women-money-power-2026-video",
+        "source": "Bloomberg",
+        "published": "Mon, 21 Dec 2026 22:06:15 GMT"
+      },
+      {
+        "title": "SpaceX Starts Trump Account Gift That May Top $20 Billion",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/musk-spacex-begin-trump-account-gift-that-could-top-20-billion",
+        "source": "Bloomberg",
+        "published": "Mon, 21 Dec 2026 19:58:44 GMT"
+      },
+      {
+        "title": "S&P 500 Notches Best Four-Day Rally Since 2025 on Tech Gains",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/us-stock-futures-rise-as-megacap-tech-fuels-year-end-rally-hopes",
+        "source": "Bloomberg",
+        "published": "Mon, 21 Dec 2026 13:48:08 GMT"
+      },
+      {
+        "title": "Venezuela Moves to Repeal Law Targeting Government Critics",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/venezuela-moves-to-repeal-law-targeting-government-critics",
+        "source": "Bloomberg",
+        "published": "Mon, 21 Dec 2026 21:30:27 GMT"
+      },
+      {
+        "title": "S&P 500 Posts Best Four-Day Rally Since April 2025: Markets Wrap",
         "url": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates",
         "source": "Bloomberg",
         "published": "Sun, 20 Dec 2026 22:04:44 GMT"
@@ -230,34 +263,40 @@
         "published": "Mon, 21 Dec 2026 13:13:58 GMT"
       },
       {
-        "title": "S&P 500 Rises for Fourth Day as Tech Fuels Year-End Rally Hopes",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-21/us-stock-futures-rise-as-megacap-tech-fuels-year-end-rally-hopes",
+        "title": "After 46% Loss in 2026, Brazil Hedge Fund Vista Turns to XP Pact",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/after-46-loss-in-2026-brazil-hedge-fund-vista-turns-to-xp-pact",
         "source": "Bloomberg",
-        "published": "Mon, 21 Dec 2026 13:48:08 GMT"
+        "published": "Mon, 21 Dec 2026 21:07:27 GMT"
       },
       {
-        "title": "Latest Oil Market News and Analysis for Dec. 21",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-20/latest-oil-market-news-and-analysis-for-dec-21",
+        "title": "Anthropic Sinks as Investors Sell Nasdaq 100 Inclusion Rally",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak",
         "source": "Bloomberg",
-        "published": "Sun, 20 Dec 2026 23:05:12 GMT"
+        "published": "Mon, 21 Dec 2026 15:30:52 GMT"
       },
       {
-        "title": "Key Malaysia Ruling Alliance Partner to Exit in Blow for Anwar",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-21/malaysia-s-barisan-nasional-pulls-support-for-anwar-government",
+        "title": "RBNZ’s Breman Says Weak Kiwi Dollar Problematic in Inflation Fight",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/rbnz-s-breman-says-weak-kiwi-dollar-problematic-in-inflation-fight",
         "source": "Bloomberg",
-        "published": "Mon, 21 Dec 2026 01:50:57 GMT"
+        "published": "Mon, 21 Dec 2026 20:50:07 GMT"
       },
       {
-        "title": "DJ Cedric Gervais on Opening Guest House Aspen",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-21/dj-cedric-gervais-on-opening-guest-house-aspen-video",
+        "title": "Odd Lots: Why the T-34 Tank Is So Important in World History",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-21/odd-lots-why-t-34-tank-is-so-important-in-world-history-video",
         "source": "Bloomberg",
-        "published": "Mon, 21 Dec 2026 15:26:35 GMT"
+        "published": "Mon, 21 Dec 2026 20:49:50 GMT"
       },
       {
-        "title": "US Presses Belgium to Approve Lockheed Martin F-35 Purchase",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-21/us-presses-belgium-to-approve-lockheed-martin-f-35-jet-purchase",
+        "title": "TC Energy Plans C$5.8 Billion Spending for Canada Gas Lines",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/tc-energy-plans-c-5-8-billion-spending-for-canada-gas-lines",
         "source": "Bloomberg",
-        "published": "Mon, 21 Dec 2026 11:37:02 GMT"
+        "published": "Mon, 21 Dec 2026 20:29:38 GMT"
+      },
+      {
+        "title": "Historian Adam Tooze: Are We on the Brink of Another World War?",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-21/historian-adam-tooze-are-we-on-the-brink-of-another-world-war",
+        "source": "Bloomberg",
+        "published": "Mon, 21 Dec 2026 20:28:45 GMT"
       },
       {
         "title": "Gold Slips as Energy Prices Lift Yields Before US Inflation Data",
@@ -266,64 +305,10 @@
         "published": "Sun, 20 Dec 2026 23:44:11 GMT"
       },
       {
-        "title": "The Path for Markets Is Higher in 2027, Says RBC's Calvasina",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-21/the-path-for-markets-is-higher-says-rbc-s-calvasina-video",
+        "title": "Latest Oil Market News and Analysis for Dec. 21",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-20/latest-oil-market-news-and-analysis-for-dec-21",
         "source": "Bloomberg",
-        "published": "Mon, 21 Dec 2026 14:48:17 GMT"
-      },
-      {
-        "title": "Lutnick-Backed Rare Earth Firm Warns of Default Risk on US Deal",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-21/lutnick-backed-rare-earth-firm-warns-of-default-risk-on-us-deal",
-        "source": "Bloomberg",
-        "published": "Mon, 21 Dec 2026 14:39:22 GMT"
-      },
-      {
-        "title": "Cars.com Climbs, Alphabet Gains on New Model | Stock Movers",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-21/stock-movers-cars-vst-goog-video",
-        "source": "Bloomberg",
-        "published": "Mon, 21 Dec 2026 14:29:09 GMT"
-      },
-      {
-        "title": "GQG Partners Sells $725 Million Adani Flagship Shares",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-21/gqg-said-to-offload-1-billion-of-adani-flagship-shares",
-        "source": "Bloomberg",
-        "published": "Mon, 21 Dec 2026 07:47:47 GMT"
-      },
-      {
-        "title": "Jamestown Eyes Tourism Growth After $550 Million Times Square Revamp",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-21/jamestown-bet-on-year-round-tourism-at-home-of-ball-drop-video",
-        "source": "Bloomberg",
-        "published": "Mon, 21 Dec 2026 14:03:40 GMT"
-      },
-      {
-        "title": "Big Pharma Deals to Keep Biotech IPO Activity Soaring in 2027",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-21/big-pharma-deals-to-keep-biotech-ipo-activity-soaring-in-2027",
-        "source": "Bloomberg",
-        "published": "Mon, 21 Dec 2026 13:30:00 GMT"
-      },
-      {
-        "title": "AI’s $1 Trillion Debt Binge Will Force Rates to Rise Ever-Higher",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-21/ai-s-1-trillion-debt-binge-will-force-rates-to-rise-ever-higher",
-        "source": "Bloomberg",
-        "published": "Mon, 21 Dec 2026 13:15:00 GMT"
-      },
-      {
-        "title": "Eni’s Next LNG Ship in Mozambique to Share World-Biggest Title",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-21/eni-s-next-lng-ship-in-mozambique-to-share-world-biggest-title",
-        "source": "Bloomberg",
-        "published": "Mon, 21 Dec 2026 13:14:33 GMT"
-      },
-      {
-        "title": "Applebee’s Owner Dine Brands Faces New Activist Call for Sale",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-21/applebee-s-owner-dine-brands-faces-new-activist-call-for-sale",
-        "source": "Bloomberg",
-        "published": "Mon, 21 Dec 2026 13:00:19 GMT"
-      },
-      {
-        "title": "No. 1 Stock Market in 2026 Gets Surprise Euro-Adoption Lift",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-21/no-1-stock-market-in-2026-gets-surprise-lift-from-euro-adoption",
-        "source": "Bloomberg",
-        "published": "Mon, 21 Dec 2026 06:00:00 GMT"
+        "published": "Sun, 20 Dec 2026 23:05:12 GMT"
       }
     ]
   }
