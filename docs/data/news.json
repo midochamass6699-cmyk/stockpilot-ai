@@ -1,11 +1,11 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-21T23:38:41.875422+00:00",
+  "fetched_at": "2026-12-22T04:17:34.719499+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
     "bloomberg",
-    "penny"
+    "crypto"
   ],
   "sections": {
     "markets": [
@@ -105,102 +105,132 @@
     ],
     "crypto": [
       {
-        "title": "US Senate Confirms Four SEC , CFTC Commissioners",
-        "url": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations",
+        "title": "Bank Cyberattacks Double in 2026 as ECB Flags AI , Crypto Risks",
+        "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks",
         "source": "cointelegraph.com",
-        "published": "20261221T131500Z",
+        "published": "20261222T040000Z",
         "language": "English"
       },
       {
-        "title": "Bitcoin Slips Below $46K After $902M in Weekly ETF Outflows",
-        "url": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows",
+        "title": "Fidelity Investments Canada ULC Announces Estimated December 2026 Cash Distributions for Fidelity ETFs and ETF Series of Fidelity Mutual Funds",
+        "url": "https://www.elliotlakestandard.ca/press-releases/pr-newswire/fidelity-investments-canada-ulc-announces-estimated-december-2026-cash-distributions-for-fidelity-etfs-and-etf-series-of-fidelity-mutual-funds/",
+        "source": "elliotlakestandard.ca",
+        "published": "20261222T040000Z",
+        "language": "English"
+      },
+      {
+        "title": "Fidelity Investments Canada ULC Announces Estimated 2026 Annual Reinvested Capital Gains Distributions for Fidelity ETFs and ETF Series of Fidelity Mutual Funds",
+        "url": "https://www.elliotlakestandard.ca/press-releases/pr-newswire/fidelity-investments-canada-ulc-announces-estimated-2026-annual-reinvested-capital-gains-distributions-for-fidelity-etfs-and-etf-series-of-fidelity-mutual-funds-2/",
+        "source": "elliotlakestandard.ca",
+        "published": "20261222T040000Z",
+        "language": "English"
+      },
+      {
+        "title": "Poland detains four suspected of Russia - linked arson plots",
+        "url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots",
+        "source": "aljazeera.com",
+        "published": "20261222T040000Z",
+        "language": "English"
+      },
+      {
+        "title": "Bitcoin Wallet Casa Warns Phishing Attacks After Customer Data Leak",
+        "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach",
         "source": "cointelegraph.com",
-        "published": "20261221T131500Z",
+        "published": "20261222T040000Z",
         "language": "English"
       },
       {
-        "title": "Hong Kong Tells Crypto Brokers to Halt Withdrawals Without Safeguards",
-        "url": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards",
-        "source": "cointelegraph.com",
-        "published": "20261221T131500Z",
+        "title": "Men mental load : The viral video that missed the mark .",
+        "url": "https://www.mamamia.com.au/viral-mens-mental-load/",
+        "source": "mamamia.com.au",
+        "published": "20261222T040000Z",
         "language": "English"
       },
       {
-        "title": "Meet Dorothy , Karen and Travis : The AI agents we sent to catch scammers",
-        "url": "http://www.reflector.com/news/national/meet-dorothy-karen-and-travis-the-ai-agents-we-sent-to-catch-scammers/article_3a2681b5-256e-58df-a483-dfd0a6ab6e27.html",
-        "source": "reflector.com",
-        "published": "20261221T131500Z",
+        "title": "Hyperliquid Report Puts Bitcoin Long at 993 . 627 BTC , Worth $44 . 72 Million",
+        "url": "https://econotimes.com/Hyperliquid-Report-Puts-Bitcoin-Long-at-993-627-BTC-Worth-44-72-Million-1788629",
+        "source": "econotimes.com",
+        "published": "20261222T011500Z",
         "language": "English"
       },
       {
-        "title": "How OKX Shield stopped a live stablecoin account hijack",
-        "url": "https://cointelegraph.com/commissioned/inside-an-endpoint-hijack-how-okx-shield-kept-stolen-fundsfrom-leaving-the-exchange",
-        "source": "cointelegraph.com",
-        "published": "20261221T131500Z",
+        "title": "Lummis says farewell to the U . S . Senate | Wyoming Public Media",
+        "url": "https://www.wyomingpublicmedia.org/politics-government/2026-12-21/lummis-says-farewell-to-the-u-s-senate",
+        "source": "wyomingpublicmedia.org",
+        "published": "20261222T011500Z",
         "language": "English"
       },
       {
-        "title": "Bitget Secures MiCA License in Austria to Expand Across Europe",
-        "url": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion",
-        "source": "cointelegraph.com",
-        "published": "20261221T131500Z",
-        "language": "English"
-      },
-      {
-        "title": "UAE Business : Bitget secures full VASP to build an innovation hub for Mena",
-        "url": "https://www.gdnonline.com:443/Details/1416447/Bitget-secures-full-VASP-to-build-an-innovation-hub-for-Mena",
-        "source": "gdnonline.com",
-        "published": "20261221T061500Z",
-        "language": "English"
-      },
-      {
-        "title": "The AI productivity drag",
-        "url": "https://www.businesstimes.com.sg/opinion-features/ai-productivity-drag",
+        "title": "Asian tech stocks may decline as AI rally wavers",
+        "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/asian-tech-stocks-may-decline-ai-rally-wavers",
         "source": "businesstimes.com.sg",
-        "published": "20261221T061500Z",
+        "published": "20261222T011500Z",
         "language": "English"
       },
       {
-        "title": "Gold , silver prices today , 21 December : Check retail rates of 24K , 22K , 18K gold , 999 fine silver Chennai , Mumbai , Delhi",
-        "url": "https://www.livemint.com/money/gold-24k-22k-18k-999-fine-silver-prices-today-21-dec-retail-rate-city-chennai-mumbai-delhi-bangalore-coimbatore-kolkata-11797825411206.html",
-        "source": "livemint.com",
-        "published": "20261221T061500Z",
+        "title": "Mizuho Trims Fourth - Quarter Outlooks for Robinhood , Coinbase and Circle",
+        "url": "https://econotimes.com/Mizuho-Trims-Fourth-Quarter-Outlooks-for-Robinhood-Coinbase-and-Circle-1788631",
+        "source": "econotimes.com",
+        "published": "20261222T011500Z",
         "language": "English"
       },
       {
-        "title": "A new Android phone is a gift for your parents and scammers ( until you turn on 4 scam settings )",
-        "url": "https://www.androidpolice.com/scam-proof-new-android-phone/",
-        "source": "androidpolice.com",
-        "published": "20261220T174500Z",
+        "title": "Crypto tycoon Nate Allman death sparks family feud over $1 . 1B fortune",
+        "url": "https://nypost.com/2026/12/21/business/crypto-tycoon-nate-allmans-death-sparks-family-feud-over-1-1b-fortune/",
+        "source": "nypost.com",
+        "published": "20261222T011500Z",
         "language": "English"
       },
       {
-        "title": "Top Tory Brands Nigel Farage A  Nasty Venal Little Man",
-        "url": "https://www.huffingtonpost.co.uk/entry/tory-nigel-farage-nasty-venal-little-man_uk_6b280336e4b0246dde092518",
-        "source": "huffingtonpost.co.uk",
-        "published": "20261220T174500Z",
-        "language": "English"
-      },
-      {
-        "title": "Drum - Tidbit - Post Courier",
-        "url": "https://www.postcourier.com.pg/drum21-12-26/",
-        "source": "postcourier.com.pg",
-        "published": "20261220T174500Z",
+        "title": "Will Bitcoin and XRP Holders Have to Move Their Coins for Quantum Security ?",
+        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/21/will-bitcoin-and-xrp-holders-have-to-move-their-coins-for-quantum-security/",
+        "source": "247wallst.com",
+        "published": "20261222T011500Z",
         "language": "English"
       }
     ],
     "bloomberg": [
       {
-        "title": "Asian Tech Stocks May Decline as AI Rally Wavers: Markets Wrap",
+        "title": "Latest Oil Market News and Analysis for Dec. 22",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/latest-oil-market-news-and-analysis-for-dec-22",
+        "source": "Bloomberg",
+        "published": "Mon, 21 Dec 2026 23:02:32 GMT"
+      },
+      {
+        "title": "Copper Steadies Above $12,000 as Supply Concerns Offer Support",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/copper-steadies-above-12-000-as-supply-concerns-offer-support",
+        "source": "Bloomberg",
+        "published": "Tue, 22 Dec 2026 03:43:20 GMT"
+      },
+      {
+        "title": "Asian Chip Stocks Fall as Investors Rotate Out: Markets Wrap",
         "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
         "source": "Bloomberg",
         "published": "Mon, 21 Dec 2026 22:06:56 GMT"
       },
       {
-        "title": "Latest Oil Market News and Analysis for Dec. 22",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-21/latest-oil-market-news-and-analysis-for-dec-22",
+        "title": "India Banking Cash Crunch Deepens as Government Spending Slows",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-22/india-banking-cash-crunch-deepens-as-government-spending-slows",
         "source": "Bloomberg",
-        "published": "Mon, 21 Dec 2026 23:02:32 GMT"
+        "published": "Tue, 22 Dec 2026 02:30:53 GMT"
+      },
+      {
+        "title": "India Finds Trade Allies in West to Counter China’s Dominance",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/india-finds-trade-allies-in-west-to-counter-china-s-dominance",
+        "source": "Bloomberg",
+        "published": "Tue, 22 Dec 2026 02:30:00 GMT"
+      },
+      {
+        "title": "Akasa Air Eyes New Jet Order Within Two Years, India IPO by 2030",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/akasa-air-eyes-new-jet-order-within-two-years-india-ipo-by-2030",
+        "source": "Bloomberg",
+        "published": "Tue, 22 Dec 2026 01:00:00 GMT"
+      },
+      {
+        "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
+        "source": "Bloomberg",
+        "published": "Mon, 21 Dec 2026 23:45:50 GMT"
       },
       {
         "title": "Korea Turns to CEO Behind 1,800% Rally to Fix Its Stock Market",
@@ -245,12 +275,6 @@
         "published": "Mon, 21 Dec 2026 13:48:08 GMT"
       },
       {
-        "title": "Venezuela Moves to Repeal Law Targeting Government Critics",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-21/venezuela-moves-to-repeal-law-targeting-government-critics",
-        "source": "Bloomberg",
-        "published": "Mon, 21 Dec 2026 21:30:27 GMT"
-      },
-      {
         "title": "S&P 500 Posts Best Four-Day Rally Since April 2025: Markets Wrap",
         "url": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates",
         "source": "Bloomberg",
@@ -285,30 +309,6 @@
         "url": "https://www.bloomberg.com/news/videos/2026-12-21/odd-lots-why-t-34-tank-is-so-important-in-world-history-video",
         "source": "Bloomberg",
         "published": "Mon, 21 Dec 2026 20:49:50 GMT"
-      },
-      {
-        "title": "TC Energy Plans C$5.8 Billion Spending for Canada Gas Lines",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-21/tc-energy-plans-c-5-8-billion-spending-for-canada-gas-lines",
-        "source": "Bloomberg",
-        "published": "Mon, 21 Dec 2026 20:29:38 GMT"
-      },
-      {
-        "title": "Historian Adam Tooze: Are We on the Brink of Another World War?",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-21/historian-adam-tooze-are-we-on-the-brink-of-another-world-war",
-        "source": "Bloomberg",
-        "published": "Mon, 21 Dec 2026 20:28:45 GMT"
-      },
-      {
-        "title": "Gold Slips as Energy Prices Lift Yields Before US Inflation Data",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-20/gold-steadies-as-traders-track-higher-dollar-ahead-of-key-data",
-        "source": "Bloomberg",
-        "published": "Sun, 20 Dec 2026 23:44:11 GMT"
-      },
-      {
-        "title": "Latest Oil Market News and Analysis for Dec. 21",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-20/latest-oil-market-news-and-analysis-for-dec-21",
-        "source": "Bloomberg",
-        "published": "Sun, 20 Dec 2026 23:05:12 GMT"
       }
     ]
   }
