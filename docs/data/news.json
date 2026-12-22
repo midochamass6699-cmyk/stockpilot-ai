@@ -1,7 +1,7 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-22T18:19:06.169469+00:00",
+  "fetched_at": "2026-12-22T23:27:31.280231+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
     "bloomberg",
@@ -97,6 +97,20 @@
     ],
     "penny": [
       {
+        "title": "10 Next Generation Stocks to Buy According to Hedge Funds",
+        "url": "https://www.insidermonkey.com/news/10-next-generation-stocks-to-buy-according-to-hedge-funds-1880270/",
+        "source": "insidermonkey.com",
+        "published": "20261222T181500Z",
+        "language": "English"
+      },
+      {
+        "title": "5 large - cap mutual funds that delivered the best long - term returns : How consistently did they beat the market ?",
+        "url": "https://www.moneycontrol.com/news/business/personal-finance/5-large-cap-mutual-funds-that-delivered-the-best-long-term-returns-how-consistently-did-they-beat-the-market-14108597.html",
+        "source": "moneycontrol.com",
+        "published": "20261222T040000Z",
+        "language": "English"
+      },
+      {
         "title": "Fidelity Investments Canada ULC Announces Estimated December 2026 Cash Distributions for Fidelity ETFs and ETF Series of Fidelity Mutual Funds",
         "url": "https://www.elliotlakestandard.ca/press-releases/pr-newswire/fidelity-investments-canada-ulc-announces-estimated-december-2026-cash-distributions-for-fidelity-etfs-and-etf-series-of-fidelity-mutual-funds/",
         "source": "elliotlakestandard.ca",
@@ -111,13 +125,6 @@
         "language": "English"
       },
       {
-        "title": "5 large - cap mutual funds that delivered the best long - term returns : How consistently did they beat the market ?",
-        "url": "https://www.moneycontrol.com/news/business/personal-finance/5-large-cap-mutual-funds-that-delivered-the-best-long-term-returns-how-consistently-did-they-beat-the-market-14108597.html",
-        "source": "moneycontrol.com",
-        "published": "20261222T040000Z",
-        "language": "English"
-      },
-      {
         "title": "BMO Announces Cash Distributions for Certain BMO ETFs and ETF Series of BMO Mutual Funds",
         "url": "https://www.thesudburystar.com/press-releases/pr-newswire/bmo-announces-cash-distributions-for-certain-bmo-etfs-and-etf-series-of-bmo-mutual-funds/",
         "source": "thesudburystar.com",
@@ -126,6 +133,41 @@
       }
     ],
     "crypto": [
+      {
+        "title": "If Your Dog Bites , You Pay . Why Should AI Billionaires Unleash Their Monsters for Free ?",
+        "url": "https://www.dailykos.com/stories/2026/12/22/800145416/community/if-your-dog-bites-you-pay-why-should-ai-billionaires-unleash-their-monsters-for-free/",
+        "source": "dailykos.com",
+        "published": "20261222T181500Z",
+        "language": "English"
+      },
+      {
+        "title": "Milan Meme Surges Over 300 % In 24 Hours As Ghanaian - Led Community Gains Momentum – Ghanamma . com",
+        "url": "https://www.ghanamma.com/2026/12/22/milan-meme-surges-over-300-in-24-hours-as-ghanaian-led-community-gains-momentum-4/",
+        "source": "ghanamma.com",
+        "published": "20261222T181500Z",
+        "language": "English"
+      },
+      {
+        "title": "European stocks close higher as AI and chip stocks move lower in the US",
+        "url": "https://investinglive.com/stocks/european-stocks-close-higher-as-ai-and-chip-stocks-move-lower-in-the-us/",
+        "source": "investinglive.com",
+        "published": "20261222T181500Z",
+        "language": "English"
+      },
+      {
+        "title": "The Crypto Tax Mistake to Avoid Before Year - End | Opinion",
+        "url": "https://www.newsweek.com/crypto-investors-tax-mistakes-year-end-checklist-12850789",
+        "source": "newsweek.com",
+        "published": "20261222T181500Z",
+        "language": "English"
+      },
+      {
+        "title": "Coinbase Global vs . Morningstar : Which Company Is Seeing the Better Revenue Trend ?",
+        "url": "https://www.fool.com/coverage/charts/2026/12/22/coinbase-global-vs-morningstar-which-company-is-seeing-the-better-revenue-trend/?source=iedfolrf0000001",
+        "source": "fool.com",
+        "published": "20261222T181500Z",
+        "language": "English"
+      },
       {
         "title": "Mexican Peso Firms Back Below 20 per Dollar",
         "url": "https://www.riotimesonline.com/mexican-peso-firms-below-20-per-dollar-banxico-fix-december-2026/",
@@ -148,6 +190,13 @@
         "language": "English"
       },
       {
+        "title": "Men mental load : The viral video that missed the mark .",
+        "url": "https://www.mamamia.com.au/viral-mens-mental-load/",
+        "source": "mamamia.com.au",
+        "published": "20261222T040000Z",
+        "language": "English"
+      },
+      {
         "title": "Bank Cyberattacks Double in 2026 as ECB Flags AI , Crypto Risks",
         "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks",
         "source": "cointelegraph.com",
@@ -167,98 +216,50 @@
         "source": "elliotlakestandard.ca",
         "published": "20261222T040000Z",
         "language": "English"
-      },
-      {
-        "title": "Galaxy Digital Ordered to Pay BitGo $100M Over Failed Merger",
-        "url": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger",
-        "source": "cointelegraph.com",
-        "published": "20261222T040000Z",
-        "language": "English"
-      },
-      {
-        "title": "Poland detains four suspected of Russia - linked arson plots",
-        "url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots",
-        "source": "aljazeera.com",
-        "published": "20261222T040000Z",
-        "language": "English"
-      },
-      {
-        "title": "Bitcoin Wallet Casa Warns Phishing Attacks After Customer Data Leak",
-        "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach",
-        "source": "cointelegraph.com",
-        "published": "20261222T040000Z",
-        "language": "English"
-      },
-      {
-        "title": "Men mental load : The viral video that missed the mark .",
-        "url": "https://www.mamamia.com.au/viral-mens-mental-load/",
-        "source": "mamamia.com.au",
-        "published": "20261222T040000Z",
-        "language": "English"
-      },
-      {
-        "title": "Dalpha Raises $35M to Build Human Behaviour AI Models",
-        "url": "https://ventureburn.com/dalpha-raises-35m-series-a-social-world-models/",
-        "source": "ventureburn.com",
-        "published": "20261222T011500Z",
-        "language": "English"
-      },
-      {
-        "title": "Hyperliquid Report Puts Bitcoin Long at 993 . 627 BTC , Worth $44 . 72 Million",
-        "url": "https://econotimes.com/Hyperliquid-Report-Puts-Bitcoin-Long-at-993-627-BTC-Worth-44-72-Million-1788629",
-        "source": "econotimes.com",
-        "published": "20261222T011500Z",
-        "language": "English"
       }
     ],
     "bloomberg": [
       {
-        "title": "Rip Van CEO Todd Tillemans Bets on Low-Sugar, High-Fiber Sweets",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-22/rip-van-ceo-todd-tillemans-bets-on-low-sugar-sweets-video",
+        "title": "Asian Stocks Set to Fall as US Chip Curbs Weigh: Markets Wrap",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
         "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 18:11:01 GMT"
+        "published": "Tue, 22 Dec 2026 22:05:38 GMT"
       },
       {
-        "title": "Nvidia’s Credit Rating Cut by S&P on Senior Management ‘Failure’",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-22/nvidia-s-credit-rating-cut-by-s-p-on-senior-management-failure",
+        "title": "Latest Oil Market News and Analysis for Dec. 23",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23",
         "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 17:29:40 GMT"
+        "published": "Tue, 22 Dec 2026 23:02:40 GMT"
       },
       {
-        "title": "Nasdaq 100 Set to Snap Four-Day Run as AI Chip Rules Jolt Stocks",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules",
+        "title": "KB Home Sees Rocky Start to 2027 as Borrowing Costs Stay High",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/kb-home-sees-rocky-start-to-2027-as-borrowing-costs-stay-high",
         "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 09:39:35 GMT"
+        "published": "Tue, 22 Dec 2026 22:39:05 GMT"
       },
       {
-        "title": "Latest Oil Market News and Analysis for Dec. 22",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-21/latest-oil-market-news-and-analysis-for-dec-22",
+        "title": "Stephen Yalof Says Shoppers Remain “Relentless” Despite Headwinds",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-22/yalof-says-shoppers-are-relentless-despite-headwinds-video",
         "source": "Bloomberg",
-        "published": "Mon, 21 Dec 2026 23:02:32 GMT"
+        "published": "Tue, 22 Dec 2026 22:38:32 GMT"
       },
       {
-        "title": "Mexico to Monitor Viva, Volaris on Americas’ Lowest-Fare Rule",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-22/mexico-to-monitor-viva-volaris-on-americas-lowest-fare-rule",
+        "title": "Inside NATO, Palantir Faces Rivals and Mistrust Over AI-Assisted Targeting",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-22/inside-nato-palantir-faces-rivals-and-mistrust-over-ai-assisted-targeting",
         "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 18:01:00 GMT"
+        "published": "Tue, 22 Dec 2026 22:34:42 GMT"
       },
       {
-        "title": "It’s Hard to See Where Congress Is Going With AI Policy",
-        "url": "https://www.bloomberg.com/news/newsletters/2026-12-22/it-s-hard-to-see-where-congress-is-going-with-ai-policy",
+        "title": "Rob Meyerson Calls SpaceX’s Starship Double Catch Transformational for Reusable Spaceflight",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-22/meyerson-spacex-double-catch-transforms-spaceflight-video",
         "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 17:59:24 GMT"
+        "published": "Tue, 22 Dec 2026 22:32:44 GMT"
       },
       {
-        "title": "Stocks Hit by US Chip Curbs and Nvidia’s Downgrade: Markets Wrap",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
+        "title": "SpaceX Lands Starship, Completes First-Ever Double Catch",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-22/spacex-lands-starship-completes-first-ever-double-catch-video",
         "source": "Bloomberg",
-        "published": "Mon, 21 Dec 2026 22:06:56 GMT"
-      },
-      {
-        "title": "Goldman Traders See Pension Funds, CTAs Supporting S&P Rebound",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-22/goldman-traders-see-pension-funds-ctas-supporting-s-p-rebound",
-        "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 17:23:53 GMT"
+        "published": "Tue, 22 Dec 2026 20:06:41 GMT"
       },
       {
         "title": "Gold Drop Extends as Traders Weigh Energy-Driven Inflation Risks",
@@ -267,70 +268,76 @@
         "published": "Mon, 21 Dec 2026 23:45:50 GMT"
       },
       {
-        "title": "Trans-Caledon Says Creditors Appoint Nedbank to Advise on Switch",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-22/trans-caledon-says-creditors-appoint-nedbank-to-advise-on-switch",
+        "title": "What China Is Doing to Save Its Stock Market",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-22/china-s-market-rescue-squad-video",
         "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 16:49:20 GMT"
+        "published": "Tue, 22 Dec 2026 22:00:59 GMT"
       },
       {
-        "title": "Kast Scores Another Win as Chile Passes Capital Markets Overhaul",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-22/kast-scores-another-win-as-chile-passes-capital-markets-overhaul",
+        "title": "Venezuela Grants Shell Exploration License for Offshore Field",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/venezuela-grants-shell-exploration-license-for-offshore-field",
         "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 16:44:27 GMT"
+        "published": "Tue, 22 Dec 2026 21:59:22 GMT"
       },
       {
-        "title": "Why Gold Could Rebound in 2027",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-22/why-gold-could-rebound-in-2027-video",
+        "title": "Brookfield Sells Google-Tied Hydropower Stake for $3 Billion",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/brookfield-sells-google-tied-hydropower-stake-for-3-billion",
         "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 16:41:44 GMT"
+        "published": "Tue, 22 Dec 2026 21:01:21 GMT"
       },
       {
-        "title": "Bank Stocks Face Risks in 2027",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-22/bank-stocks-face-risks-in-2027-video",
+        "title": "Nasdaq 100 Snaps Four-Day Rally as AI Chip Rules Jolt Stocks",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules",
         "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 16:22:49 GMT"
+        "published": "Tue, 22 Dec 2026 09:39:35 GMT"
       },
       {
-        "title": "Mahajan of Edward Jones Sees No Recession on the Horizon",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-22/mahajan-sees-no-recession-on-the-horizon-video",
+        "title": "Nike May Cut Ties With NBA Star LeBron James",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-22/nike-may-cut-ties-with-nba-star-lebron-james-video",
         "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 16:15:54 GMT"
+        "published": "Tue, 22 Dec 2026 21:16:16 GMT"
       },
       {
-        "title": "Grain and Oilseed Futures Fall on Profit-Taking Ahead of Holiday",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-22/corn-retreats-as-weak-us-exports-outweigh-brazil-weather-risks",
+        "title": "Stocks Fall on Chip Curbs as Nvidia Rating Is Cut: Markets Wrap",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
         "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 04:40:03 GMT"
+        "published": "Mon, 21 Dec 2026 22:06:56 GMT"
       },
       {
-        "title": "Bloomberg Surveillance | Stocks Decline as AI Chip Crackdown Halts Rally",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-22/bloomberg-surveillance-12-222026-video",
+        "title": "Som Seif’s Purpose Investments Misled, Canada Regulator Finds",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/som-seif-s-purpose-investments-misled-canada-regulator-finds",
         "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 15:37:16 GMT"
+        "published": "Tue, 22 Dec 2026 19:46:48 GMT"
       },
       {
-        "title": "Canadian Stocks On Cusp of Longest Yearly Win Streak Since 2007",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-22/canadian-stocks-on-cusp-of-longest-yearly-win-streak-since-2007",
+        "title": "Mexico to Monitor Viva, Volaris on Keeping the Lowest Fares",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/mexico-to-monitor-viva-volaris-on-americas-lowest-fare-rule",
         "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 15:15:00 GMT"
+        "published": "Tue, 22 Dec 2026 18:01:00 GMT"
       },
       {
-        "title": "Lloyds Named ‘Irrevocable’ Partner for Giant PNG Copper Mine",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-22/lloyds-named-irrevocable-partner-for-giant-png-copper-mine",
+        "title": "Nvidia’s Credit Rating Cut by S&P on Management ‘Failure’",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/nvidia-s-credit-rating-cut-by-s-p-on-senior-management-failure",
         "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 15:09:08 GMT"
+        "published": "Tue, 22 Dec 2026 17:29:40 GMT"
       },
       {
-        "title": "AI Shopping Goes Mainstream, With a Catch",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-22/ai-shopping-goes-mainstream-with-a-catch-video",
+        "title": "Latest Oil Market News and Analysis for Dec. 22",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/latest-oil-market-news-and-analysis-for-dec-22",
         "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 14:55:07 GMT"
+        "published": "Mon, 21 Dec 2026 23:02:32 GMT"
       },
       {
-        "title": "UK Data Strengthens Benign End to Year",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-22/uk-data-strengthens-benign-end-to-year-video",
+        "title": "Michaels CEO on Seasonal Crafts and Analog Experiences",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-18/michaels-ceo-on-seasonal-crafts-and-analog-experiences-video",
         "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 14:48:02 GMT"
+        "published": "Fri, 18 Dec 2026 23:15:50 GMT"
+      },
+      {
+        "title": "US Funding Market Pros See Year-End Pressures Lifting Repo",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-funding-market-pros-see-year-end-pressures-lifting-repo-costs",
+        "source": "Bloomberg",
+        "published": "Tue, 22 Dec 2026 13:10:38 GMT"
       }
     ]
   }
