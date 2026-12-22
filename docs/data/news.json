@@ -1,7 +1,7 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-22T11:40:39.864288+00:00",
+  "fetched_at": "2026-12-22T18:19:06.169469+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
     "bloomberg",
@@ -97,10 +97,31 @@
     ],
     "penny": [
       {
-        "title": "Stocks to buy in 2027 : HDFC Bank , Nestle India among Nirmal Bang top six bets for New Year ; sees up to 36 % upside",
-        "url": "https://www.moneycontrol.com/news/business/markets/stocks-to-buy-in-2027-hdfc-bank-nestle-india-among-nirmal-bang-s-top-six-bets-for-new-year-sees-up-to-36-upside-14108612.html",
+        "title": "Fidelity Investments Canada ULC Announces Estimated December 2026 Cash Distributions for Fidelity ETFs and ETF Series of Fidelity Mutual Funds",
+        "url": "https://www.elliotlakestandard.ca/press-releases/pr-newswire/fidelity-investments-canada-ulc-announces-estimated-december-2026-cash-distributions-for-fidelity-etfs-and-etf-series-of-fidelity-mutual-funds/",
+        "source": "elliotlakestandard.ca",
+        "published": "20261222T040000Z",
+        "language": "English"
+      },
+      {
+        "title": "Fidelity Investments Canada ULC Announces Estimated 2026 Annual Reinvested Capital Gains Distributions for Fidelity ETFs and ETF Series of Fidelity Mutual Funds",
+        "url": "https://www.elliotlakestandard.ca/press-releases/pr-newswire/fidelity-investments-canada-ulc-announces-estimated-2026-annual-reinvested-capital-gains-distributions-for-fidelity-etfs-and-etf-series-of-fidelity-mutual-funds-2/",
+        "source": "elliotlakestandard.ca",
+        "published": "20261222T040000Z",
+        "language": "English"
+      },
+      {
+        "title": "5 large - cap mutual funds that delivered the best long - term returns : How consistently did they beat the market ?",
+        "url": "https://www.moneycontrol.com/news/business/personal-finance/5-large-cap-mutual-funds-that-delivered-the-best-long-term-returns-how-consistently-did-they-beat-the-market-14108597.html",
         "source": "moneycontrol.com",
-        "published": "20261221T131500Z",
+        "published": "20261222T040000Z",
+        "language": "English"
+      },
+      {
+        "title": "BMO Announces Cash Distributions for Certain BMO ETFs and ETF Series of BMO Mutual Funds",
+        "url": "https://www.thesudburystar.com/press-releases/pr-newswire/bmo-announces-cash-distributions-for-certain-bmo-etfs-and-etf-series-of-bmo-mutual-funds/",
+        "source": "thesudburystar.com",
+        "published": "20261222T011500Z",
         "language": "English"
       }
     ],
@@ -192,64 +213,22 @@
     ],
     "bloomberg": [
       {
-        "title": "Corn Retreats as Weak US Exports Outweigh Brazil Weather Risks",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-22/corn-retreats-as-weak-us-exports-outweigh-brazil-weather-risks",
+        "title": "Rip Van CEO Todd Tillemans Bets on Low-Sugar, High-Fiber Sweets",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-22/rip-van-ceo-todd-tillemans-bets-on-low-sugar-sweets-video",
         "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 04:40:03 GMT"
+        "published": "Tue, 22 Dec 2026 18:11:01 GMT"
       },
       {
-        "title": "US Stocks Set to Snap Four-Day Advance on Stricter Chip Rules",
+        "title": "Nvidia’s Credit Rating Cut by S&P on Senior Management ‘Failure’",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/nvidia-s-credit-rating-cut-by-s-p-on-senior-management-failure",
+        "source": "Bloomberg",
+        "published": "Tue, 22 Dec 2026 17:29:40 GMT"
+      },
+      {
+        "title": "Nasdaq 100 Set to Snap Four-Day Run as AI Chip Rules Jolt Stocks",
         "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules",
         "source": "Bloomberg",
         "published": "Tue, 22 Dec 2026 09:39:35 GMT"
-      },
-      {
-        "title": "AI’s Debt Binge Goes Into Overdrive With $1 Trillion More Expected",
-        "url": "https://www.bloomberg.com/news/newsletters/2026-12-22/ai-s-debt-binge-goes-into-overdrive-with-1-trillion-more-expected",
-        "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 11:02:36 GMT"
-      },
-      {
-        "title": "Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
-        "source": "Bloomberg",
-        "published": "Mon, 21 Dec 2026 23:45:50 GMT"
-      },
-      {
-        "title": "Selloff in Chip Stocks Puts Year-End Rally on Hold: Markets Wrap",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
-        "source": "Bloomberg",
-        "published": "Mon, 21 Dec 2026 22:06:56 GMT"
-      },
-      {
-        "title": "Indonesia Has Now Seized 7 Million Hectares in Forestry Grab",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-22/indonesia-has-now-seized-7-million-hectares-in-forestry-grab",
-        "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 10:39:42 GMT"
-      },
-      {
-        "title": "Diageo East African Sale to Asahi Now Seen in First Half of 2027",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-22/diageo-east-african-sale-to-asahi-now-seen-in-first-half-of-2027",
-        "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 10:08:49 GMT"
-      },
-      {
-        "title": "Options Traders Unwind Bearish EM Stock Bets as Optimism Grows",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-22/options-traders-unwind-bearish-em-stock-bets-as-optimism-grows",
-        "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 09:58:00 GMT"
-      },
-      {
-        "title": "Nuveen's Cooper Sees Possible 'Disinflationary Trend'",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-22/nuveen-s-cooper-sees-possible-disinflationary-trend-video",
-        "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 09:51:19 GMT"
-      },
-      {
-        "title": "Reckitt Shares Slump as China Slowdown Triggers Outlook Cut",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-22/reckitt-trims-revenue-outlook-on-falling-demand-in-china",
-        "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 07:16:15 GMT"
       },
       {
         "title": "Latest Oil Market News and Analysis for Dec. 22",
@@ -258,58 +237,100 @@
         "published": "Mon, 21 Dec 2026 23:02:32 GMT"
       },
       {
-        "title": "Congo Lifts Temporary Export Restrictions for Some Copper Firms",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-22/congo-lifts-temporary-export-restrictions-for-some-copper-firms",
+        "title": "Mexico to Monitor Viva, Volaris on Americas’ Lowest-Fare Rule",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/mexico-to-monitor-viva-volaris-on-americas-lowest-fare-rule",
         "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 09:26:27 GMT"
+        "published": "Tue, 22 Dec 2026 18:01:00 GMT"
       },
       {
-        "title": "Stocks Can Extend Higher but Face Tough 2027: Market Analysis",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-22/stocks-can-extend-higher-but-face-tough-2027-3-min-mliv-video",
+        "title": "It’s Hard to See Where Congress Is Going With AI Policy",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-22/it-s-hard-to-see-where-congress-is-going-with-ai-policy",
         "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 08:28:57 GMT"
+        "published": "Tue, 22 Dec 2026 17:59:24 GMT"
       },
       {
-        "title": "Indian Banks Face Worst Cash Crunch Since 2010 on Tax Drain",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-22/indian-banks-face-worst-cash-crunch-since-2010-on-tax-drain",
+        "title": "Stocks Hit by US Chip Curbs and Nvidia’s Downgrade: Markets Wrap",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
         "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 07:12:16 GMT"
+        "published": "Mon, 21 Dec 2026 22:06:56 GMT"
       },
       {
-        "title": "UK Deficit Falls Below Forecast in Year-End Boost for Healey",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-22/uk-government-borrowed-less-than-forecast-in-november",
+        "title": "Goldman Traders See Pension Funds, CTAs Supporting S&P Rebound",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/goldman-traders-see-pension-funds-ctas-supporting-s-p-rebound",
         "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 07:08:32 GMT"
+        "published": "Tue, 22 Dec 2026 17:23:53 GMT"
       },
       {
-        "title": "Commerzbank CEO Offers to Step Down",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-22/commerzbank-ceo-offers-to-step-down-video",
+        "title": "Gold Drop Extends as Traders Weigh Energy-Driven Inflation Risks",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
         "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 08:01:59 GMT"
+        "published": "Mon, 21 Dec 2026 23:45:50 GMT"
       },
       {
-        "title": "UK Borrowing Figures Offer Support for Gilt Market",
-        "url": "https://www.bloomberg.com/news/newsletters/2026-12-22/uk-borrowing-figures-offer-support-for-gilt-market",
+        "title": "Trans-Caledon Says Creditors Appoint Nedbank to Advise on Switch",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/trans-caledon-says-creditors-appoint-nedbank-to-advise-on-switch",
         "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 07:57:00 GMT"
+        "published": "Tue, 22 Dec 2026 16:49:20 GMT"
       },
       {
-        "title": "CITIC Securities Unit Debuts Stock Futures in India Low-Tax Hub",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-21/citic-owned-firm-debuts-stock-futures-in-india-low-tax-hub",
+        "title": "Kast Scores Another Win as Chile Passes Capital Markets Overhaul",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/kast-scores-another-win-as-chile-passes-capital-markets-overhaul",
         "source": "Bloomberg",
-        "published": "Mon, 21 Dec 2026 14:16:49 GMT"
+        "published": "Tue, 22 Dec 2026 16:44:27 GMT"
       },
       {
-        "title": "Australian Miner PLS Eyes More Lithium Sales in Spot Market",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-22/australia-s-pls-said-to-eye-more-lithium-sales-via-spot-market",
+        "title": "Why Gold Could Rebound in 2027",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-22/why-gold-could-rebound-in-2027-video",
         "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 04:33:58 GMT"
+        "published": "Tue, 22 Dec 2026 16:41:44 GMT"
       },
       {
-        "title": "China Warns Against 'Silicon Curtain' as US Tightens Chip Curbs",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-22/insight-with-haslinda-amin-12-22-2026-video",
+        "title": "Bank Stocks Face Risks in 2027",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-22/bank-stocks-face-risks-in-2027-video",
         "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 07:40:36 GMT"
+        "published": "Tue, 22 Dec 2026 16:22:49 GMT"
+      },
+      {
+        "title": "Mahajan of Edward Jones Sees No Recession on the Horizon",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-22/mahajan-sees-no-recession-on-the-horizon-video",
+        "source": "Bloomberg",
+        "published": "Tue, 22 Dec 2026 16:15:54 GMT"
+      },
+      {
+        "title": "Grain and Oilseed Futures Fall on Profit-Taking Ahead of Holiday",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/corn-retreats-as-weak-us-exports-outweigh-brazil-weather-risks",
+        "source": "Bloomberg",
+        "published": "Tue, 22 Dec 2026 04:40:03 GMT"
+      },
+      {
+        "title": "Bloomberg Surveillance | Stocks Decline as AI Chip Crackdown Halts Rally",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-22/bloomberg-surveillance-12-222026-video",
+        "source": "Bloomberg",
+        "published": "Tue, 22 Dec 2026 15:37:16 GMT"
+      },
+      {
+        "title": "Canadian Stocks On Cusp of Longest Yearly Win Streak Since 2007",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/canadian-stocks-on-cusp-of-longest-yearly-win-streak-since-2007",
+        "source": "Bloomberg",
+        "published": "Tue, 22 Dec 2026 15:15:00 GMT"
+      },
+      {
+        "title": "Lloyds Named ‘Irrevocable’ Partner for Giant PNG Copper Mine",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/lloyds-named-irrevocable-partner-for-giant-png-copper-mine",
+        "source": "Bloomberg",
+        "published": "Tue, 22 Dec 2026 15:09:08 GMT"
+      },
+      {
+        "title": "AI Shopping Goes Mainstream, With a Catch",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-22/ai-shopping-goes-mainstream-with-a-catch-video",
+        "source": "Bloomberg",
+        "published": "Tue, 22 Dec 2026 14:55:07 GMT"
+      },
+      {
+        "title": "UK Data Strengthens Benign End to Year",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-22/uk-data-strengthens-benign-end-to-year-video",
+        "source": "Bloomberg",
+        "published": "Tue, 22 Dec 2026 14:48:02 GMT"
       }
     ]
   }
