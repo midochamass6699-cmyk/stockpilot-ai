@@ -1,12 +1,11 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-22T23:27:31.280231+00:00",
+  "fetched_at": "2026-12-23T10:46:19.218219+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
     "bloomberg",
-    "penny",
-    "crypto"
+    "penny"
   ],
   "sections": {
     "markets": [
@@ -102,34 +101,6 @@
         "source": "insidermonkey.com",
         "published": "20261222T181500Z",
         "language": "English"
-      },
-      {
-        "title": "5 large - cap mutual funds that delivered the best long - term returns : How consistently did they beat the market ?",
-        "url": "https://www.moneycontrol.com/news/business/personal-finance/5-large-cap-mutual-funds-that-delivered-the-best-long-term-returns-how-consistently-did-they-beat-the-market-14108597.html",
-        "source": "moneycontrol.com",
-        "published": "20261222T040000Z",
-        "language": "English"
-      },
-      {
-        "title": "Fidelity Investments Canada ULC Announces Estimated December 2026 Cash Distributions for Fidelity ETFs and ETF Series of Fidelity Mutual Funds",
-        "url": "https://www.elliotlakestandard.ca/press-releases/pr-newswire/fidelity-investments-canada-ulc-announces-estimated-december-2026-cash-distributions-for-fidelity-etfs-and-etf-series-of-fidelity-mutual-funds/",
-        "source": "elliotlakestandard.ca",
-        "published": "20261222T040000Z",
-        "language": "English"
-      },
-      {
-        "title": "Fidelity Investments Canada ULC Announces Estimated 2026 Annual Reinvested Capital Gains Distributions for Fidelity ETFs and ETF Series of Fidelity Mutual Funds",
-        "url": "https://www.elliotlakestandard.ca/press-releases/pr-newswire/fidelity-investments-canada-ulc-announces-estimated-2026-annual-reinvested-capital-gains-distributions-for-fidelity-etfs-and-etf-series-of-fidelity-mutual-funds-2/",
-        "source": "elliotlakestandard.ca",
-        "published": "20261222T040000Z",
-        "language": "English"
-      },
-      {
-        "title": "BMO Announces Cash Distributions for Certain BMO ETFs and ETF Series of BMO Mutual Funds",
-        "url": "https://www.thesudburystar.com/press-releases/pr-newswire/bmo-announces-cash-distributions-for-certain-bmo-etfs-and-etf-series-of-bmo-mutual-funds/",
-        "source": "thesudburystar.com",
-        "published": "20261222T011500Z",
-        "language": "English"
       }
     ],
     "crypto": [
@@ -220,10 +191,58 @@
     ],
     "bloomberg": [
       {
-        "title": "Asian Stocks Set to Fall as US Chip Curbs Weigh: Markets Wrap",
+        "title": "Weakest Borrowers Face a $2.1 Trillion Debt Wall They Can’t Escape",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-23/weakest-borrowers-face-a-2-1-trillion-debt-wall-they-can-t-escape",
+        "source": "Bloomberg",
+        "published": "Wed, 23 Dec 2026 10:40:51 GMT"
+      },
+      {
+        "title": "European Stocks Rise for a Fifth Day With Boost From Lower Oil",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-23/european-stocks-rise-for-a-fifth-day-with-boost-from-lower-oil",
+        "source": "Bloomberg",
+        "published": "Wed, 23 Dec 2026 08:22:36 GMT"
+      },
+      {
+        "title": "Copper Wavers as US Chip Curbs Weigh on Broader Risk Appetite",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-23/industrial-metals-fall-as-chip-export-concerns-sap-risk-appetite",
+        "source": "Bloomberg",
+        "published": "Wed, 23 Dec 2026 03:49:04 GMT"
+      },
+      {
+        "title": "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap",
         "url": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
         "source": "Bloomberg",
         "published": "Tue, 22 Dec 2026 22:05:38 GMT"
+      },
+      {
+        "title": "Boeing Wins $6.8 Billion Jet Order From Taiwan’s Eva Air",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-23/boeing-wins-6-8-billion-jet-order-from-taiwan-s-eva-air",
+        "source": "Bloomberg",
+        "published": "Wed, 23 Dec 2026 09:47:52 GMT"
+      },
+      {
+        "title": "Hong Kong Banks Take All 10 Billion Yuan in HKMA’s Debut Tender",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-23/hong-kong-banks-take-all-10-billion-yuan-in-hkma-s-debut-tender",
+        "source": "Bloomberg",
+        "published": "Wed, 23 Dec 2026 09:18:09 GMT"
+      },
+      {
+        "title": "Gold Steadies as Traders Await Key Inflation Data for Rate Clues",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
+        "source": "Bloomberg",
+        "published": "Tue, 22 Dec 2026 23:55:51 GMT"
+      },
+      {
+        "title": "Japan Moves to Curb Shareholder Rights Amid Activist Concerns",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-23/japan-moves-to-curb-shareholder-rights-amid-activist-concerns",
+        "source": "Bloomberg",
+        "published": "Wed, 23 Dec 2026 09:01:53 GMT"
+      },
+      {
+        "title": "Hiroshima and Nagasaki: The Radiation Secret",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-23/hiroshima-and-nagasaki-the-radiation-secret-video",
+        "source": "Bloomberg",
+        "published": "Wed, 23 Dec 2026 09:00:59 GMT"
       },
       {
         "title": "Latest Oil Market News and Analysis for Dec. 23",
@@ -232,112 +251,64 @@
         "published": "Tue, 22 Dec 2026 23:02:40 GMT"
       },
       {
-        "title": "KB Home Sees Rocky Start to 2027 as Borrowing Costs Stay High",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-22/kb-home-sees-rocky-start-to-2027-as-borrowing-costs-stay-high",
+        "title": "JPM's Bilton Sees Good Setup for Risk Assets in 2027",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-23/jpm-s-bilton-sees-good-setup-for-risk-assets-in-2027-video",
         "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 22:39:05 GMT"
+        "published": "Wed, 23 Dec 2026 08:51:08 GMT"
       },
       {
-        "title": "Stephen Yalof Says Shoppers Remain “Relentless” Despite Headwinds",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-22/yalof-says-shoppers-are-relentless-despite-headwinds-video",
+        "title": "Kenya Declares Itself Ebola-Free After 42 Days of No Infections",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-23/kenya-declares-itself-ebola-free-after-42-days-of-no-infections",
         "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 22:38:32 GMT"
+        "published": "Wed, 23 Dec 2026 08:47:07 GMT"
       },
       {
-        "title": "Inside NATO, Palantir Faces Rivals and Mistrust Over AI-Assisted Targeting",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-22/inside-nato-palantir-faces-rivals-and-mistrust-over-ai-assisted-targeting",
+        "title": "PCE to Reinforce Dollar G10 Advantage: Market Analysis",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-23/pce-to-reinforce-dollar-g10-advantage-3-min-mliv-video",
         "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 22:34:42 GMT"
+        "published": "Wed, 23 Dec 2026 08:34:28 GMT"
       },
       {
-        "title": "Rob Meyerson Calls SpaceX’s Starship Double Catch Transformational for Reusable Spaceflight",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-22/meyerson-spacex-double-catch-transforms-spaceflight-video",
+        "title": "British Tin Can Fights for Its Own Survival",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-23/british-tin-can-fights-for-its-own-survival-video",
         "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 22:32:44 GMT"
+        "published": "Wed, 23 Dec 2026 08:17:23 GMT"
       },
       {
-        "title": "SpaceX Lands Starship, Completes First-Ever Double Catch",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-22/spacex-lands-starship-completes-first-ever-double-catch-video",
+        "title": "European Gas Fluctuates",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-23/european-gas-fluctuates-video",
         "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 20:06:41 GMT"
+        "published": "Wed, 23 Dec 2026 08:13:43 GMT"
       },
       {
-        "title": "Gold Drop Extends as Traders Weigh Energy-Driven Inflation Risks",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
+        "title": "European Gas Fluctuates as US Rules Out Immediate Strike on Iran",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-23/european-gas-fluctuates-as-us-rules-out-immediate-strike-on-iran",
         "source": "Bloomberg",
-        "published": "Mon, 21 Dec 2026 23:45:50 GMT"
+        "published": "Wed, 23 Dec 2026 07:51:04 GMT"
       },
       {
-        "title": "What China Is Doing to Save Its Stock Market",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-22/china-s-market-rescue-squad-video",
+        "title": "Trump Says No Immediate Iran Strike Plan as Tanker Attacks Push Oil Higher",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-23/horizons-middle-east-africa-12-23-2026-video",
         "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 22:00:59 GMT"
+        "published": "Wed, 23 Dec 2026 07:47:48 GMT"
       },
       {
-        "title": "Venezuela Grants Shell Exploration License for Offshore Field",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-22/venezuela-grants-shell-exploration-license-for-offshore-field",
+        "title": "World Bank Approves $400 Million Budget Support for Senegal",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-23/world-bank-approves-400-million-budget-support-for-senegal",
         "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 21:59:22 GMT"
+        "published": "Wed, 23 Dec 2026 07:45:08 GMT"
       },
       {
-        "title": "Brookfield Sells Google-Tied Hydropower Stake for $3 Billion",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-22/brookfield-sells-google-tied-hydropower-stake-for-3-billion",
+        "title": "UK’s FTSE 100 Offers a Haven from Tech Stock Turmoil",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-23/uk-s-ftse-100-offers-a-haven-from-tech-stock-turmoil",
         "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 21:01:21 GMT"
+        "published": "Wed, 23 Dec 2026 07:37:56 GMT"
       },
       {
-        "title": "Nasdaq 100 Snaps Four-Day Rally as AI Chip Rules Jolt Stocks",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules",
+        "title": "Trump and Xi in 2026: Four Summits, Few Breakthroughs",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-23/trump-and-xi-in-2026-four-summits-few-breakthroughs-video",
         "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 09:39:35 GMT"
-      },
-      {
-        "title": "Nike May Cut Ties With NBA Star LeBron James",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-22/nike-may-cut-ties-with-nba-star-lebron-james-video",
-        "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 21:16:16 GMT"
-      },
-      {
-        "title": "Stocks Fall on Chip Curbs as Nvidia Rating Is Cut: Markets Wrap",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
-        "source": "Bloomberg",
-        "published": "Mon, 21 Dec 2026 22:06:56 GMT"
-      },
-      {
-        "title": "Som Seif’s Purpose Investments Misled, Canada Regulator Finds",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-22/som-seif-s-purpose-investments-misled-canada-regulator-finds",
-        "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 19:46:48 GMT"
-      },
-      {
-        "title": "Mexico to Monitor Viva, Volaris on Keeping the Lowest Fares",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-22/mexico-to-monitor-viva-volaris-on-americas-lowest-fare-rule",
-        "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 18:01:00 GMT"
-      },
-      {
-        "title": "Nvidia’s Credit Rating Cut by S&P on Management ‘Failure’",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-22/nvidia-s-credit-rating-cut-by-s-p-on-senior-management-failure",
-        "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 17:29:40 GMT"
-      },
-      {
-        "title": "Latest Oil Market News and Analysis for Dec. 22",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-21/latest-oil-market-news-and-analysis-for-dec-22",
-        "source": "Bloomberg",
-        "published": "Mon, 21 Dec 2026 23:02:32 GMT"
-      },
-      {
-        "title": "Michaels CEO on Seasonal Crafts and Analog Experiences",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-18/michaels-ceo-on-seasonal-crafts-and-analog-experiences-video",
-        "source": "Bloomberg",
-        "published": "Fri, 18 Dec 2026 23:15:50 GMT"
-      },
-      {
-        "title": "US Funding Market Pros See Year-End Pressures Lifting Repo",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-funding-market-pros-see-year-end-pressures-lifting-repo-costs",
-        "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 13:10:38 GMT"
+        "published": "Wed, 23 Dec 2026 07:35:46 GMT"
       }
     ]
   }
