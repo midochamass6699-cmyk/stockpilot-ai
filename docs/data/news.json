@@ -1,7 +1,7 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-24T02:42:39.848257+00:00",
+  "fetched_at": "2026-12-24T09:24:52.828115+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
     "bloomberg",
@@ -192,124 +192,124 @@
     ],
     "bloomberg": [
       {
-        "title": "India Stock Turnover Trails Record as Retail Investors Stay Wary",
-        "url": "https://www.bloomberg.com/news/newsletters/2026-12-24/india-stock-turnover-trails-record-as-retail-investors-stay-wary",
+        "title": "How Pablo Torre Transformed Sports Media",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-24/how-pablo-torre-transformed-sports-media",
         "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 02:34:18 GMT"
+        "published": "Thu, 24 Dec 2026 09:00:17 GMT"
       },
       {
-        "title": "Asian Stocks Advance on Tech Rebound, Trade Truce: Markets Wrap",
+        "title": "Odd Lots: How Pablo Torre Transformed Sports Media (Podcast)",
+        "url": "https://www.bloomberg.com/news/audio/2026-12-24/odd-lots-how-pablo-torre-transformed-sports-media-podcast",
+        "source": "Bloomberg",
+        "published": "Thu, 24 Dec 2026 09:00:00 GMT"
+      },
+      {
+        "title": "US Stock Recovery Holds Up as Oil Prices Fall: Markets Wrap",
         "url": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
         "source": "Bloomberg",
         "published": "Wed, 23 Dec 2026 22:23:07 GMT"
       },
       {
-        "title": "Gold Edges Lower as Traders Assess Fed Rate Path After US Data",
+        "title": "Stocks Aren't Egregiously Overvalued: Market Analysis",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-24/stocks-aren-t-egregiously-overvalued-3-min-mliv-video",
+        "source": "Bloomberg",
+        "published": "Thu, 24 Dec 2026 08:24:56 GMT"
+      },
+      {
+        "title": "Neuberger Berman 'Optimistic' About US Inflation in 2027",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-24/neuberger-berman-optimistic-about-us-inflation-in-2027-video",
+        "source": "Bloomberg",
+        "published": "Thu, 24 Dec 2026 08:19:46 GMT"
+      },
+      {
+        "title": "Zimbabwe Considers Lithium Export Permits for Certain Miners",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-24/zimbabwe-considers-lithium-export-permits-for-certain-miners",
+        "source": "Bloomberg",
+        "published": "Thu, 24 Dec 2026 08:11:48 GMT"
+      },
+      {
+        "title": "European Gas Set for Longest Run of Weekly Declines Since 2023",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-24/european-gas-set-for-longest-run-of-weekly-declines-since-2023",
+        "source": "Bloomberg",
+        "published": "Thu, 24 Dec 2026 07:38:19 GMT"
+      },
+      {
+        "title": "£30 Billion Imperial Brands Bid Brings FTSE 100’s Biggest Deal Since 2018 Closer",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-24/-30-billion-imperial-brands-bid-brings-ftse-100-s-biggest-deal-since-2018-closer",
+        "source": "Bloomberg",
+        "published": "Thu, 24 Dec 2026 07:35:20 GMT"
+      },
+      {
+        "title": "US and China Play Truce or Dare With Chips and Rare Earths",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-24/insight-with-haslinda-amin-12-24-2026-video",
+        "source": "Bloomberg",
+        "published": "Thu, 24 Dec 2026 07:10:58 GMT"
+      },
+      {
+        "title": "US and China Extend Trade Truce, UAE Exits Trump-Linked Crypto Investment",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-24/horizons-middle-east-africa-12-24-2026-video",
+        "source": "Bloomberg",
+        "published": "Thu, 24 Dec 2026 07:05:37 GMT"
+      },
+      {
+        "title": "FTSE 100 Extends Festive Rally as Imperial Brands Bounces - Live Updates",
+        "url": "https://www.bloomberg.com/news/live-blog/2026-12-24/ftse-100-live-updates-pound-bonds-oil-prices-ai-stocks-us-china-trade-what-s-moving-uk-markets-right-now-markets-today",
+        "source": "Bloomberg",
+        "published": "Thu, 24 Dec 2026 06:44:58 GMT"
+      },
+      {
+        "title": "Diverging Outlooks for European Equities in 2027",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-24/diverging-outlooks-for-european-equities-in-2027-video",
+        "source": "Bloomberg",
+        "published": "Thu, 24 Dec 2026 06:40:41 GMT"
+      },
+      {
+        "title": "Gold Advances as Traders Assess Fed Rate Path After US Data",
         "url": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
         "source": "Bloomberg",
         "published": "Thu, 24 Dec 2026 00:06:52 GMT"
       },
       {
-        "title": "Carlsberg India Set to Debut as Liquor Makers Line Up IPOs",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-24/carlsberg-india-set-to-debut-as-liquor-makers-line-up-ipos",
+        "title": "Nissan Credit Outlook Brightens on Reported Honda, Toyota Ties",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-24/nissan-credit-outlook-brightens-on-reported-honda-toyota-ties",
         "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 01:30:00 GMT"
+        "published": "Thu, 24 Dec 2026 06:32:26 GMT"
       },
       {
-        "title": "Latest Oil Market News and Analysis for Dec. 24",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24",
+        "title": "Grounded SpiceJet Faces Loss of All Its Boeing Jets Within Weeks",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-24/grounded-spicejet-faces-loss-of-all-its-boeing-jets-within-weeks",
         "source": "Bloomberg",
-        "published": "Wed, 23 Dec 2026 23:10:41 GMT"
+        "published": "Thu, 24 Dec 2026 06:24:38 GMT"
       },
       {
-        "title": "Fortescue Strikes Deal to End Iron Ore Standoff With China",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-23/fortescue-concludes-iron-ore-sales-negotiations-with-china",
+        "title": "Botswana's Diamond Dilemma: What Comes Next?",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-24/botswana-s-diamond-dilemma-what-comes-next-video",
         "source": "Bloomberg",
-        "published": "Wed, 23 Dec 2026 22:24:15 GMT"
+        "published": "Thu, 24 Dec 2026 06:04:49 GMT"
       },
       {
-        "title": "Stock Brokers Enlist AI Trading Bots to Fuel Retail Trading Boom",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom",
+        "title": "Edward Enninful on Leaving Vogue and the ‘90s",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-24/edward-enninful-on-leaving-vogue-and-the-90s",
         "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 01:00:09 GMT"
+        "published": "Thu, 24 Dec 2026 06:01:00 GMT"
       },
       {
-        "title": "US and China Agree to Extend Trade Truce",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-24/us-and-china-agree-to-extend-trade-truce-video",
+        "title": "India's Bank Reforms Hinge on Investor Confidence",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-24/india-s-bank-reforms-hinge-on-investor-confidence-video",
         "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 00:49:59 GMT"
+        "published": "Thu, 24 Dec 2026 05:58:25 GMT"
       },
       {
-        "title": "Anglo Chile Mine Faces Open-Ended Halt Over Safety Failings",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-23/anglo-s-chile-mine-faces-open-ended-halt-over-safety-failings",
+        "title": "Can JSW Become India's Next Car Giant?",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-24/can-jsw-become-india-s-next-car-giant-video",
         "source": "Bloomberg",
-        "published": "Wed, 23 Dec 2026 18:53:05 GMT"
+        "published": "Thu, 24 Dec 2026 04:33:48 GMT"
       },
       {
-        "title": "Stocks to End 2027 Up Significantly, Morgan Stanley's Entwistle Predicts",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-23/stocks-to-end-2027-up-significantly-morgan-stanley-video",
+        "title": "US Says China Trade Truce Extended for Six Months",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-24/the-china-show-12-24-2026-video",
         "source": "Bloomberg",
-        "published": "Wed, 23 Dec 2026 22:16:06 GMT"
-      },
-      {
-        "title": "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-stock-futures-steady-as-traders-await-key-pce-inflation-print",
-        "source": "Bloomberg",
-        "published": "Wed, 23 Dec 2026 13:22:28 GMT"
-      },
-      {
-        "title": "US Stocks Close Higher in Tech-Fueled Rally: Markets Wrap",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
-        "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 22:05:38 GMT"
-      },
-      {
-        "title": "Massachusetts Opts Into Trump School Choice Program on a Lag",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-23/massachusetts-opts-into-trump-s-school-choice-program-on-a-lag",
-        "source": "Bloomberg",
-        "published": "Wed, 23 Dec 2026 21:25:59 GMT"
-      },
-      {
-        "title": "Gold Wavers as Traders Assess Fed Rate Path After Inflation Data",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
-        "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 23:55:51 GMT"
-      },
-      {
-        "title": "Treasuries Steady as PCE Inflation Affirms Outlook for Fed Hikes",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data",
-        "source": "Bloomberg",
-        "published": "Wed, 23 Dec 2026 11:33:12 GMT"
-      },
-      {
-        "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-23/mufg-sees-us-two-year-yield-at-3-75-in-2027-on-fed-rate-cuts",
-        "source": "Bloomberg",
-        "published": "Wed, 23 Dec 2026 20:19:34 GMT"
-      },
-      {
-        "title": "Latest Oil Market News and Analysis for Dec. 23",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23",
-        "source": "Bloomberg",
-        "published": "Tue, 22 Dec 2026 23:02:40 GMT"
-      },
-      {
-        "title": "Pension Funds Warn Cyber Spending Will Eat Into Company Profits",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-23/pension-funds-warn-cyber-spending-will-eat-into-company-profits",
-        "source": "Bloomberg",
-        "published": "Wed, 23 Dec 2026 20:00:00 GMT"
-      },
-      {
-        "title": "Copper Slips as Traders Weigh Uncertainty Over US Chip Curbs",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-23/industrial-metals-fall-as-chip-export-concerns-sap-risk-appetite",
-        "source": "Bloomberg",
-        "published": "Wed, 23 Dec 2026 03:49:04 GMT"
-      },
-      {
-        "title": "Judge Sees Strong Case of Fraud Involving Radiant World",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-23/radiant-world-boss-fails-to-lift-asset-freeze-in-fraud-claim",
-        "source": "Bloomberg",
-        "published": "Wed, 23 Dec 2026 14:28:38 GMT"
+        "published": "Thu, 24 Dec 2026 05:36:00 GMT"
       }
     ]
   }
