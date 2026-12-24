@@ -1,7 +1,7 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-23T22:16:10.386424+00:00",
+  "fetched_at": "2026-12-24T02:42:39.848257+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
     "bloomberg",
@@ -106,9 +106,58 @@
     ],
     "crypto": [
       {
+        "title": "CZR Exchange Completes Website and Mobile App Redesign Two Weeks After CZR V1 Launch",
+        "url": "http://www.albuquerqueexpress.com/news/279521705/czr-exchange-completes-website-and-mobile-app-redesign-two-weeks-after-czr-v1-launch",
+        "source": "albuquerqueexpress.com",
+        "published": "20261224T011500Z",
+        "language": "English"
+      },
+      {
+        "title": "UAE investors are pulling stake in Trump family - linked crypto firm",
+        "url": "https://www.whec.com/ap-top-news/uae-investors-are-pulling-stake-in-trump-family-linked-crypto-firm/",
+        "source": "whec.com",
+        "published": "20261224T011500Z",
+        "language": "English"
+      },
+      {
+        "title": "Court jails bank hacker 6 months for N64m fraud in Lagos",
+        "url": "https://thesun.ng/court-jails-bank-hacker-6-months-for-n64m-fraud-in-lagos/",
+        "source": "thesun.ng",
+        "published": "20261224T011500Z",
+        "language": "English"
+      },
+      {
+        "title": "Farage says tax authorities are  all over  him , prompting fresh speculation of HMRC investigation",
+        "url": "https://www.aol.co.uk/articles/farage-says-tax-authorities-over-200041000.html",
+        "source": "aol.co.uk",
+        "published": "20261223T211500Z",
+        "language": "English"
+      },
+      {
         "title": "Adam Triggs | Six ways to handle political arguments at Christmas dinner | The Macleay Argus",
         "url": "https://www.macleayargus.com.au/story/9413016/adam-triggs-six-ways-to-handle-political-arguments-at-christmas-dinner/",
         "source": "macleayargus.com.au",
+        "published": "20261223T211500Z",
+        "language": "English"
+      },
+      {
+        "title": "Ninepoint Partners Announces Revised December 2026 Monthly Cash Distributions for Certain ETFs and ETF Series Securities",
+        "url": "https://www.thesudburystar.com/press-releases/globe-newswire/ninepoint-partners-announces-revised-december-2026-monthly-cash-distributions-for-certain-etfs-and-etf-series-securities/",
+        "source": "thesudburystar.com",
+        "published": "20261223T211500Z",
+        "language": "English"
+      },
+      {
+        "title": "Impauer Technologies Expands PauerOne With Global Fiat On - Ramp Capabilities , Supporting Access to Digital Assets Across 180+ Countries",
+        "url": "http://www.newjerseytelegraph.com/news/279521119/impauer-technologies-expands-pauerone-with-global-fiat-on-ramp-capabilities-supporting-access-to-digital-assets-across-180-countries",
+        "source": "newjerseytelegraph.com",
+        "published": "20261223T211500Z",
+        "language": "English"
+      },
+      {
+        "title": "Firecracker vs . gVisor for AI Agent Sandboxes",
+        "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+        "source": "e2b.dev",
         "published": "20261223T211500Z",
         "language": "English"
       },
@@ -127,21 +176,81 @@
         "language": "English"
       },
       {
+        "title": "The post - quantum readiness race is on",
+        "url": "https://www.networkworld.com/article/4265035/the-post-quantum-readiness-race-is-on.html",
+        "source": "networkworld.com",
+        "published": "20261223T211500Z",
+        "language": "English"
+      },
+      {
         "title": "Adam Triggs | Six ways to handle political arguments at Christmas dinner | The Rural",
         "url": "https://www.therural.com.au/story/9413016/adam-triggs-six-ways-to-handle-political-arguments-at-christmas-dinner/",
         "source": "therural.com.au",
         "published": "20261223T211500Z",
         "language": "English"
-      },
-      {
-        "title": "Gov . Hochul weighs bill that could put a stop to most data center projects throughout state",
-        "url": "http://northcountrynow.com/stories/gov-hochul-weighs-bill-that-could-put-a-stop-to-most-data-center-projects-throughout-state,406111",
-        "source": "northcountrynow.com",
-        "published": "20261223T211500Z",
-        "language": "English"
       }
     ],
     "bloomberg": [
+      {
+        "title": "India Stock Turnover Trails Record as Retail Investors Stay Wary",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-24/india-stock-turnover-trails-record-as-retail-investors-stay-wary",
+        "source": "Bloomberg",
+        "published": "Thu, 24 Dec 2026 02:34:18 GMT"
+      },
+      {
+        "title": "Asian Stocks Advance on Tech Rebound, Trade Truce: Markets Wrap",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
+        "source": "Bloomberg",
+        "published": "Wed, 23 Dec 2026 22:23:07 GMT"
+      },
+      {
+        "title": "Gold Edges Lower as Traders Assess Fed Rate Path After US Data",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
+        "source": "Bloomberg",
+        "published": "Thu, 24 Dec 2026 00:06:52 GMT"
+      },
+      {
+        "title": "Carlsberg India Set to Debut as Liquor Makers Line Up IPOs",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-24/carlsberg-india-set-to-debut-as-liquor-makers-line-up-ipos",
+        "source": "Bloomberg",
+        "published": "Thu, 24 Dec 2026 01:30:00 GMT"
+      },
+      {
+        "title": "Latest Oil Market News and Analysis for Dec. 24",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24",
+        "source": "Bloomberg",
+        "published": "Wed, 23 Dec 2026 23:10:41 GMT"
+      },
+      {
+        "title": "Fortescue Strikes Deal to End Iron Ore Standoff With China",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-23/fortescue-concludes-iron-ore-sales-negotiations-with-china",
+        "source": "Bloomberg",
+        "published": "Wed, 23 Dec 2026 22:24:15 GMT"
+      },
+      {
+        "title": "Stock Brokers Enlist AI Trading Bots to Fuel Retail Trading Boom",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom",
+        "source": "Bloomberg",
+        "published": "Thu, 24 Dec 2026 01:00:09 GMT"
+      },
+      {
+        "title": "US and China Agree to Extend Trade Truce",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-24/us-and-china-agree-to-extend-trade-truce-video",
+        "source": "Bloomberg",
+        "published": "Thu, 24 Dec 2026 00:49:59 GMT"
+      },
+      {
+        "title": "Anglo Chile Mine Faces Open-Ended Halt Over Safety Failings",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-23/anglo-s-chile-mine-faces-open-ended-halt-over-safety-failings",
+        "source": "Bloomberg",
+        "published": "Wed, 23 Dec 2026 18:53:05 GMT"
+      },
+      {
+        "title": "Stocks to End 2027 Up Significantly, Morgan Stanley's Entwistle Predicts",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-23/stocks-to-end-2027-up-significantly-morgan-stanley-video",
+        "source": "Bloomberg",
+        "published": "Wed, 23 Dec 2026 22:16:06 GMT"
+      },
       {
         "title": "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended",
         "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-stock-futures-steady-as-traders-await-key-pce-inflation-print",
@@ -197,70 +306,10 @@
         "published": "Wed, 23 Dec 2026 03:49:04 GMT"
       },
       {
-        "title": "Anglo Chile Mine Faces Open-Ended Halt Over Safety Failings",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-23/anglo-s-chile-mine-faces-open-ended-halt-over-safety-failings",
-        "source": "Bloomberg",
-        "published": "Wed, 23 Dec 2026 18:53:05 GMT"
-      },
-      {
         "title": "Judge Sees Strong Case of Fraud Involving Radiant World",
         "url": "https://www.bloomberg.com/news/articles/2026-12-23/radiant-world-boss-fails-to-lift-asset-freeze-in-fraud-claim",
         "source": "Bloomberg",
         "published": "Wed, 23 Dec 2026 14:28:38 GMT"
-      },
-      {
-        "title": "A Stunning Report About How Anthropic Really Works",
-        "url": "https://www.bloomberg.com/news/newsletters/2026-12-23/a-stunning-report-about-how-anthropic-really-works",
-        "source": "Bloomberg",
-        "published": "Wed, 23 Dec 2026 18:35:34 GMT"
-      },
-      {
-        "title": "Yen Watchers Split on Prospect for Currency Rebound in 2027",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-23/yen-watchers-divided-on-prospect-for-currency-to-rebound-in-2027",
-        "source": "Bloomberg",
-        "published": "Wed, 23 Dec 2026 06:22:52 GMT"
-      },
-      {
-        "title": "Hiroshima and Nagasaki: The Radiation Secret",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-23/hiroshima-and-nagasaki-the-radiation-secret-video",
-        "source": "Bloomberg",
-        "published": "Wed, 23 Dec 2026 09:00:59 GMT"
-      },
-      {
-        "title": "Pepper International CEO Sees Bumpy Ride for Markets",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-23/pepper-international-ceo-sees-bumpy-ride-for-markets-video",
-        "source": "Bloomberg",
-        "published": "Wed, 23 Dec 2026 17:53:56 GMT"
-      },
-      {
-        "title": "Lennar Eyes Worst Year Since 2008 as Housing Recovery Stalls",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-23/lennar-eyes-worst-year-since-2008-as-housing-recovery-stalls",
-        "source": "Bloomberg",
-        "published": "Wed, 23 Dec 2026 17:24:55 GMT"
-      },
-      {
-        "title": "Russian Gasoline Price Rise Slows on Repairs to Some Refineries",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-23/russian-gasoline-price-rise-slows-on-repairs-to-some-refineries",
-        "source": "Bloomberg",
-        "published": "Wed, 23 Dec 2026 17:21:47 GMT"
-      },
-      {
-        "title": "Oaktree Braces for the Biggest Junk Maturity Wall It’s Ever Seen",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-23/oaktree-braces-for-the-biggest-junk-maturity-wall-it-s-ever-seen",
-        "source": "Bloomberg",
-        "published": "Wed, 23 Dec 2026 17:10:02 GMT"
-      },
-      {
-        "title": "What Makes A \"Nollywood\" Film?",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-23/what-makes-a-nollywood-film-video",
-        "source": "Bloomberg",
-        "published": "Wed, 23 Dec 2026 17:09:52 GMT"
-      },
-      {
-        "title": "Grains and Soybeans Rise as Trade Remains Light Ahead of Holiday",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-23/soybeans-rise-on-brazil-weather-during-choppy-christmas-trade",
-        "source": "Bloomberg",
-        "published": "Wed, 23 Dec 2026 04:26:32 GMT"
       }
     ]
   }
