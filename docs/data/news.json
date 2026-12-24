@@ -1,11 +1,10 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-24T09:24:52.828115+00:00",
+  "fetched_at": "2026-12-24T16:44:11.942531+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
     "bloomberg",
-    "penny",
     "crypto"
   ],
   "sections": {
@@ -106,6 +105,48 @@
     ],
     "crypto": [
       {
+        "title": "SRX Global Inc . f / k / a SRx Health Solutions , Inc . ( SRXH ) Class Action ...",
+        "url": "https://www.pr-inside.com/srx-global-inc-fka-srx-health-solutions-inc-srxh-class-action-r5256830.htm",
+        "source": "pr-inside.com",
+        "published": "20261224T160000Z",
+        "language": "English"
+      },
+      {
+        "title": "US stocks rise in their final , abbreviated day of trading for the week",
+        "url": "http://www.hngnews.com/nation_world/us-stocks-rise-in-their-final-abbreviated-day-of-trading-for-the-week/article_30722a4d-2676-5b6d-8447-7ac1a64e2bcf.html",
+        "source": "hngnews.com",
+        "published": "20261224T160000Z",
+        "language": "English"
+      },
+      {
+        "title": "Hunting Boxing Day bargains online ? Check the store before you pay",
+        "url": "https://www.hawkesburygazette.com/hunting-boxing-day-bargains-online-check-the-store-before-you-pay/",
+        "source": "hawkesburygazette.com",
+        "published": "20261224T160000Z",
+        "language": "English"
+      },
+      {
+        "title": "Ticker Dec . 23 - Altoona Mirror",
+        "url": "https://www.altoonamirror.com/news/local-business/2026/12/ticker-dec23/",
+        "source": "altoonamirror.com",
+        "published": "20261224T160000Z",
+        "language": "English"
+      },
+      {
+        "title": "GitHub - guilt / buse : Cross - platform userspace block device framework ( Linux ublk / macOS DiskImages / Windows Virtual Disk API / BSD vnode disks + NBD + iSCSI )",
+        "url": "https://github.com/guilt/buse",
+        "source": "github.com",
+        "published": "20261224T160000Z",
+        "language": "English"
+      },
+      {
+        "title": "Farage taxes not being investigated by HMRC , Reform united kingdom says – Ghanamma . com",
+        "url": "https://www.ghanamma.com/2026/12/24/farage-taxes-not-being-investigated-by-hmrc-reform-uk-says-28/",
+        "source": "ghanamma.com",
+        "published": "20261224T160000Z",
+        "language": "English"
+      },
+      {
         "title": "CZR Exchange Completes Website and Mobile App Redesign Two Weeks After CZR V1 Launch",
         "url": "http://www.albuquerqueexpress.com/news/279521705/czr-exchange-completes-website-and-mobile-app-redesign-two-weeks-after-czr-v1-launch",
         "source": "albuquerqueexpress.com",
@@ -124,13 +165,6 @@
         "url": "https://thesun.ng/court-jails-bank-hacker-6-months-for-n64m-fraud-in-lagos/",
         "source": "thesun.ng",
         "published": "20261224T011500Z",
-        "language": "English"
-      },
-      {
-        "title": "Farage says tax authorities are  all over  him , prompting fresh speculation of HMRC investigation",
-        "url": "https://www.aol.co.uk/articles/farage-says-tax-authorities-over-200041000.html",
-        "source": "aol.co.uk",
-        "published": "20261223T211500Z",
         "language": "English"
       },
       {
@@ -153,163 +187,128 @@
         "source": "newjerseytelegraph.com",
         "published": "20261223T211500Z",
         "language": "English"
-      },
-      {
-        "title": "Firecracker vs . gVisor for AI Agent Sandboxes",
-        "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-        "source": "e2b.dev",
-        "published": "20261223T211500Z",
-        "language": "English"
-      },
-      {
-        "title": "Adam Triggs | Six ways to handle political arguments at Christmas dinner | Newcastle Herald",
-        "url": "https://www.newcastleherald.com.au/story/9413016/adam-triggs-six-ways-to-handle-political-arguments-at-christmas-dinner/",
-        "source": "newcastleherald.com.au",
-        "published": "20261223T211500Z",
-        "language": "English"
-      },
-      {
-        "title": "Adam Triggs | Six ways to handle political arguments at Christmas dinner | Port Macquarie News",
-        "url": "https://www.portnews.com.au/story/9413016/adam-triggs-six-ways-to-handle-political-arguments-at-christmas-dinner/",
-        "source": "portnews.com.au",
-        "published": "20261223T211500Z",
-        "language": "English"
-      },
-      {
-        "title": "The post - quantum readiness race is on",
-        "url": "https://www.networkworld.com/article/4265035/the-post-quantum-readiness-race-is-on.html",
-        "source": "networkworld.com",
-        "published": "20261223T211500Z",
-        "language": "English"
-      },
-      {
-        "title": "Adam Triggs | Six ways to handle political arguments at Christmas dinner | The Rural",
-        "url": "https://www.therural.com.au/story/9413016/adam-triggs-six-ways-to-handle-political-arguments-at-christmas-dinner/",
-        "source": "therural.com.au",
-        "published": "20261223T211500Z",
-        "language": "English"
       }
     ],
     "bloomberg": [
       {
-        "title": "How Pablo Torre Transformed Sports Media",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-24/how-pablo-torre-transformed-sports-media",
+        "title": "Latest Oil Market News and Analysis for Dec. 24",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24",
         "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 09:00:17 GMT"
+        "published": "Wed, 23 Dec 2026 23:10:41 GMT"
       },
       {
-        "title": "Odd Lots: How Pablo Torre Transformed Sports Media (Podcast)",
-        "url": "https://www.bloomberg.com/news/audio/2026-12-24/odd-lots-how-pablo-torre-transformed-sports-media-podcast",
+        "title": "LME Makes Fourth Aluminum Market Intervention to Ease Crunch",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-24/lme-caps-key-aluminum-spread-further-to-ease-historic-squeeze",
         "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 09:00:00 GMT"
+        "published": "Thu, 24 Dec 2026 15:18:18 GMT"
       },
       {
-        "title": "US Stock Recovery Holds Up as Oil Prices Fall: Markets Wrap",
+        "title": "S&P 500 Climbs as Year-End Tech Recovery Rolls On: Markets Wrap",
         "url": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
         "source": "Bloomberg",
         "published": "Wed, 23 Dec 2026 22:23:07 GMT"
       },
       {
-        "title": "Stocks Aren't Egregiously Overvalued: Market Analysis",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-24/stocks-aren-t-egregiously-overvalued-3-min-mliv-video",
-        "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 08:24:56 GMT"
-      },
-      {
-        "title": "Neuberger Berman 'Optimistic' About US Inflation in 2027",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-24/neuberger-berman-optimistic-about-us-inflation-in-2027-video",
-        "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 08:19:46 GMT"
-      },
-      {
-        "title": "Zimbabwe Considers Lithium Export Permits for Certain Miners",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-24/zimbabwe-considers-lithium-export-permits-for-certain-miners",
-        "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 08:11:48 GMT"
-      },
-      {
-        "title": "European Gas Set for Longest Run of Weekly Declines Since 2023",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-24/european-gas-set-for-longest-run-of-weekly-declines-since-2023",
-        "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 07:38:19 GMT"
-      },
-      {
-        "title": "£30 Billion Imperial Brands Bid Brings FTSE 100’s Biggest Deal Since 2018 Closer",
-        "url": "https://www.bloomberg.com/news/newsletters/2026-12-24/-30-billion-imperial-brands-bid-brings-ftse-100-s-biggest-deal-since-2018-closer",
-        "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 07:35:20 GMT"
-      },
-      {
-        "title": "US and China Play Truce or Dare With Chips and Rare Earths",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-24/insight-with-haslinda-amin-12-24-2026-video",
-        "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 07:10:58 GMT"
-      },
-      {
-        "title": "US and China Extend Trade Truce, UAE Exits Trump-Linked Crypto Investment",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-24/horizons-middle-east-africa-12-24-2026-video",
-        "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 07:05:37 GMT"
-      },
-      {
-        "title": "FTSE 100 Extends Festive Rally as Imperial Brands Bounces - Live Updates",
-        "url": "https://www.bloomberg.com/news/live-blog/2026-12-24/ftse-100-live-updates-pound-bonds-oil-prices-ai-stocks-us-china-trade-what-s-moving-uk-markets-right-now-markets-today",
-        "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 06:44:58 GMT"
-      },
-      {
-        "title": "Diverging Outlooks for European Equities in 2027",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-24/diverging-outlooks-for-european-equities-in-2027-video",
-        "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 06:40:41 GMT"
-      },
-      {
-        "title": "Gold Advances as Traders Assess Fed Rate Path After US Data",
+        "title": "Gold Climbs as Oil Prices Fall Despite Fed Hike Bets",
         "url": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
         "source": "Bloomberg",
         "published": "Thu, 24 Dec 2026 00:06:52 GMT"
       },
       {
-        "title": "Nissan Credit Outlook Brightens on Reported Honda, Toyota Ties",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-24/nissan-credit-outlook-brightens-on-reported-honda-toyota-ties",
+        "title": "Chelsea Clock Company Bets on Market For Heritage Pieces",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-24/chelsea-clock-company-bets-on-market-for-heritage-pieces-video",
         "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 06:32:26 GMT"
+        "published": "Thu, 24 Dec 2026 15:54:45 GMT"
       },
       {
-        "title": "Grounded SpiceJet Faces Loss of All Its Boeing Jets Within Weeks",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-24/grounded-spicejet-faces-loss-of-all-its-boeing-jets-within-weeks",
+        "title": "XPLR Infrastructure Soars, SK Hynix Down | Stock Movers",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-24/xplr-infrastructure-soars-sk-hynix-down-stock-movers-video",
         "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 06:24:38 GMT"
+        "published": "Thu, 24 Dec 2026 15:41:47 GMT"
       },
       {
-        "title": "Botswana's Diamond Dilemma: What Comes Next?",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-24/botswana-s-diamond-dilemma-what-comes-next-video",
+        "title": "National Sovereignty for Sale",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-24/national-sovereignty-for-sale",
         "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 06:04:49 GMT"
+        "published": "Thu, 24 Dec 2026 15:30:01 GMT"
       },
       {
-        "title": "Edward Enninful on Leaving Vogue and the ‘90s",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-24/edward-enninful-on-leaving-vogue-and-the-90s",
+        "title": "Quest Global Files for $1.2 Billion India IPO Backed by Carlyle Group",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-24/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo",
         "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 06:01:00 GMT"
+        "published": "Thu, 24 Dec 2026 15:28:18 GMT"
       },
       {
-        "title": "India's Bank Reforms Hinge on Investor Confidence",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-24/india-s-bank-reforms-hinge-on-investor-confidence-video",
+        "title": "Rare-Earth Stocks Fall After US-China Trade Truce Extension",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
         "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 05:58:25 GMT"
+        "published": "Thu, 24 Dec 2026 03:02:48 GMT"
       },
       {
-        "title": "Can JSW Become India's Next Car Giant?",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-24/can-jsw-become-india-s-next-car-giant-video",
+        "title": "MUFG Brokerage Sets Higher Revenue Goal on Morgan Stanley Ties",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-24/mufg-brokerage-sets-higher-revenue-goal-on-morgan-stanley-ties",
         "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 04:33:48 GMT"
+        "published": "Thu, 24 Dec 2026 15:00:00 GMT"
       },
       {
-        "title": "US Says China Trade Truce Extended for Six Months",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-24/the-china-show-12-24-2026-video",
+        "title": "Stocks pare gains after final inflation print of the year",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-24/stocks-pare-gains-after-final-inflation-print-of-the-year",
         "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 05:36:00 GMT"
+        "published": "Thu, 24 Dec 2026 14:38:22 GMT"
+      },
+      {
+        "title": "The China Show 12/21/2026 (Video)",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-21/the-china-show-12-21-2026-video",
+        "source": "Bloomberg",
+        "published": "Mon, 21 Dec 2026 06:26:38 GMT"
+      },
+      {
+        "title": "What’s Really the Best Way To Get a Stain Out of A Shirt?",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-24/what-s-really-the-best-way-to-get-a-stain-out-of-a-shirt",
+        "source": "Bloomberg",
+        "published": "Thu, 24 Dec 2026 14:00:32 GMT"
+      },
+      {
+        "title": "Chip Curbs Halt Year-End Rally, ASML Warns on Shortage Risk",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-24/chip-curbs-halt-year-end-rally-asml-warns-on-shortage-risk",
+        "source": "Bloomberg",
+        "published": "Thu, 24 Dec 2026 13:23:26 GMT"
+      },
+      {
+        "title": "Ares Fund to Acquire Green Energy Investor XPLR for $1 Billion",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-24/ares-fund-to-acquire-green-energy-investor-xplr-for-1-billion",
+        "source": "Bloomberg",
+        "published": "Thu, 24 Dec 2026 13:04:22 GMT"
+      },
+      {
+        "title": "Imperial Brands Minded to Accept Takeover Bid | The Pulse 12/24/2026",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-24/the-pulse-12-24-2026-video",
+        "source": "Bloomberg",
+        "published": "Thu, 24 Dec 2026 13:03:23 GMT"
+      },
+      {
+        "title": "Nobody Wants to Do an MBA Anymore",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-23/opinion-nobody-wants-to-do-an-mba-anymore-video",
+        "source": "Bloomberg",
+        "published": "Wed, 23 Dec 2026 15:50:49 GMT"
+      },
+      {
+        "title": "Deep-Junk Bond Spreads at Recession Levels Seen as a False Alarm",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-24/deep-junk-bond-spreads-at-recession-levels-seen-as-a-false-alarm",
+        "source": "Bloomberg",
+        "published": "Thu, 24 Dec 2026 13:00:00 GMT"
+      },
+      {
+        "title": "S&P 500 Set for Second Weekly Gain; US, China Extend Trade Truce; US Diesel Falls Below $5/Gallon",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-brief-12-24-2026-video",
+        "source": "Bloomberg",
+        "published": "Thu, 24 Dec 2026 12:53:33 GMT"
+      },
+      {
+        "title": "US Stock Futures Today: Coinbase, MP Materials, USA Rare Earth",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-24/us-stock-futures-today-coinbase-mp-materials-usa-rare-earth",
+        "source": "Bloomberg",
+        "published": "Thu, 24 Dec 2026 12:44:06 GMT"
       }
     ]
   }
