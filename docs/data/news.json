@@ -1,10 +1,11 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-25T08:31:53.789161+00:00",
+  "fetched_at": "2026-12-25T15:56:12.281687+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
-    "bloomberg"
+    "bloomberg",
+    "crypto"
   ],
   "sections": {
     "markets": [
@@ -104,6 +105,48 @@
     ],
     "crypto": [
       {
+        "title": "How To Tell A Real Momo Or Bank Alert From A Fake One When You Sell Crypto – Ghanamma . com",
+        "url": "https://www.ghanamma.com/2026/12/25/how-to-tell-a-real-momo-or-bank-alert-from-a-fake-one-when-you-sell-crypto-17/",
+        "source": "ghanamma.com",
+        "published": "20261225T120000Z",
+        "language": "English"
+      },
+      {
+        "title": "$10 , 000 In A Savings Account Earned Just $37 In 2026 . It Still Beat Bitcoin , Gold And Several Big Tech Stocks .",
+        "url": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217",
+        "source": "ibtimes.com",
+        "published": "20261225T120000Z",
+        "language": "English"
+      },
+      {
+        "title": "Bitcoin Has Never Done This Before . Could This Be the Biggest  Buy  Signal Ever ?",
+        "url": "https://www.fool.com/investing/2026/12/25/bitcoin-has-never-done-this-before-could-this-be-the-biggest-buy-signal-ever/",
+        "source": "fool.com",
+        "published": "20261225T101500Z",
+        "language": "English"
+      },
+      {
+        "title": "BTCUSD : Bitcoin Hits $50 , 000 Just in Time for Christmas . But a $10 Billion Test Is Here",
+        "url": "https://cedarnews.net/newstasks/1339409/btcusd-bitcoin-hits-50-000-just-time/",
+        "source": "cedarnews.net",
+        "published": "20261225T101500Z",
+        "language": "English"
+      },
+      {
+        "title": "Crypto on Christmas : Bitcoin ( BTC ) Nears $50K as Ethereum ( ETH ) and XRP Extend Recovery",
+        "url": "https://bravenewcoin.com/insights/crypto-on-christmas-bitcoin-btc-nears-50k-as-ethereum-eth-and-xrp-extend-recovery",
+        "source": "bravenewcoin.com",
+        "published": "20261225T101500Z",
+        "language": "English"
+      },
+      {
+        "title": "Bitcoin ETFs lose $902m as analyst warns of $40 , 000 retest – Ghanamma . com",
+        "url": "https://www.ghanamma.com/2026/12/25/bitcoin-etfs-lose-902m-as-analyst-warns-of-40000-retest/",
+        "source": "ghanamma.com",
+        "published": "20261225T101500Z",
+        "language": "English"
+      },
+      {
         "title": "Colchester conman  used victims money to fund Asia holiday  | Harwich and Manningtree Standard",
         "url": "https://www.harwichandmanningtreestandard.co.uk/news/26847140.colchester-conman-used-victims-money-fund-asia-holiday/",
         "source": "harwichandmanningtreestandard.co.uk",
@@ -144,68 +187,62 @@
         "source": "milwaukeesun.com",
         "published": "20261224T164500Z",
         "language": "English"
-      },
-      {
-        "title": "U . S . Stock Markets Are Closed for Christmas Day - When Trading Resumes and What Investors Should Know",
-        "url": "http://www.milwaukeesun.com/news/279522575/us-stock-markets-are-closed-for-christmas-day-when-trading-resumes-and-what-investors-should-know",
-        "source": "milwaukeesun.com",
-        "published": "20261224T164500Z",
-        "language": "English"
-      },
-      {
-        "title": "Florida Prediction Markets : Best Promos and Apps in Florida",
-        "url": "https://www.rotowire.com/news/florida-prediction-markets-best-promos-and-apps-in-florida-153307",
-        "source": "rotowire.com",
-        "published": "20261224T164500Z",
-        "language": "English"
-      },
-      {
-        "title": "Wall Street ticks higher on China trade truce extension ahead of holiday weekend",
-        "url": "https://www.ktvo.com/news/nation-world/wall-street-ticks-higher-on-china-trade-truce-extension-ahead-of-holiday-weekend/article_7243eb67-1c04-5d91-b5d5-ece2b9994489.html",
-        "source": "ktvo.com",
-        "published": "20261224T164500Z",
-        "language": "English"
-      },
-      {
-        "title": "SRX Global Inc . f / k / a SRx Health Solutions , Inc . ( SRXH ) Class Action ...",
-        "url": "https://www.pr-inside.com/srx-global-inc-fka-srx-health-solutions-inc-srxh-class-action-r5256830.htm",
-        "source": "pr-inside.com",
-        "published": "20261224T160000Z",
-        "language": "English"
-      },
-      {
-        "title": "US stocks rise in their final , abbreviated day of trading for the week",
-        "url": "http://www.hngnews.com/nation_world/us-stocks-rise-in-their-final-abbreviated-day-of-trading-for-the-week/article_30722a4d-2676-5b6d-8447-7ac1a64e2bcf.html",
-        "source": "hngnews.com",
-        "published": "20261224T160000Z",
-        "language": "English"
-      },
-      {
-        "title": "Hunting Boxing Day bargains online ? Check the store before you pay",
-        "url": "https://www.hawkesburygazette.com/hunting-boxing-day-bargains-online-check-the-store-before-you-pay/",
-        "source": "hawkesburygazette.com",
-        "published": "20261224T160000Z",
-        "language": "English"
       }
     ],
     "bloomberg": [
       {
-        "title": "Russia Reopens Crimea Bridge to Passenger Cars on Temporary Plan",
+        "title": "Russia Reopens Crimea Bridge to Cars Under Temporary Plan",
         "url": "https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan",
         "source": "Bloomberg",
         "published": "Fri, 25 Dec 2026 08:04:38 GMT"
+      },
+      {
+        "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video",
+        "source": "Bloomberg",
+        "published": "Fri, 25 Dec 2026 11:10:06 GMT"
+      },
+      {
+        "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
+        "source": "Bloomberg",
+        "published": "Fri, 25 Dec 2026 11:06:16 GMT"
+      },
+      {
+        "title": "Shake Shack Founder Danny Meyer: How Beef Is Sourced Around the World",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-25/shake-shack-founder-danny-meyer-how-beef-is-sourced-around-the-world",
+        "source": "Bloomberg",
+        "published": "Fri, 25 Dec 2026 10:41:03 GMT"
+      },
+      {
+        "title": "Danny Meyer on How Shake Shack Saved Eleven Madison Park",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-how-shake-shack-saved-eleven-madison-park-my2uizv1",
+        "source": "Bloomberg",
+        "published": "Fri, 25 Dec 2026 10:26:54 GMT"
+      },
+      {
+        "title": "Danny Meyer on How Shake Shack Saved Eleven Madison Park",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-how-shake-shack-saved-eleven-madison-park",
+        "source": "Bloomberg",
+        "published": "Fri, 25 Dec 2026 10:20:18 GMT"
+      },
+      {
+        "title": "Shake Shake's Danny Meyer Tells Us How to Build a Restaurant Brand",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-25/shake-shake-s-danny-meyer-tells-us-how-to-build-a-restaurant-brand",
+        "source": "Bloomberg",
+        "published": "Fri, 25 Dec 2026 09:00:27 GMT"
+      },
+      {
+        "title": "Odd Lots: Danny Meyer on Scaling Up Restaurants (Podcast)",
+        "url": "https://www.bloomberg.com/news/audio/2026-12-25/odd-lots-danny-meyer-on-scaling-up-restaurants-podcast",
+        "source": "Bloomberg",
+        "published": "Fri, 25 Dec 2026 09:00:00 GMT"
       },
       {
         "title": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
         "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow",
         "source": "Bloomberg",
         "published": "Fri, 25 Dec 2026 05:08:12 GMT"
-      },
-      {
-        "title": "China Pledges Faster Fiscal Spending in 2027 to Bolster Economy",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-pledges-faster-fiscal-spending-in-2027-to-bolster-economy",
-        "source": "Bloomberg",
-        "published": "Fri, 25 Dec 2026 05:20:41 GMT"
       },
       {
         "title": "Japan to Cut 2-Year Sales, Boost Retail Bonds For FY 2027",
@@ -218,12 +255,6 @@
         "url": "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026",
         "source": "Bloomberg",
         "published": "Thu, 24 Dec 2026 23:31:33 GMT"
-      },
-      {
-        "title": "Mexico’s Utility Grants Approval To 46 Renewable Energy Projects",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-24/mexico-s-utility-grants-approval-to-46-renewable-energy-projects",
-        "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 22:48:39 GMT"
       },
       {
         "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
@@ -278,36 +309,6 @@
         "url": "https://www.bloomberg.com/news/videos/2026-12-24/-dunesday-boosts-holiday-box-office-video",
         "source": "Bloomberg",
         "published": "Thu, 24 Dec 2026 17:54:07 GMT"
-      },
-      {
-        "title": "Ares Fund to Acquire Clean Energy Backer XPLR for $1 Billion",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-24/ares-fund-to-acquire-green-energy-investor-xplr-for-1-billion",
-        "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 13:04:22 GMT"
-      },
-      {
-        "title": "Soy Steady as Market Weighs Extension of US-China Trade Truce",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-24/corn-edges-higher-on-strong-us-export-sales-and-ethanol-output",
-        "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 05:28:41 GMT"
-      },
-      {
-        "title": "LME Makes Fourth Aluminum Market Intervention to Ease Crunch",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-24/lme-caps-key-aluminum-spread-further-to-ease-historic-squeeze",
-        "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 15:18:18 GMT"
-      },
-      {
-        "title": "Stocks edge higher following US-China trade truce extension",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video",
-        "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 16:16:58 GMT"
-      },
-      {
-        "title": "Chelsea Clock Company Bets on Market For Heritage Pieces",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-24/chelsea-clock-company-bets-on-market-for-heritage-pieces-video",
-        "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 15:54:45 GMT"
       }
     ]
   }
