@@ -1,7 +1,7 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-25T15:56:12.281687+00:00",
+  "fetched_at": "2026-12-25T21:05:57.769669+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
     "bloomberg",
@@ -145,48 +145,6 @@
         "source": "ghanamma.com",
         "published": "20261225T101500Z",
         "language": "English"
-      },
-      {
-        "title": "Colchester conman  used victims money to fund Asia holiday  | Harwich and Manningtree Standard",
-        "url": "https://www.harwichandmanningtreestandard.co.uk/news/26847140.colchester-conman-used-victims-money-fund-asia-holiday/",
-        "source": "harwichandmanningtreestandard.co.uk",
-        "published": "20261224T164500Z",
-        "language": "English"
-      },
-      {
-        "title": "NBA on Christmas day : Key storylines , bold predictions , fantasy stats and more",
-        "url": "https://abc7news.com/post/nba-christmas-day-key-storylines-bold-predictions-fantasy-stats-more/20192902/",
-        "source": "abc7news.com",
-        "published": "20261224T164500Z",
-        "language": "English"
-      },
-      {
-        "title": "DeMar DeRozan reportedly removed himself from blowout win over Nuggets , future with team now in doubt",
-        "url": "https://www.aol.co.uk/articles/demar-derozan-reportedly-removed-himself-160944000.html",
-        "source": "aol.co.uk",
-        "published": "20261224T164500Z",
-        "language": "English"
-      },
-      {
-        "title": "Colchester conman  used victims money to fund Asia holiday",
-        "url": "https://www.echo-news.co.uk/news/26847140.colchester-conman-used-victims-money-fund-asia-holiday/",
-        "source": "echo-news.co.uk",
-        "published": "20261224T164500Z",
-        "language": "English"
-      },
-      {
-        "title": "California Prediction Markets : Best Promos and Apps in California",
-        "url": "https://www.rotowire.com/news/california-prediction-markets-best-promos-and-apps-in-california-153306",
-        "source": "rotowire.com",
-        "published": "20261224T164500Z",
-        "language": "English"
-      },
-      {
-        "title": "Christmas Day Means a Closed Stock Market , But Money Doesnt Stop Moving",
-        "url": "http://www.milwaukeesun.com/news/279523225/christmas-day-means-a-closed-stock-market-but-money-doesnt-stop-moving",
-        "source": "milwaukeesun.com",
-        "published": "20261224T164500Z",
-        "language": "English"
       }
     ],
     "bloomberg": [
@@ -261,54 +219,6 @@
         "url": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
         "source": "Bloomberg",
         "published": "Thu, 24 Dec 2026 10:31:09 GMT"
-      },
-      {
-        "title": "Bloomberg News Now",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as",
-        "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 20:00:49 GMT"
-      },
-      {
-        "title": "Latest Oil Market News and Analysis for Dec. 24",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24",
-        "source": "Bloomberg",
-        "published": "Wed, 23 Dec 2026 23:10:41 GMT"
-      },
-      {
-        "title": "Rare-Earth Stocks Rebound as Trump Vows to Sign Chip Curbs Bill",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
-        "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 03:02:48 GMT"
-      },
-      {
-        "title": "Strong, Unusually Warm Storm Lashes Northeastern US",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-24/strong-unusually-warm-storm-lashes-northeastern-us-video",
-        "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 19:06:12 GMT"
-      },
-      {
-        "title": "Gold Climbs as Oil Prices Retreat Despite Bets on Fed Rate Hikes",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
-        "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 00:06:52 GMT"
-      },
-      {
-        "title": "US Stocks Close Higher as Tech Recovery Rolls On: Markets Wrap",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
-        "source": "Bloomberg",
-        "published": "Wed, 23 Dec 2026 22:23:07 GMT"
-      },
-      {
-        "title": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-24/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades",
-        "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 18:14:50 GMT"
-      },
-      {
-        "title": "‘Dunesday’ Boosts Holiday Box Office",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-24/-dunesday-boosts-holiday-box-office-video",
-        "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 17:54:07 GMT"
       }
     ]
   }
