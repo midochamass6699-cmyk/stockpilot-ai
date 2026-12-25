@@ -1,7 +1,7 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-25T01:53:28.104270+00:00",
+  "fetched_at": "2026-12-25T08:31:53.789161+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
     "bloomberg"
@@ -190,6 +190,30 @@
     ],
     "bloomberg": [
       {
+        "title": "Russia Reopens Crimea Bridge to Passenger Cars on Temporary Plan",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan",
+        "source": "Bloomberg",
+        "published": "Fri, 25 Dec 2026 08:04:38 GMT"
+      },
+      {
+        "title": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow",
+        "source": "Bloomberg",
+        "published": "Fri, 25 Dec 2026 05:08:12 GMT"
+      },
+      {
+        "title": "China Pledges Faster Fiscal Spending in 2027 to Bolster Economy",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-pledges-faster-fiscal-spending-in-2027-to-bolster-economy",
+        "source": "Bloomberg",
+        "published": "Fri, 25 Dec 2026 05:20:41 GMT"
+      },
+      {
+        "title": "Japan to Cut 2-Year Sales, Boost Retail Bonds For FY 2027",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027",
+        "source": "Bloomberg",
+        "published": "Fri, 25 Dec 2026 00:22:02 GMT"
+      },
+      {
         "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
         "url": "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026",
         "source": "Bloomberg",
@@ -284,30 +308,6 @@
         "url": "https://www.bloomberg.com/news/videos/2026-12-24/chelsea-clock-company-bets-on-market-for-heritage-pieces-video",
         "source": "Bloomberg",
         "published": "Thu, 24 Dec 2026 15:54:45 GMT"
-      },
-      {
-        "title": "XPLR Infrastructure Soars, SK Hynix Down | Stock Movers",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-24/xplr-infrastructure-soars-sk-hynix-down-stock-movers-video",
-        "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 15:41:47 GMT"
-      },
-      {
-        "title": "National Sovereignty for Sale",
-        "url": "https://www.bloomberg.com/news/newsletters/2026-12-24/national-sovereignty-for-sale",
-        "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 15:30:01 GMT"
-      },
-      {
-        "title": "Quest Global Files for $1.2 Billion India IPO Backed by Carlyle Group",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-24/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo",
-        "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 15:28:18 GMT"
-      },
-      {
-        "title": "MUFG Brokerage Sets Higher Revenue Goal on Morgan Stanley Ties",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-24/mufg-brokerage-sets-higher-revenue-goal-on-morgan-stanley-ties",
-        "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 15:00:00 GMT"
       }
     ]
   }
