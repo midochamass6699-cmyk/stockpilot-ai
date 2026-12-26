@@ -1,7 +1,7 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-26T18:57:37.930322+00:00",
+  "fetched_at": "2026-12-26T22:38:23.751369+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
     "bloomberg",
@@ -161,18 +161,6 @@
         "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027",
         "source": "Bloomberg",
         "published": "Sat, 26 Dec 2026 04:13:19 GMT"
-      },
-      {
-        "title": "Compounding and the Long Game: Masters in Business with Charley Ellis",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-25/masters-in-business-with-charley-ellis-video",
-        "source": "Bloomberg",
-        "published": "Fri, 25 Dec 2026 22:13:06 GMT"
-      },
-      {
-        "title": "Charley Ellis on the Power of Compounding",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-25/charley-ellis-on-the-power-of-compounding-video",
-        "source": "Bloomberg",
-        "published": "Fri, 25 Dec 2026 22:01:32 GMT"
       }
     ]
   }
