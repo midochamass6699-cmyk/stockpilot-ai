@@ -1,7 +1,7 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-25T21:05:57.769669+00:00",
+  "fetched_at": "2026-12-26T01:10:33.234662+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
     "bloomberg",
@@ -149,6 +149,24 @@
     ],
     "bloomberg": [
       {
+        "title": "Cash-Strapped Britons Turn to Boxing Day Sales for Essentials",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-26/cash-strapped-britons-turn-to-boxing-day-sales-for-essentials",
+        "source": "Bloomberg",
+        "published": "Sat, 26 Dec 2026 00:01:00 GMT"
+      },
+      {
+        "title": "Compounding and the Long Game: Masters in Business with Charley Ellis",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-25/masters-in-business-with-charley-ellis-video",
+        "source": "Bloomberg",
+        "published": "Fri, 25 Dec 2026 22:13:06 GMT"
+      },
+      {
+        "title": "Charley Ellis on the Power of Compounding",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-25/charley-ellis-on-the-power-of-compounding-video",
+        "source": "Bloomberg",
+        "published": "Fri, 25 Dec 2026 22:01:32 GMT"
+      },
+      {
         "title": "Russia Reopens Crimea Bridge to Cars Under Temporary Plan",
         "url": "https://www.bloomberg.com/news/articles/2026-12-25/russia-reopens-crimea-bridge-to-passenger-cars-on-temporary-plan",
         "source": "Bloomberg",
@@ -207,18 +225,6 @@
         "url": "https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027",
         "source": "Bloomberg",
         "published": "Fri, 25 Dec 2026 00:22:02 GMT"
-      },
-      {
-        "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026",
-        "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 23:31:33 GMT"
-      },
-      {
-        "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
-        "source": "Bloomberg",
-        "published": "Thu, 24 Dec 2026 10:31:09 GMT"
       }
     ]
   }
