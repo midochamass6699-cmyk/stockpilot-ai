@@ -1,14 +1,14 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-25T03:17:20+00:00",
-  "snapshot_date": "2026-12-25",
+  "updated_at": "2026-12-26T03:14:43+00:00",
+  "snapshot_date": "2026-12-26",
   "data_source": "Yahoo Finance public screeners and daily price history accessed through yfinance.",
   "data_note": "Data may be delayed, incomplete or revised. Yahoo Finance public screener/history interfaces are unofficial and may change. The candidate universe is not every listed security. Price/volume observations are not exchange-certified consolidated data.",
   "coverage": {
     "candidate_symbols": 163,
-    "history_symbols": 155,
+    "history_symbols": 154,
     "screeners_completed": 6,
-    "errors_count": 8
+    "errors_count": 9
   },
   "unusual_volume": [
     {
@@ -65,9 +65,9 @@
       "market": "Canada",
       "currency": "CAD",
       "close": 0.015,
-      "volume": 450000,
+      "volume": 534000,
       "avg_volume": 126935,
-      "relative_volume": 3.5451,
+      "relative_volume": 4.2069,
       "pct_change": 0.0,
       "session_date": "2026-12-24"
     },
@@ -375,19 +375,6 @@
       "sma20": 4.9495,
       "sma50": 4.8712,
       "trend": "Above 20-day and 50-day averages"
-    },
-    {
-      "ticker": "SOU.V",
-      "company": "Southern Energy",
-      "market": "Canada",
-      "currency": "CAD",
-      "close": 0.055,
-      "rsi14": 33.1451,
-      "macd": -0.0027,
-      "macd_signal": "Bearish crossover context",
-      "sma20": 0.0642,
-      "sma50": 0.0673,
-      "trend": "Below 20-day and 50-day averages"
     },
     {
       "ticker": "RGP",
@@ -700,15 +687,28 @@
       "sma20": 0.8355,
       "sma50": 1.5054,
       "trend": "Below 20-day and 50-day averages"
+    },
+    {
+      "ticker": "SCLT.V",
+      "company": "Searchlight Resources",
+      "market": "Canada",
+      "currency": "CAD",
+      "close": 0.08,
+      "rsi14": 38.7941,
+      "macd": -0.0061,
+      "macd_signal": "Bullish crossover context",
+      "sma20": 0.0815,
+      "sma50": 0.1095,
+      "trend": "Below 20-day and 50-day averages"
     }
   ],
   "sentiment": {
     "markets": [
       {
         "market": "US",
-        "stocks_scanned": 75,
-        "above_sma50_pct": 45.3333,
-        "advancers": 70,
+        "stocks_scanned": 74,
+        "above_sma50_pct": 45.9459,
+        "advancers": 69,
         "decliners": 5,
         "vix": 14.82,
         "label": "Mixed / neutral"
@@ -717,8 +717,8 @@
         "market": "Canada",
         "stocks_scanned": 80,
         "above_sma50_pct": 41.25,
-        "advancers": 54,
-        "decliners": 16,
+        "advancers": 53,
+        "decliners": 14,
         "vix": 14.82,
         "label": "Mixed / neutral"
       }
@@ -822,12 +822,12 @@
       "market": "Canada",
       "currency": "CAD",
       "close": 0.52,
-      "sma20": 0.567,
-      "sma50": 0.5272,
+      "sma20": 0.563,
+      "sma50": 0.5266,
       "prior20_high": 0.7,
       "prior20_low": 0.47,
-      "atr14": 0.065,
-      "atr_pct": 12.5,
+      "atr14": 0.0607,
+      "atr_pct": 11.6758,
       "setup_context": "Price is below both averages; trend risk is elevated and confirmation matters."
     },
     {
@@ -877,13 +877,13 @@
       "company": "Belmont Resources",
       "market": "Canada",
       "currency": "CAD",
-      "close": 0.085,
-      "sma20": 0.0697,
-      "sma50": 0.0793,
+      "close": 0.09,
+      "sma20": 0.07,
+      "sma50": 0.0794,
       "prior20_high": 0.08,
       "prior20_low": 0.06,
-      "atr14": 0.0082,
-      "atr_pct": 9.6639,
+      "atr14": 0.0086,
+      "atr_pct": 9.5238,
       "setup_context": "Price is above both short- and medium-term averages; wait for independent confirmation."
     },
     {
@@ -896,8 +896,8 @@
       "sma50": 6.6884,
       "prior20_high": 7.0067,
       "prior20_low": 6.06,
-      "atr14": 0.1657,
-      "atr_pct": 2.5969,
+      "atr14": 0.1653,
+      "atr_pct": 2.5913,
       "setup_context": "Price is below both averages; trend risk is elevated and confirmation matters."
     },
     {
@@ -1129,14 +1129,14 @@
       "company": "Equity Metals",
       "market": "Canada",
       "currency": "CAD",
-      "close": 0.065,
-      "sma20": 0.0697,
-      "sma50": 0.0787,
+      "close": 0.07,
+      "sma20": 0.07,
+      "sma50": 0.0788,
       "prior20_high": 0.09,
       "prior20_low": 0.06,
-      "atr14": 0.0061,
-      "atr_pct": 9.3407,
-      "setup_context": "Price is below both averages; trend risk is elevated and confirmation matters."
+      "atr14": 0.0057,
+      "atr_pct": 8.1633,
+      "setup_context": "Moving-average signals are mixed; avoid treating one level as a standalone signal."
     },
     {
       "ticker": "EVGN.V",
@@ -1333,7 +1333,7 @@
       "monthly": [
         {
           "month": "January",
-          "avg_return_pct": 7.005,
+          "avg_return_pct": 7.0049,
           "positive_years": 7,
           "years": 10
         },
@@ -1483,7 +1483,7 @@
         },
         {
           "month": "December",
-          "avg_return_pct": -1.0121,
+          "avg_return_pct": -1.012,
           "positive_years": 4,
           "years": 10
         }
@@ -1495,7 +1495,7 @@
       "company": "Apple",
       "market": "US",
       "best_month": "July",
-      "best_avg_pct": 7.0228,
+      "best_avg_pct": 7.0229,
       "weakest_month": "September",
       "weakest_avg_pct": -2.1042,
       "monthly": [
@@ -1537,7 +1537,7 @@
         },
         {
           "month": "July",
-          "avg_return_pct": 7.0228,
+          "avg_return_pct": 7.0229,
           "positive_years": 10,
           "years": 10
         },
@@ -1867,7 +1867,7 @@
         },
         {
           "month": "June",
-          "avg_return_pct": 1.9026,
+          "avg_return_pct": 1.9027,
           "positive_years": 8,
           "years": 10
         },
@@ -1903,7 +1903,7 @@
         },
         {
           "month": "December",
-          "avg_return_pct": 0.5828,
+          "avg_return_pct": 0.5829,
           "positive_years": 4,
           "years": 10
         }
@@ -2065,7 +2065,7 @@
         },
         {
           "month": "November",
-          "avg_return_pct": 3.3042,
+          "avg_return_pct": 3.3043,
           "positive_years": 5,
           "years": 10
         },
@@ -2089,7 +2089,7 @@
       "monthly": [
         {
           "month": "January",
-          "avg_return_pct": 2.8619,
+          "avg_return_pct": 2.862,
           "positive_years": 8,
           "years": 10
         },
@@ -2101,7 +2101,7 @@
         },
         {
           "month": "March",
-          "avg_return_pct": 0.4703,
+          "avg_return_pct": 0.4702,
           "positive_years": 6,
           "years": 10
         },
@@ -2113,7 +2113,7 @@
         },
         {
           "month": "May",
-          "avg_return_pct": 0.7626,
+          "avg_return_pct": 0.7627,
           "positive_years": 7,
           "years": 10
         },
@@ -2333,6 +2333,7 @@
   ],
   "errors": [
     "ANT: only 25 daily rows; need 55",
+    "GRAB: only 0 daily rows; need 55",
     "LYCA: only 44 daily rows; need 55",
     "BITF.TO: only 0 daily rows; need 55",
     "GLXY.TO: only 0 daily rows; need 55",
