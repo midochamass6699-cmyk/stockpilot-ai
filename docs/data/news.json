@@ -1,10 +1,11 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-26T14:16:50.406976+00:00",
+  "fetched_at": "2026-12-26T18:57:37.930322+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
-    "bloomberg"
+    "bloomberg",
+    "crypto"
   ],
   "sections": {
     "markets": [
@@ -111,63 +112,44 @@
         "language": "English"
       },
       {
-        "title": "RIGHT SPEAK : How The Trump Admin Can Crack Down Further On Food Stamp Fraud : Ending BBCE Tightens the Front Door ; the Trump Administration Still Needs an Enforcement Plan to Lock the Back",
-        "url": "http://www.rightspeak.net/2026/12/how-trump-admin-can-crack-down-further.html",
-        "source": "rightspeak.net",
-        "published": "20261226T063000Z",
-        "language": "English"
-      },
-      {
         "title": "Scam alert : 9 global online scams to watch for , according to the UAE Central Bank",
         "url": "https://www.emirates247.com/uae-guide/scam-alert-9-global-online-scams-to-watch-for-according-to-the-uae-central-bank/9259",
         "source": "emirates247.com",
         "published": "20261226T063000Z",
         "language": "English"
-      },
-      {
-        "title": "How To Tell A Real Momo Or Bank Alert From A Fake One When You Sell Crypto – Ghanamma . com",
-        "url": "https://www.ghanamma.com/2026/12/25/how-to-tell-a-real-momo-or-bank-alert-from-a-fake-one-when-you-sell-crypto-17/",
-        "source": "ghanamma.com",
-        "published": "20261225T120000Z",
-        "language": "English"
-      },
-      {
-        "title": "$10 , 000 In A Savings Account Earned Just $37 In 2026 . It Still Beat Bitcoin , Gold And Several Big Tech Stocks .",
-        "url": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217",
-        "source": "ibtimes.com",
-        "published": "20261225T120000Z",
-        "language": "English"
-      },
-      {
-        "title": "Bitcoin Has Never Done This Before . Could This Be the Biggest  Buy  Signal Ever ?",
-        "url": "https://www.fool.com/investing/2026/12/25/bitcoin-has-never-done-this-before-could-this-be-the-biggest-buy-signal-ever/",
-        "source": "fool.com",
-        "published": "20261225T101500Z",
-        "language": "English"
-      },
-      {
-        "title": "BTCUSD : Bitcoin Hits $50 , 000 Just in Time for Christmas . But a $10 Billion Test Is Here",
-        "url": "https://cedarnews.net/newstasks/1339409/btcusd-bitcoin-hits-50-000-just-time/",
-        "source": "cedarnews.net",
-        "published": "20261225T101500Z",
-        "language": "English"
-      },
-      {
-        "title": "Crypto on Christmas : Bitcoin ( BTC ) Nears $50K as Ethereum ( ETH ) and XRP Extend Recovery",
-        "url": "https://bravenewcoin.com/insights/crypto-on-christmas-bitcoin-btc-nears-50k-as-ethereum-eth-and-xrp-extend-recovery",
-        "source": "bravenewcoin.com",
-        "published": "20261225T101500Z",
-        "language": "English"
-      },
-      {
-        "title": "Bitcoin ETFs lose $902m as analyst warns of $40 , 000 retest – Ghanamma . com",
-        "url": "https://www.ghanamma.com/2026/12/25/bitcoin-etfs-lose-902m-as-analyst-warns-of-40000-retest/",
-        "source": "ghanamma.com",
-        "published": "20261225T101500Z",
-        "language": "English"
       }
     ],
     "bloomberg": [
+      {
+        "title": "Christmas Saturday Special",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-26/bloomberg-this-weekend-12-26-2026-video",
+        "source": "Bloomberg",
+        "published": "Sat, 26 Dec 2026 17:51:31 GMT"
+      },
+      {
+        "title": "More Than Dozen Air Force Tankers Land in Florida: Miami Herald",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-26/more-than-dozen-air-force-tankers-land-in-florida-miami-herald",
+        "source": "Bloomberg",
+        "published": "Sat, 26 Dec 2026 15:56:42 GMT"
+      },
+      {
+        "title": "MLB Labor Dispute Threatens 2027 Baseball Season",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-26/mlb-labor-dispute-threatens-2027-baseball-season-video",
+        "source": "Bloomberg",
+        "published": "Sat, 26 Dec 2026 14:43:11 GMT"
+      },
+      {
+        "title": "Russian LNG Rushes to Make It to EU Before Looming Import Ban",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban",
+        "source": "Bloomberg",
+        "published": "Sat, 26 Dec 2026 13:49:43 GMT"
+      },
+      {
+        "title": "Petroecuador Halts Output at Key Refinery After El Niño Floods",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods",
+        "source": "Bloomberg",
+        "published": "Sat, 26 Dec 2026 12:50:24 GMT"
+      },
       {
         "title": "EU’s Gas-Buffer Depletion Slows With Stocks Back at 2021 Levels",
         "url": "https://www.bloomberg.com/news/articles/2026-12-26/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels",
