@@ -1,7 +1,7 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-26T01:10:33.234662+00:00",
+  "fetched_at": "2026-12-26T07:16:58.914362+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
     "bloomberg",
@@ -105,6 +105,27 @@
     ],
     "crypto": [
       {
+        "title": "Coinbase confirms corporate cash stolen via platform bug",
+        "url": "https://www.forexcrunch.com/blog/2026/12/26/coinbase-corporate-cash-stolen-platform-bug/",
+        "source": "forexcrunch.com",
+        "published": "20261226T063000Z",
+        "language": "English"
+      },
+      {
+        "title": "RIGHT SPEAK : How The Trump Admin Can Crack Down Further On Food Stamp Fraud : Ending BBCE Tightens the Front Door ; the Trump Administration Still Needs an Enforcement Plan to Lock the Back",
+        "url": "http://www.rightspeak.net/2026/12/how-trump-admin-can-crack-down-further.html",
+        "source": "rightspeak.net",
+        "published": "20261226T063000Z",
+        "language": "English"
+      },
+      {
+        "title": "Scam alert : 9 global online scams to watch for , according to the UAE Central Bank",
+        "url": "https://www.emirates247.com/uae-guide/scam-alert-9-global-online-scams-to-watch-for-according-to-the-uae-central-bank/9259",
+        "source": "emirates247.com",
+        "published": "20261226T063000Z",
+        "language": "English"
+      },
+      {
         "title": "How To Tell A Real Momo Or Bank Alert From A Fake One When You Sell Crypto – Ghanamma . com",
         "url": "https://www.ghanamma.com/2026/12/25/how-to-tell-a-real-momo-or-bank-alert-from-a-fake-one-when-you-sell-crypto-17/",
         "source": "ghanamma.com",
@@ -148,6 +169,24 @@
       }
     ],
     "bloomberg": [
+      {
+        "title": "Kyiv Missile Attack Injures 11 After Christmas Truce Ends",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
+        "source": "Bloomberg",
+        "published": "Sat, 26 Dec 2026 01:32:40 GMT"
+      },
+      {
+        "title": "China Plans Controls for Solar, Battery Output Capacity in 2027",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027",
+        "source": "Bloomberg",
+        "published": "Sat, 26 Dec 2026 04:13:19 GMT"
+      },
+      {
+        "title": "Malaysia King’s Cabinet Pick Excludes Zahid, Anwar Says: Bernama",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-26/malaysia-king-s-cabinet-pick-excludes-zahid-anwar-says-bernama",
+        "source": "Bloomberg",
+        "published": "Sat, 26 Dec 2026 03:42:02 GMT"
+      },
       {
         "title": "Cash-Strapped Britons Turn to Boxing Day Sales for Essentials",
         "url": "https://www.bloomberg.com/news/articles/2026-12-26/cash-strapped-britons-turn-to-boxing-day-sales-for-essentials",
@@ -213,18 +252,6 @@
         "url": "https://www.bloomberg.com/news/audio/2026-12-25/odd-lots-danny-meyer-on-scaling-up-restaurants-podcast",
         "source": "Bloomberg",
         "published": "Fri, 25 Dec 2026 09:00:00 GMT"
-      },
-      {
-        "title": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-stocks-erase-rally-sparked-by-authorities-rare-midday-vow",
-        "source": "Bloomberg",
-        "published": "Fri, 25 Dec 2026 05:08:12 GMT"
-      },
-      {
-        "title": "Japan to Cut 2-Year Sales, Boost Retail Bonds For FY 2027",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027",
-        "source": "Bloomberg",
-        "published": "Fri, 25 Dec 2026 00:22:02 GMT"
       }
     ]
   }
