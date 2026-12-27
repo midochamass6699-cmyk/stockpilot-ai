@@ -1,11 +1,10 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-27T08:05:01.421063+00:00",
+  "fetched_at": "2026-12-27T15:22:02.167724+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
-    "bloomberg",
-    "crypto"
+    "bloomberg"
   ],
   "sections": {
     "markets": [
@@ -191,6 +190,24 @@
     ],
     "bloomberg": [
       {
+        "title": "ChatGPT’s Memory Feature Raises Privacy Concerns",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-27/chatgpt-s-memory-feature-raises-privacy-concerns-video",
+        "source": "Bloomberg",
+        "published": "Sun, 27 Dec 2026 14:52:45 GMT"
+      },
+      {
+        "title": "Food and Dining Trends to Watch in 2027",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-27/food-and-dining-trends-to-watch-in-2027-video",
+        "source": "Bloomberg",
+        "published": "Sun, 27 Dec 2026 13:59:22 GMT"
+      },
+      {
+        "title": "Russia Struggles to Restore Heating and Water in Key Arctic Port",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-27/russia-struggles-to-restore-heating-and-water-in-key-arctic-port",
+        "source": "Bloomberg",
+        "published": "Sun, 27 Dec 2026 08:19:36 GMT"
+      },
+      {
         "title": "Botswana Minister on De Beers and Diamond Outlook",
         "url": "https://www.bloomberg.com/news/videos/2026-12-27/botswana-minister-on-de-beers-and-diamond-outlook",
         "source": "Bloomberg",
@@ -207,36 +224,6 @@
         "url": "https://www.bloomberg.com/news/videos/2026-12-26/bloomberg-this-weekend-12-26-2026-video",
         "source": "Bloomberg",
         "published": "Sat, 26 Dec 2026 17:51:31 GMT"
-      },
-      {
-        "title": "More Than Dozen Air Force Tankers Land in Florida: Miami Herald",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-26/more-than-dozen-air-force-tankers-land-in-florida-miami-herald",
-        "source": "Bloomberg",
-        "published": "Sat, 26 Dec 2026 15:56:42 GMT"
-      },
-      {
-        "title": "MLB Labor Dispute Threatens 2027 Baseball Season",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-26/mlb-labor-dispute-threatens-2027-baseball-season-video",
-        "source": "Bloomberg",
-        "published": "Sat, 26 Dec 2026 14:43:11 GMT"
-      },
-      {
-        "title": "Russian LNG Rushes to Make It to EU Before Looming Import Ban",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban",
-        "source": "Bloomberg",
-        "published": "Sat, 26 Dec 2026 13:49:43 GMT"
-      },
-      {
-        "title": "Petroecuador Halts Output at Key Refinery After El Niño Floods",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods",
-        "source": "Bloomberg",
-        "published": "Sat, 26 Dec 2026 12:50:24 GMT"
-      },
-      {
-        "title": "EU’s Gas-Buffer Depletion Slows With Stocks Back at 2021 Levels",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-26/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels",
-        "source": "Bloomberg",
-        "published": "Sat, 26 Dec 2026 08:46:02 GMT"
       }
     ]
   }
