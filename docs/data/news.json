@@ -1,10 +1,11 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-27T15:22:02.167724+00:00",
+  "fetched_at": "2026-12-27T19:58:45.308177+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
-    "bloomberg"
+    "bloomberg",
+    "crypto"
   ],
   "sections": {
     "markets": [
@@ -104,91 +105,97 @@
     ],
     "crypto": [
       {
-        "title": "King James Returns To Los Angeles",
-        "url": "https://www.canyon-news.com/king-james-returns-to-los-angeles/",
-        "source": "canyon-news.com",
-        "published": "20261227T071500Z",
+        "title": "Newcastle Herald letters : What should be the city big thing ? | Gloucester Advocate",
+        "url": "https://www.gloucesteradvocate.com.au/story/9413022/newcastle-herald-letters-what-should-be-the-citys-big-thing/",
+        "source": "gloucesteradvocate.com.au",
+        "published": "20261227T191500Z",
         "language": "English"
       },
       {
-        "title": "Buterin Calls for Slower AI Development and Open Defensive Tools",
-        "url": "https://econotimes.com/Buterin-Calls-for-Slower-AI-Development-and-Open-Defensive-Tools-1789921",
-        "source": "econotimes.com",
-        "published": "20261227T071500Z",
+        "title": "Nancy Guthrie son - in - law shares new details about final moments he spent with her before kidnapping",
+        "url": "https://pagesix.com/2026/12/27/celebrity-news/nancy-guthries-son-in-law-shares-new-details-about-final-moments-he-spent-with-her-before-kidnapping/",
+        "source": "pagesix.com",
+        "published": "20261227T190000Z",
         "language": "English"
       },
       {
-        "title": "Bitcoin Quantum Fix Could Cost Small Wallets the Most",
-        "url": "https://memeburn.com/bitcoin-quantum-fix-fees/",
-        "source": "memeburn.com",
-        "published": "20261227T070000Z",
+        "title": "1 , 200 Rogue AI Agents , 70 , 000 Messages , One Hack : The Year Machines Started Attacking On Their Own",
+        "url": "https://www.zerohedge.com/ai/1200-rogue-ai-agents-70000-messages-one-hack-year-machines-started-attacking-their-own",
+        "source": "zerohedge.com",
+        "published": "20261227T184500Z",
         "language": "English"
       },
       {
-        "title": "CME sets New Year Eve deadline for weekend Bitcoin futures",
-        "url": "https://www.forexcrunch.com/blog/2026/12/27/cme-weekend-bitcoin-futures-new-years-eve-deadline/",
-        "source": "forexcrunch.com",
-        "published": "20261227T070000Z",
+        "title": "BoM fraud : Couple arrested in Pune , crypto transactions surface",
+        "url": "https://www.siasat.com/bom-fraud-couple-arrested-in-pune-crypto-transactions-surface-3609294/",
+        "source": "siasat.com",
+        "published": "20261227T184500Z",
         "language": "English"
       },
       {
-        "title": "First of Three Holiday Ceasefires in Ukraine Ends With Both Sides Alleging Violations",
-        "url": "https://newsroomamerica.com/a/RGCsPmjTtqjg1a7RbcRRGS4L5vO/kyiv_reported_7_383_russian_violations_of_the_48_hour_truce_and_moscow_alleged_5_924_ukrainian_breaches_as_russian_missiles_struck_kyiv_within_an_hour_of_its_expiry.html",
-        "source": "newsroomamerica.com",
-        "published": "20261227T070000Z",
+        "title": "Bitcoin ( BTC ) Price Prediction : $51K Breakout Looms as Inverse Head and Shoulders Pattern Forms",
+        "url": "https://bravenewcoin.com/insights/bitcoin-btc-price-prediction-51k-breakout-looms-as-inverse-head-and-shoulders-pattern-forms",
+        "source": "bravenewcoin.com",
+        "published": "20261227T183000Z",
         "language": "English"
       },
       {
-        "title": "SBI Yen Stablecoin JPYSC to Circulate on Ethereum Jan 6",
-        "url": "https://insidebitcoins.com/news/sbi-jpysc-ethereum-launch-january-6",
-        "source": "insidebitcoins.com",
-        "published": "20261227T064500Z",
+        "title": "Well never run out of money : My husband and I are retired with $3 million . Why do I feel guilty about our good fortune ?",
+        "url": "https://www.morningstar.com/news/marketwatch/2026122716/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-good-fortune",
+        "source": "morningstar.com",
+        "published": "20261227T183000Z",
         "language": "English"
       },
       {
-        "title": "CBN restricts crypto payments to approved tokens",
-        "url": "https://insidebitcoins.com/news/nigeria-cbn-crypto-payment-rules-betting-exemption",
-        "source": "insidebitcoins.com",
-        "published": "20261227T064500Z",
+        "title": "Newcastle Herald letters : What should be the city big thing ? | Newcastle Herald",
+        "url": "https://www.newcastleherald.com.au/story/9413022/newcastle-herald-letters-what-should-be-the-citys-big-thing/",
+        "source": "newcastleherald.com.au",
+        "published": "20261227T181500Z",
         "language": "English"
       },
       {
-        "title": "Dynamite Blockchain Completes AI Data Center Acquisition",
-        "url": "http://www.albuquerqueexpress.com/news/279522352/dynamite-blockchain-completes-ai-data-center-acquisition",
-        "source": "albuquerqueexpress.com",
-        "published": "20261227T061500Z",
+        "title": "Coinbase says hackers exploited bug to steal corporate cash",
+        "url": "https://www.mvariety.com/business/business_news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash/article_250f4a9d-2133-4429-9fd0-a3d6211b1fca.html",
+        "source": "mvariety.com",
+        "published": "20261227T171500Z",
         "language": "English"
       },
       {
-        "title": "North Korean hackers used U . S . AI platforms to steal identities , documents and cryptocurrency ; more than 1 , 400 victims in scheme worth more …",
-        "url": "https://albeu.com/english/north-korean-hackers-used-u-s-ai-platforms-to-steal-identities-documents-and-cryptocurrency-more-than-1400-victims-in-scheme-worth-more/1155995/",
-        "source": "albeu.com",
-        "published": "20261227T053000Z",
+        "title": "Why Bitcoin Is Only Part of My Plan B for Financial Freedom",
+        "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first",
+        "source": "cointelegraph.com",
+        "published": "20261227T170000Z",
         "language": "English"
       },
       {
-        "title": "Ramit Sethi money red flags include Kiyosaki or Grant Cardone fans",
-        "url": "https://www.aol.com/articles/ramit-sethis-money-red-flags-003300000.html",
+        "title": "Trump index - style stocks won as his namesake brand lost $3 billion : Chart of the Day",
+        "url": "https://www.aol.com/articles/trumps-index-style-stocks-won-140000000.html",
         "source": "aol.com",
-        "published": "20261227T053000Z",
+        "published": "20261227T154500Z",
         "language": "English"
       },
       {
-        "title": "North Korean hackers used AI to steal $400M in crypto , WSJ reports",
-        "url": "http://www.jpost.com/international/article-919428",
-        "source": "jpost.com",
-        "published": "20261227T053000Z",
+        "title": "Dollar Eight - Week Rally Pauses : What Changing ?",
+        "url": "https://www.dailyforex.com/forex-technical-analysis/2026/12/28-to-01-01-2027-weekly-pairs-in-focus/253186",
+        "source": "dailyforex.com",
+        "published": "20261227T153000Z",
         "language": "English"
       },
       {
-        "title": "Best Proxy Apps for iPhone in 2027 : Top 3 for SOCKS5 and HTTP - TelecomLead Best Proxy Apps for iPhone in 2027 : Top 3 SOCKS5 and HTTP Apps",
-        "url": "https://telecomlead.com/smart-phone/best-proxy-apps-iphone-2027-socks5-http-129232",
-        "source": "telecomlead.com",
-        "published": "20261227T043000Z",
+        "title": "Bitcoin and Zcash Rally , but Most Altcoins Fall Behind",
+        "url": "https://www.dailyforex.com/forex-technical-analysis/2026/12/28-to-01-01-2027-bitcoinand-zcash-rally-and-altcoins-fall/253180",
+        "source": "dailyforex.com",
+        "published": "20261227T153000Z",
         "language": "English"
       }
     ],
     "bloomberg": [
+      {
+        "title": "Christmas Sunday Special",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-27/bloomberg-this-weekend-12-27-2026-video",
+        "source": "Bloomberg",
+        "published": "Sun, 27 Dec 2026 16:44:22 GMT"
+      },
       {
         "title": "ChatGPT’s Memory Feature Raises Privacy Concerns",
         "url": "https://www.bloomberg.com/news/videos/2026-12-27/chatgpt-s-memory-feature-raises-privacy-concerns-video",
@@ -218,12 +225,6 @@
         "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report",
         "source": "Bloomberg",
         "published": "Sun, 27 Dec 2026 04:15:02 GMT"
-      },
-      {
-        "title": "Christmas Saturday Special",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-26/bloomberg-this-weekend-12-26-2026-video",
-        "source": "Bloomberg",
-        "published": "Sat, 26 Dec 2026 17:51:31 GMT"
       }
     ]
   }
