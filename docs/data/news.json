@@ -1,10 +1,11 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-27T01:58:46.341082+00:00",
+  "fetched_at": "2026-12-27T08:05:01.421063+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
-    "bloomberg"
+    "bloomberg",
+    "crypto"
   ],
   "sections": {
     "markets": [
@@ -104,26 +105,102 @@
     ],
     "crypto": [
       {
-        "title": "Coinbase confirms corporate cash stolen via platform bug",
-        "url": "https://www.forexcrunch.com/blog/2026/12/26/coinbase-corporate-cash-stolen-platform-bug/",
-        "source": "forexcrunch.com",
-        "published": "20261226T063000Z",
+        "title": "King James Returns To Los Angeles",
+        "url": "https://www.canyon-news.com/king-james-returns-to-los-angeles/",
+        "source": "canyon-news.com",
+        "published": "20261227T071500Z",
         "language": "English"
       },
       {
-        "title": "Scam alert : 9 global online scams to watch for , according to the UAE Central Bank",
-        "url": "https://www.emirates247.com/uae-guide/scam-alert-9-global-online-scams-to-watch-for-according-to-the-uae-central-bank/9259",
-        "source": "emirates247.com",
-        "published": "20261226T063000Z",
+        "title": "Buterin Calls for Slower AI Development and Open Defensive Tools",
+        "url": "https://econotimes.com/Buterin-Calls-for-Slower-AI-Development-and-Open-Defensive-Tools-1789921",
+        "source": "econotimes.com",
+        "published": "20261227T071500Z",
+        "language": "English"
+      },
+      {
+        "title": "Bitcoin Quantum Fix Could Cost Small Wallets the Most",
+        "url": "https://memeburn.com/bitcoin-quantum-fix-fees/",
+        "source": "memeburn.com",
+        "published": "20261227T070000Z",
+        "language": "English"
+      },
+      {
+        "title": "CME sets New Year Eve deadline for weekend Bitcoin futures",
+        "url": "https://www.forexcrunch.com/blog/2026/12/27/cme-weekend-bitcoin-futures-new-years-eve-deadline/",
+        "source": "forexcrunch.com",
+        "published": "20261227T070000Z",
+        "language": "English"
+      },
+      {
+        "title": "First of Three Holiday Ceasefires in Ukraine Ends With Both Sides Alleging Violations",
+        "url": "https://newsroomamerica.com/a/RGCsPmjTtqjg1a7RbcRRGS4L5vO/kyiv_reported_7_383_russian_violations_of_the_48_hour_truce_and_moscow_alleged_5_924_ukrainian_breaches_as_russian_missiles_struck_kyiv_within_an_hour_of_its_expiry.html",
+        "source": "newsroomamerica.com",
+        "published": "20261227T070000Z",
+        "language": "English"
+      },
+      {
+        "title": "SBI Yen Stablecoin JPYSC to Circulate on Ethereum Jan 6",
+        "url": "https://insidebitcoins.com/news/sbi-jpysc-ethereum-launch-january-6",
+        "source": "insidebitcoins.com",
+        "published": "20261227T064500Z",
+        "language": "English"
+      },
+      {
+        "title": "CBN restricts crypto payments to approved tokens",
+        "url": "https://insidebitcoins.com/news/nigeria-cbn-crypto-payment-rules-betting-exemption",
+        "source": "insidebitcoins.com",
+        "published": "20261227T064500Z",
+        "language": "English"
+      },
+      {
+        "title": "Dynamite Blockchain Completes AI Data Center Acquisition",
+        "url": "http://www.albuquerqueexpress.com/news/279522352/dynamite-blockchain-completes-ai-data-center-acquisition",
+        "source": "albuquerqueexpress.com",
+        "published": "20261227T061500Z",
+        "language": "English"
+      },
+      {
+        "title": "North Korean hackers used U . S . AI platforms to steal identities , documents and cryptocurrency ; more than 1 , 400 victims in scheme worth more …",
+        "url": "https://albeu.com/english/north-korean-hackers-used-u-s-ai-platforms-to-steal-identities-documents-and-cryptocurrency-more-than-1400-victims-in-scheme-worth-more/1155995/",
+        "source": "albeu.com",
+        "published": "20261227T053000Z",
+        "language": "English"
+      },
+      {
+        "title": "Ramit Sethi money red flags include Kiyosaki or Grant Cardone fans",
+        "url": "https://www.aol.com/articles/ramit-sethis-money-red-flags-003300000.html",
+        "source": "aol.com",
+        "published": "20261227T053000Z",
+        "language": "English"
+      },
+      {
+        "title": "North Korean hackers used AI to steal $400M in crypto , WSJ reports",
+        "url": "http://www.jpost.com/international/article-919428",
+        "source": "jpost.com",
+        "published": "20261227T053000Z",
+        "language": "English"
+      },
+      {
+        "title": "Best Proxy Apps for iPhone in 2027 : Top 3 for SOCKS5 and HTTP - TelecomLead Best Proxy Apps for iPhone in 2027 : Top 3 SOCKS5 and HTTP Apps",
+        "url": "https://telecomlead.com/smart-phone/best-proxy-apps-iphone-2027-socks5-http-129232",
+        "source": "telecomlead.com",
+        "published": "20261227T043000Z",
         "language": "English"
       }
     ],
     "bloomberg": [
       {
-        "title": "Colombia’s De la Espriella Targets 40% Government Spending Cut",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut",
+        "title": "Botswana Minister on De Beers and Diamond Outlook",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-27/botswana-minister-on-de-beers-and-diamond-outlook",
         "source": "Bloomberg",
-        "published": "Sat, 26 Dec 2026 23:56:56 GMT"
+        "published": "Sun, 27 Dec 2026 05:00:32 GMT"
+      },
+      {
+        "title": "China’s Stock Market Group Calls for Coordinated Support: Report",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report",
+        "source": "Bloomberg",
+        "published": "Sun, 27 Dec 2026 04:15:02 GMT"
       },
       {
         "title": "Christmas Saturday Special",
@@ -160,12 +237,6 @@
         "url": "https://www.bloomberg.com/news/articles/2026-12-26/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels",
         "source": "Bloomberg",
         "published": "Sat, 26 Dec 2026 08:46:02 GMT"
-      },
-      {
-        "title": "China Plans Controls for Solar, Battery Output Capacity in 2027",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027",
-        "source": "Bloomberg",
-        "published": "Sat, 26 Dec 2026 04:13:19 GMT"
       }
     ]
   }
