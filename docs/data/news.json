@@ -1,11 +1,10 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-26T22:38:23.751369+00:00",
+  "fetched_at": "2026-12-27T01:58:46.341082+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
-    "bloomberg",
-    "crypto"
+    "bloomberg"
   ],
   "sections": {
     "markets": [
@@ -120,6 +119,12 @@
       }
     ],
     "bloomberg": [
+      {
+        "title": "Colombia’s De la Espriella Targets 40% Government Spending Cut",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut",
+        "source": "Bloomberg",
+        "published": "Sat, 26 Dec 2026 23:56:56 GMT"
+      },
       {
         "title": "Christmas Saturday Special",
         "url": "https://www.bloomberg.com/news/videos/2026-12-26/bloomberg-this-weekend-12-26-2026-video",
