@@ -1,11 +1,10 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-28T03:03:54.987979+00:00",
+  "fetched_at": "2026-12-28T11:23:06.098049+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
     "bloomberg",
-    "penny",
     "crypto"
   ],
   "sections": {
@@ -106,96 +105,198 @@
     ],
     "crypto": [
       {
-        "title": "Pepe or Shiba Inu : Which Has Historically Rewarded Holders More During Bull Markets ?",
-        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/27/pepe-or-shiba-inu-which-has-historically-rewarded-holders-more-during-bull-markets/",
-        "source": "247wallst.com",
-        "published": "20261228T023000Z",
+        "title": "Few people trust AI with their money . Finance apps are pushing it anyway",
+        "url": "https://fortune.com/2026/12/28/ai-personal-finance-trust-finra-survey-who-pays/",
+        "source": "fortune.com",
+        "published": "20261228T110000Z",
         "language": "English"
       },
       {
-        "title": "LeBron James injury update : 76ers star out vs Clippers , back sciatica",
-        "url": "https://el-balad.com/17080200",
-        "source": "el-balad.com",
-        "published": "20261228T023000Z",
+        "title": "Privacy Policy - Goldmine Magazine : Record Collector & Music Memorabilia",
+        "url": "https://www.goldminemag.com/privacy-policy/",
+        "source": "goldminemag.com",
+        "published": "20261228T110000Z",
         "language": "English"
       },
       {
-        "title": "How Much of the Crypto Market Would XRP Need to Capture to Reach $10 ?",
-        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/27/how-much-of-the-crypto-market-would-xrp-need-to-capture-to-reach-10/",
-        "source": "247wallst.com",
-        "published": "20261228T023000Z",
+        "title": "How North Korean hackers allegedly tricked top US AI chatbots into powering a massive social engineering scam",
+        "url": "https://www.tomsguide.com/ai/how-north-korean-hackers-allegedly-tricked-top-us-ai-chatbots-into-powering-a-massive-social-engineering-scam",
+        "source": "tomsguide.com",
+        "published": "20261228T103000Z",
         "language": "English"
       },
       {
-        "title": "Bank Of Maharashtra Cyber Fraud : Couple Arrested For Rs 92 . 54 Crore Scam | Rediff - TV",
-        "url": "https://tv.rediff.com/news/bank-of-maharashtra-cyber-fraud-couple-arrested-for-rs-9254-crore-scam/420405",
-        "source": "tv.rediff.com",
-        "published": "20261228T023000Z",
+        "title": "Senior journalist cheated of ₹40 . 59 lakh ; accused bank accounts linked to ₹6 crore fraud",
+        "url": "https://www.hindustantimes.com/india-news/senior-journalist-cheated-of-rs-40-59-lakh-accused-s-bank-accounts-linked-to-rs-6-crore-fraud-101798448616285.html",
+        "source": "hindustantimes.com",
+        "published": "20261228T103000Z",
         "language": "English"
       },
       {
-        "title": "Nvidia  is probing claims the Kinahan Irish crime family bribed a senior employee to get AI chips",
-        "url": "https://www.dailymail.com/news/article-16396653/Nvidia-claims-Kinahan-Irish-bribed-employee-AI-chips.html",
-        "source": "dailymail.com",
-        "published": "20261228T010000Z",
+        "title": "Bitcoin extends drop below $50 , 000 after US strike on Cuba",
+        "url": "https://www.moneycontrol.com/news/cryptocurrency/bitcoin-extends-drop-below-50-000-after-us-strike-on-cuba-14112074.html",
+        "source": "moneycontrol.com",
+        "published": "20261228T103000Z",
         "language": "English"
       },
       {
-        "title": "Nancy Guthrie daughter , son - in - law say theyre being dogged by online sleuths",
-        "url": "https://ottawasun.com/news/nancy-guthrie-daughter-dogged-online-sleuths/",
-        "source": "ottawasun.com",
-        "published": "20261228T010000Z",
+        "title": "A Year with KuCoin : Celebrating a Year of Trading and Nine Years of Shared Growth",
+        "url": "https://www.prnewswire.com/news-releases/a-year-with-kucoin-celebrating-a-year-of-trading-and-nine-years-of-shared-growth-302975131.html",
+        "source": "prnewswire.com",
+        "published": "20261228T103000Z",
         "language": "English"
       },
       {
-        "title": "Jimmy Lai in Queen Mary ( reportedly ) | Big Lychee , Various Sectors",
-        "url": "https://www.biglychee.com/2026/12/28/jimmy-lai-in-queen-marys-reportedly/",
-        "source": "biglychee.com",
-        "published": "20261228T010000Z",
+        "title": "Carrefour Completes First International Payment In Stablecoins",
+        "url": "https://www.esmmagazine.com/retail/carrefour-completes-first-international-payment-using-blockchain-based-stablecoin-329262",
+        "source": "esmmagazine.com",
+        "published": "20261228T101500Z",
         "language": "English"
       },
       {
-        "title": "AI , SMEs and Entrepreneurship : The 2027 - 2030 Economic Vision",
-        "url": "https://americanbazaaronline.com/2026/12/27/ai-smes-entrepreneurship-global-economy-2027-2030-495488/",
-        "source": "americanbazaaronline.com",
-        "published": "20261228T003000Z",
+        "title": "Keeping bananas fresh for a week",
+        "url": "https://www.dailypress.net/life/features/2026/12/keeping-bananas-fresh-for-a-week/",
+        "source": "dailypress.net",
+        "published": "20261228T101500Z",
         "language": "English"
       },
       {
-        "title": "Are memecoins going through a capitulation phase ?",
-        "url": "https://www.qgazette.com/articles/are-memecoins-going-through-a-capitulation-phase/",
-        "source": "qgazette.com",
-        "published": "20261228T000000Z",
+        "title": "Stocks falter on chip worries amid AI stock value doubt",
+        "url": "https://www.northerndailyleader.com.au/story/9414726/stocks-falter-on-chip-worries-amid-ai-stock-value-doubt/",
+        "source": "northerndailyleader.com.au",
+        "published": "20261228T101500Z",
         "language": "English"
       },
       {
-        "title": "- Queens Gazette",
-        "url": "https://www.qgazette.com/articles/224021/",
-        "source": "qgazette.com",
-        "published": "20261228T000000Z",
+        "title": "Rand takes a hit to reach worst 2026 level after US attack on Cuba",
+        "url": "https://www.news24.com/business/economy/rand-takes-a-hit-to-reach-worst-2026-level-after-us-attack-on-cuba-20261228/",
+        "source": "news24.com",
+        "published": "20261228T100000Z",
         "language": "English"
       },
       {
-        "title": "Impauer Technologies Expands PauerOne With Global Fiat On - Ramp Capabilities , Supporting Access to Digital Assets Across 180+ Countries",
-        "url": "http://www.phoenixherald.com/news/279521119/impauer-technologies-expands-pauerone-with-global-fiat-on-ramp-capabilities-supporting-access-to-digital-assets-across-180-countries",
-        "source": "phoenixherald.com",
-        "published": "20261228T000000Z",
+        "title": "Global stocks falter on chip worries",
+        "url": "https://www.businessday.co.za/markets/2026-12-28-global-stocks-falter-on-chip-worries/",
+        "source": "businessday.co.za",
+        "published": "20261228T100000Z",
         "language": "English"
       },
       {
-        "title": "Crypto Market Today , Dec . 27 : Bitcoin Holds Near $50 , 000 as Crypto Markets Search for Direction Ahead of 2027",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/27/crypto-market-today-dec-27-bitcoin-holds-near-usd50-000-as-crypto-markets-search-for-direction-ahead-of-2027/?source=iedfolrf0000001",
-        "source": "fool.com",
-        "published": "20261228T000000Z",
+        "title": "Here What Coinbase Is and How to Use It to Buy and Sell Cryptocurrencies",
+        "url": "https://www.nbclosangeles.com/news/business/money-report/heres-what-coinbase-is-and-how-to-use-it-to-buy-and-sell-cryptocurrencies/2573035/",
+        "source": "nbclosangeles.com",
+        "published": "20261228T100000Z",
         "language": "English"
       }
     ],
     "bloomberg": [
       {
-        "title": "Stocks Decline on Chip Concerns, Treasuries Gain: Markets Wrap",
+        "title": "Dollar Gains, Equity Futures Fall as US Hits Cuba: Markets Wrap",
         "url": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
         "source": "Bloomberg",
         "published": "Sun, 27 Dec 2026 22:04:48 GMT"
+      },
+      {
+        "title": "Cuba Strike and AI Chip Curbs Send Emerging-Market Stocks Lower",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/cuba-strike-and-ai-chip-curbs-send-emerging-market-stocks-lower",
+        "source": "Bloomberg",
+        "published": "Mon, 28 Dec 2026 10:54:15 GMT"
+      },
+      {
+        "title": "Dollar Advances as US Strike on Cuba Triggers Haven Demand",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/dollar-extends-gain-as-us-strike-on-cuba-triggers-haven-demand",
+        "source": "Bloomberg",
+        "published": "Mon, 28 Dec 2026 08:29:24 GMT"
+      },
+      {
+        "title": "Megaspeed Charged in Singapore Probe of Nvidia Diversion",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-28/megaspeed-charged-in-singapore-probe-of-nvidia-diversion-video",
+        "source": "Bloomberg",
+        "published": "Mon, 28 Dec 2026 09:37:49 GMT"
+      },
+      {
+        "title": "US Stock Futures Drop as China Curbs, Cuba Strike Hit Sentiment",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment",
+        "source": "Bloomberg",
+        "published": "Mon, 28 Dec 2026 09:37:00 GMT"
+      },
+      {
+        "title": "Trump Says US Launched ‘Precision Strike’ Against Cuba",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-28/trump-says-us-launched-precision-strike-against-cuba-video",
+        "source": "Bloomberg",
+        "published": "Mon, 28 Dec 2026 08:50:20 GMT"
+      },
+      {
+        "title": "Why We're Still Learning From Perry Mehrling (1959-2026)",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/why-we-re-still-learning-from-perry-mehrling-1959-2026",
+        "source": "Bloomberg",
+        "published": "Mon, 28 Dec 2026 09:00:17 GMT"
+      },
+      {
+        "title": "Odd Lots: Why We’re Still Learning From Perry Mehrling (Podcast)",
+        "url": "https://www.bloomberg.com/news/audio/2026-12-28/odd-lots-why-we-re-still-learning-from-perry-mehrling-podcast",
+        "source": "Bloomberg",
+        "published": "Mon, 28 Dec 2026 09:00:00 GMT"
+      },
+      {
+        "title": "Equity Futures Fall, Dollar Gains as US Hits Cuba",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-28/equity-futures-fall-dollar-gains-as-us-hits-cuba-video",
+        "source": "Bloomberg",
+        "published": "Mon, 28 Dec 2026 08:56:41 GMT"
+      },
+      {
+        "title": "European Natural Gas Prices Rise as Weather Set to Turn Colder",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/european-natural-gas-prices-rise-as-weather-set-to-turn-colder",
+        "source": "Bloomberg",
+        "published": "Mon, 28 Dec 2026 08:38:28 GMT"
+      },
+      {
+        "title": "MTN to Pay $540 Million for Additional Spectrum in Nigeria",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/mtn-to-pay-540-million-for-additional-spectrum-in-nigeria",
+        "source": "Bloomberg",
+        "published": "Mon, 28 Dec 2026 08:27:28 GMT"
+      },
+      {
+        "title": "Latest Oil Market News and Analysis for Dec. 28",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-27/latest-oil-market-news-and-analysis-for-dec-28",
+        "source": "Bloomberg",
+        "published": "Sun, 27 Dec 2026 23:05:58 GMT"
+      },
+      {
+        "title": "Gold Declines in Line With Equities After US Strike on Cuba",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions",
+        "source": "Bloomberg",
+        "published": "Mon, 28 Dec 2026 00:06:55 GMT"
+      },
+      {
+        "title": "Yen Slides Toward 163 Per Dollar In Thin Trading, Cuba Strike",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/japanese-yen-slides-to-weakest-since-july-thin-holiday-trading",
+        "source": "Bloomberg",
+        "published": "Mon, 28 Dec 2026 07:02:37 GMT"
+      },
+      {
+        "title": "Asia Refiners in Talks to Bolster Oil-Supply Deals as 2027 Looms",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/asia-refiners-oil-supply-deals-2027-wti-brent-crude",
+        "source": "Bloomberg",
+        "published": "Mon, 28 Dec 2026 05:36:29 GMT"
+      },
+      {
+        "title": "India’s Decade-Long Stock Winning Run at Risk as AI Hedge Fades",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/india-s-decade-long-stock-winning-run-at-risk-as-ai-hedge-fades",
+        "source": "Bloomberg",
+        "published": "Mon, 28 Dec 2026 01:30:00 GMT"
+      },
+      {
+        "title": "Japan’s Education Minister Quits Over Fundraising Scandal",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/japan-s-education-minister-quits-in-fresh-blow-to-takaichi",
+        "source": "Bloomberg",
+        "published": "Mon, 28 Dec 2026 00:41:46 GMT"
+      },
+      {
+        "title": "Megaspeed Has Until February on Criminal Charges",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-28/megaspeed-has-until-february-on-criminal-charges-video",
+        "source": "Bloomberg",
+        "published": "Mon, 28 Dec 2026 04:16:21 GMT"
       },
       {
         "title": "Trump Signals He’ll Allow China Chip Curbs to Become Law",
@@ -208,102 +309,6 @@
         "url": "https://www.bloomberg.com/news/newsletters/2026-12-28/india-nifty-seeks-to-defy-history-for-11th-straight-year-of-gains",
         "source": "Bloomberg",
         "published": "Mon, 28 Dec 2026 02:43:06 GMT"
-      },
-      {
-        "title": "Gold Drops as Investors Track Impact of Rising Mideast Tensions",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions",
-        "source": "Bloomberg",
-        "published": "Mon, 28 Dec 2026 00:06:55 GMT"
-      },
-      {
-        "title": "Japan’s Education Minister Quits Over Fundraising Scandal",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-28/japan-s-education-minister-quits-in-fresh-blow-to-takaichi",
-        "source": "Bloomberg",
-        "published": "Mon, 28 Dec 2026 00:41:46 GMT"
-      },
-      {
-        "title": "India’s Decade-Long Stock Winning Run at Risk as AI Hedge Fades",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-28/india-s-decade-long-stock-winning-run-at-risk-as-ai-hedge-fades",
-        "source": "Bloomberg",
-        "published": "Mon, 28 Dec 2026 01:30:00 GMT"
-      },
-      {
-        "title": "Latest Oil Market News and Analysis for Dec. 28",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-27/latest-oil-market-news-and-analysis-for-dec-28",
-        "source": "Bloomberg",
-        "published": "Sun, 27 Dec 2026 23:05:58 GMT"
-      },
-      {
-        "title": "Japan’s SBI Leapfrogs Wall Street Giants to No. 2 Spot in IPOs",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-27/japan-s-sbi-leapfrogs-wall-street-giants-to-no-2-spot-in-ipos",
-        "source": "Bloomberg",
-        "published": "Sun, 27 Dec 2026 23:27:04 GMT"
-      },
-      {
-        "title": "Malaysia PM Anwar Faces Coalition Turmoil as Zahid Pushes for Early Elections",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-27/malaysia-pm-anwar-faces-coalition-turmoil-as-zahid-pushes-for-early-elections",
-        "source": "Bloomberg",
-        "published": "Sun, 27 Dec 2026 23:00:00 GMT"
-      },
-      {
-        "title": "Bangladesh Calls in Army as Violence Flares, Hasina Vows Return",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-27/bangladesh-calls-in-army-as-violence-flares-hasina-vows-return",
-        "source": "Bloomberg",
-        "published": "Sun, 27 Dec 2026 22:59:02 GMT"
-      },
-      {
-        "title": "12 Defining Market Trades of 2026: Iran War Bets, AI Riches, Polymarket Profit",
-        "url": "https://www.bloomberg.com/news/features/2026-12-27/12-defining-market-trades-of-2026-iran-war-bets-ai-riches-polymarket-profit",
-        "source": "Bloomberg",
-        "published": "Sun, 27 Dec 2026 21:00:27 GMT"
-      },
-      {
-        "title": "Japan Life Insurers Revamp Products in Battle for Savings",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-27/japan-life-insurers-revamp-products-in-battle-for-savings",
-        "source": "Bloomberg",
-        "published": "Sun, 27 Dec 2026 21:00:00 GMT"
-      },
-      {
-        "title": "US Bond Market Focus Turns to Fed Minutes in Last Week of Year",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-27/us-bond-market-focus-turns-to-fed-minutes-in-last-week-of-year",
-        "source": "Bloomberg",
-        "published": "Sun, 27 Dec 2026 20:00:00 GMT"
-      },
-      {
-        "title": "Christmas Sunday Special",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-27/bloomberg-this-weekend-12-27-2026-video",
-        "source": "Bloomberg",
-        "published": "Sun, 27 Dec 2026 16:44:22 GMT"
-      },
-      {
-        "title": "ChatGPT’s Memory Feature Raises Privacy Concerns",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-27/chatgpt-s-memory-feature-raises-privacy-concerns-video",
-        "source": "Bloomberg",
-        "published": "Sun, 27 Dec 2026 14:52:45 GMT"
-      },
-      {
-        "title": "Food and Dining Trends to Watch in 2027",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-27/food-and-dining-trends-to-watch-in-2027-video",
-        "source": "Bloomberg",
-        "published": "Sun, 27 Dec 2026 13:59:22 GMT"
-      },
-      {
-        "title": "Russia Struggles to Restore Heating and Water in Key Arctic Port",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-27/russia-struggles-to-restore-heating-and-water-in-key-arctic-port",
-        "source": "Bloomberg",
-        "published": "Sun, 27 Dec 2026 08:19:36 GMT"
-      },
-      {
-        "title": "Botswana Minister on De Beers and Diamond Outlook",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-27/botswana-minister-on-de-beers-and-diamond-outlook",
-        "source": "Bloomberg",
-        "published": "Sun, 27 Dec 2026 05:00:32 GMT"
-      },
-      {
-        "title": "China’s Stock Market Group Calls for Coordinated Support: Report",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report",
-        "source": "Bloomberg",
-        "published": "Sun, 27 Dec 2026 04:15:02 GMT"
       }
     ]
   }
