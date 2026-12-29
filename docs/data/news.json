@@ -1,10 +1,11 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-29T12:16:55.189209+00:00",
+  "fetched_at": "2026-12-29T20:00:32.609528+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
     "bloomberg",
+    "penny",
     "crypto"
   ],
   "sections": {
@@ -96,52 +97,66 @@
     ],
     "penny": [
       {
+        "title": "Join Gunnison Copper Live Investor Webinar : Building a Leading U . S . Copper Production and Development Platform",
+        "url": "http://www.theusnews.com/news/279531873/join-gunnison-copper-live-investor-webinar-building-a-leading-us-copper-production-and-development-platform",
+        "source": "theusnews.com",
+        "published": "20261229T163000Z",
+        "language": "English"
+      },
+      {
+        "title": "Join Gunnison Copper Live Investor Webinar : Building a Leading U . S . ...",
+        "url": "https://www.pr-inside.com/join-gunnison-copper-s-live-investor-webinar-building-a-leading-u-s-r5258168.htm",
+        "source": "pr-inside.com",
+        "published": "20261229T153000Z",
+        "language": "English"
+      },
+      {
+        "title": "RedChip Companies , Inc .: Join Gunnison Copper Live Investor Webinar : Building a Leading U . S . Copper Production and Development Platform",
+        "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70484239-redchip-companies-inc-join-gunnison-copper-s-live-investor-webinar-building-a-leading-u-s-copper-production-and-development-platform-200.htm",
+        "source": "finanznachrichten.de",
+        "published": "20261229T143000Z",
+        "language": "English"
+      },
+      {
+        "title": "Sensex jumps 340 points , Nifty closes above 25 , 390 as banking , realty stocks rally",
+        "url": "https://www.ibtimes.co.in/sensex-jumps-340-points-nifty-closes-above-25390-banking-realty-stocks-rally-909557",
+        "source": "ibtimes.co.in",
+        "published": "20261229T140000Z",
+        "language": "English"
+      },
+      {
+        "title": "Are You Bullish on Small - Cap Stocks ? Here How Investing $275 Per Month in VB Could Take You From $0 to $100 , 000 in 15 Years .",
+        "url": "https://www.aol.com/articles/bullish-small-cap-stocks-heres-100502000.html",
+        "source": "aol.com",
+        "published": "20261229T111500Z",
+        "language": "English"
+      },
+      {
+        "title": "Carlsberg vs United Breweries : Which beer stock deserves a place in your portfolio ?",
+        "url": "https://www.livemint.com/market/stock-market-news/carlsberg-vs-united-breweries-which-beer-stock-deserves-a-place-in-your-portfolio-11798454123407.html",
+        "source": "livemint.com",
+        "published": "20261229T084500Z",
+        "language": "English"
+      },
+      {
+        "title": "Markets may rise 10 12 % in 2027 ; banks , pharma & capital goods top picks : Sharekhan Saurabh Prasad",
+        "url": "https://www.businesstoday.in/markets/trending-stocks/story/markets-may-rise-10-12-in-2027-banks-pharma-capital-goods-top-picks-sharekhans-saurabh-prasad-576127-2026-12-29",
+        "source": "businesstoday.in",
+        "published": "20261229T070000Z",
+        "language": "English"
+      },
+      {
+        "title": "These equity mutual funds gave benchmark - beating returns over 1 , 3 , 5 years : Should you invest in 2027 ? What experts say",
+        "url": "https://www.livemint.com/money/personal-finance/these-equity-mutual-funds-gave-benchmark-beating-returns-over-1-3-5-years-should-you-invest-in-2027-what-experts-say-11798509769360.html",
+        "source": "livemint.com",
+        "published": "20261229T051500Z",
+        "language": "English"
+      },
+      {
         "title": "32 months of small - cap fund inflows : Are valuations still palatable ?",
         "url": "https://www.business-standard.com/markets/news/32-months-of-small-cap-fund-inflows-are-valuations-still-palatable-126122801159_1.html",
         "source": "business-standard.com",
         "published": "20261229T031500Z",
-        "language": "English"
-      },
-      {
-        "title": "Stock market today : Live updates",
-        "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
-        "source": "cnbc.com",
-        "published": "20261229T013000Z",
-        "language": "English"
-      },
-      {
-        "title": "Insiders Are Pouring Millions into These 10 Stocks After Major Sell - Off",
-        "url": "https://www.insidermonkey.com/news/insiders-are-pouring-millions-into-these-10-stocks-after-major-sell-off-1881974/",
-        "source": "insidermonkey.com",
-        "published": "20261229T011500Z",
-        "language": "English"
-      },
-      {
-        "title": "Billionaires Quietly Loaded Up on These 10 Stocks Before the Sell - Off",
-        "url": "https://www.insidermonkey.com/news/billionaires-quietly-loaded-up-on-these-10-stocks-before-the-sell-off-1881972/",
-        "source": "insidermonkey.com",
-        "published": "20261229T011500Z",
-        "language": "English"
-      },
-      {
-        "title": "Top 10 Monthly Dividend Stocks with High Growth",
-        "url": "https://www.insidermonkey.com/news/top-10-monthly-dividend-stocks-with-high-growth-1881955/",
-        "source": "insidermonkey.com",
-        "published": "20261229T011500Z",
-        "language": "English"
-      },
-      {
-        "title": "The 10 Worst Hedge Fund Bets of 2026 - Insider Monkey",
-        "url": "https://www.insidermonkey.com/news/the-10-worst-hedge-fund-bets-of-2026-1881194/",
-        "source": "insidermonkey.com",
-        "published": "20261229T011500Z",
-        "language": "English"
-      },
-      {
-        "title": "10 REIT Stocks with High Yields and Strong Dividend Coverage",
-        "url": "https://www.insidermonkey.com/news/10-reit-stocks-with-high-yields-and-strong-dividend-coverage-1881119/",
-        "source": "insidermonkey.com",
-        "published": "20261229T011500Z",
         "language": "English"
       },
       {
@@ -157,175 +172,124 @@
         "source": "livemint.com",
         "published": "20261229T003000Z",
         "language": "English"
-      },
-      {
-        "title": "Alexander Forbes Grp Hldgs ( AFH ) Share Price , Chart , SENS and Consensus",
-        "url": "https://www.sharenet.co.za/jse/AFH",
-        "source": "sharenet.co.za",
-        "published": "20261228T233000Z",
-        "language": "English"
-      },
-      {
-        "title": "Ondas Is Up 18 % in a Week but Still Down 49 % This Year After Winning a Counter - Drone Contract . Can ONDS Hit $6 by 2027 ?",
-        "url": "https://www.aol.com/articles/ondas-18-week-still-down-195214000.html",
-        "source": "aol.com",
-        "published": "20261228T210000Z",
-        "language": "English"
-      },
-      {
-        "title": "MeitY issues Letter of Intent to SBI entity to manage Social Impact Fund : SBI Debasish Mishra",
-        "url": "http://www.hongkongherald.com/news/279529628/meity-issues-letter-of-intent-to-sbi-entity-to-manage-social-impact-fund-sbi-debasish-mishra",
-        "source": "hongkongherald.com",
-        "published": "20261228T184500Z",
-        "language": "English"
       }
     ],
     "crypto": [
       {
-        "title": "How Trump Cuban Strikes Could Hit American Wallets",
-        "url": "https://www.newsweek.com/how-trumps-cuban-strikes-could-hit-americans-wallets-12887004",
-        "source": "newsweek.com",
-        "published": "20261229T114500Z",
+        "title": "ProphetX Referral Code ROTOWIRE : Get $40 Sign Up Bonus",
+        "url": "https://www.rotowire.com/news/prophetx-referral-code-rotowire-trade-40-get-40-for-december-2026-154597",
+        "source": "rotowire.com",
+        "published": "20261229T193000Z",
         "language": "English"
       },
       {
-        "title": "Putin Signs Law Penalizing Some Unregistered Crypto Mining",
-        "url": "https://econotimes.com/Putin-Signs-Law-Penalizing-Some-Unregistered-Crypto-Mining-1790406",
-        "source": "econotimes.com",
-        "published": "20261229T111500Z",
+        "title": "If Part of Your Money Is in Dollars or Crypto , How Do You Budget for Trotro Fares in Cedis ? – Ghanamma . com",
+        "url": "https://www.ghanamma.com/2026/12/29/if-part-of-your-money-is-in-dollars-or-crypto-how-do-you-budget-for-trotro-fares-in-cedis-34/",
+        "source": "ghanamma.com",
+        "published": "20261229T193000Z",
         "language": "English"
       },
       {
-        "title": "Bybit Secures Seychelles VASP Licence as Global Regulatory Expansion Continues",
-        "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70482451-bybit-secures-seychelles-vasp-licence-as-global-regulatory-expansion-continues-008.htm",
-        "source": "finanznachrichten.de",
-        "published": "20261229T111500Z",
+        "title": "Financial conversations for couples : The essential money questions to ask your partner at every life stage",
+        "url": "https://www.afr.com/wealth/personal-finance/the-10-wealth-questions-every-couple-should-ask-from-their-20s-to-60s-20261230-p61efw",
+        "source": "afr.com",
+        "published": "20261229T193000Z",
         "language": "English"
       },
       {
-        "title": "Cactus Custody 2026 Year in Review : Expanding Global Custody Coverage and Enhancing Institutional Digital Asset Services",
-        "url": "http://www.shanghainews.net/news/279531102/cactus-custody-2026-year-in-review-expanding-global-custody-coverage-and-enhancing-institutional-digital-asset-services",
-        "source": "shanghainews.net",
-        "published": "20261229T111500Z",
+        "title": "Investors will return to gold and silver after late Fed pivot , PGMs will stabilize but wont rally in 2027 – CPM Group Christian",
+        "url": "http://www.kitco.com/news/article/2026-12-29/investors-will-return-gold-and-silver-after-late-fed-pivot-pgms-will",
+        "source": "kitco.com",
+        "published": "20261229T191500Z",
         "language": "English"
       },
       {
-        "title": "Hertfordshire police warn of callers posing as officers",
-        "url": "https://www.hertsad.co.uk/news/26850948.hertfordshire-police-warn-callers-posing-officers/",
-        "source": "hertsad.co.uk",
-        "published": "20261229T111500Z",
+        "title": "Dollar slips in thin trading as Fed minutes loom",
+        "url": "http://www.kitco.com/news/off-the-wire/2026-12-29/dollar-slips-thin-trading-fed-minutes-loom-0",
+        "source": "kitco.com",
+        "published": "20261229T191500Z",
         "language": "English"
       },
       {
-        "title": "Outlook 2027 : James Kostulias , Schwab - Traders Magazine",
-        "url": "https://www.tradersmagazine.com/featured_articles/outlook-2027-james-kostulias-schwab/",
-        "source": "tradersmagazine.com",
-        "published": "20261229T111500Z",
+        "title": "Sangrix Closes $36 Mln Private Placement Of Class A Shares",
+        "url": "https://www.rttnews.com/3725915/sangrix-closes-36-mln-private-placement-of-class-a-shares.aspx",
+        "source": "rttnews.com",
+        "published": "20261229T191500Z",
         "language": "English"
       },
       {
-        "title": "Ripple Makes Quantum Security a New Priority for the XRP Blockchain . Is XRP a Buy Now ?",
-        "url": "https://www.aol.com/articles/ripple-makes-quantum-security-priority-095002000.html",
+        "title": "2027 copper market outlook",
+        "url": "http://www.kitco.com/news/article/2026-12-29/2027-copper-market-outlook",
+        "source": "kitco.com",
+        "published": "20261229T191500Z",
+        "language": "English"
+      },
+      {
+        "title": "GetOn targets Ghana cedi accounts by March 2027 – Ghanamma . com",
+        "url": "https://www.ghanamma.com/2026/12/29/geton-targets-ghana-cedi-accounts-by-march-2027-5/",
+        "source": "ghanamma.com",
+        "published": "20261229T191500Z",
+        "language": "English"
+      },
+      {
+        "title": "DMG Blockchain Solutions Posts Wider Loss In FY26",
+        "url": "https://www.rttnews.com/3725929/dmg-blockchain-solutions-posts-wider-loss-in-fy26.aspx",
+        "source": "rttnews.com",
+        "published": "20261229T191500Z",
+        "language": "English"
+      },
+      {
+        "title": "Saylor CEO Swears It Not A  Doom Scenario , Here The Bill Everyone Watching",
+        "url": "https://www.zerohedge.com/markets/saylors-ceo-swears-its-not-doom-scenario-heres-bill-everyones-watching",
+        "source": "zerohedge.com",
+        "published": "20261229T191500Z",
+        "language": "English"
+      },
+      {
+        "title": "Bitcoin 45 % crash may be masking an even bigger threat to crypto",
+        "url": "https://www.aol.com/articles/bitcoins-45-crash-may-masking-180353000.html",
         "source": "aol.com",
-        "published": "20261229T111500Z",
+        "published": "20261229T190000Z",
         "language": "English"
       },
       {
-        "title": "Outlook 2027 : Brandon Mulvihill , Crossover Markets",
-        "url": "https://www.tradersmagazine.com/departments/digital-assets/outlook-2027-brandon-mulvihill-crossover-markets/",
-        "source": "tradersmagazine.com",
-        "published": "20261229T111500Z",
-        "language": "English"
-      },
-      {
-        "title": "Lido Contributors Propose Validator Key Change Ahead of Izar",
-        "url": "https://econotimes.com/Lido-Contributors-Propose-Validator-Key-Change-Ahead-of-Izar-1790392",
-        "source": "econotimes.com",
-        "published": "20261229T111500Z",
-        "language": "English"
-      },
-      {
-        "title": "Best solicitors for contesting a will - London Business News",
-        "url": "https://londonlovesbusiness.com/best-solicitors-for-contesting-a-will/",
-        "source": "londonlovesbusiness.com",
-        "published": "20261229T111500Z",
-        "language": "English"
-      },
-      {
-        "title": "Kazakhstan First Strategic Mining Project Sends Bitcoin to Reserve",
-        "url": "https://econotimes.com/Kazakhstan-s-First-Strategic-Mining-Project-Sends-Bitcoin-to-Reserve-1790403",
-        "source": "econotimes.com",
-        "published": "20261229T111500Z",
-        "language": "English"
-      },
-      {
-        "title": "BNB Smart Chain Trading Falls to $20 . 11 Billion in December",
-        "url": "https://econotimes.com/BNB-Smart-Chain-Trading-Falls-to-20-11-Billion-in-December-1790404",
-        "source": "econotimes.com",
-        "published": "20261229T111500Z",
+        "title": "We Asked ChatGPT Whether 1 Billion Pepe Could Ever Be Worth More Than a Bitcoin",
+        "url": "https://www.aol.com/articles/asked-chatgpt-whether-1-billion-181354000.html",
+        "source": "aol.com",
+        "published": "20261229T190000Z",
         "language": "English"
       }
     ],
     "bloomberg": [
       {
-        "title": "US, Europe Look Beyond AI, Oil as Earnings Growth Diversifies",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-29/us-europe-look-beyond-ai-oil-as-earnings-growth-diversifies",
+        "title": "S&P 500 Forms ‘Death Cross’ Signal as Stocks Slip on Cuba, Tech",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba",
         "source": "Bloomberg",
-        "published": "Tue, 29 Dec 2026 12:00:01 GMT"
+        "published": "Tue, 29 Dec 2026 13:41:04 GMT"
       },
       {
-        "title": "Oil’s Slide Pushes Some Russian Crude Prices Below $50 a Barrel",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-29/oil-s-slide-pushes-some-russian-crude-prices-below-50-a-barrel",
-        "source": "Bloomberg",
-        "published": "Tue, 29 Dec 2026 11:57:18 GMT"
-      },
-      {
-        "title": "Fortress-Owned Poundstretcher Insolvency Filing Risks UK Jobs",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-29/fortress-owned-poundstretcher-insolvency-filing-risks-uk-jobs",
-        "source": "Bloomberg",
-        "published": "Tue, 29 Dec 2026 11:54:17 GMT"
-      },
-      {
-        "title": "Subway, Wendy’s, Outback Steakhouse Franchisees File for Bankruptcy in 2026",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-29/subway-wendy-s-outback-steakhouse-franchisees-file-for-bankruptcy-in-2026",
-        "source": "Bloomberg",
-        "published": "Tue, 29 Dec 2026 11:30:00 GMT"
-      },
-      {
-        "title": "Pakistan Sees Deadliest Year of Violence Since 2012, Data Show",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-29/pakistan-sees-deadliest-year-of-violence-since-2012-data-show",
-        "source": "Bloomberg",
-        "published": "Tue, 29 Dec 2026 11:22:59 GMT"
-      },
-      {
-        "title": "Treasuries Fall, Stocks Waver as Crude Oil Rises: Markets Wrap",
+        "title": "S&P 500 Sends ‘Death Cross’ Signal on AI Selloff: Markets Wrap",
         "url": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
         "source": "Bloomberg",
         "published": "Mon, 28 Dec 2026 22:17:00 GMT"
       },
       {
-        "title": "Global Warming Has Lombard Odier Urging Clients to Look at Water",
-        "url": "https://www.bloomberg.com/news/newsletters/2026-12-29/global-warming-has-lombard-odier-urging-clients-to-look-at-water",
+        "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/court-halts-single-stock-perp-trading-on-kalshi-coinbase",
         "source": "Bloomberg",
-        "published": "Tue, 29 Dec 2026 11:21:20 GMT"
+        "published": "Tue, 29 Dec 2026 17:58:09 GMT"
       },
       {
-        "title": "European Stocks Pare Gains in Thin Trade as Oil Prices Climb",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-29/european-stocks-close-in-on-record-high-as-ai-sentiment-improves",
+        "title": "Gold Declines as Treasury Yields Climb Over Cuba Attack",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/gold-edges-higher-as-traders-look-beyond-us-airstrikes-on-cuba",
         "source": "Bloomberg",
-        "published": "Tue, 29 Dec 2026 08:41:14 GMT"
+        "published": "Tue, 29 Dec 2026 00:07:45 GMT"
       },
       {
-        "title": "Treasuries Fall as Cuba Attack Fuels Fiscal, Inflation Fears",
+        "title": "Treasuries Fall as Cuba Attack Stirs Fiscal, Inflation Angst",
         "url": "https://www.bloomberg.com/news/articles/2026-12-29/treasuries-fall-as-attack-on-cuba-fuels-fiscal-inflation-fears",
         "source": "Bloomberg",
         "published": "Tue, 29 Dec 2026 03:58:23 GMT"
-      },
-      {
-        "title": "South Africa’s Rand Hits Record Correlation With Gold Prices",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-29/south-africa-s-rand-hits-record-correlation-with-gold-prices",
-        "source": "Bloomberg",
-        "published": "Tue, 29 Dec 2026 10:36:56 GMT"
       },
       {
         "title": "Aluminum Falls as Historic Squeeze Eases After LME Interventions",
@@ -334,58 +298,88 @@
         "published": "Tue, 29 Dec 2026 02:46:48 GMT"
       },
       {
-        "title": "Tech Lifts Emerging Market Stocks as Dollar Haven Bid Fades",
+        "title": "Treasury Options See Heavy Buying of Bullish Wagers for January",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/treasury-options-see-heavy-buying-of-bullish-wagers-for-january",
+        "source": "Bloomberg",
+        "published": "Tue, 29 Dec 2026 17:42:24 GMT"
+      },
+      {
+        "title": "Tech Rally Lifts Emerging-Market Stocks as Chip Concerns Ease",
         "url": "https://www.bloomberg.com/news/articles/2026-12-29/tech-lifts-emerging-market-stocks-as-dollar-haven-bid-fades",
         "source": "Bloomberg",
         "published": "Tue, 29 Dec 2026 10:31:20 GMT"
       },
       {
-        "title": "Alwaleed Firm Sells $2 Billion of Stocks Including Citi, Meta",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-29/saudi-prince-alwaleed-s-firm-sells-2-billion-of-global-stocks",
+        "title": "Soybeans Climb After China Scoops Up Cargoes to Near US Pledge",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/soybeans-climb-after-china-scoops-up-cargoes-to-near-us-pledge",
         "source": "Bloomberg",
-        "published": "Tue, 29 Dec 2026 05:24:21 GMT"
+        "published": "Tue, 29 Dec 2026 17:26:00 GMT"
       },
       {
-        "title": "Strategists Downplay Yen Intervention Risk Despite Weakness",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-29/strategists-downplay-intervention-threat-despite-yen-weakness",
+        "title": "Options Traders Position for Rally in Tech Stocks in Early 2027",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/options-traders-position-for-rally-in-tech-stocks-in-early-2027",
         "source": "Bloomberg",
-        "published": "Tue, 29 Dec 2026 02:14:44 GMT"
+        "published": "Tue, 29 Dec 2026 17:11:52 GMT"
       },
       {
-        "title": "Latest Oil Market News and Analysis for Dec. 29",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-28/latest-oil-market-news-and-analysis-for-dec-29",
+        "title": "Cuba-Linked Penny Stocks of Commodity Firms Soar After US Strike",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/cuba-linked-penny-stocks-of-commodity-firms-soar-after-us-strike",
         "source": "Bloomberg",
-        "published": "Mon, 28 Dec 2026 23:08:52 GMT"
+        "published": "Tue, 29 Dec 2026 17:10:29 GMT"
       },
       {
-        "title": "China’s Economic Support to Cuba Faces Test After US Strikes",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-29/china-s-economic-support-to-cuba-faces-test-after-us-strikes",
+        "title": "European Stocks Close Near Record Levels as Energy Shares Gain",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/european-stocks-close-in-on-record-high-as-ai-sentiment-improves",
         "source": "Bloomberg",
-        "published": "Tue, 29 Dec 2026 08:42:34 GMT"
+        "published": "Tue, 29 Dec 2026 08:41:14 GMT"
       },
       {
-        "title": "Gold Rises on Weaker Dollar as Traders Look Past Cuba Strikes",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-29/gold-edges-higher-as-traders-look-beyond-us-airstrikes-on-cuba",
+        "title": "Blizzards Hit the Pacific Northwest, Nor'easter Eases in the East",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-29/pacific-storms-bring-heavy-snow-and-travel-disruptions-video",
         "source": "Bloomberg",
-        "published": "Tue, 29 Dec 2026 00:07:45 GMT"
+        "published": "Tue, 29 Dec 2026 16:39:16 GMT"
       },
       {
-        "title": "Trump’s Cuba Strikes Test US Primacy",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-29/trump-s-cuba-strikes-test-us-primacy-video",
+        "title": "Earnings Expectations Are Too High, Says Crossmark's Fernandez",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-29/earnings-expectations-are-too-high-says-fernandez-video",
         "source": "Bloomberg",
-        "published": "Tue, 29 Dec 2026 06:48:51 GMT"
+        "published": "Tue, 29 Dec 2026 16:28:10 GMT"
       },
       {
-        "title": "Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria",
+        "title": "Ghana Cedi Gains Most in Four Months; GoldBod Sells More Dollars",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/ghana-cedi-gains-most-in-four-months-goldbod-sells-more-dollars",
+        "source": "Bloomberg",
+        "published": "Tue, 29 Dec 2026 16:24:40 GMT"
+      },
+      {
+        "title": "Nor’easter Delays Flights, Plunges 700,000 US Customers Into Darkness",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-29/nor-easter-delays-flights-video",
+        "source": "Bloomberg",
+        "published": "Tue, 29 Dec 2026 16:23:40 GMT"
+      },
+      {
+        "title": "Key Tata Trust Gets Regulator Nod to Appoint Members by Jan. 15",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/key-tata-trust-gets-regulator-nod-to-appoint-members-by-jan-15",
+        "source": "Bloomberg",
+        "published": "Tue, 29 Dec 2026 16:17:53 GMT"
+      },
+      {
+        "title": "A Key Question for Markets in 2027",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-29/a-key-question-for-markets-in-2027",
+        "source": "Bloomberg",
+        "published": "Tue, 29 Dec 2026 16:00:01 GMT"
+      },
+      {
+        "title": "Stocks Waver, Treasuries Rise as Investors Weigh US Attack on Cuba",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-29/bloomberg-surveillance-12-29-2026-video",
+        "source": "Bloomberg",
+        "published": "Tue, 29 Dec 2026 15:55:50 GMT"
+      },
+      {
+        "title": "Iraq Tests Hormuz Bypass With Second Oil Cargo Through Syria",
         "url": "https://www.bloomberg.com/news/articles/2026-12-29/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria",
         "source": "Bloomberg",
         "published": "Tue, 29 Dec 2026 06:47:40 GMT"
-      },
-      {
-        "title": "Tata Trusts Face Jan. 15 Deadline to Sort Internal Disputes",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-28/tata-trusts-face-jan-15-deadline-to-resolve-internal-disputes",
-        "source": "Bloomberg",
-        "published": "Mon, 28 Dec 2026 15:06:59 GMT"
       }
     ]
   }
