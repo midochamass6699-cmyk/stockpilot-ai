@@ -1,51 +1,39 @@
 {
   "status": "ok",
-  "updated_at": "2026-12-26T03:14:43+00:00",
-  "snapshot_date": "2026-12-26",
+  "updated_at": "2026-12-29T04:47:58+00:00",
+  "snapshot_date": "2026-12-29",
   "data_source": "Yahoo Finance public screeners and daily price history accessed through yfinance.",
   "data_note": "Data may be delayed, incomplete or revised. Yahoo Finance public screener/history interfaces are unofficial and may change. The candidate universe is not every listed security. Price/volume observations are not exchange-certified consolidated data.",
   "coverage": {
-    "candidate_symbols": 163,
-    "history_symbols": 154,
+    "candidate_symbols": 168,
+    "history_symbols": 159,
     "screeners_completed": 6,
     "errors_count": 9
   },
   "unusual_volume": [
     {
-      "ticker": "TEAD",
-      "company": "Teads Holding Co.",
+      "ticker": "RFL",
+      "company": "Rafael Holdings, Inc.",
       "market": "US",
       "currency": "USD",
-      "close": 0.183,
-      "volume": 379863300,
-      "avg_volume": 420500,
-      "relative_volume": 903.361,
-      "pct_change": 69.4444,
-      "session_date": "2026-12-24"
+      "close": 1.17,
+      "volume": 22883800,
+      "avg_volume": 93200,
+      "relative_volume": 245.5343,
+      "pct_change": 32.5028,
+      "session_date": "2026-12-28"
     },
     {
-      "ticker": "RGP",
-      "company": "Resources Connection, Inc.",
+      "ticker": "GPRO",
+      "company": "GoPro, Inc.",
       "market": "US",
       "currency": "USD",
-      "close": 2.87,
-      "volume": 11663100,
-      "avg_volume": 736320,
-      "relative_volume": 15.8397,
-      "pct_change": 42.0792,
-      "session_date": "2026-12-24"
-    },
-    {
-      "ticker": "XIFR",
-      "company": "XPLR Infrastructure, LP",
-      "market": "US",
-      "currency": "USD",
-      "close": 10.78,
-      "volume": 27841900,
-      "avg_volume": 2437845,
-      "relative_volume": 11.4207,
-      "pct_change": 95.6443,
-      "session_date": "2026-12-24"
+      "close": 0.896,
+      "volume": 286288600,
+      "avg_volume": 22269400,
+      "relative_volume": 12.8557,
+      "pct_change": 25.8427,
+      "session_date": "2026-12-28"
     },
     {
       "ticker": "GRD.V",
@@ -60,6 +48,30 @@
       "session_date": "2026-12-24"
     },
     {
+      "ticker": "CNDT",
+      "company": "Conduent Incorporated",
+      "market": "US",
+      "currency": "USD",
+      "close": 0.965,
+      "volume": 13258900,
+      "avg_volume": 2133100,
+      "relative_volume": 6.2158,
+      "pct_change": 24.8383,
+      "session_date": "2026-12-28"
+    },
+    {
+      "ticker": "USAR",
+      "company": "USA Rare Earth, Inc.",
+      "market": "US",
+      "currency": "USD",
+      "close": 6.895,
+      "volume": 144947600,
+      "avg_volume": 33698550,
+      "relative_volume": 4.3013,
+      "pct_change": 13.1255,
+      "session_date": "2026-12-28"
+    },
+    {
       "ticker": "AAZ.V",
       "company": "Azincourt Energy",
       "market": "Canada",
@@ -72,167 +84,199 @@
       "session_date": "2026-12-24"
     },
     {
-      "ticker": "HUMA",
-      "company": "Humacyte, Inc.",
-      "market": "US",
-      "currency": "USD",
-      "close": 0.545,
-      "volume": 7732400,
-      "avg_volume": 2704330,
-      "relative_volume": 2.8593,
-      "pct_change": 26.4501,
-      "session_date": "2026-12-24"
-    },
-    {
-      "ticker": "OGI",
-      "company": "Organigram Global Inc.",
-      "market": "US",
-      "currency": "USD",
-      "close": 0.61,
-      "volume": 2292500,
-      "avg_volume": 882295,
-      "relative_volume": 2.5983,
-      "pct_change": 18.677,
-      "session_date": "2026-12-24"
-    },
-    {
       "ticker": "XRX",
       "company": "Xerox Holdings Corporation",
       "market": "US",
       "currency": "USD",
-      "close": 1.31,
-      "volume": 43966500,
-      "avg_volume": 17609255,
-      "relative_volume": 2.4968,
-      "pct_change": 11.9658,
-      "session_date": "2026-12-24"
+      "close": 1.77,
+      "volume": 77514300,
+      "avg_volume": 18981580,
+      "relative_volume": 4.0837,
+      "pct_change": 35.1145,
+      "session_date": "2026-12-28"
     },
     {
-      "ticker": "AGLT",
-      "company": "Agility Robotics, Inc.",
+      "ticker": "NLST",
+      "company": "Netlist, Inc.",
       "market": "US",
       "currency": "USD",
-      "close": 17.86,
-      "volume": 12982400,
-      "avg_volume": 5386035,
-      "relative_volume": 2.4104,
-      "pct_change": 22.8336,
-      "session_date": "2026-12-24"
-    },
-    {
-      "ticker": "MAAS",
-      "company": "Maase Inc.",
-      "market": "US",
-      "currency": "USD",
-      "close": 24.3,
-      "volume": 246500,
-      "avg_volume": 106350,
-      "relative_volume": 2.3178,
-      "pct_change": 18.9427,
-      "session_date": "2026-12-24"
+      "close": 6.25,
+      "volume": 7425500,
+      "avg_volume": 2053450,
+      "relative_volume": 3.6161,
+      "pct_change": 17.0412,
+      "session_date": "2026-12-28"
     },
     {
       "ticker": "MP",
       "company": "MP Materials Corp.",
       "market": "US",
       "currency": "USD",
-      "close": 41.56,
-      "volume": 23143900,
-      "avg_volume": 10468200,
-      "relative_volume": 2.2109,
-      "pct_change": 3.6926,
-      "session_date": "2026-12-24"
+      "close": 42.09,
+      "volume": 31003100,
+      "avg_volume": 11286755,
+      "relative_volume": 2.7469,
+      "pct_change": 1.2753,
+      "session_date": "2026-12-28"
     },
     {
-      "ticker": "EVEX",
-      "company": "Eve Holding, Inc.",
+      "ticker": "HTZ",
+      "company": "Hertz Global Holdings, Inc.",
       "market": "US",
       "currency": "USD",
-      "close": 1.34,
-      "volume": 2847900,
-      "avg_volume": 1346005,
-      "relative_volume": 2.1158,
-      "pct_change": 12.605,
-      "session_date": "2026-12-24"
+      "close": 0.97,
+      "volume": 35897000,
+      "avg_volume": 13807855,
+      "relative_volume": 2.5998,
+      "pct_change": 4.9784,
+      "session_date": "2026-12-28"
     },
     {
-      "ticker": "USAR",
-      "company": "USA Rare Earth, Inc.",
+      "ticker": "EHTH",
+      "company": "eHealth, Inc.",
       "market": "US",
       "currency": "USD",
-      "close": 6.095,
-      "volume": 53229700,
-      "avg_volume": 31764085,
-      "relative_volume": 1.6758,
-      "pct_change": 4.7251,
-      "session_date": "2026-12-24"
+      "close": 0.27,
+      "volume": 1174700,
+      "avg_volume": 456295,
+      "relative_volume": 2.5744,
+      "pct_change": 12.5,
+      "session_date": "2026-12-28"
     },
     {
-      "ticker": "HSAI",
-      "company": "Hesai Group",
+      "ticker": "TMC",
+      "company": "TMC the metals company Inc.",
       "market": "US",
       "currency": "USD",
-      "close": 17.77,
-      "volume": 2555000,
-      "avg_volume": 1594030,
-      "relative_volume": 1.6029,
-      "pct_change": 5.7109,
-      "session_date": "2026-12-24"
+      "close": 2.57,
+      "volume": 16950600,
+      "avg_volume": 7942125,
+      "relative_volume": 2.1343,
+      "pct_change": 18.4332,
+      "session_date": "2026-12-28"
+    },
+    {
+      "ticker": "STLA",
+      "company": "Stellantis N.V.",
+      "market": "US",
+      "currency": "USD",
+      "close": 3.1,
+      "volume": 104673400,
+      "avg_volume": 50573410,
+      "relative_volume": 2.0697,
+      "pct_change": -3.7267,
+      "session_date": "2026-12-28"
+    },
+    {
+      "ticker": "BOOT",
+      "company": "Boot Barn Holdings, Inc.",
+      "market": "US",
+      "currency": "USD",
+      "close": 133.79,
+      "volume": 1201600,
+      "avg_volume": 603810,
+      "relative_volume": 1.99,
+      "pct_change": 5.6209,
+      "session_date": "2026-12-28"
+    },
+    {
+      "ticker": "MBI",
+      "company": "MBIA Inc.",
+      "market": "US",
+      "currency": "USD",
+      "close": 4.59,
+      "volume": 845900,
+      "avg_volume": 444665,
+      "relative_volume": 1.9023,
+      "pct_change": 9.2857,
+      "session_date": "2026-12-28"
+    },
+    {
+      "ticker": "UAMY",
+      "company": "United States Antimony Corporation",
+      "market": "US",
+      "currency": "USD",
+      "close": 3.12,
+      "volume": 15612400,
+      "avg_volume": 8261435,
+      "relative_volume": 1.8898,
+      "pct_change": 13.8686,
+      "session_date": "2026-12-28"
+    },
+    {
+      "ticker": "AB",
+      "company": "AllianceBernstein Holding L.P.",
+      "market": "US",
+      "currency": "USD",
+      "close": 32.61,
+      "volume": 1013700,
+      "avg_volume": 589310,
+      "relative_volume": 1.7201,
+      "pct_change": 4.2186,
+      "session_date": "2026-12-28"
+    },
+    {
+      "ticker": "TSHA",
+      "company": "Taysha Gene Therapies, Inc.",
+      "market": "US",
+      "currency": "USD",
+      "close": 4.19,
+      "volume": 5539700,
+      "avg_volume": 3570160,
+      "relative_volume": 1.5517,
+      "pct_change": 5.8081,
+      "session_date": "2026-12-28"
+    },
+    {
+      "ticker": "PLBL",
+      "company": "Polibeli Group Ltd",
+      "market": "US",
+      "currency": "USD",
+      "close": 7.86,
+      "volume": 187400,
+      "avg_volume": 121225,
+      "relative_volume": 1.5459,
+      "pct_change": 8.2645,
+      "session_date": "2026-12-28"
+    },
+    {
+      "ticker": "PLAY",
+      "company": "Dave & Buster's Entertainment, Inc.",
+      "market": "US",
+      "currency": "USD",
+      "close": 10.03,
+      "volume": 3997500,
+      "avg_volume": 2639140,
+      "relative_volume": 1.5147,
+      "pct_change": 6.25,
+      "session_date": "2026-12-28"
+    },
+    {
+      "ticker": "ONDS",
+      "company": "Ondas Inc.",
+      "market": "US",
+      "currency": "USD",
+      "close": 4.94,
+      "volume": 56308100,
+      "avg_volume": 37447060,
+      "relative_volume": 1.5037,
+      "pct_change": -4.4487,
+      "session_date": "2026-12-28"
+    },
+    {
+      "ticker": "FIP",
+      "company": "FTAI Infrastructure Inc.",
+      "market": "US",
+      "currency": "USD",
+      "close": 3.18,
+      "volume": 2288600,
+      "avg_volume": 1522725,
+      "relative_volume": 1.503,
+      "pct_change": 6.3545,
+      "session_date": "2026-12-28"
     }
   ],
   "technical_indicators": [
-    {
-      "ticker": "XIFR",
-      "company": "XPLR Infrastructure, LP",
-      "market": "US",
-      "currency": "USD",
-      "close": 10.78,
-      "rsi14": 82.7907,
-      "macd": -0.1126,
-      "macd_signal": "Bullish crossover context",
-      "sma20": 6.1035,
-      "sma50": 7.3906,
-      "trend": "Above 20-day and 50-day averages"
-    },
-    {
-      "ticker": "MAAS",
-      "company": "Maase Inc.",
-      "market": "US",
-      "currency": "USD",
-      "close": 24.3,
-      "rsi14": 81.6168,
-      "macd": 2.6257,
-      "macd_signal": "Bullish crossover context",
-      "sma20": 16.2775,
-      "sma50": 13.1637,
-      "trend": "Above 20-day and 50-day averages"
-    },
-    {
-      "ticker": "VSNT",
-      "company": "Versant Media Group, Inc.",
-      "market": "US",
-      "currency": "USD",
-      "close": 42.74,
-      "rsi14": 75.8035,
-      "macd": 1.6331,
-      "macd_signal": "Bullish crossover context",
-      "sma20": 37.1238,
-      "sma50": 34.9138,
-      "trend": "Above 20-day and 50-day averages"
-    },
-    {
-      "ticker": "AGLT",
-      "company": "Agility Robotics, Inc.",
-      "market": "US",
-      "currency": "USD",
-      "close": 17.86,
-      "rsi14": 75.7819,
-      "macd": 1.9261,
-      "macd_signal": "Bullish crossover context",
-      "sma20": 10.9325,
-      "sma50": 9.7436,
-      "trend": "Above 20-day and 50-day averages"
-    },
     {
       "ticker": "TAO.V",
       "company": "TAG Oil",
@@ -251,12 +295,38 @@
       "company": "Dave & Buster's Entertainment, Inc.",
       "market": "US",
       "currency": "USD",
-      "close": 9.44,
-      "rsi14": 72.0765,
-      "macd": 0.4176,
+      "close": 10.03,
+      "rsi14": 74.8329,
+      "macd": 0.5895,
       "macd_signal": "Bullish crossover context",
-      "sma20": 6.6355,
-      "sma50": 7.1735,
+      "sma20": 6.822,
+      "sma50": 7.2149,
+      "trend": "Above 20-day and 50-day averages"
+    },
+    {
+      "ticker": "GPRO",
+      "company": "GoPro, Inc.",
+      "market": "US",
+      "currency": "USD",
+      "close": 0.896,
+      "rsi14": 73.4749,
+      "macd": 0.003,
+      "macd_signal": "Bullish crossover context",
+      "sma20": 0.5362,
+      "sma50": 0.7053,
+      "trend": "Above 20-day and 50-day averages"
+    },
+    {
+      "ticker": "XRX",
+      "company": "Xerox Holdings Corporation",
+      "market": "US",
+      "currency": "USD",
+      "close": 1.77,
+      "rsi14": 73.4571,
+      "macd": 0.0491,
+      "macd_signal": "Bullish crossover context",
+      "sma20": 0.844,
+      "sma50": 1.239,
       "trend": "Above 20-day and 50-day averages"
     },
     {
@@ -273,17 +343,17 @@
       "trend": "Above 20-day and 50-day averages"
     },
     {
-      "ticker": "CABA",
-      "company": "Cabaletta Bio, Inc.",
+      "ticker": "RFL",
+      "company": "Rafael Holdings, Inc.",
       "market": "US",
       "currency": "USD",
-      "close": 0.425,
-      "rsi14": 28.9462,
-      "macd": -0.2428,
-      "macd_signal": "Bearish crossover context",
-      "sma20": 0.7454,
-      "sma50": 1.1022,
-      "trend": "Below 20-day and 50-day averages"
+      "close": 1.17,
+      "rsi14": 70.4172,
+      "macd": -0.0435,
+      "macd_signal": "Bullish crossover context",
+      "sma20": 0.7253,
+      "sma50": 0.9359,
+      "trend": "Above 20-day and 50-day averages"
     },
     {
       "ticker": "TRP.TO",
@@ -296,19 +366,6 @@
       "macd_signal": "Bullish crossover context",
       "sma20": 94.592,
       "sma50": 91.2724,
-      "trend": "Above 20-day and 50-day averages"
-    },
-    {
-      "ticker": "HSAI",
-      "company": "Hesai Group",
-      "market": "US",
-      "currency": "USD",
-      "close": 17.77,
-      "rsi14": 69.939,
-      "macd": 1.0119,
-      "macd_signal": "Bullish crossover context",
-      "sma20": 14.4082,
-      "sma50": 13.6611,
       "trend": "Above 20-day and 50-day averages"
     },
     {
@@ -338,32 +395,6 @@
       "trend": "Above 20-day and 50-day averages"
     },
     {
-      "ticker": "GMRS",
-      "company": "GMR Solutions Inc.",
-      "market": "US",
-      "currency": "USD",
-      "close": 12.84,
-      "rsi14": 67.3066,
-      "macd": 0.2618,
-      "macd_signal": "Bullish crossover context",
-      "sma20": 11.531,
-      "sma50": 11.2262,
-      "trend": "Above 20-day and 50-day averages"
-    },
-    {
-      "ticker": "MGNI",
-      "company": "Magnite, Inc.",
-      "market": "US",
-      "currency": "USD",
-      "close": 33.27,
-      "rsi14": 67.1155,
-      "macd": 1.5186,
-      "macd_signal": "Bullish crossover context",
-      "sma20": 30.5095,
-      "sma50": 27.3314,
-      "trend": "Above 20-day and 50-day averages"
-    },
-    {
       "ticker": "ZDC.V",
       "company": "Zedcor",
       "market": "Canada",
@@ -374,19 +405,6 @@
       "macd_signal": "Bullish crossover context",
       "sma20": 4.9495,
       "sma50": 4.8712,
-      "trend": "Above 20-day and 50-day averages"
-    },
-    {
-      "ticker": "RGP",
-      "company": "Resources Connection, Inc.",
-      "market": "US",
-      "currency": "USD",
-      "close": 2.87,
-      "rsi14": 66.3518,
-      "macd": -0.0843,
-      "macd_signal": "Bullish crossover context",
-      "sma20": 2.237,
-      "sma50": 2.4427,
       "trend": "Above 20-day and 50-day averages"
     },
     {
@@ -401,6 +419,19 @@
       "sma20": 72.5107,
       "sma50": 70.6068,
       "trend": "Above 20-day and 50-day averages"
+    },
+    {
+      "ticker": "CDLR",
+      "company": "Cadeler plc",
+      "market": "US",
+      "currency": "USD",
+      "close": 5.65,
+      "rsi14": 33.7683,
+      "macd": -1.2433,
+      "macd_signal": "Bullish crossover context",
+      "sma20": 5.512,
+      "sma50": 11.2782,
+      "trend": "Mixed trend"
     },
     {
       "ticker": "ENB.TO",
@@ -429,68 +460,55 @@
       "trend": "Above 20-day and 50-day averages"
     },
     {
-      "ticker": "NMRA",
-      "company": "Neumora Therapeutics, Inc.",
+      "ticker": "TRMD",
+      "company": "TORM plc",
       "market": "US",
       "currency": "USD",
-      "close": 0.209,
-      "rsi14": 34.128,
-      "macd": -0.0549,
-      "macd_signal": "Bearish crossover context",
-      "sma20": 0.2843,
-      "sma50": 0.3661,
-      "trend": "Below 20-day and 50-day averages"
-    },
-    {
-      "ticker": "MFP",
-      "company": "Midera Food Processing, Inc.",
-      "market": "US",
-      "currency": "USD",
-      "close": 52.46,
-      "rsi14": 65.5635,
-      "macd": 1.5214,
+      "close": 39.51,
+      "rsi14": 65.6066,
+      "macd": 0.8129,
       "macd_signal": "Bullish crossover context",
-      "sma20": 47.411,
-      "sma50": 44.8664,
+      "sma20": 36.383,
+      "sma50": 36.0272,
       "trend": "Above 20-day and 50-day averages"
     },
     {
-      "ticker": "GLNG",
-      "company": "Golar LNG Limited",
+      "ticker": "ANF",
+      "company": "Abercrombie & Fitch Co.",
       "market": "US",
       "currency": "USD",
-      "close": 46.08,
-      "rsi14": 65.2522,
-      "macd": 0.6534,
+      "close": 193.04,
+      "rsi14": 64.4945,
+      "macd": 6.2641,
       "macd_signal": "Bullish crossover context",
-      "sma20": 42.591,
-      "sma50": 42.9297,
+      "sma20": 182.342,
+      "sma50": 167.2302,
       "trend": "Above 20-day and 50-day averages"
     },
     {
-      "ticker": "AXON",
-      "company": "Axon Enterprise, Inc.",
+      "ticker": "ANVS",
+      "company": "Annovis Bio, Inc.",
       "market": "US",
       "currency": "USD",
-      "close": 440.53,
-      "rsi14": 65.1045,
-      "macd": 19.8574,
+      "close": 1.84,
+      "rsi14": 64.3951,
+      "macd": 0.1647,
       "macd_signal": "Bullish crossover context",
-      "sma20": 395.2075,
-      "sma50": 376.8758,
+      "sma20": 1.559,
+      "sma50": 1.1736,
       "trend": "Above 20-day and 50-day averages"
     },
     {
-      "ticker": "NFLX",
-      "company": "Netflix, Inc.",
+      "ticker": "MBI",
+      "company": "MBIA Inc.",
       "market": "US",
       "currency": "USD",
-      "close": 65.59,
-      "rsi14": 64.2204,
-      "macd": 0.4868,
+      "close": 4.59,
+      "rsi14": 64.2711,
+      "macd": -0.0286,
       "macd_signal": "Bullish crossover context",
-      "sma20": 60.8975,
-      "sma50": 62.3928,
+      "sma20": 4.123,
+      "sma50": 4.3394,
       "trend": "Above 20-day and 50-day averages"
     },
     {
@@ -507,16 +525,16 @@
       "trend": "Above 20-day and 50-day averages"
     },
     {
-      "ticker": "F",
-      "company": "Ford Motor Company",
+      "ticker": "ANGX",
+      "company": "Angel Studios, Inc.",
       "market": "US",
       "currency": "USD",
-      "close": 12.75,
-      "rsi14": 64.0058,
-      "macd": 0.1426,
+      "close": 5.43,
+      "rsi14": 64.0932,
+      "macd": 0.2963,
       "macd_signal": "Bullish crossover context",
-      "sma20": 11.922,
-      "sma50": 11.919,
+      "sma20": 4.7145,
+      "sma50": 4.1826,
       "trend": "Above 20-day and 50-day averages"
     },
     {
@@ -533,56 +551,43 @@
       "trend": "Above 20-day and 50-day averages"
     },
     {
+      "ticker": "NLST",
+      "company": "Netlist, Inc.",
+      "market": "US",
+      "currency": "USD",
+      "close": 6.25,
+      "rsi14": 63.7598,
+      "macd": 0.0886,
+      "macd_signal": "Bullish crossover context",
+      "sma20": 5.306,
+      "sma50": 5.4438,
+      "trend": "Above 20-day and 50-day averages"
+    },
+    {
       "ticker": "AMZN",
       "company": "Amazon",
       "market": "US",
       "currency": "USD",
-      "close": 274.21,
-      "rsi14": 63.7,
-      "macd": 3.6818,
+      "close": 274.04,
+      "rsi14": 63.4766,
+      "macd": 4.1849,
       "macd_signal": "Bullish crossover context",
-      "sma20": 259.689,
-      "sma50": 257.6982,
+      "sma20": 260.685,
+      "sma50": 258.0838,
       "trend": "Above 20-day and 50-day averages"
     },
     {
-      "ticker": "XRX",
-      "company": "Xerox Holdings Corporation",
+      "ticker": "UAMY",
+      "company": "United States Antimony Corporation",
       "market": "US",
       "currency": "USD",
-      "close": 1.31,
-      "rsi14": 63.5446,
-      "macd": -0.0177,
+      "close": 3.12,
+      "rsi14": 63.0289,
+      "macd": 0.0203,
       "macd_signal": "Bullish crossover context",
-      "sma20": 0.79,
-      "sma50": 1.2572,
+      "sma20": 2.3405,
+      "sma50": 2.6424,
       "trend": "Above 20-day and 50-day averages"
-    },
-    {
-      "ticker": "AMC",
-      "company": "AMC Entertainment Holdings, Inc.",
-      "market": "US",
-      "currency": "USD",
-      "close": 3.91,
-      "rsi14": 63.2534,
-      "macd": 0.1726,
-      "macd_signal": "Bullish crossover context",
-      "sma20": 3.471,
-      "sma50": 3.2434,
-      "trend": "Above 20-day and 50-day averages"
-    },
-    {
-      "ticker": "CNDT",
-      "company": "Conduent Incorporated",
-      "market": "US",
-      "currency": "USD",
-      "close": 0.773,
-      "rsi14": 36.878,
-      "macd": -0.1153,
-      "macd_signal": "Bullish crossover context",
-      "sma20": 0.8664,
-      "sma50": 1.1655,
-      "trend": "Below 20-day and 50-day averages"
     },
     {
       "ticker": "KXS.TO",
@@ -611,6 +616,19 @@
       "trend": "Below 20-day and 50-day averages"
     },
     {
+      "ticker": "DG",
+      "company": "Dollar General Corporation",
+      "market": "US",
+      "currency": "USD",
+      "close": 144.42,
+      "rsi14": 62.7348,
+      "macd": 1.8507,
+      "macd_signal": "Bullish crossover context",
+      "sma20": 138.064,
+      "sma50": 135.7856,
+      "trend": "Above 20-day and 50-day averages"
+    },
+    {
       "ticker": "TECK-B.TO",
       "company": "Teck Resources",
       "market": "Canada",
@@ -622,32 +640,6 @@
       "sma20": 76.2329,
       "sma50": 80.6353,
       "trend": "Below 20-day and 50-day averages"
-    },
-    {
-      "ticker": "GNRC",
-      "company": "Generac Holdings Inc.",
-      "market": "US",
-      "currency": "USD",
-      "close": 239.55,
-      "rsi14": 62.4313,
-      "macd": 6.5931,
-      "macd_signal": "Bullish crossover context",
-      "sma20": 221.113,
-      "sma50": 204.9262,
-      "trend": "Above 20-day and 50-day averages"
-    },
-    {
-      "ticker": "SPCX",
-      "company": "Space Exploration Technologies Corp.",
-      "market": "US",
-      "currency": "USD",
-      "close": 155.15,
-      "rsi14": 62.2203,
-      "macd": 4.125,
-      "macd_signal": "Bullish crossover context",
-      "sma20": 143.346,
-      "sma50": 141.5804,
-      "trend": "Above 20-day and 50-day averages"
     },
     {
       "ticker": "BMO.TO",
@@ -676,17 +668,69 @@
       "trend": "Below 20-day and 50-day averages"
     },
     {
-      "ticker": "ABR",
-      "company": "Arbor Realty Trust, Inc.",
+      "ticker": "AB",
+      "company": "AllianceBernstein Holding L.P.",
       "market": "US",
       "currency": "USD",
-      "close": 0.83,
-      "rsi14": 38.4398,
-      "macd": -0.2122,
+      "close": 32.61,
+      "rsi14": 61.918,
+      "macd": -0.1693,
       "macd_signal": "Bullish crossover context",
-      "sma20": 0.8355,
-      "sma50": 1.5054,
-      "trend": "Below 20-day and 50-day averages"
+      "sma20": 30.6055,
+      "sma50": 32.2471,
+      "trend": "Above 20-day and 50-day averages"
+    },
+    {
+      "ticker": "MZTI",
+      "company": "The Marzetti Company",
+      "market": "US",
+      "currency": "USD",
+      "close": 117.11,
+      "rsi14": 61.7344,
+      "macd": 0.8382,
+      "macd_signal": "Bullish crossover context",
+      "sma20": 112.6774,
+      "sma50": 109.7967,
+      "trend": "Above 20-day and 50-day averages"
+    },
+    {
+      "ticker": "MP",
+      "company": "MP Materials Corp.",
+      "market": "US",
+      "currency": "USD",
+      "close": 42.09,
+      "rsi14": 61.6348,
+      "macd": 0.5401,
+      "macd_signal": "Bullish crossover context",
+      "sma20": 37.5585,
+      "sma50": 37.4954,
+      "trend": "Above 20-day and 50-day averages"
+    },
+    {
+      "ticker": "TMC",
+      "company": "TMC the metals company Inc.",
+      "market": "US",
+      "currency": "USD",
+      "close": 2.57,
+      "rsi14": 61.6021,
+      "macd": -0.0092,
+      "macd_signal": "Bullish crossover context",
+      "sma20": 2.1275,
+      "sma50": 2.2181,
+      "trend": "Above 20-day and 50-day averages"
+    },
+    {
+      "ticker": "SPCX",
+      "company": "Space Exploration Technologies Corp.",
+      "market": "US",
+      "currency": "USD",
+      "close": 154.47,
+      "rsi14": 61.2539,
+      "macd": 4.2599,
+      "macd_signal": "Bullish crossover context",
+      "sma20": 144.39,
+      "sma50": 141.6974,
+      "trend": "Above 20-day and 50-day averages"
     },
     {
       "ticker": "SCLT.V",
@@ -700,26 +744,78 @@
       "sma20": 0.0815,
       "sma50": 0.1095,
       "trend": "Below 20-day and 50-day averages"
+    },
+    {
+      "ticker": "MSTR",
+      "company": "Strategy Inc",
+      "market": "US",
+      "currency": "USD",
+      "close": 63.6,
+      "rsi14": 38.8518,
+      "macd": -9.8949,
+      "macd_signal": "Bullish crossover context",
+      "sma20": 65.306,
+      "sma50": 98.1,
+      "trend": "Below 20-day and 50-day averages"
+    },
+    {
+      "ticker": "BEA.V",
+      "company": "Belmont Resources",
+      "market": "Canada",
+      "currency": "CAD",
+      "close": 0.09,
+      "rsi14": 61.1084,
+      "macd": 0.0008,
+      "macd_signal": "Bullish crossover context",
+      "sma20": 0.07,
+      "sma50": 0.0794,
+      "trend": "Above 20-day and 50-day averages"
+    },
+    {
+      "ticker": "PNPN.V",
+      "company": "Power Nickel",
+      "market": "Canada",
+      "currency": "CAD",
+      "close": 0.57,
+      "rsi14": 39.0709,
+      "macd": -0.049,
+      "macd_signal": "Bullish crossover context",
+      "sma20": 0.6055,
+      "sma50": 0.7302,
+      "trend": "Below 20-day and 50-day averages"
+    },
+    {
+      "ticker": "POW.TO",
+      "company": "Power Corporation of Canada",
+      "market": "Canada",
+      "currency": "CAD",
+      "close": 97.06,
+      "rsi14": 60.7346,
+      "macd": 0.3754,
+      "macd_signal": "Bullish crossover context",
+      "sma20": 94.789,
+      "sma50": 94.3542,
+      "trend": "Above 20-day and 50-day averages"
     }
   ],
   "sentiment": {
     "markets": [
       {
         "market": "US",
-        "stocks_scanned": 74,
-        "above_sma50_pct": 45.9459,
-        "advancers": 69,
-        "decliners": 5,
-        "vix": 14.82,
+        "stocks_scanned": 80,
+        "above_sma50_pct": 48.75,
+        "advancers": 58,
+        "decliners": 22,
+        "vix": 15.43,
         "label": "Mixed / neutral"
       },
       {
         "market": "Canada",
-        "stocks_scanned": 80,
-        "above_sma50_pct": 41.25,
-        "advancers": 53,
+        "stocks_scanned": 79,
+        "above_sma50_pct": 41.7722,
+        "advancers": 52,
         "decliners": 14,
-        "vix": 14.82,
+        "vix": 15.43,
         "label": "Mixed / neutral"
       }
     ],
@@ -728,24 +824,24 @@
         "ticker": "SPY",
         "name": "S&P 500 proxy",
         "market": "US",
-        "close": 740.23,
-        "pct_change": 0.7884,
+        "close": 738.58,
+        "pct_change": -0.2229,
         "above_sma50": true
       },
       {
         "ticker": "QQQ",
         "name": "Nasdaq-100 proxy",
         "market": "US",
-        "close": 680.84,
-        "pct_change": 0.5286,
+        "close": 678.67,
+        "pct_change": -0.3187,
         "above_sma50": true
       },
       {
         "ticker": "IWM",
         "name": "Russell 2000 proxy",
         "market": "US",
-        "close": 268.07,
-        "pct_change": 0.4873,
+        "close": 267.21,
+        "pct_change": -0.3208,
         "above_sma50": false
       },
       {
@@ -1329,7 +1425,7 @@
       "best_month": "May",
       "best_avg_pct": 14.9133,
       "weakest_month": "December",
-      "weakest_avg_pct": -3.7994,
+      "weakest_avg_pct": -3.7981,
       "monthly": [
         {
           "month": "January",
@@ -1399,7 +1495,7 @@
         },
         {
           "month": "December",
-          "avg_return_pct": -3.7994,
+          "avg_return_pct": -3.7981,
           "positive_years": 3,
           "years": 10
         }
@@ -1411,7 +1507,7 @@
       "company": "Microsoft",
       "market": "US",
       "best_month": "July",
-      "best_avg_pct": 5.407,
+      "best_avg_pct": 5.4071,
       "weakest_month": "September",
       "weakest_avg_pct": -1.9169,
       "monthly": [
@@ -1429,7 +1525,7 @@
         },
         {
           "month": "March",
-          "avg_return_pct": 1.3651,
+          "avg_return_pct": 1.365,
           "positive_years": 6,
           "years": 10
         },
@@ -1453,7 +1549,7 @@
         },
         {
           "month": "July",
-          "avg_return_pct": 5.407,
+          "avg_return_pct": 5.4071,
           "positive_years": 8,
           "years": 10
         },
@@ -1483,7 +1579,7 @@
         },
         {
           "month": "December",
-          "avg_return_pct": -1.012,
+          "avg_return_pct": -1.0716,
           "positive_years": 4,
           "years": 10
         }
@@ -1567,7 +1663,7 @@
         },
         {
           "month": "December",
-          "avg_return_pct": 0.5351,
+          "avg_return_pct": 0.4811,
           "positive_years": 5,
           "years": 10
         }
@@ -1651,7 +1747,7 @@
         },
         {
           "month": "December",
-          "avg_return_pct": -0.9764,
+          "avg_return_pct": -0.983,
           "positive_years": 5,
           "years": 10
         }
@@ -1735,7 +1831,7 @@
         },
         {
           "month": "December",
-          "avg_return_pct": 2.2621,
+          "avg_return_pct": 2.0762,
           "positive_years": 6,
           "years": 10
         }
@@ -1819,7 +1915,7 @@
         },
         {
           "month": "December",
-          "avg_return_pct": -0.7891,
+          "avg_return_pct": -0.7182,
           "positive_years": 3,
           "years": 10
         }
@@ -1867,7 +1963,7 @@
         },
         {
           "month": "June",
-          "avg_return_pct": 1.9027,
+          "avg_return_pct": 1.9026,
           "positive_years": 8,
           "years": 10
         },
@@ -1987,7 +2083,7 @@
         },
         {
           "month": "December",
-          "avg_return_pct": 0.2258,
+          "avg_return_pct": 0.2259,
           "positive_years": 5,
           "years": 10
         }
@@ -2001,7 +2097,7 @@
       "best_month": "October",
       "best_avg_pct": 5.1219,
       "weakest_month": "June",
-      "weakest_avg_pct": -2.1263,
+      "weakest_avg_pct": -2.1264,
       "monthly": [
         {
           "month": "January",
@@ -2017,7 +2113,7 @@
         },
         {
           "month": "March",
-          "avg_return_pct": 3.1982,
+          "avg_return_pct": 3.1983,
           "positive_years": 7,
           "years": 10
         },
@@ -2035,7 +2131,7 @@
         },
         {
           "month": "June",
-          "avg_return_pct": -2.1263,
+          "avg_return_pct": -2.1264,
           "positive_years": 4,
           "years": 10
         },
@@ -2113,7 +2209,7 @@
         },
         {
           "month": "May",
-          "avg_return_pct": 0.7627,
+          "avg_return_pct": 0.7626,
           "positive_years": 7,
           "years": 10
         },
@@ -2125,13 +2221,13 @@
         },
         {
           "month": "July",
-          "avg_return_pct": 0.569,
+          "avg_return_pct": 0.5689,
           "positive_years": 5,
           "years": 10
         },
         {
           "month": "August",
-          "avg_return_pct": 0.2728,
+          "avg_return_pct": 0.2727,
           "positive_years": 4,
           "years": 10
         },
@@ -2332,14 +2428,14 @@
     }
   ],
   "errors": [
-    "ANT: only 25 daily rows; need 55",
-    "GRAB: only 0 daily rows; need 55",
-    "LYCA: only 44 daily rows; need 55",
+    "ANT: only 26 daily rows; need 55",
+    "DDS.TO: only 0 daily rows; need 55",
     "BITF.TO: only 0 daily rows; need 55",
     "GLXY.TO: only 0 daily rows; need 55",
     "CTS.TO: only 0 daily rows; need 55",
     "MEG.TO: only 0 daily rows; need 55",
     "MAU.V: only 0 daily rows; need 55",
-    "ADCO.V: only 0 daily rows; need 55"
+    "ADCO.V: only 0 daily rows; need 55",
+    "PLUR.V: only 1 daily rows; need 55"
   ]
 }
