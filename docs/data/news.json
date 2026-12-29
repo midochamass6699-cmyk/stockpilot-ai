@@ -1,7 +1,7 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-28T21:41:37.677931+00:00",
+  "fetched_at": "2026-12-29T04:02:03.078924+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
     "bloomberg",
@@ -97,6 +97,76 @@
     ],
     "penny": [
       {
+        "title": "32 months of small - cap fund inflows : Are valuations still palatable ?",
+        "url": "https://www.business-standard.com/markets/news/32-months-of-small-cap-fund-inflows-are-valuations-still-palatable-126122801159_1.html",
+        "source": "business-standard.com",
+        "published": "20261229T031500Z",
+        "language": "English"
+      },
+      {
+        "title": "Stock market today : Live updates",
+        "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
+        "source": "cnbc.com",
+        "published": "20261229T013000Z",
+        "language": "English"
+      },
+      {
+        "title": "Insiders Are Pouring Millions into These 10 Stocks After Major Sell - Off",
+        "url": "https://www.insidermonkey.com/news/insiders-are-pouring-millions-into-these-10-stocks-after-major-sell-off-1881974/",
+        "source": "insidermonkey.com",
+        "published": "20261229T011500Z",
+        "language": "English"
+      },
+      {
+        "title": "Billionaires Quietly Loaded Up on These 10 Stocks Before the Sell - Off",
+        "url": "https://www.insidermonkey.com/news/billionaires-quietly-loaded-up-on-these-10-stocks-before-the-sell-off-1881972/",
+        "source": "insidermonkey.com",
+        "published": "20261229T011500Z",
+        "language": "English"
+      },
+      {
+        "title": "Top 10 Monthly Dividend Stocks with High Growth",
+        "url": "https://www.insidermonkey.com/news/top-10-monthly-dividend-stocks-with-high-growth-1881955/",
+        "source": "insidermonkey.com",
+        "published": "20261229T011500Z",
+        "language": "English"
+      },
+      {
+        "title": "The 10 Worst Hedge Fund Bets of 2026 - Insider Monkey",
+        "url": "https://www.insidermonkey.com/news/the-10-worst-hedge-fund-bets-of-2026-1881194/",
+        "source": "insidermonkey.com",
+        "published": "20261229T011500Z",
+        "language": "English"
+      },
+      {
+        "title": "10 REIT Stocks with High Yields and Strong Dividend Coverage",
+        "url": "https://www.insidermonkey.com/news/10-reit-stocks-with-high-yields-and-strong-dividend-coverage-1881119/",
+        "source": "insidermonkey.com",
+        "published": "20261229T011500Z",
+        "language": "English"
+      },
+      {
+        "title": "AI bets face their moment of truth in 2027",
+        "url": "https://sbr.com.sg/markets-investing/exclusive/ai-bets-face-their-moment-truth-in-2027",
+        "source": "sbr.com.sg",
+        "published": "20261229T003000Z",
+        "language": "English"
+      },
+      {
+        "title": "Japan AI Trade Shifts Toward Small - Cap Software , Cyber Firms",
+        "url": "https://www.livemint.com/market/japans-ai-trade-shifts-toward-small-cap-software-cyber-firms-11798501621682.html",
+        "source": "livemint.com",
+        "published": "20261229T003000Z",
+        "language": "English"
+      },
+      {
+        "title": "Alexander Forbes Grp Hldgs ( AFH ) Share Price , Chart , SENS and Consensus",
+        "url": "https://www.sharenet.co.za/jse/AFH",
+        "source": "sharenet.co.za",
+        "published": "20261228T233000Z",
+        "language": "English"
+      },
+      {
         "title": "Ondas Is Up 18 % in a Week but Still Down 49 % This Year After Winning a Counter - Drone Contract . Can ONDS Hit $6 by 2027 ?",
         "url": "https://www.aol.com/articles/ondas-18-week-still-down-195214000.html",
         "source": "aol.com",
@@ -109,165 +179,161 @@
         "source": "hongkongherald.com",
         "published": "20261228T184500Z",
         "language": "English"
-      },
-      {
-        "title": "The Gift Wall Street Gives Investors Every Christmas",
-        "url": "https://www.wealthdaily.com/the-gift-wall-street-gives-investors-every-christmas/",
-        "source": "wealthdaily.com",
-        "published": "20261228T164500Z",
-        "language": "English"
-      },
-      {
-        "title": "Sensex Gains 340 Points as Banking and Real Estate Stocks Lead Market Rally",
-        "url": "https://indianewengland.com/sensex-gains-340-points-as-banking-and-real-estate-stocks-lead-market-rally/",
-        "source": "indianewengland.com",
-        "published": "20261228T161500Z",
-        "language": "English"
-      },
-      {
-        "title": "Granahan Microcap Growth Strategy Q3 2026 Investor Letter",
-        "url": "https://www.insidermonkey.com/news/granahan-microcap-growth-strategys-q3-2026-investor-letter-1882115/",
-        "source": "insidermonkey.com",
-        "published": "20261228T154500Z",
-        "language": "English"
-      },
-      {
-        "title": "Why I Buy Stocks : 3 Things I Wish I Could Tell All Investors in 2027",
-        "url": "https://www.aol.com/articles/why-buy-stocks-3-things-150501000.html",
-        "source": "aol.com",
-        "published": "20261228T154500Z",
-        "language": "English"
-      },
-      {
-        "title": "abrdn U . S . Small Cap Equity Fund Q3 2026 Investor Letter",
-        "url": "https://www.insidermonkey.com/news/abrdn-u-s-small-cap-equity-funds-q3-2026-investor-letter-1882127/",
-        "source": "insidermonkey.com",
-        "published": "20261228T154500Z",
-        "language": "English"
-      },
-      {
-        "title": "Sensex jumps 340 points , Nifty closes above 25 , 390 as banking , realty stocks rally",
-        "url": "https://www.morungexpress.com/sensex-jumps-340-points-nifty-closes-above-25390-as-banking-realty-stocks-rally",
-        "source": "morungexpress.com",
-        "published": "20261228T153000Z",
-        "language": "English"
-      },
-      {
-        "title": "Russell 2000 Today : What Small - Cap Investors Need to Know at the Opening Bell",
-        "url": "https://www.aol.com/articles/russell-2000-today-small-cap-143546000.html",
-        "source": "aol.com",
-        "published": "20261228T150000Z",
-        "language": "English"
-      },
-      {
-        "title": "Budget , Q3 earnings to set market direction in 2027 as Nifty heads for near - flat 2026 close : Axis Direct Hemang Gor",
-        "url": "http://www.mexicostar.com/news/279529332/budget-q3-earnings-to-set-market-direction-in-2027-as-nifty-heads-for-near-flat-2026-close-axis-direct-hemang-gor",
-        "source": "mexicostar.com",
-        "published": "20261228T140000Z",
-        "language": "English"
-      },
-      {
-        "title": "Why smaller companies react hardest to headlines",
-        "url": "http://www.pakistantelegraph.com/news/279529345/why-smaller-companies-react-hardest-to-headlines",
-        "source": "pakistantelegraph.com",
-        "published": "20261228T133000Z",
-        "language": "English"
-      },
-      {
-        "title": "US equity funds record their largest weekly inflow in five weeks",
-        "url": "https://www.933thedrive.com/2026/12/28/us-equity-funds-record-their-largest-weekly-inflow-in-five-weeks/",
-        "source": "933thedrive.com",
-        "published": "20261228T111500Z",
-        "language": "English"
       }
     ],
     "crypto": [
       {
-        "title": "Could XRP Become More Valuable Than Ethereum ? Claude AI Examines the Possibility",
-        "url": "https://www.aol.com/articles/could-xrp-become-more-valuable-195321000.html",
-        "source": "aol.com",
-        "published": "20261228T210000Z",
+        "title": "Can Crypto Losses Reduce Your Tax in Taiwan ? Domestic vs Overseas Rules - 台幣進場實驗室｜MAX與台幣出入金實測",
+        "url": "http://blog.udn.com/G_117952708762540549/193325866",
+        "source": "blog.udn.com",
+        "published": "20261229T031500Z",
         "language": "English"
       },
       {
-        "title": "Best New York Online Casinos in 2026",
-        "url": "https://www.houstonpress.com/sponsored/best-new-york-online-casinos/",
-        "source": "houstonpress.com",
-        "published": "20261228T210000Z",
+        "title": "Lok Sabha to take up Anti - Doping , Railways and Tobacco Board Amendment Bills for consideration and passage",
+        "url": "https://news.webindia123.com/news/Articles/India/20261229/4537844.html",
+        "source": "news.webindia123.com",
+        "published": "20261229T031500Z",
         "language": "English"
       },
       {
-        "title": "Trusts & Estates : January 2027 Digital Edition",
-        "url": "https://www.wealthmanagement.com/publications/trusts---estates/trusts-estates-january-2027-digital-edition",
-        "source": "wealthmanagement.com",
-        "published": "20261228T203000Z",
-        "language": "English"
-      },
-      {
-        "title": "TRON Is Up in 2026 While Ethereum Is Down 47 %. What Has Helped TRON Avoid Ethereum Steep 2026 Decline ?",
-        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/28/tron-is-up-in-2026-while-ethereum-is-down-47-what-has-helped-tron-avoid-ethereums-steep-2026-decline/",
-        "source": "247wallst.com",
-        "published": "20261228T200000Z",
-        "language": "English"
-      },
-      {
-        "title": "Zcash Is Up 55 % in 2026 While Monero Is Down 8 %. Why are the top privacy coins having different returns ?",
-        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/28/zcash-is-up-55-in-2026-while-monero-is-down-8-why-are-the-top-privacy-coins-having-different-returns/",
-        "source": "247wallst.com",
-        "published": "20261228T200000Z",
-        "language": "English"
-      },
-      {
-        "title": "New NC law restricts cryptocurrency ATMs to cut down on scams",
-        "url": "https://www.wfdd.org/2026-12-28/new-nc-law-restricts-cryptocurrency-atms-to-cut-down-on-scams",
-        "source": "wfdd.org",
-        "published": "20261228T191500Z",
-        "language": "English"
-      },
-      {
-        "title": "Bitcoin Drops 3 . 14 % as Traders Watch Levels Below $50 , 000",
-        "url": "https://econotimes.com/Bitcoin-Drops-3-14-as-Traders-Watch-Levels-Below-50-000-1790245",
+        "title": "Coinbase Says Theft Drew on Corporate Cash After Platform Bug",
+        "url": "https://econotimes.com/Coinbase-Says-Theft-Drew-on-Corporate-Cash-After-Platform-Bug-1790318",
         "source": "econotimes.com",
-        "published": "20261228T191500Z",
+        "published": "20261229T031500Z",
         "language": "English"
       },
       {
-        "title": "Coinbase Says Corporate Cash Was Stolen in Security Incident",
-        "url": "https://econotimes.com/Coinbase-Says-Corporate-Cash-Was-Stolen-in-Security-Incident-1790238",
+        "title": "Dow Jones Top Markets Headlines at 9 PM ET : U . S . Stocks Decline Slightly After Cuba Strike | Trump ...",
+        "url": "https://www.morningstar.com/news/dow-jones/202612285482/dow-jones-top-markets-headlines-at-9-pm-et-us-stocks-decline-slightly-after-cuba-strike-trumps",
+        "source": "morningstar.com",
+        "published": "20261229T031500Z",
+        "language": "English"
+      },
+      {
+        "title": "Buterin Seeks Ethereum Proof Upgrade Within Six Months",
+        "url": "https://econotimes.com/Buterin-Seeks-Ethereum-Proof-Upgrade-Within-Six-Months-1790321",
         "source": "econotimes.com",
-        "published": "20261228T191500Z",
+        "published": "20261229T031500Z",
         "language": "English"
       },
       {
-        "title": "Before Coinbase Theft , a Trail of Tiny Withdrawals",
-        "url": "https://www.bankinfosecurity.com/before-coinbase-theft-trail-tiny-withdrawals-a-33823",
-        "source": "bankinfosecurity.com",
-        "published": "20261228T191500Z",
+        "title": "DMG Blockchain Solutions Provides Year - End Update , Q4 Filings",
+        "url": "https://www.theobserver.ca/press-releases/globe-newswire/dmg-blockchain-solutions-provides-year-end-update-q4-filings/",
+        "source": "theobserver.ca",
+        "published": "20261229T031500Z",
         "language": "English"
       },
       {
-        "title": "Robinhood stock falls 3 . 8 % as analysts cut price targets to $102",
-        "url": "https://el-balad.com/17080543",
-        "source": "el-balad.com",
-        "published": "20261228T190000Z",
+        "title": "AI Financial Regains Compliance with Nasdaq Minimum Bid Price Requirement",
+        "url": "http://www.albuquerqueexpress.com/news/279530800/ai-financial-regains-compliance-with-nasdaq-minimum-bid-price-requirement",
+        "source": "albuquerqueexpress.com",
+        "published": "20261229T031500Z",
         "language": "English"
       },
       {
-        "title": "Bitcoin Mining Difficulty Is About To Do Something It Has Never Done Before",
-        "url": "https://www.zerohedge.com/crypto/bitcoin-mining-difficulty-about-do-something-it-has-never-done",
-        "source": "zerohedge.com",
-        "published": "20261228T183000Z",
+        "title": "Trading on secret : Alarm as mysterious bettors cashed in on Trump Cuba strikes",
+        "url": "https://www.rawstory.com/trump-polymarket-cuba/",
+        "source": "rawstory.com",
+        "published": "20261229T031500Z",
         "language": "English"
       },
       {
-        "title": "Coinbase Cratered 57 % From Above $250 And I Still Cant Stop Buying the Wreck",
-        "url": "https://www.aol.com/articles/coinbase-cratered-57-above-250-172338000.html",
-        "source": "aol.com",
-        "published": "20261228T180000Z",
+        "title": "Aave DAO approves 39 , 639 ETH for Kelp exploit bad debt",
+        "url": "https://www.forexcrunch.com/blog/2026/12/29/aave-dao-39639-eth-kelp-exploit-bad-debt/",
+        "source": "forexcrunch.com",
+        "published": "20261229T030000Z",
+        "language": "English"
+      },
+      {
+        "title": "GLOBAL TERROR : Iran Accused Of Recruiting Pakistanis To Target Jews In India And South Africa",
+        "url": "https://www.theyeshivaworld.com/news/israel-news/2641803/global-terror-iran-accused-of-recruiting-pakistanis-to-target-jews-in-india-and-south-africa.html",
+        "source": "theyeshivaworld.com",
+        "published": "20261229T030000Z",
+        "language": "English"
+      },
+      {
+        "title": "SRXH DEADLINE : Levi & Korsinsky Reminds SRX Global Inc . f / k / a SRx Health ...",
+        "url": "https://www.pr-inside.com/srxh-deadline-levi-korsinsky-reminds-srx-global-inc-fka-srx-health-r5258053.htm",
+        "source": "pr-inside.com",
+        "published": "20261229T021500Z",
+        "language": "English"
+      },
+      {
+        "title": "AiA CEO Peter Kesitilwe on turning knowledge sharing into action",
+        "url": "https://igamingbusiness.com/legal-compliance/aia-ceo-peter-kesitilwe-turning-knowledge-sharing-into-action/",
+        "source": "igamingbusiness.com",
+        "published": "20261229T020000Z",
         "language": "English"
       }
     ],
     "bloomberg": [
+      {
+        "title": "Latest Oil Market News and Analysis for Dec. 29",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/latest-oil-market-news-and-analysis-for-dec-29",
+        "source": "Bloomberg",
+        "published": "Mon, 28 Dec 2026 23:08:52 GMT"
+      },
+      {
+        "title": "India Boosts Duty-Free Sugar Imports After Global Prices Slump",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/india-boosts-duty-free-sugar-imports-after-global-prices-slump",
+        "source": "Bloomberg",
+        "published": "Tue, 29 Dec 2026 03:29:04 GMT"
+      },
+      {
+        "title": "Soybeans Edge up on Strong US Exports and Brazil Weather Woes",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/soybeans-edge-up-on-strong-us-exports-and-brazil-weather-woes",
+        "source": "Bloomberg",
+        "published": "Tue, 29 Dec 2026 03:19:56 GMT"
+      },
+      {
+        "title": "Asian Equities Rise on Tech, Bonds and Dollar Slip: Markets Wrap",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
+        "source": "Bloomberg",
+        "published": "Mon, 28 Dec 2026 22:17:00 GMT"
+      },
+      {
+        "title": "Aluminum Falls in Metals Selloff as US Strikes on Cuba Weigh",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/aluminum-falls-in-metals-selloff-as-us-strikes-on-cuba-weigh",
+        "source": "Bloomberg",
+        "published": "Tue, 29 Dec 2026 02:46:48 GMT"
+      },
+      {
+        "title": "Hong Kong’s MTR Seeks $2.2 Billion in Debut Panda Bond Offering",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/hong-kong-s-mtr-seeks-2-2-billion-in-debut-panda-bond-offering",
+        "source": "Bloomberg",
+        "published": "Tue, 29 Dec 2026 02:37:28 GMT"
+      },
+      {
+        "title": "Nifty Likely to be Sideways Till March, Emkay Says",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-29/nifty-likely-to-be-sideways-till-march-emkay-says",
+        "source": "Bloomberg",
+        "published": "Tue, 29 Dec 2026 02:32:37 GMT"
+      },
+      {
+        "title": "Cuban President Warns of Being Dragged Into War",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-29/cuban-president-warns-of-being-dragged-into-war-video",
+        "source": "Bloomberg",
+        "published": "Tue, 29 Dec 2026 02:19:31 GMT"
+      },
+      {
+        "title": "Strategists Downplay Intervention Threat Despite Yen Weakness",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/strategists-downplay-intervention-threat-despite-yen-weakness",
+        "source": "Bloomberg",
+        "published": "Tue, 29 Dec 2026 02:14:44 GMT"
+      },
+      {
+        "title": "Gold Rises on Weaker Dollar as Traders Look Past Cuba Strikes",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/gold-edges-higher-as-traders-look-beyond-us-airstrikes-on-cuba",
+        "source": "Bloomberg",
+        "published": "Tue, 29 Dec 2026 00:07:45 GMT"
+      },
+      {
+        "title": "Trump Says “We’re Not Finished” After US Strikes",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-28/trump-says-we-re-not-finished-after-us-strikes-video",
+        "source": "Bloomberg",
+        "published": "Mon, 28 Dec 2026 21:40:11 GMT"
+      },
       {
         "title": "Yen Falls as US Airstrikes Against Cuba Fuel Dollar Rally",
         "url": "https://www.bloomberg.com/news/articles/2026-12-28/japanese-yen-slides-to-weakest-since-july-thin-holiday-trading",
@@ -321,72 +387,6 @@
         "url": "https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions",
         "source": "Bloomberg",
         "published": "Mon, 28 Dec 2026 00:06:55 GMT"
-      },
-      {
-        "title": "Bokeh's Forrest Sees 'Rocky' Year Ahead for Stocks",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-28/bokeh-s-forrest-sees-rocky-year-ahead-for-stocks-video",
-        "source": "Bloomberg",
-        "published": "Mon, 28 Dec 2026 18:58:41 GMT"
-      },
-      {
-        "title": "Odd Lots: Why We’re Still Learning From Perry Mehrling",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-28/odd-lots-why-we-re-still-learning-from-perry-mehrling-video",
-        "source": "Bloomberg",
-        "published": "Mon, 28 Dec 2026 18:34:01 GMT"
-      },
-      {
-        "title": "Muni Losses Mark Worst December Since ‘81 as Investors Yank Cash",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-28/worst-december-since-1981-hits-munis-as-investors-yank-cash",
-        "source": "Bloomberg",
-        "published": "Mon, 28 Dec 2026 18:13:39 GMT"
-      },
-      {
-        "title": "Cuba Always Posed a National Security Threat, Gen. Wesley Clark Says",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-28/cuba-always-posed-a-national-security-threat-gen-clark-video",
-        "source": "Bloomberg",
-        "published": "Mon, 28 Dec 2026 17:44:00 GMT"
-      },
-      {
-        "title": "Operational Questions Emerge on Cuba Strike",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-28/operational-questions-emerge-on-cuba-strike-video",
-        "source": "Bloomberg",
-        "published": "Mon, 28 Dec 2026 17:42:45 GMT"
-      },
-      {
-        "title": "SEC Defends Ending Decades-Old Rule Backed by Citadel Securities",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-28/sec-defends-ending-decades-old-rule-backed-by-citadel-securities",
-        "source": "Bloomberg",
-        "published": "Mon, 28 Dec 2026 17:42:15 GMT"
-      },
-      {
-        "title": "Hedge Funds Privately Meet Trump Officials While Betting on Deals",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-28/hedge-funds-privately-meet-trump-officials-while-betting-on-deals",
-        "source": "Bloomberg",
-        "published": "Mon, 28 Dec 2026 17:10:19 GMT"
-      },
-      {
-        "title": "Soybeans, Grains Tumble as US Chip Curbs Risk China Retaliation",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-28/soybeans-grains-tumble-as-us-chip-curbs-risk-china-retaliation",
-        "source": "Bloomberg",
-        "published": "Mon, 28 Dec 2026 16:47:16 GMT"
-      },
-      {
-        "title": "US Takes Aim at Cuba With New Strikes on Havana",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-28/bloomberg-surveillance-12-28-2026-video",
-        "source": "Bloomberg",
-        "published": "Mon, 28 Dec 2026 16:19:08 GMT"
-      },
-      {
-        "title": "Gauging the Threat of Cuba’s Military Capabilities",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-28/gauging-the-threat-of-cuba-s-military-capabilities-video",
-        "source": "Bloomberg",
-        "published": "Mon, 28 Dec 2026 16:13:58 GMT"
-      },
-      {
-        "title": "Optimum Faces Preferred Shareholder Suit Over Redemption Takeout",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-28/optimum-faces-preferred-shareholder-suit-over-redemption-takeout",
-        "source": "Bloomberg",
-        "published": "Mon, 28 Dec 2026 16:11:51 GMT"
       }
     ]
   }
