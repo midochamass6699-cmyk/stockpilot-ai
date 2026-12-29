@@ -1,11 +1,10 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-29T04:02:03.078924+00:00",
+  "fetched_at": "2026-12-29T12:16:55.189209+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
     "bloomberg",
-    "penny",
     "crypto"
   ],
   "sections": {
@@ -183,91 +182,175 @@
     ],
     "crypto": [
       {
-        "title": "Can Crypto Losses Reduce Your Tax in Taiwan ? Domestic vs Overseas Rules - 台幣進場實驗室｜MAX與台幣出入金實測",
-        "url": "http://blog.udn.com/G_117952708762540549/193325866",
-        "source": "blog.udn.com",
-        "published": "20261229T031500Z",
+        "title": "How Trump Cuban Strikes Could Hit American Wallets",
+        "url": "https://www.newsweek.com/how-trumps-cuban-strikes-could-hit-americans-wallets-12887004",
+        "source": "newsweek.com",
+        "published": "20261229T114500Z",
         "language": "English"
       },
       {
-        "title": "Lok Sabha to take up Anti - Doping , Railways and Tobacco Board Amendment Bills for consideration and passage",
-        "url": "https://news.webindia123.com/news/Articles/India/20261229/4537844.html",
-        "source": "news.webindia123.com",
-        "published": "20261229T031500Z",
-        "language": "English"
-      },
-      {
-        "title": "Coinbase Says Theft Drew on Corporate Cash After Platform Bug",
-        "url": "https://econotimes.com/Coinbase-Says-Theft-Drew-on-Corporate-Cash-After-Platform-Bug-1790318",
+        "title": "Putin Signs Law Penalizing Some Unregistered Crypto Mining",
+        "url": "https://econotimes.com/Putin-Signs-Law-Penalizing-Some-Unregistered-Crypto-Mining-1790406",
         "source": "econotimes.com",
-        "published": "20261229T031500Z",
+        "published": "20261229T111500Z",
         "language": "English"
       },
       {
-        "title": "Dow Jones Top Markets Headlines at 9 PM ET : U . S . Stocks Decline Slightly After Cuba Strike | Trump ...",
-        "url": "https://www.morningstar.com/news/dow-jones/202612285482/dow-jones-top-markets-headlines-at-9-pm-et-us-stocks-decline-slightly-after-cuba-strike-trumps",
-        "source": "morningstar.com",
-        "published": "20261229T031500Z",
+        "title": "Bybit Secures Seychelles VASP Licence as Global Regulatory Expansion Continues",
+        "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70482451-bybit-secures-seychelles-vasp-licence-as-global-regulatory-expansion-continues-008.htm",
+        "source": "finanznachrichten.de",
+        "published": "20261229T111500Z",
         "language": "English"
       },
       {
-        "title": "Buterin Seeks Ethereum Proof Upgrade Within Six Months",
-        "url": "https://econotimes.com/Buterin-Seeks-Ethereum-Proof-Upgrade-Within-Six-Months-1790321",
+        "title": "Cactus Custody 2026 Year in Review : Expanding Global Custody Coverage and Enhancing Institutional Digital Asset Services",
+        "url": "http://www.shanghainews.net/news/279531102/cactus-custody-2026-year-in-review-expanding-global-custody-coverage-and-enhancing-institutional-digital-asset-services",
+        "source": "shanghainews.net",
+        "published": "20261229T111500Z",
+        "language": "English"
+      },
+      {
+        "title": "Hertfordshire police warn of callers posing as officers",
+        "url": "https://www.hertsad.co.uk/news/26850948.hertfordshire-police-warn-callers-posing-officers/",
+        "source": "hertsad.co.uk",
+        "published": "20261229T111500Z",
+        "language": "English"
+      },
+      {
+        "title": "Outlook 2027 : James Kostulias , Schwab - Traders Magazine",
+        "url": "https://www.tradersmagazine.com/featured_articles/outlook-2027-james-kostulias-schwab/",
+        "source": "tradersmagazine.com",
+        "published": "20261229T111500Z",
+        "language": "English"
+      },
+      {
+        "title": "Ripple Makes Quantum Security a New Priority for the XRP Blockchain . Is XRP a Buy Now ?",
+        "url": "https://www.aol.com/articles/ripple-makes-quantum-security-priority-095002000.html",
+        "source": "aol.com",
+        "published": "20261229T111500Z",
+        "language": "English"
+      },
+      {
+        "title": "Outlook 2027 : Brandon Mulvihill , Crossover Markets",
+        "url": "https://www.tradersmagazine.com/departments/digital-assets/outlook-2027-brandon-mulvihill-crossover-markets/",
+        "source": "tradersmagazine.com",
+        "published": "20261229T111500Z",
+        "language": "English"
+      },
+      {
+        "title": "Lido Contributors Propose Validator Key Change Ahead of Izar",
+        "url": "https://econotimes.com/Lido-Contributors-Propose-Validator-Key-Change-Ahead-of-Izar-1790392",
         "source": "econotimes.com",
-        "published": "20261229T031500Z",
+        "published": "20261229T111500Z",
         "language": "English"
       },
       {
-        "title": "DMG Blockchain Solutions Provides Year - End Update , Q4 Filings",
-        "url": "https://www.theobserver.ca/press-releases/globe-newswire/dmg-blockchain-solutions-provides-year-end-update-q4-filings/",
-        "source": "theobserver.ca",
-        "published": "20261229T031500Z",
+        "title": "Best solicitors for contesting a will - London Business News",
+        "url": "https://londonlovesbusiness.com/best-solicitors-for-contesting-a-will/",
+        "source": "londonlovesbusiness.com",
+        "published": "20261229T111500Z",
         "language": "English"
       },
       {
-        "title": "AI Financial Regains Compliance with Nasdaq Minimum Bid Price Requirement",
-        "url": "http://www.albuquerqueexpress.com/news/279530800/ai-financial-regains-compliance-with-nasdaq-minimum-bid-price-requirement",
-        "source": "albuquerqueexpress.com",
-        "published": "20261229T031500Z",
+        "title": "Kazakhstan First Strategic Mining Project Sends Bitcoin to Reserve",
+        "url": "https://econotimes.com/Kazakhstan-s-First-Strategic-Mining-Project-Sends-Bitcoin-to-Reserve-1790403",
+        "source": "econotimes.com",
+        "published": "20261229T111500Z",
         "language": "English"
       },
       {
-        "title": "Trading on secret : Alarm as mysterious bettors cashed in on Trump Cuba strikes",
-        "url": "https://www.rawstory.com/trump-polymarket-cuba/",
-        "source": "rawstory.com",
-        "published": "20261229T031500Z",
-        "language": "English"
-      },
-      {
-        "title": "Aave DAO approves 39 , 639 ETH for Kelp exploit bad debt",
-        "url": "https://www.forexcrunch.com/blog/2026/12/29/aave-dao-39639-eth-kelp-exploit-bad-debt/",
-        "source": "forexcrunch.com",
-        "published": "20261229T030000Z",
-        "language": "English"
-      },
-      {
-        "title": "GLOBAL TERROR : Iran Accused Of Recruiting Pakistanis To Target Jews In India And South Africa",
-        "url": "https://www.theyeshivaworld.com/news/israel-news/2641803/global-terror-iran-accused-of-recruiting-pakistanis-to-target-jews-in-india-and-south-africa.html",
-        "source": "theyeshivaworld.com",
-        "published": "20261229T030000Z",
-        "language": "English"
-      },
-      {
-        "title": "SRXH DEADLINE : Levi & Korsinsky Reminds SRX Global Inc . f / k / a SRx Health ...",
-        "url": "https://www.pr-inside.com/srxh-deadline-levi-korsinsky-reminds-srx-global-inc-fka-srx-health-r5258053.htm",
-        "source": "pr-inside.com",
-        "published": "20261229T021500Z",
-        "language": "English"
-      },
-      {
-        "title": "AiA CEO Peter Kesitilwe on turning knowledge sharing into action",
-        "url": "https://igamingbusiness.com/legal-compliance/aia-ceo-peter-kesitilwe-turning-knowledge-sharing-into-action/",
-        "source": "igamingbusiness.com",
-        "published": "20261229T020000Z",
+        "title": "BNB Smart Chain Trading Falls to $20 . 11 Billion in December",
+        "url": "https://econotimes.com/BNB-Smart-Chain-Trading-Falls-to-20-11-Billion-in-December-1790404",
+        "source": "econotimes.com",
+        "published": "20261229T111500Z",
         "language": "English"
       }
     ],
     "bloomberg": [
+      {
+        "title": "US, Europe Look Beyond AI, Oil as Earnings Growth Diversifies",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/us-europe-look-beyond-ai-oil-as-earnings-growth-diversifies",
+        "source": "Bloomberg",
+        "published": "Tue, 29 Dec 2026 12:00:01 GMT"
+      },
+      {
+        "title": "Oil’s Slide Pushes Some Russian Crude Prices Below $50 a Barrel",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/oil-s-slide-pushes-some-russian-crude-prices-below-50-a-barrel",
+        "source": "Bloomberg",
+        "published": "Tue, 29 Dec 2026 11:57:18 GMT"
+      },
+      {
+        "title": "Fortress-Owned Poundstretcher Insolvency Filing Risks UK Jobs",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/fortress-owned-poundstretcher-insolvency-filing-risks-uk-jobs",
+        "source": "Bloomberg",
+        "published": "Tue, 29 Dec 2026 11:54:17 GMT"
+      },
+      {
+        "title": "Subway, Wendy’s, Outback Steakhouse Franchisees File for Bankruptcy in 2026",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/subway-wendy-s-outback-steakhouse-franchisees-file-for-bankruptcy-in-2026",
+        "source": "Bloomberg",
+        "published": "Tue, 29 Dec 2026 11:30:00 GMT"
+      },
+      {
+        "title": "Pakistan Sees Deadliest Year of Violence Since 2012, Data Show",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/pakistan-sees-deadliest-year-of-violence-since-2012-data-show",
+        "source": "Bloomberg",
+        "published": "Tue, 29 Dec 2026 11:22:59 GMT"
+      },
+      {
+        "title": "Treasuries Fall, Stocks Waver as Crude Oil Rises: Markets Wrap",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
+        "source": "Bloomberg",
+        "published": "Mon, 28 Dec 2026 22:17:00 GMT"
+      },
+      {
+        "title": "Global Warming Has Lombard Odier Urging Clients to Look at Water",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-29/global-warming-has-lombard-odier-urging-clients-to-look-at-water",
+        "source": "Bloomberg",
+        "published": "Tue, 29 Dec 2026 11:21:20 GMT"
+      },
+      {
+        "title": "European Stocks Pare Gains in Thin Trade as Oil Prices Climb",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/european-stocks-close-in-on-record-high-as-ai-sentiment-improves",
+        "source": "Bloomberg",
+        "published": "Tue, 29 Dec 2026 08:41:14 GMT"
+      },
+      {
+        "title": "Treasuries Fall as Cuba Attack Fuels Fiscal, Inflation Fears",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/treasuries-fall-as-attack-on-cuba-fuels-fiscal-inflation-fears",
+        "source": "Bloomberg",
+        "published": "Tue, 29 Dec 2026 03:58:23 GMT"
+      },
+      {
+        "title": "South Africa’s Rand Hits Record Correlation With Gold Prices",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/south-africa-s-rand-hits-record-correlation-with-gold-prices",
+        "source": "Bloomberg",
+        "published": "Tue, 29 Dec 2026 10:36:56 GMT"
+      },
+      {
+        "title": "Aluminum Falls as Historic Squeeze Eases After LME Interventions",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/aluminum-falls-in-metals-selloff-as-us-strikes-on-cuba-weigh",
+        "source": "Bloomberg",
+        "published": "Tue, 29 Dec 2026 02:46:48 GMT"
+      },
+      {
+        "title": "Tech Lifts Emerging Market Stocks as Dollar Haven Bid Fades",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/tech-lifts-emerging-market-stocks-as-dollar-haven-bid-fades",
+        "source": "Bloomberg",
+        "published": "Tue, 29 Dec 2026 10:31:20 GMT"
+      },
+      {
+        "title": "Alwaleed Firm Sells $2 Billion of Stocks Including Citi, Meta",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/saudi-prince-alwaleed-s-firm-sells-2-billion-of-global-stocks",
+        "source": "Bloomberg",
+        "published": "Tue, 29 Dec 2026 05:24:21 GMT"
+      },
+      {
+        "title": "Strategists Downplay Yen Intervention Risk Despite Weakness",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/strategists-downplay-intervention-threat-despite-yen-weakness",
+        "source": "Bloomberg",
+        "published": "Tue, 29 Dec 2026 02:14:44 GMT"
+      },
       {
         "title": "Latest Oil Market News and Analysis for Dec. 29",
         "url": "https://www.bloomberg.com/news/articles/2026-12-28/latest-oil-market-news-and-analysis-for-dec-29",
@@ -275,52 +358,10 @@
         "published": "Mon, 28 Dec 2026 23:08:52 GMT"
       },
       {
-        "title": "India Boosts Duty-Free Sugar Imports After Global Prices Slump",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-29/india-boosts-duty-free-sugar-imports-after-global-prices-slump",
+        "title": "China’s Economic Support to Cuba Faces Test After US Strikes",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/china-s-economic-support-to-cuba-faces-test-after-us-strikes",
         "source": "Bloomberg",
-        "published": "Tue, 29 Dec 2026 03:29:04 GMT"
-      },
-      {
-        "title": "Soybeans Edge up on Strong US Exports and Brazil Weather Woes",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-29/soybeans-edge-up-on-strong-us-exports-and-brazil-weather-woes",
-        "source": "Bloomberg",
-        "published": "Tue, 29 Dec 2026 03:19:56 GMT"
-      },
-      {
-        "title": "Asian Equities Rise on Tech, Bonds and Dollar Slip: Markets Wrap",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
-        "source": "Bloomberg",
-        "published": "Mon, 28 Dec 2026 22:17:00 GMT"
-      },
-      {
-        "title": "Aluminum Falls in Metals Selloff as US Strikes on Cuba Weigh",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-29/aluminum-falls-in-metals-selloff-as-us-strikes-on-cuba-weigh",
-        "source": "Bloomberg",
-        "published": "Tue, 29 Dec 2026 02:46:48 GMT"
-      },
-      {
-        "title": "Hong Kong’s MTR Seeks $2.2 Billion in Debut Panda Bond Offering",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-29/hong-kong-s-mtr-seeks-2-2-billion-in-debut-panda-bond-offering",
-        "source": "Bloomberg",
-        "published": "Tue, 29 Dec 2026 02:37:28 GMT"
-      },
-      {
-        "title": "Nifty Likely to be Sideways Till March, Emkay Says",
-        "url": "https://www.bloomberg.com/news/newsletters/2026-12-29/nifty-likely-to-be-sideways-till-march-emkay-says",
-        "source": "Bloomberg",
-        "published": "Tue, 29 Dec 2026 02:32:37 GMT"
-      },
-      {
-        "title": "Cuban President Warns of Being Dragged Into War",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-29/cuban-president-warns-of-being-dragged-into-war-video",
-        "source": "Bloomberg",
-        "published": "Tue, 29 Dec 2026 02:19:31 GMT"
-      },
-      {
-        "title": "Strategists Downplay Intervention Threat Despite Yen Weakness",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-29/strategists-downplay-intervention-threat-despite-yen-weakness",
-        "source": "Bloomberg",
-        "published": "Tue, 29 Dec 2026 02:14:44 GMT"
+        "published": "Tue, 29 Dec 2026 08:42:34 GMT"
       },
       {
         "title": "Gold Rises on Weaker Dollar as Traders Look Past Cuba Strikes",
@@ -329,64 +370,22 @@
         "published": "Tue, 29 Dec 2026 00:07:45 GMT"
       },
       {
-        "title": "Trump Says “We’re Not Finished” After US Strikes",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-28/trump-says-we-re-not-finished-after-us-strikes-video",
+        "title": "Trump’s Cuba Strikes Test US Primacy",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-29/trump-s-cuba-strikes-test-us-primacy-video",
         "source": "Bloomberg",
-        "published": "Mon, 28 Dec 2026 21:40:11 GMT"
+        "published": "Tue, 29 Dec 2026 06:48:51 GMT"
       },
       {
-        "title": "Yen Falls as US Airstrikes Against Cuba Fuel Dollar Rally",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-28/japanese-yen-slides-to-weakest-since-july-thin-holiday-trading",
+        "title": "Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria",
         "source": "Bloomberg",
-        "published": "Mon, 28 Dec 2026 07:02:37 GMT"
+        "published": "Tue, 29 Dec 2026 06:47:40 GMT"
       },
       {
-        "title": "Dollar Jumps, EM Assets Dip as Cuba Strike Boosts Haven Bets",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-28/dollar-extends-gain-as-us-strike-on-cuba-triggers-haven-demand",
+        "title": "Tata Trusts Face Jan. 15 Deadline to Sort Internal Disputes",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/tata-trusts-face-jan-15-deadline-to-resolve-internal-disputes",
         "source": "Bloomberg",
-        "published": "Mon, 28 Dec 2026 08:29:24 GMT"
-      },
-      {
-        "title": "S&P 500 Falls on AI Chip Curbs as US Strikes Cuba: Markets Wrap",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
-        "source": "Bloomberg",
-        "published": "Sun, 27 Dec 2026 22:04:48 GMT"
-      },
-      {
-        "title": "US Stocks Slip as Trump Says He Won’t Veto Curbs on Chip Exports",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment",
-        "source": "Bloomberg",
-        "published": "Mon, 28 Dec 2026 09:37:00 GMT"
-      },
-      {
-        "title": "World is in a transitional moment: NASDAQ’s Friedman",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-28/world-is-in-a-transitional-moment-nasdaq-s-friedman-video",
-        "source": "Bloomberg",
-        "published": "Mon, 28 Dec 2026 20:39:35 GMT"
-      },
-      {
-        "title": "Brazil Treasury Projects Rising Gross Debt in Lula’s Fourth Term",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-28/brazil-treasury-projects-rising-gross-debt-in-lula-s-fourth-term",
-        "source": "Bloomberg",
-        "published": "Mon, 28 Dec 2026 20:21:17 GMT"
-      },
-      {
-        "title": "Latest Oil Market News and Analysis for Dec. 28",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-27/latest-oil-market-news-and-analysis-for-dec-28",
-        "source": "Bloomberg",
-        "published": "Sun, 27 Dec 2026 23:05:58 GMT"
-      },
-      {
-        "title": "US Natural Gas Plunges by Most in Nearly a Year on Warm Weather",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-28/us-natural-gas-plunges-by-most-in-10-months-on-warm-forecasts",
-        "source": "Bloomberg",
-        "published": "Mon, 28 Dec 2026 14:58:45 GMT"
-      },
-      {
-        "title": "Gold Falls as Dollar Gains, Stocks Slide After US Strike on Cuba",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions",
-        "source": "Bloomberg",
-        "published": "Mon, 28 Dec 2026 00:06:55 GMT"
+        "published": "Mon, 28 Dec 2026 15:06:59 GMT"
       }
     ]
   }
