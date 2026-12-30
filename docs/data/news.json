@@ -1,10 +1,11 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-30T01:18:24.345693+00:00",
+  "fetched_at": "2026-12-30T08:16:31.577546+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
     "bloomberg",
+    "penny",
     "crypto"
   ],
   "sections": {
@@ -96,181 +97,248 @@
     ],
     "penny": [
       {
-        "title": "Join Gunnison Copper Live Investor Webinar : Building a Leading U . S . Copper Production and Development Platform",
-        "url": "http://www.theusnews.com/news/279531873/join-gunnison-copper-live-investor-webinar-building-a-leading-us-copper-production-and-development-platform",
-        "source": "theusnews.com",
-        "published": "20261229T163000Z",
+        "title": "BlackRock® Canada Announces Final December Cash Distributions for the iShares® ETFs",
+        "url": "https://www.saultstar.com/press-releases/globe-newswire/blackrock-canada-announces-final-december-cash-distributions-for-the-ishares-etfs/",
+        "source": "saultstar.com",
+        "published": "20261230T074500Z",
         "language": "English"
       },
       {
-        "title": "Join Gunnison Copper Live Investor Webinar : Building a Leading U . S . ...",
-        "url": "https://www.pr-inside.com/join-gunnison-copper-s-live-investor-webinar-building-a-leading-u-s-r5258168.htm",
-        "source": "pr-inside.com",
-        "published": "20261229T153000Z",
+        "title": "Last stock split of 2026 ! This small - cap multibagger stock hits 5 % lower circuit on record date | Check ratio , returns",
+        "url": "https://www.livemint.com/market/stock-market-news/stock-split-alert-small-cap-multibagger-stock-hypersoft-technologies-hits-5-lower-circuit-today-check-record-date-11798610453282.html",
+        "source": "livemint.com",
+        "published": "20261230T071500Z",
         "language": "English"
       },
       {
-        "title": "RedChip Companies , Inc .: Join Gunnison Copper Live Investor Webinar : Building a Leading U . S . Copper Production and Development Platform",
-        "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70484239-redchip-companies-inc-join-gunnison-copper-s-live-investor-webinar-building-a-leading-u-s-copper-production-and-development-platform-200.htm",
-        "source": "finanznachrichten.de",
-        "published": "20261229T143000Z",
+        "title": "BlackRock® Canada Announces Final Annual Reinvested Capital Gains Distributions for the iShares® ETFs",
+        "url": "https://calgarysun.com/press-releases/globe-newswire/blackrock-canada-announces-final-annual-reinvested-capital-gains-distributions-for-the-ishares-etfs/",
+        "source": "calgarysun.com",
+        "published": "20261230T071500Z",
         "language": "English"
       },
       {
-        "title": "Sensex jumps 340 points , Nifty closes above 25 , 390 as banking , realty stocks rally",
-        "url": "https://www.ibtimes.co.in/sensex-jumps-340-points-nifty-closes-above-25390-banking-realty-stocks-rally-909557",
-        "source": "ibtimes.co.in",
-        "published": "20261229T140000Z",
+        "title": "NZX 50 continues to rise as Scales Corp hits all - time high – Market close",
+        "url": "https://www.nzherald.co.nz/business/markets/shares/nzx-50-continues-to-rise-as-scales-corp-hits-all-time-high-market-close/premium/TLIFS4LJU5CYJFXTPQMPWINZWA/",
+        "source": "nzherald.co.nz",
+        "published": "20261230T063000Z",
         "language": "English"
       },
       {
-        "title": "Are You Bullish on Small - Cap Stocks ? Here How Investing $275 Per Month in VB Could Take You From $0 to $100 , 000 in 15 Years .",
-        "url": "https://www.aol.com/articles/bullish-small-cap-stocks-heres-100502000.html",
+        "title": "Beyond high returns : 4 equity mutual funds that consistently beat their benchmarks",
+        "url": "https://www.moneycontrol.com/news/business/personal-finance/beyond-high-returns-4-equity-mutual-funds-that-consistently-beat-their-benchmarks-14113375.html",
+        "source": "moneycontrol.com",
+        "published": "20261230T060000Z",
+        "language": "English"
+      },
+      {
+        "title": "Gold falls toward $3 , 540 , silver surrenders gains as U . S . dollar strengthens , Treasury yields climb – Kitco PM Report",
+        "url": "http://www.kitco.com/news/article/2026-12-29/gold-falls-toward-3540-silver-surrenders-gains-us-dollar-strengthens",
+        "source": "kitco.com",
+        "published": "20261230T001500Z",
+        "language": "English"
+      },
+      {
+        "title": "3 Stocks That Could Surprise Everyone in 2027 - Motley Fool Hidden Gems Investing Podcast",
+        "url": "https://www.fool.com/podcasts/hidden-gems/2026-12-29-3-stocks-that-could-surprise-in/",
+        "source": "fool.com",
+        "published": "20261229T233000Z",
+        "language": "English"
+      },
+      {
+        "title": "Aptiv Is Out of the S & P 500 , and It Going Strait to the Small - Cap Index",
+        "url": "https://www.aol.com/articles/aptiv-p-500-going-strait-210245000.html",
         "source": "aol.com",
-        "published": "20261229T111500Z",
+        "published": "20261229T214500Z",
         "language": "English"
       },
       {
-        "title": "Carlsberg vs United Breweries : Which beer stock deserves a place in your portfolio ?",
-        "url": "https://www.livemint.com/market/stock-market-news/carlsberg-vs-united-breweries-which-beer-stock-deserves-a-place-in-your-portfolio-11798454123407.html",
-        "source": "livemint.com",
-        "published": "20261229T084500Z",
+        "title": "Huron Consulting Group ( HURN ): AI Disintermediation Fears Fade as Digital Business Acceleration Takes Hold",
+        "url": "https://www.insidermonkey.com/news/huron-consulting-group-hurn-ai-disintermediation-fears-fade-as-digital-business-acceleration-takes-hold-1882683/",
+        "source": "insidermonkey.com",
+        "published": "20261229T204500Z",
         "language": "English"
       },
       {
-        "title": "Markets may rise 10 12 % in 2027 ; banks , pharma & capital goods top picks : Sharekhan Saurabh Prasad",
-        "url": "https://www.businesstoday.in/markets/trending-stocks/story/markets-may-rise-10-12-in-2027-banks-pharma-capital-goods-top-picks-sharekhans-saurabh-prasad-576127-2026-12-29",
-        "source": "businesstoday.in",
-        "published": "20261229T070000Z",
+        "title": "Significant Excess Capital Supports Elevated Share Buybacks at Eastern Bankshares ( EBC )",
+        "url": "https://www.insidermonkey.com/news/significant-excess-capital-supports-elevated-share-buybacks-at-eastern-bankshares-ebc-1882612/",
+        "source": "insidermonkey.com",
+        "published": "20261229T204500Z",
         "language": "English"
       },
       {
-        "title": "These equity mutual funds gave benchmark - beating returns over 1 , 3 , 5 years : Should you invest in 2027 ? What experts say",
-        "url": "https://www.livemint.com/money/personal-finance/these-equity-mutual-funds-gave-benchmark-beating-returns-over-1-3-5-years-should-you-invest-in-2027-what-experts-say-11798509769360.html",
-        "source": "livemint.com",
-        "published": "20261229T051500Z",
+        "title": "Near - Term Profitability Guidance Dip Creates Opportunity to Add to Valvoline ( VVV )",
+        "url": "https://www.insidermonkey.com/news/near-term-profitability-guidance-dip-creates-opportunity-to-add-to-valvoline-vvv-1882624/",
+        "source": "insidermonkey.com",
+        "published": "20261229T204500Z",
         "language": "English"
       },
       {
-        "title": "32 months of small - cap fund inflows : Are valuations still palatable ?",
-        "url": "https://www.business-standard.com/markets/news/32-months-of-small-cap-fund-inflows-are-valuations-still-palatable-126122801159_1.html",
-        "source": "business-standard.com",
-        "published": "20261229T031500Z",
-        "language": "English"
-      },
-      {
-        "title": "AI bets face their moment of truth in 2027",
-        "url": "https://sbr.com.sg/markets-investing/exclusive/ai-bets-face-their-moment-truth-in-2027",
-        "source": "sbr.com.sg",
-        "published": "20261229T003000Z",
-        "language": "English"
-      },
-      {
-        "title": "Japan AI Trade Shifts Toward Small - Cap Software , Cyber Firms",
-        "url": "https://www.livemint.com/market/japans-ai-trade-shifts-toward-small-cap-software-cyber-firms-11798501621682.html",
-        "source": "livemint.com",
-        "published": "20261229T003000Z",
+        "title": "Valuation Consolidation Pulled Back Allegro MicroSystems ( ALGM ) Following H1 Rerating",
+        "url": "https://www.insidermonkey.com/news/valuation-consolidation-pulled-back-allegro-microsystems-algm-following-h1-rerating-1882596/",
+        "source": "insidermonkey.com",
+        "published": "20261229T204500Z",
         "language": "English"
       }
     ],
     "crypto": [
       {
-        "title": "GitHub - colombo - 77 / Trapman : Endless honeypot maze for AI attack agents",
-        "url": "https://github.com/colombo-77/trapman",
-        "source": "github.com",
-        "published": "20261230T004500Z",
+        "title": "BlackRock® Canada Announces Final December Cash Distributions for the iShares® ETFs",
+        "url": "https://www.saultstar.com/press-releases/globe-newswire/blackrock-canada-announces-final-december-cash-distributions-for-the-ishares-etfs/",
+        "source": "saultstar.com",
+        "published": "20261230T074500Z",
         "language": "English"
       },
       {
-        "title": "3 Cryptocurrencies That Have Historically Recovered Strongly From Major Crashes",
-        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/29/3-cryptocurrencies-that-have-historically-recovered-strongly-from-major-crashes/",
-        "source": "247wallst.com",
-        "published": "20261230T004500Z",
+        "title": "South Korea blocks Naver Financial planned takeover of crypto exchange Upbit",
+        "url": "https://www.dealstreetasia.com/stories/south-korea-blocks-naver-take-over-crypto-exchange-operator-dunamu-505156",
+        "source": "dealstreetasia.com",
+        "published": "20261230T073000Z",
         "language": "English"
       },
       {
-        "title": "Each Trump Media ( NASDAQ : DJT ) Share Holds Less Than $1 In Net Assets As Stock Hits Record Lows",
-        "url": "https://www.foreignpolicyjournal.com/2026/12/29/each-trump-media-nasdaq-djt-share-holds-less-than-1-in-net-assets-as-stock-hits-record-lows/",
-        "source": "foreignpolicyjournal.com",
-        "published": "20261230T004500Z",
+        "title": "BlackRock® Canada Announces Final Annual Reinvested Capital Gains Distributions for the iShares® ETFs",
+        "url": "https://calgarysun.com/press-releases/globe-newswire/blackrock-canada-announces-final-annual-reinvested-capital-gains-distributions-for-the-ishares-etfs/",
+        "source": "calgarysun.com",
+        "published": "20261230T071500Z",
         "language": "English"
       },
       {
-        "title": "BitMart Founder , Liquidators Trade Blame Over Unauthorized Transfers",
-        "url": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers",
-        "source": "cointelegraph.com",
-        "published": "20261230T004500Z",
+        "title": "Progress continues toward bankruptcy , sale of Pleasants Power Plant",
+        "url": "https://www.mariettatimes.com/news/2026/12/progress-continues-toward-bankruptcy-sale-of-pleasants-power-plant/",
+        "source": "mariettatimes.com",
+        "published": "20261230T071500Z",
         "language": "English"
       },
       {
-        "title": "Cuba Strikes And China Chip Curbs Rattle Wall Street In Final Trading Days Of 2026 : DJIA and Nvidia in Focus",
-        "url": "https://www.foreignpolicyjournal.com/2026/12/29/cuba-strikes-and-china-chip-curbs-rattle-wall-street-in-final-trading-days-of-2026-djia-and-nvidia-in-focus/",
-        "source": "foreignpolicyjournal.com",
-        "published": "20261230T004500Z",
+        "title": "Perpetual  Lasted Eight Weeks : Court Freezes Single - Stock Perps In Win For Citadel , Cboe Over Coinbase And Kalshi",
+        "url": "https://www.zerohedge.com/markets/perpetual-lasted-eight-weeks-court-freezes-single-stock-perps-win-citadel-cboe-over",
+        "source": "zerohedge.com",
+        "published": "20261230T071500Z",
         "language": "English"
       },
       {
-        "title": "Inside Polygon $1 Trillion Stablecoin Year and Payments Strategy",
-        "url": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments",
-        "source": "cointelegraph.com",
-        "published": "20261230T004500Z",
-        "language": "English"
-      },
-      {
-        "title": "New year , new laws : What Florida residents should know",
-        "url": "https://www.miamitimesonline.com/news/local/new-year-new-laws-what-florida-residents-should-know/article_d0776cc6-292b-4cd6-b61d-d19a9a586df4.html",
-        "source": "miamitimesonline.com",
-        "published": "20261230T004500Z",
-        "language": "English"
-      },
-      {
-        "title": "21Shares to Close Nine US Crypto ETFs in January",
-        "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january",
-        "source": "cointelegraph.com",
-        "published": "20261230T004500Z",
-        "language": "English"
-      },
-      {
-        "title": "Why Strategy Bitcoin Exposure per Share Fell 5 %",
-        "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5",
-        "source": "cointelegraph.com",
-        "published": "20261230T004500Z",
-        "language": "English"
-      },
-      {
-        "title": "XRP Took a Legislative Punch and Climbed Back Up , But What Comes Next for Crypto Most Watched Payment Coin ?",
-        "url": "https://www.foreignpolicyjournal.com/2026/12/29/xrp-took-a-legislative-punch-and-climbed-back-up-but-what-comes-next-for-cryptos-most-watched-payment-coin/",
-        "source": "foreignpolicyjournal.com",
-        "published": "20261230T004500Z",
+        "title": "Naver - Dunamu merger blocked over stablecoin monopoly fears",
+        "url": "https://www.koreaherald.com/article/10984366",
+        "source": "koreaherald.com",
+        "published": "20261230T071500Z",
         "language": "English"
       },
       {
         "title": "If Part of Your Money Is in Dollars or Crypto , How Do You Budget for Trotro Fares in Cedis ? – Ghanamma . com",
-        "url": "https://www.ghanamma.com/2026/12/30/if-part-of-your-money-is-in-dollars-or-crypto-how-do-you-budget-for-trotro-fares-in-cedis-55/",
+        "url": "https://www.ghanamma.com/2026/12/30/if-part-of-your-money-is-in-dollars-or-crypto-how-do-you-budget-for-trotro-fares-in-cedis-80/",
         "source": "ghanamma.com",
-        "published": "20261230T004500Z",
+        "published": "20261230T070000Z",
         "language": "English"
       },
       {
-        "title": "Ethereum Fast - Tracks Security Upgrade to Protect Validators",
-        "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns",
-        "source": "cointelegraph.com",
-        "published": "20261230T004500Z",
+        "title": "KASPERSKY FINDS CORUNA AND DARKSWORD ATTACKS ON IPHONE CRYPTO WALLETS",
+        "url": "https://gadgetsmagazine.com.ph/technology/cybersecurity/kaspersky-coruna-darksword",
+        "source": "gadgetsmagazine.com.ph",
+        "published": "20261230T064500Z",
+        "language": "English"
+      },
+      {
+        "title": "Bitcoin ETFs Post $12 . 62 Million Outflow After Three Sessions of Gains",
+        "url": "https://econotimes.com/Bitcoin-ETFs-Post-12-62-Million-Outflow-After-Three-Sessions-of-Gains-1790673",
+        "source": "econotimes.com",
+        "published": "20261230T064500Z",
+        "language": "English"
+      },
+      {
+        "title": "Sberbank Issues Ruble - Pegged RUBS Token on Ethereum Network",
+        "url": "https://econotimes.com/Sberbank-Issues-Ruble-Pegged-RUBS-Token-on-Ethereum-Network-1790671",
+        "source": "econotimes.com",
+        "published": "20261230T064500Z",
+        "language": "English"
+      },
+      {
+        "title": "Bitcoin price predictions for 2027 from $25 , 000 to $150 , 000",
+        "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
+        "source": "cnbc.com",
+        "published": "20261230T063000Z",
+        "language": "English"
+      },
+      {
+        "title": "How to Improve Token Liquidity with Crypto Market Making Services – The Sun Nigeria",
+        "url": "https://thesun.ng/how-to-improve-token-liquidity-with-crypto-market-making-services/",
+        "source": "thesun.ng",
+        "published": "20261230T063000Z",
         "language": "English"
       }
     ],
     "bloomberg": [
       {
-        "title": "Modi’s Political Comeback Faces a Crucial Electoral Test in 2027",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-30/modi-s-political-comeback-faces-a-crucial-electoral-test-in-2027",
+        "title": "Turkey Tweaks Free-Float Rules to Appease MSCI, Protect Status",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-30/turkey-tweaks-free-float-rules-to-appease-msci-protect-status",
         "source": "Bloomberg",
-        "published": "Wed, 30 Dec 2026 01:00:00 GMT"
+        "published": "Wed, 30 Dec 2026 08:01:47 GMT"
       },
       {
-        "title": "Asian Equities Decline, Treasuries Hold Losses: Markets Wrap",
+        "title": "Why Japan Is on Investors’ Radar for 2027",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-30/why-japan-is-on-investors-radar-for-2027-video",
+        "source": "Bloomberg",
+        "published": "Wed, 30 Dec 2026 07:55:39 GMT"
+      },
+      {
+        "title": "India Opens Path to Tata Listing Vote by Easing Curbs on Trusts",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/key-tata-trust-gets-regulator-nod-to-appoint-members-by-jan-15",
+        "source": "Bloomberg",
+        "published": "Tue, 29 Dec 2026 16:17:53 GMT"
+      },
+      {
+        "title": "South Africa Needs Another $715 Million for Student Funding",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-30/south-africa-needs-another-715-million-for-student-funding",
+        "source": "Bloomberg",
+        "published": "Wed, 30 Dec 2026 07:25:48 GMT"
+      },
+      {
+        "title": "Cupid Stock Plunges 26% as India Derivatives Debut Spurs Bearish Bets",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-30/cupid-stock-plunges-26-as-india-derivatives-debut-spurs-bearish-bets",
+        "source": "Bloomberg",
+        "published": "Wed, 30 Dec 2026 07:19:51 GMT"
+      },
+      {
+        "title": "Gold Climbs as Dollar Consolidates Ahead of Fed Meeting Minutes",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
+        "source": "Bloomberg",
+        "published": "Tue, 29 Dec 2026 23:32:32 GMT"
+      },
+      {
+        "title": "Stocks Edge Up as 2026 Nears End, Yen Advances: Markets Wrap",
         "url": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
         "source": "Bloomberg",
         "published": "Tue, 29 Dec 2026 22:20:55 GMT"
+      },
+      {
+        "title": "Samsung Shares Post Worst Quarter in 26 Years as AI Doubts Grow",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-30/samsung-shares-poised-for-worst-quarter-in-26-years-on-ai-doubts",
+        "source": "Bloomberg",
+        "published": "Wed, 30 Dec 2026 03:03:43 GMT"
+      },
+      {
+        "title": "Top India State Refiners Shift All Dollar Buying to Open Market",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-30/top-india-state-refiners-shift-all-dollar-buying-to-open-market",
+        "source": "Bloomberg",
+        "published": "Wed, 30 Dec 2026 06:28:58 GMT"
+      },
+      {
+        "title": "Yen’s Sudden Spike Puts Traders on Alert for Intervention",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-30/yen-s-sudden-spike-puts-traders-on-alert-for-intervention",
+        "source": "Bloomberg",
+        "published": "Wed, 30 Dec 2026 05:37:19 GMT"
+      },
+      {
+        "title": "War, Extreme Weather Put Crops on Track for Best Year Since 2021",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-30/war-extreme-weather-put-crops-on-track-for-best-year-since-2021",
+        "source": "Bloomberg",
+        "published": "Wed, 30 Dec 2026 06:00:00 GMT"
+      },
+      {
+        "title": "Chinese Chip Suppliers Pop More Than 100% in Hong Kong Debuts",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-30/chinese-chip-suppliers-pop-more-than-100-in-hong-kong-debuts",
+        "source": "Bloomberg",
+        "published": "Wed, 30 Dec 2026 03:41:36 GMT"
       },
       {
         "title": "Latest Oil Market News and Analysis for Dec. 30",
@@ -279,106 +347,46 @@
         "published": "Tue, 29 Dec 2026 23:13:09 GMT"
       },
       {
+        "title": "China Curbs ‘Cash-for-Clunkers’ Subsidy, Showing Stimulus Limits",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-30/china-curbs-cash-for-clunkers-subsidy-showing-stimulus-limits",
+        "source": "Bloomberg",
+        "published": "Wed, 30 Dec 2026 05:12:39 GMT"
+      },
+      {
+        "title": "Panama President Pushes Back on Trump's Canal Remark",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-30/panama-president-pushes-back-on-trump-s-canal-remark-video",
+        "source": "Bloomberg",
+        "published": "Wed, 30 Dec 2026 05:08:10 GMT"
+      },
+      {
+        "title": "Expiring IPO Lockups Trigger 40% Drops for Three HK Stocks",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-30/hong-kong-tech-stocks-tumble-as-year-old-ipo-lockups-expire",
+        "source": "Bloomberg",
+        "published": "Wed, 30 Dec 2026 03:31:19 GMT"
+      },
+      {
+        "title": "Aluminum Slumps to 18-Month Low on Glut Forecast and AI Jitters",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-30/aluminum-slumps-to-18-month-low-on-glut-forecast-and-ai-jitters",
+        "source": "Bloomberg",
+        "published": "Wed, 30 Dec 2026 04:32:09 GMT"
+      },
+      {
+        "title": "Trump Suggests Iran May Be Source of Cuba Weapons Tech",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-30/trump-suggests-iran-may-be-source-of-cuba-weapons-tech",
+        "source": "Bloomberg",
+        "published": "Wed, 30 Dec 2026 04:22:38 GMT"
+      },
+      {
+        "title": "Pharma Leads India’s 2026 Winners as IT Takes a Hit",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-30/pharma-leads-india-s-2026-winners-as-it-takes-a-hit",
+        "source": "Bloomberg",
+        "published": "Wed, 30 Dec 2026 02:30:58 GMT"
+      },
+      {
         "title": "Dollar Caps Best Year Since 2024 as Investors Bet on More Gains",
         "url": "https://www.bloomberg.com/news/articles/2026-12-29/dollar-caps-best-year-since-2024-as-investors-bet-on-more-gains",
         "source": "Bloomberg",
         "published": "Tue, 29 Dec 2026 23:57:14 GMT"
-      },
-      {
-        "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
-        "source": "Bloomberg",
-        "published": "Tue, 29 Dec 2026 23:32:32 GMT"
-      },
-      {
-        "title": "S&P 500 Sends ‘Death Cross’ Signal on AI Selloff: Markets Wrap",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
-        "source": "Bloomberg",
-        "published": "Mon, 28 Dec 2026 22:17:00 GMT"
-      },
-      {
-        "title": "Tech Rally Lifts Emerging-Market Stocks as Chip Concerns Ease",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-29/tech-lifts-emerging-market-stocks-as-dollar-haven-bid-fades",
-        "source": "Bloomberg",
-        "published": "Tue, 29 Dec 2026 10:31:20 GMT"
-      },
-      {
-        "title": "Stocks Close Lower on Cuba, Tech as S&P 500 Forms Death Cross",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba",
-        "source": "Bloomberg",
-        "published": "Tue, 29 Dec 2026 13:41:04 GMT"
-      },
-      {
-        "title": "Fed May Have to Push Rates Above Neutral, Fidelity's Timmer Says",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-29/fed-may-have-to-push-rates-above-neutral-timmer-says-video",
-        "source": "Bloomberg",
-        "published": "Tue, 29 Dec 2026 20:47:51 GMT"
-      },
-      {
-        "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-29/court-halts-single-stock-perp-trading-on-kalshi-coinbase",
-        "source": "Bloomberg",
-        "published": "Tue, 29 Dec 2026 17:58:09 GMT"
-      },
-      {
-        "title": "Latest Oil Market News and Analysis for Dec. 29",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-28/latest-oil-market-news-and-analysis-for-dec-29",
-        "source": "Bloomberg",
-        "published": "Mon, 28 Dec 2026 23:08:52 GMT"
-      },
-      {
-        "title": "Gold Declines as Treasury Yields Climb Over Cuba Attack",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-29/gold-edges-higher-as-traders-look-beyond-us-airstrikes-on-cuba",
-        "source": "Bloomberg",
-        "published": "Tue, 29 Dec 2026 00:07:45 GMT"
-      },
-      {
-        "title": "Treasuries Fall as Cuba Attack Stirs Fiscal, Inflation Angst",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-29/treasuries-fall-as-attack-on-cuba-fuels-fiscal-inflation-fears",
-        "source": "Bloomberg",
-        "published": "Tue, 29 Dec 2026 03:58:23 GMT"
-      },
-      {
-        "title": "Aluminum Falls as Historic Squeeze Eases After LME Interventions",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-29/aluminum-falls-in-metals-selloff-as-us-strikes-on-cuba-weigh",
-        "source": "Bloomberg",
-        "published": "Tue, 29 Dec 2026 02:46:48 GMT"
-      },
-      {
-        "title": "Treasury Options See Heavy Buying of Bullish Wagers for January",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-29/treasury-options-see-heavy-buying-of-bullish-wagers-for-january",
-        "source": "Bloomberg",
-        "published": "Tue, 29 Dec 2026 17:42:24 GMT"
-      },
-      {
-        "title": "Soybeans Climb After China Scoops Up Cargoes to Near US Pledge",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-29/soybeans-climb-after-china-scoops-up-cargoes-to-near-us-pledge",
-        "source": "Bloomberg",
-        "published": "Tue, 29 Dec 2026 17:26:00 GMT"
-      },
-      {
-        "title": "Options Traders Position for Rally in Tech Stocks in Early 2027",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-29/options-traders-position-for-rally-in-tech-stocks-in-early-2027",
-        "source": "Bloomberg",
-        "published": "Tue, 29 Dec 2026 17:11:52 GMT"
-      },
-      {
-        "title": "Cuba-Linked Penny Stocks of Commodity Firms Soar After US Strike",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-29/cuba-linked-penny-stocks-of-commodity-firms-soar-after-us-strike",
-        "source": "Bloomberg",
-        "published": "Tue, 29 Dec 2026 17:10:29 GMT"
-      },
-      {
-        "title": "European Stocks Close Near Record Levels as Energy Shares Gain",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-29/european-stocks-close-in-on-record-high-as-ai-sentiment-improves",
-        "source": "Bloomberg",
-        "published": "Tue, 29 Dec 2026 08:41:14 GMT"
-      },
-      {
-        "title": "Blizzards Hit the Pacific Northwest, Nor'easter Eases in the East",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-29/pacific-storms-bring-heavy-snow-and-travel-disruptions-video",
-        "source": "Bloomberg",
-        "published": "Tue, 29 Dec 2026 16:39:16 GMT"
       }
     ]
   }
