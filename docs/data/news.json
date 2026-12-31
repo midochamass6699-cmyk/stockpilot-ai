@@ -1,11 +1,10 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-31T17:43:01.602507+00:00",
+  "fetched_at": "2026-12-31T22:53:52.173199+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
     "bloomberg",
-    "penny",
     "crypto"
   ],
   "sections": {
@@ -183,102 +182,132 @@
     ],
     "crypto": [
       {
-        "title": "Crypto Theft Reaches Record High In 2026",
-        "url": "https://wrko.iheart.com/content/2026-12-31-crypto-theft-reaches-record-high-in-2026/",
-        "source": "wrko.iheart.com",
-        "published": "20261231T171500Z",
+        "title": "US dollar posts best year in more than a decade",
+        "url": "https://www.thenationalnews.com/business/markets/2026/12/31/us-dollar-posts-best-year-in-more-than-a-decade/",
+        "source": "thenationalnews.com",
+        "published": "20261231T223000Z",
         "language": "English"
       },
       {
-        "title": "Weak Sentiment In Global Markets",
-        "url": "https://www.rttnews.com/story.aspx?Id=3726324",
-        "source": "rttnews.com",
-        "published": "20261231T171500Z",
+        "title": "AI Is on the Verge of New Things , Some Good and Some Bad",
+        "url": "https://hotair.com/john-s-2/2026/12/31/ai-is-on-the-verge-of-new-things-some-good-and-some-bad-n3822380",
+        "source": "hotair.com",
+        "published": "20261231T223000Z",
         "language": "English"
       },
       {
-        "title": "Year in Review : Seven Black music moments that defined 2026",
-        "url": "https://thegrio.com/2026/12/31/seven-black-music-moments-that-defined-2026/",
-        "source": "thegrio.com",
-        "published": "20261231T170000Z",
+        "title": "Scam center was about to sell him for $15k . He asked ChatGPT for help",
+        "url": "https://www.lowellsun.com/2026/12/31/global-scams-the-great-escape/",
+        "source": "lowellsun.com",
+        "published": "20261231T223000Z",
         "language": "English"
       },
       {
-        "title": "52 - year - old woman accused of holding husband captive during Tuscany trip over €1 . 5 million in cryptocurrency",
-        "url": "https://albeu.com/english/52-year-old-woman-accused-of-holding-husband-captive-during-tuscany-trip-over-e1-5-million-in-cryptocurrency/1161192/",
-        "source": "albeu.com",
-        "published": "20261231T170000Z",
+        "title": "A scam center was about to sell him for $15 , 000 . He asked ChatGPT for help",
+        "url": "https://krmg.com/2026/12/31/trapped-in-a-cambodian-scam-compound-he-could-think-of-only-one-place-to-turn-for-help-chatgpt/",
+        "source": "krmg.com",
+        "published": "20261231T223000Z",
         "language": "English"
       },
       {
-        "title": "LBank Exchange Listed OCN ( OceanSky )",
-        "url": "https://www.elliotlakestandard.ca/press-releases/newsfile/lbank-exchange-listed-ocnoceansky/",
-        "source": "elliotlakestandard.ca",
-        "published": "20261231T170000Z",
+        "title": "The S & P 500 just finished the year up 6 %. Here the full market scorecard .",
+        "url": "https://www.aol.com/articles/p-500-just-finished-6-210111000.html",
+        "source": "aol.com",
+        "published": "20261231T223000Z",
         "language": "English"
       },
       {
-        "title": "Trapped in a Cambodian scam compound , he could think of only one place to turn for help : ChatGPT",
-        "url": "http://www.sitkasentinel.com/stories/trapped-in-a-cambodian-scam-compound-he-could-think-of-only-one-place-to-turn-for-help-chatgpt,196584",
-        "source": "sitkasentinel.com",
-        "published": "20261231T170000Z",
+        "title": "Stocks slide to end a bumpy 2026 as S & P 500 marks worst return in three years",
+        "url": "https://nypost.com/2026/12/31/business/stocks-slide-to-end-a-bumpy-2026-as-sp-500-marks-worst-return-in-three-years/",
+        "source": "nypost.com",
+        "published": "20261231T223000Z",
         "language": "English"
       },
       {
-        "title": "BingX Wraps Up a Year of Evolution , Inviting Users to",
-        "url": "http://www.malaysiasun.com/news/279535566/bingx-wraps-up-a-year-of-evolution-inviting-users-to-unwrap-the-future-in-2027",
-        "source": "malaysiasun.com",
-        "published": "20261231T170000Z",
+        "title": "YEAR - ENDER - Cyberattacks expose vulnerabilities in France critical infrastructure",
+        "url": "https://aa.com.tr/en/europe/year-ender-cyberattacks-expose-vulnerabilities-in-frances-critical-infrastructure/4177444",
+        "source": "aa.com.tr",
+        "published": "20261231T223000Z",
         "language": "English"
       },
       {
-        "title": "Progressive Charlestown",
-        "url": "https://www.progressive-charlestown.com/search?updated-max=2026-12-28T20:03:00-05:00&max-results=15",
-        "source": "progressive-charlestown.com",
-        "published": "20261231T163000Z",
+        "title": "ChatGPT helps Chinese man escape Cambodian scam compound where he was being sold for US$15 , 000",
+        "url": "https://jamaica-gleaner.com/article/world-news/20270101/chatgpt-helps-chinese-man-escape-cambodian-scam-compound-where-he-was",
+        "source": "jamaica-gleaner.com",
+        "published": "20261231T223000Z",
         "language": "English"
       },
       {
-        "title": "California Prediction Markets : Best Promos and Apps in California",
-        "url": "https://www.rotowire.com/news/california-prediction-markets-best-promos-and-apps-in-california-155023",
-        "source": "rotowire.com",
-        "published": "20261231T163000Z",
+        "title": "Harvest ETFs Announces Final Annual 2026 Reinvested Harvest High Income Shares ETFs Distributions",
+        "url": "https://calgarysun.com/press-releases/business-wire/harvest-etfs-announces-final-annual-2026-reinvested-harvest-high-income-shares-etfs-distributions/",
+        "source": "calgarysun.com",
+        "published": "20261231T223000Z",
         "language": "English"
       },
       {
-        "title": "Crypto Theft Reaches Record High In 2026 | News Talk 1090 WKBZ - AM",
-        "url": "https://newstalk1090.iheart.com/content/2026-12-31-crypto-theft-reaches-record-high-in-2026/",
-        "source": "newstalk1090.iheart.com",
-        "published": "20261231T163000Z",
+        "title": "NIA records highest - ever 92 cases in 2026 , maintains over 90 % conviction rate ; 129 convicted",
+        "url": "http://www.southeastasiapost.com/news/279535792/nia-records-highest-ever-92-cases-in-2026-maintains-over-90-conviction-rate-129-convicted",
+        "source": "southeastasiapost.com",
+        "published": "20261231T221500Z",
         "language": "English"
       },
       {
-        "title": "Crypto Theft Reaches Record High In 2026 | Talk Radio 105 . 9",
-        "url": "https://knrs.iheart.com/content/2026-12-31-crypto-theft-reaches-record-high-in-2026/",
-        "source": "knrs.iheart.com",
-        "published": "20261231T163000Z",
+        "title": "TDCI , AG warn of licensed professional impersonator scams",
+        "url": "https://claiborneprogress.net/2026/12/31/tdci-ag-warn-of-licensed-professional-impersonator-scams/",
+        "source": "claiborneprogress.net",
+        "published": "20261231T221500Z",
         "language": "English"
       },
       {
-        "title": "Florida Prediction Markets : Best Promos and Apps in Florida",
-        "url": "https://www.rotowire.com/news/florida-prediction-markets-best-promos-and-apps-in-florida-155024",
-        "source": "rotowire.com",
-        "published": "20261231T163000Z",
+        "title": "Digi Power X Issues Shareholder Letter : 2026 Accomplishments , Financial Position and 2027 Growth Plan",
+        "url": "http://www.torontotelegraph.com/news/279536170/digi-power-x-issues-shareholder-letter-2026-accomplishments-financial-position-and-2027-growth-plan",
+        "source": "torontotelegraph.com",
+        "published": "20261231T221500Z",
         "language": "English"
       }
     ],
     "bloomberg": [
       {
-        "title": "Mining Veteran Discusses Fallout From Trump's Copper Tariffs",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-31/mining-veteran-on-fallout-from-trump-s-copper-tariffs-video",
+        "title": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/spread-your-bets-investing-again-trails-stocks-in-volatile-year",
         "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 17:22:01 GMT"
+        "published": "Thu, 31 Dec 2026 21:44:04 GMT"
       },
       {
-        "title": "Health-Care Costs Are at an Unsustainable Rate, HealthEquity CEO Warns",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-31/health-costs-are-on-unsustainable-rate-healthequity-ceo-video",
+        "title": "Emerging Stocks Clutch Fourth Year of Gains as Oil Heralds Risk",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/emerging-stocks-set-for-fourth-year-of-gains-as-oil-heralds-risk",
         "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 17:09:26 GMT"
+        "published": "Thu, 31 Dec 2026 10:42:28 GMT"
+      },
+      {
+        "title": "Stocks Slide as Oil Surges on Fresh War Worries",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-31/stocks-slide-as-oil-surges-on-fresh-war-worries-video",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 21:42:53 GMT"
+      },
+      {
+        "title": "Stocks Close Out Year With Worst Final Trading Day Since 2015",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 12:44:18 GMT"
+      },
+      {
+        "title": "Stocks Slide as Oil Surges on Fresh War Worries: Markets Wrap",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
+        "source": "Bloomberg",
+        "published": "Wed, 30 Dec 2026 22:16:28 GMT"
+      },
+      {
+        "title": "'Concerned' Over Trump's Pressure on AI Trade, says Gary Gensler",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-concerned-about-trump-s-pressure-on-ai-video",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 20:43:19 GMT"
+      },
+      {
+        "title": "Bloomberg Screentime: Streaming, AI & Creators",
+        "url": "https://www.bloomberg.com/news/videos/2026-10-30/bloomberg-screentime-streaming-ai-creators-video",
+        "source": "Bloomberg",
+        "published": "Fri, 30 Oct 2026 22:05:47 GMT"
       },
       {
         "title": "Oil Ends Year With Another Jolt as Market Braces For Oversupply",
@@ -287,106 +316,76 @@
         "published": "Wed, 30 Dec 2026 23:01:59 GMT"
       },
       {
-        "title": "Big Take: What’s driving US consumer resilience",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-31/big-take-what-s-driving-us-consumer-resilience",
-        "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 17:00:06 GMT"
-      },
-      {
-        "title": "2026 Consumer Spending Holds Firm",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-31/2026-consumer-spending-holds-firm-video",
-        "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 16:52:16 GMT"
-      },
-      {
-        "title": "Trump Announces 15% Tariff on Refined Copper",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-announces-15-tariff-on-refined-copper-video",
-        "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 16:43:12 GMT"
-      },
-      {
-        "title": "Stocks and Bonds Extend Losses as Oil Prices Surge: Markets Wrap",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
-        "source": "Bloomberg",
-        "published": "Wed, 30 Dec 2026 22:16:28 GMT"
-      },
-      {
-        "title": "Crude Rises, Yields Surge, and Stocks Stumble Ahead of Final Trading Day for 2026",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-31/bloomberg-surveillance-12-31-2026-video",
-        "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 16:24:24 GMT"
-      },
-      {
-        "title": "Emerging Stocks Set for Fourth Year of Gains as Oil Heralds Risk",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-31/emerging-stocks-set-for-fourth-year-of-gains-as-oil-heralds-risk",
-        "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 10:42:28 GMT"
-      },
-      {
-        "title": "US Two-Year Yield Jumps to Highest Since 2024 on Inflation Angst",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
-        "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 00:23:28 GMT"
-      },
-      {
-        "title": "S&P 500 Sinks Toward Key Options Level as Expiration Approaches",
+        "title": "S&P 500 Sinks to Key Options Level as Expiration Approaches",
         "url": "https://www.bloomberg.com/news/articles/2026-12-31/s-p-500-sinks-toward-key-options-level-as-expiration-approaches",
         "source": "Bloomberg",
         "published": "Thu, 31 Dec 2026 15:57:01 GMT"
       },
       {
-        "title": "The AI Story Is Getting Weird",
-        "url": "https://www.bloomberg.com/news/newsletters/2026-12-31/the-ai-story-is-getting-weird",
+        "title": "US Treasury Benchmark Ends the Year at Highest Level Since 1999",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
         "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 15:54:05 GMT"
+        "published": "Thu, 31 Dec 2026 00:23:28 GMT"
       },
       {
-        "title": "Stocks Extend Losses as Surging Copper, Oil Spur Inflation Fears",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears",
+        "title": "Chanel CEO Leena Nair on Preserving Heritage, AI & Leadership | The David Rubenstein Show",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-10/chanel-ceo-leena-nair-the-david-rubenstein-show-video",
         "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 12:44:18 GMT"
+        "published": "Thu, 10 Dec 2026 13:53:22 GMT"
       },
       {
-        "title": "BP and ConocoPhillips to Rejoin Oil-Lobbying Group in US West",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-31/bp-and-conocophillips-to-rejoin-oil-lobbying-group-in-us-west",
+        "title": "Trump Weighs Additional Iran Strikes",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-weighs-additional-iran-strikes-video",
         "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 15:28:03 GMT"
+        "published": "Thu, 31 Dec 2026 19:30:40 GMT"
       },
       {
-        "title": "US Private School Borrowing Hits Near-Record $620 Million in 2026",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-private-school-borrowing-hits-near-record-620-million-in-2026",
+        "title": "John Travolta on Saturday Night Fever, Grease & 50 Years in Hollywood | The David Rubenstein Show",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-03/the-david-rubenstein-show-john-travolta-video",
         "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 15:09:46 GMT"
+        "published": "Thu, 03 Dec 2026 13:52:35 GMT"
       },
       {
-        "title": "Ethiopia, Sudan Trade Barbs Amid Concerns of Wider Instability",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-31/ethiopia-sudan-trade-barbs-amid-concerns-of-wider-instability",
+        "title": "Chief Future Officer: Eimear Bonner, Chevron | Patience Sustains Progress",
+        "url": "https://www.bloomberg.com/news/videos/2026-11-12/chief-future-officer-eimear-bonner-chevron-video",
         "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 15:08:49 GMT"
+        "published": "Thu, 12 Nov 2026 02:36:30 GMT"
       },
       {
-        "title": "MS&AD Seeks 30-Fold Increase in Japan Private Credit Investment",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-31/ms-ad-seeks-30-fold-increase-in-japan-private-credit-investment",
+        "title": "Are Hedge Funds a Growing Risk to the Financial System?",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-31/are-hedge-funds-a-growing-risk-to-the-financial-system-video",
         "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 15:00:01 GMT"
+        "published": "Thu, 31 Dec 2026 19:02:27 GMT"
       },
       {
-        "title": "S&P 500 Heads for 4th Quarter with No Winning Month",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-31/s-p-500-heads-for-4th-quarter-with-no-winning-month-video",
+        "title": "CVS CEO David Joyner on Health Care, Drug Costs | The David Rubenstein Show",
+        "url": "https://www.bloomberg.com/news/videos/2026-11-30/cvs-ceo-david-joyner-the-david-rubenstein-show-video",
         "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 14:43:00 GMT"
+        "published": "Mon, 30 Nov 2026 18:41:06 GMT"
       },
       {
-        "title": "'Still in Early Innings for AI,' Says Maria Llerena",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-31/-still-in-early-innings-for-ai-says-maria-llerena-video",
+        "title": "Dollar Extends Rally to Reach Highest Level Since March 2025",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/dollar-extends-rally-to-reach-highest-level-since-march-2025",
         "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 14:41:16 GMT"
+        "published": "Thu, 31 Dec 2026 18:54:30 GMT"
       },
       {
-        "title": "Clash of the ETF Titans: BlackRock and Vanguard",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-31/clash-of-the-etf-titans-blackrock-and-vanguard",
+        "title": "The CEO Job Is Being Rewritten",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-31/the-ceo-job-is-being-rewritten-video",
         "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 14:16:43 GMT"
+        "published": "Thu, 31 Dec 2026 18:31:28 GMT"
+      },
+      {
+        "title": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 00:22:11 GMT"
+      },
+      {
+        "title": "Mideast War Risk Spikes on Speculation Over New Iran Strikes",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-31/mideast-war-risk-spikes-video",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 17:52:32 GMT"
       }
     ]
   }
