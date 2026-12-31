@@ -1,7 +1,7 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-30T22:08:04.419756+00:00",
+  "fetched_at": "2026-12-31T02:38:56.562080+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
     "bloomberg",
@@ -97,24 +97,10 @@
     ],
     "penny": [
       {
-        "title": "CIBC Asset Management announces revised CIBC ETF cash distributions for December 2026",
-        "url": "https://www.recorder.ca/press-releases/pr-newswire/cibc-asset-management-announces-revised-cibc-etf-cash-distributions-for-december-2026/",
-        "source": "recorder.ca",
-        "published": "20261230T213000Z",
-        "language": "English"
-      },
-      {
-        "title": "ZSE and VFEX Advance in Late - Year Trading as RTG Surges 14 . 97 %",
-        "url": "https://thezimbabwemail.com/markets/zse-vfex-advance-late-year-trading-rtg-surges-dairibord-delisting-dec-30-2026/",
-        "source": "thezimbabwemail.com",
-        "published": "20261230T194500Z",
-        "language": "English"
-      },
-      {
-        "title": "FOMC meeting minutes ahead . Stocks under pressure and near the lows for the day .",
-        "url": "https://investinglive.com/central-banks/fomc-meeting-minutes-ahead-stocks-under-pressure-and-near-the-lows-for-the-day/",
-        "source": "investinglive.com",
-        "published": "20261230T193000Z",
+        "title": "An Investor Agreed to Pay 245 % Above Market for This Penny Stock",
+        "url": "https://www.aol.com/articles/investor-agreed-pay-245-above-210217000.html",
+        "source": "aol.com",
+        "published": "20261230T214500Z",
         "language": "English"
       },
       {
@@ -122,34 +108,6 @@
         "url": "https://indianewengland.com/sensex-falls-636-points-nifty-slips-below-25100-as-metal-and-pharma-stocks-slide/",
         "source": "indianewengland.com",
         "published": "20261230T193000Z",
-        "language": "English"
-      },
-      {
-        "title": "3 Stocks Wed Buy and Hold for All of 2027 - Motley Fool Hidden Gems Investing Podcast",
-        "url": "https://www.fool.com/podcasts/hidden-gems/2026-12-30-3-stocks-wed-buy-and-hold-for-all/",
-        "source": "fool.com",
-        "published": "20261230T180000Z",
-        "language": "English"
-      },
-      {
-        "title": "27 debt mutual fund schemes with ₹4 . 18 lakh crore AUM breach risk thresholds : RBI",
-        "url": "https://www.thehindubusinessline.com/news/27-debt-mutual-fund-schemes-with-418-lakh-crore-aum-breach-risk-thresholds-rbi/article71872718.ece",
-        "source": "thehindubusinessline.com",
-        "published": "20261230T143000Z",
-        "language": "English"
-      },
-      {
-        "title": "2026 Marked the 50th Anniversary of Vanguard First Index Fund . Here Why Investors Should Keep Buying Low - Cost ETFs in 2027 .",
-        "url": "https://www.fool.com/investing/2026/12/30/2026-marked-the-50th-anniversary-of-vanguard-s-first-index-fund-here-s-why-investors-should-keep-buying-low-cost-etfs-in-2027/?source=iedfolrf0000001",
-        "source": "fool.com",
-        "published": "20261230T143000Z",
-        "language": "English"
-      },
-      {
-        "title": "CI Global Asset Management Announces Confirmed Annual Reinvested Capital Gains Distributions for the CI ETFs",
-        "url": "https://www.owensoundsuntimes.com/press-releases/business-wire/ci-global-asset-management-announces-confirmed-annual-reinvested-capital-gains-distributions-for-the-ci-etfs/",
-        "source": "owensoundsuntimes.com",
-        "published": "20261230T143000Z",
         "language": "English"
       },
       {
@@ -174,100 +132,167 @@
         "language": "English"
       },
       {
-        "title": "The S & P 500 and the Dow Just Flashed Death Crosses on the Same Day",
-        "url": "https://247wallst.com/investing/2026/12/30/the-sp-500-and-the-dow-just-flashed-death-crosses-on-the-same-day/",
-        "source": "247wallst.com",
-        "published": "20261230T141500Z",
+        "title": "2026 Marked the 50th Anniversary of Vanguard First Index Fund . Here Why Investors Should Keep Buying Low - Cost ETFs in 2027 .",
+        "url": "https://www.fool.com/investing/2026/12/30/2026-marked-the-50th-anniversary-of-vanguard-s-first-index-fund-here-s-why-investors-should-keep-buying-low-cost-etfs-in-2027/?source=iedfolrf0000001",
+        "source": "fool.com",
+        "published": "20261230T143000Z",
+        "language": "English"
+      },
+      {
+        "title": "NZX 50 continues to rise as Scales Corp hits all - time high – Market close",
+        "url": "https://www.nzherald.co.nz/business/markets/shares/nzx-50-continues-to-rise-as-scales-corp-hits-all-time-high-market-close/premium/TLIFS4LJU5CYJFXTPQMPWINZWA/",
+        "source": "nzherald.co.nz",
+        "published": "20261230T063000Z",
         "language": "English"
       }
     ],
     "crypto": [
       {
-        "title": "What Would $100 a Month in Bitcoin or Solana Since 2021 Be Worth Today ?",
-        "url": "https://www.aol.com/articles/100-month-bitcoin-solana-since-204257000.html",
-        "source": "aol.com",
-        "published": "20261230T214500Z",
+        "title": "Fidelity Investments Canada ULC Announces Final 2026 Annual Reinvested Capital Gains Distributions for Fidelity ETFs and ETF Series of Fidelity Mutual Funds",
+        "url": "https://www.timminspress.com/press-releases/pr-newswire/fidelity-investments-canada-ulc-announces-final-2026-annual-reinvested-capital-gains-distributions-for-fidelity-etfs-and-etf-series-of-fidelity-mutual-funds/",
+        "source": "timminspress.com",
+        "published": "20261231T020000Z",
         "language": "English"
       },
       {
-        "title": "Crypto sellers in Ghana have no safety net , and records are their first protection – Ghanamma . com",
-        "url": "https://www.ghanamma.com/2026/12/30/crypto-sellers-in-ghana-have-no-safety-net-and-records-are-their-first-protection-3/",
-        "source": "ghanamma.com",
-        "published": "20261230T214500Z",
+        "title": "Israel Quantum Sandbox Opens ; European Test Found Quantum - Safe Signature Checks 7x Slower",
+        "url": "https://www.techtimes.com/articles/333160/20261230/israel-quantum-sandbox-opens-european-test-found-quantum-safe-signature-checks-7x-slower.htm",
+        "source": "techtimes.com",
+        "published": "20261231T020000Z",
         "language": "English"
       },
       {
-        "title": "Dow Jones Top Financial Services Headlines at 4 PM ET : Sumitomo Mitsui to Take Control of India Yes Bank | Bitcoin ...",
-        "url": "https://www.morningstar.com/news/dow-jones/202612304381/dow-jones-top-financial-services-headlines-at-4-pm-et-sumitomo-mitsui-to-take-control-of-indias-yes-bank-bitcoin",
-        "source": "morningstar.com",
-        "published": "20261230T214500Z",
+        "title": "Pune : Six arrested in Rs 92 . 54 - crore Bank of Maharashtra fraud case ; court grants 5 - day police custody",
+        "url": "https://news.webindia123.com/news/Articles/India/20261231/4538763.html",
+        "source": "news.webindia123.com",
+        "published": "20261231T020000Z",
         "language": "English"
       },
       {
-        "title": "Suspicious Polymarket bets hit big just before the US strike on Cuba",
-        "url": "https://www.mynbc5.com/article/polymarket-wallets-profited-before-cuba-strike/74819245",
-        "source": "mynbc5.com",
-        "published": "20261230T214500Z",
+        "title": "Al Gore saved his hometown newsroom . Will you support ours ?",
+        "url": "https://augustafreepress.com/news/al-gore-saved-his-hometown-newsroom-will-you-support-ours/",
+        "source": "augustafreepress.com",
+        "published": "20261231T020000Z",
         "language": "English"
       },
       {
-        "title": "Kim Jong - un merry Christmas as his hackers  steal whopping £5 . 44bn in cryptocurrencies",
-        "url": "https://www.dailystar.co.uk/news/latest-news/kim-jong-uns-merry-christmas-38025166",
-        "source": "dailystar.co.uk",
-        "published": "20261230T214500Z",
+        "title": "AI Hacking Forecast : South Korea Spy Agency Warns Over - Permissioned AI Agents Let One Breach Cascade",
+        "url": "https://www.techtimes.com/articles/333151/20261230/ai-hacking-forecast-south-korea-spy-agency-warns-over-permissioned-ai-agents-let-one-breach-cascade.htm",
+        "source": "techtimes.com",
+        "published": "20261231T020000Z",
         "language": "English"
       },
       {
-        "title": "Sheriff Office warns about jury duty scam",
-        "url": "https://www.winchesterstar.com/winchester_star/sheriffs-office-warns-about-jury-duty-scam/article_be33a53e-6ed9-54cc-8a08-0885d4570725.html",
-        "source": "winchesterstar.com",
-        "published": "20261230T214500Z",
+        "title": "State AI Laws Face Federal Override Bill as AI CEOs Agree to February House Hearing",
+        "url": "https://www.techtimes.com/articles/333159/20261230/state-ai-laws-face-federal-override-bill-ai-ceos-agree-february-house-hearing.htm",
+        "source": "techtimes.com",
+        "published": "20261231T020000Z",
         "language": "English"
       },
       {
-        "title": "Bitcoin price BTC USD prediction 2027 : Bitcoin price prediction 2027 : Will BTC USD hit $100 , 000 after the New Year begins or is another 2022 - style bear market looming ? Here what crypto traders need to watch",
-        "url": "https://economictimes.indiatimes.com/world/business/bitcoin-price-prediction-2027-will-btc-usd-hit-100000-after-the-new-year-begins-or-is-another-2022-style-bear-market-looming-heres-what-crypto-traders-need-to-watch/articleshow/137181950.cms",
-        "source": "economictimes.indiatimes.com",
-        "published": "20261230T214500Z",
+        "title": "Fidelity Investments Canada ULC Announces Final December 2026 Cash Distributions for Fidelity ETFs and ETF Series of Fidelity Mutual Funds",
+        "url": "https://www.timminspress.com/press-releases/pr-newswire/fidelity-investments-canada-ulc-announces-final-december-2026-cash-distributions-for-fidelity-etfs-and-etf-series-of-fidelity-mutual-funds/",
+        "source": "timminspress.com",
+        "published": "20261231T020000Z",
         "language": "English"
       },
       {
-        "title": "What Would $100 a Month in Shiba Inu or Pepe Since 2024 Be Worth Today ?",
-        "url": "https://www.aol.com/articles/100-month-shiba-inu-pepe-210642000.html",
-        "source": "aol.com",
-        "published": "20261230T214500Z",
+        "title": "Ninepoint Partners Announces Final December 2026 Special Year - End and Annual Notional Distributions for its ETFs and ETF Series Securities",
+        "url": "https://www.timminspress.com/press-releases/globe-newswire/ninepoint-partners-announces-final-december-2026-special-year-end-and-annual-notional-distributions-for-its-etfs-and-etf-series-securities/",
+        "source": "timminspress.com",
+        "published": "20261231T020000Z",
         "language": "English"
       },
       {
-        "title": "10 forces recasting South Africa decade ahead",
-        "url": "https://www.dailymaverick.co.za/article/2026-12-30-from-water-crises-to-ai-threats-10-forces-recasting-south-africas-future/",
-        "source": "dailymaverick.co.za",
-        "published": "20261230T213000Z",
+        "title": "Bitcoin : tests $51K ceiling as ETF inflows return",
+        "url": "https://www.el-balad.com/17081568",
+        "source": "el-balad.com",
+        "published": "20261231T020000Z",
         "language": "English"
       },
       {
-        "title": "First Trust Bitcoin Fund Targets 15 % Loss Limit Before Expenses",
-        "url": "https://econotimes.com/First-Trust-Bitcoin-Fund-Targets-15-Loss-Limit-Before-Expenses-1790903",
-        "source": "econotimes.com",
-        "published": "20261230T213000Z",
+        "title": "Ninepoint Partners Announces Final December 2026 Cash Distributions for Certain ETF Series Securities",
+        "url": "https://www.northernnews.ca/press-releases/globe-newswire/ninepoint-partners-announces-final-december-2026-cash-distributions-for-certain-etf-series-securities/",
+        "source": "northernnews.ca",
+        "published": "20261231T013000Z",
         "language": "English"
       },
       {
-        "title": "Weisberger Links Bitcoin Decline to Liquidity and Security Fears",
-        "url": "https://econotimes.com/Weisberger-Links-Bitcoin-Decline-to-Liquidity-and-Security-Fears-1790902",
-        "source": "econotimes.com",
-        "published": "20261230T213000Z",
+        "title": "DVD review : Tuner",
+        "url": "https://www.dailykos.com/stories/2026/12/30/800142004/community/dvd-review-tuner/",
+        "source": "dailykos.com",
+        "published": "20261231T013000Z",
         "language": "English"
       },
       {
-        "title": "Be mindful of more new laws",
-        "url": "https://www.yesweekly.com/news/jamestown_news/be-mindful-of-more-new-laws/article_d0775d7f-29a6-46ec-a59b-3c14bf4d52a6.html",
-        "source": "yesweekly.com",
-        "published": "20261230T211500Z",
+        "title": "JUDGE RULES Trump Truth Social Insider Trading Scheme Is Likely Unconstitutional",
+        "url": "https://www.dailykos.com/stories/2026/12/30/800148894/community/judge-rules-trump-medias-priority-access-to-his-truth-social-posts-is-likely-unconstitutional/",
+        "source": "dailykos.com",
+        "published": "20261231T013000Z",
         "language": "English"
       }
     ],
     "bloomberg": [
+      {
+        "title": "India Rupee Posts Longest Losing Streak in 25 Years on Dollar Demand",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-31/india-rupee-posts-longest-losing-streak-in-25-years-on-dollar-demand",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 02:33:37 GMT"
+      },
+      {
+        "title": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
+        "source": "Bloomberg",
+        "published": "Wed, 30 Dec 2026 22:16:28 GMT"
+      },
+      {
+        "title": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 00:22:11 GMT"
+      },
+      {
+        "title": "China’s LNG Imports Set For Eight-Year Low as War Curbs Demand",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/china-s-lng-imports-set-for-eight-year-low-as-war-curbs-demand",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 02:12:25 GMT"
+      },
+      {
+        "title": "Oil Market Braces for 2027 Surplus After a Year Beset by Crises",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises",
+        "source": "Bloomberg",
+        "published": "Wed, 30 Dec 2026 23:01:59 GMT"
+      },
+      {
+        "title": "Copper to Cap Turbulent Year With First Annual Drop Since 2022",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/copper-to-cap-turbulent-year-with-first-annual-drop-since-2022",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 00:58:55 GMT"
+      },
+      {
+        "title": "The US Benchmark Yield Is Set to End the Year at 25-Year Peak",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 00:23:28 GMT"
+      },
+      {
+        "title": "Singapore Fines CIMB $1.7 Million for Anti-Laundering Lapses",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/singapore-fines-cimb-1-7-million-for-anti-laundering-lapses",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 00:01:17 GMT"
+      },
+      {
+        "title": "Chinese Stocks Cap Bruising Year as AI Boom Fades, Spending Lags",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/chinese-stocks-cap-bruising-year-as-ai-boom-fades-spending-lags",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 00:00:00 GMT"
+      },
+      {
+        "title": "Optimizing Women's Portfolios for \"Wealth Care\": Masters in Business with Sylvia Kwan",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-30/masters-in-business-with-sylvia-kwan-video",
+        "source": "Bloomberg",
+        "published": "Wed, 30 Dec 2026 22:01:05 GMT"
+      },
       {
         "title": "Dollar Caps Best Year Since 2024 as Investors See More Gains",
         "url": "https://www.bloomberg.com/news/articles/2026-12-29/dollar-caps-best-year-since-2024-as-investors-bet-on-more-gains",
@@ -327,66 +352,6 @@
         "url": "https://www.bloomberg.com/news/videos/2026-12-30/all-fed-officials-supported-rate-hike-fomc-minutes-show-video",
         "source": "Bloomberg",
         "published": "Wed, 30 Dec 2026 19:30:23 GMT"
-      },
-      {
-        "title": "Ex-WilmerHale Lawyer Probed Over Chinese Espionage Allegation",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-30/ex-wilmerhale-lawyer-probed-over-chinese-espionage-allegation",
-        "source": "Bloomberg",
-        "published": "Wed, 30 Dec 2026 19:29:36 GMT"
-      },
-      {
-        "title": "Aluminum Slumps With Market Moving From Shortage to Surplus",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-30/aluminum-slumps-to-18-month-low-on-glut-forecast-and-ai-jitters",
-        "source": "Bloomberg",
-        "published": "Wed, 30 Dec 2026 04:32:09 GMT"
-      },
-      {
-        "title": "Rare Annual Loss Caps Volatile Year for Typically Staid Munis",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-30/rare-annual-loss-caps-volatile-year-for-typically-staid-munis",
-        "source": "Bloomberg",
-        "published": "Wed, 30 Dec 2026 18:32:47 GMT"
-      },
-      {
-        "title": "Aclara Delays Rare Earth Production in Chile, US Pending Funding",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-30/aclara-delays-rare-earth-production-in-chile-us-pending-funding",
-        "source": "Bloomberg",
-        "published": "Wed, 30 Dec 2026 18:24:16 GMT"
-      },
-      {
-        "title": "Independent Beef Plant on Hold as Ranchers Turn to Tyson",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-30/independent-texas-beef-plant-on-hold-as-ranchers-turn-to-tyson",
-        "source": "Bloomberg",
-        "published": "Wed, 30 Dec 2026 17:37:02 GMT"
-      },
-      {
-        "title": "Cuba’s UN Ambassador Says No Talks With US Took Place",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-30/cuba-s-un-ambassador-says-no-talks-with-us-took-place-video",
-        "source": "Bloomberg",
-        "published": "Wed, 30 Dec 2026 17:30:51 GMT"
-      },
-      {
-        "title": "South African Rand Breaches 18 Per Dollar, Weakest in 16 Months",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-30/outh-africa-s-rand-breaches-18-per-dollar-weakest-since-2025",
-        "source": "Bloomberg",
-        "published": "Wed, 30 Dec 2026 16:51:28 GMT"
-      },
-      {
-        "title": "Gucci Parent's CEO Apologizes for Calling Customers 'Crazies'",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-30/gucci-parent-s-ceo-apologizes-for-remarks-on-customers-video",
-        "source": "Bloomberg",
-        "published": "Wed, 30 Dec 2026 16:45:08 GMT"
-      },
-      {
-        "title": "CFTC Clarity to Fuel Prediction-Market Growth",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-30/cftc-clarity-to-fuel-prediction-market-growth-video",
-        "source": "Bloomberg",
-        "published": "Wed, 30 Dec 2026 16:41:19 GMT"
-      },
-      {
-        "title": "Cybersecurity Stocks Lift Tech After Google Gemini Hack",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-30/bloomberg-surveillance-12-30-2026-video",
-        "source": "Bloomberg",
-        "published": "Wed, 30 Dec 2026 16:18:29 GMT"
       }
     ]
   }
