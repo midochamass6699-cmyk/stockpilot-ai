@@ -1,10 +1,12 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-31T09:55:54.419677+00:00",
+  "fetched_at": "2026-12-31T17:43:01.602507+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
-    "bloomberg"
+    "bloomberg",
+    "penny",
+    "crypto"
   ],
   "sections": {
     "markets": [
@@ -95,261 +97,296 @@
     ],
     "penny": [
       {
-        "title": "An Investor Agreed to Pay 245 % Above Market for This Penny Stock",
-        "url": "https://www.aol.com/articles/investor-agreed-pay-245-above-210217000.html",
-        "source": "aol.com",
-        "published": "20261230T214500Z",
+        "title": "From defensive play to wealth creators : How pharma stocks stole the show in India equity market in 2026",
+        "url": "https://www.livemint.com/market/stock-market-news/from-defensive-play-to-wealth-creators-how-pharma-stocks-stole-the-show-in-indias-equity-market-in-2026-11798727565059.html",
+        "source": "livemint.com",
+        "published": "20261231T161500Z",
         "language": "English"
       },
       {
-        "title": "Sensex Falls 636 Points , Nifty Slips Below 25 , 100 as Metal and Pharma Stocks Slide",
-        "url": "https://indianewengland.com/sensex-falls-636-points-nifty-slips-below-25100-as-metal-and-pharma-stocks-slide/",
-        "source": "indianewengland.com",
-        "published": "20261230T193000Z",
+        "title": "Sensex gains 707 points , Nifty rises 0 . 72 % in final session of 2026 ; markets snap decade - long winning streak",
+        "url": "http://www.milwaukeesun.com/news/279535301/sensex-gains-707-points-nifty-rises-072-in-final-session-of-2026-markets-snap-decade-long-winning-streak",
+        "source": "milwaukeesun.com",
+        "published": "20261231T160000Z",
         "language": "English"
       },
       {
-        "title": "Breakfast News : The Mega Potential of Microcaps",
-        "url": "https://www.fool.com/investing/breakfast-news/2026/12/30/breakfast-news/?source=iedfolrf0000001",
+        "title": "Russell 2000 Today : What Small - Cap Investors Need to Know This Morning",
+        "url": "https://247wallst.com/investing/2026/12/31/russell-2000-today-what-small-cap-investors-need-to-know-this-morning/",
+        "source": "247wallst.com",
+        "published": "20261231T153000Z",
+        "language": "English"
+      },
+      {
+        "title": "SueWallSt Reminds Shareholders of a Lead Plaintiff Deadline of February 2 , 2027 in Magnitude International Limited Lawsuit",
+        "url": "https://www.prnewswire.com/news-releases/suewallst-reminds-shareholders-of-a-lead-plaintiff-deadline-of-february-2-2027-in-magnitude-international-limited-lawsuit---magh-302976437.html",
+        "source": "prnewswire.com",
+        "published": "20261231T153000Z",
+        "language": "English"
+      },
+      {
+        "title": "CORRECTION - AGF Investments Announces Final Distributions for AGF Investments ETFs for 2026",
+        "url": "https://nationalpost.com/press-releases/globe-newswire/correction-agf-investments-announces-final-distributions-for-agf-investments-etfs-for-2026/",
+        "source": "nationalpost.com",
+        "published": "20261231T130000Z",
+        "language": "English"
+      },
+      {
+        "title": "Equites Prop Fund Ltd ( EQU ) Share Price , Chart , SENS and Consensus",
+        "url": "https://www.sharenet.co.za/jse/EQU",
+        "source": "sharenet.co.za",
+        "published": "20261231T123000Z",
+        "language": "English"
+      },
+      {
+        "title": "I Asked AI to Pick 7 Stocks for 2027 . Surprisingly , the Results Werent Half Bad",
+        "url": "https://www.fool.com/investing/2026/12/31/i-asked-ai-to-pick-7-stocks-for-2027-surprisingly-the-results-weren-t-half-bad/?source=iedfolrf0000001",
         "source": "fool.com",
-        "published": "20261230T143000Z",
+        "published": "20261231T123000Z",
         "language": "English"
       },
       {
-        "title": "MTF book growth slows to 13 - month low of 33 . 3 % in November",
-        "url": "https://www.thehindubusinessline.com/markets/mtf-book-growth-slows-to-13-month-low-of-333-in-november/article71872384.ece",
-        "source": "thehindubusinessline.com",
-        "published": "20261230T143000Z",
+        "title": "Universal Cables shares jump 11 % on volume surge - Smallcap stock delivers 500 % return in 5 years - Check details",
+        "url": "https://www.livemint.com/market/stock-market-news/universal-cables-shares-jump-11-on-volume-surge-smallcap-stock-delivers-500-return-in-5-years-check-details-11798711566078.html",
+        "source": "livemint.com",
+        "published": "20261231T121500Z",
         "language": "English"
       },
       {
-        "title": "Slowing consumption growth , weakening rupee drag Indian markets on Wednesday",
-        "url": "https://www.newindianexpress.com/business/2026/Dec/30/slowing-consumption-growth-weakening-rupee-drag-indian-markets-on-wednesday",
-        "source": "newindianexpress.com",
-        "published": "20261230T143000Z",
+        "title": "Chasing returns , ignoring risk : What mutual fund investors got wrong in 2026 and how to fix it in 2027 Experts suggest",
+        "url": "https://www.livemint.com/money/personal-finance/chasing-returns-ignoring-risk-what-mutual-fund-investors-got-wrong-in-2026-and-how-to-fix-it-in-2027-experts-suggest-11798708429898.html",
+        "source": "livemint.com",
+        "published": "20261231T121500Z",
         "language": "English"
       },
       {
-        "title": "2026 Marked the 50th Anniversary of Vanguard First Index Fund . Here Why Investors Should Keep Buying Low - Cost ETFs in 2027 .",
-        "url": "https://www.fool.com/investing/2026/12/30/2026-marked-the-50th-anniversary-of-vanguard-s-first-index-fund-here-s-why-investors-should-keep-buying-low-cost-etfs-in-2027/?source=iedfolrf0000001",
-        "source": "fool.com",
-        "published": "20261230T143000Z",
+        "title": "Saudi Market Between Earnings Growth and Liquidity Pressures ... What Awaits It in 2027 ?",
+        "url": "https://english.aawsat.com/business/5358785-saudi-market-between-earnings-growth-and-liquidity-pressures-what-awaits-it-2027",
+        "source": "english.aawsat.com",
+        "published": "20261231T113000Z",
         "language": "English"
       },
       {
-        "title": "NZX 50 continues to rise as Scales Corp hits all - time high – Market close",
-        "url": "https://www.nzherald.co.nz/business/markets/shares/nzx-50-continues-to-rise-as-scales-corp-hits-all-time-high-market-close/premium/TLIFS4LJU5CYJFXTPQMPWINZWA/",
-        "source": "nzherald.co.nz",
-        "published": "20261230T063000Z",
+        "title": "Nifty at 30 , 000 ? Deven Choksey sees 20 % upside over 12 – 18 months ; flags key investment themes",
+        "url": "https://www.businesstoday.in/markets/stocks/story/nifty-at-30000-deven-choksey-sees-20-upside-over-12-18-months-flags-key-investment-themes-576615-2026-12-31",
+        "source": "businesstoday.in",
+        "published": "20261231T110000Z",
+        "language": "English"
+      },
+      {
+        "title": "Mukul Agarwal - mentored fund buys 500 , 000 shares in this jewellery stock",
+        "url": "https://www.livemint.com/market/stock-market-news/mukul-agarwal-mentored-fund-buys-500-000-shares-in-this-jewellery-stock-11798702823378.html",
+        "source": "livemint.com",
+        "published": "20261231T101500Z",
         "language": "English"
       }
     ],
     "crypto": [
       {
-        "title": "Fidelity Investments Canada ULC Announces Final 2026 Annual Reinvested Capital Gains Distributions for Fidelity ETFs and ETF Series of Fidelity Mutual Funds",
-        "url": "https://www.timminspress.com/press-releases/pr-newswire/fidelity-investments-canada-ulc-announces-final-2026-annual-reinvested-capital-gains-distributions-for-fidelity-etfs-and-etf-series-of-fidelity-mutual-funds/",
-        "source": "timminspress.com",
-        "published": "20261231T020000Z",
+        "title": "Crypto Theft Reaches Record High In 2026",
+        "url": "https://wrko.iheart.com/content/2026-12-31-crypto-theft-reaches-record-high-in-2026/",
+        "source": "wrko.iheart.com",
+        "published": "20261231T171500Z",
         "language": "English"
       },
       {
-        "title": "Israel Quantum Sandbox Opens ; European Test Found Quantum - Safe Signature Checks 7x Slower",
-        "url": "https://www.techtimes.com/articles/333160/20261230/israel-quantum-sandbox-opens-european-test-found-quantum-safe-signature-checks-7x-slower.htm",
-        "source": "techtimes.com",
-        "published": "20261231T020000Z",
+        "title": "Weak Sentiment In Global Markets",
+        "url": "https://www.rttnews.com/story.aspx?Id=3726324",
+        "source": "rttnews.com",
+        "published": "20261231T171500Z",
         "language": "English"
       },
       {
-        "title": "Pune : Six arrested in Rs 92 . 54 - crore Bank of Maharashtra fraud case ; court grants 5 - day police custody",
-        "url": "https://news.webindia123.com/news/Articles/India/20261231/4538763.html",
-        "source": "news.webindia123.com",
-        "published": "20261231T020000Z",
+        "title": "Year in Review : Seven Black music moments that defined 2026",
+        "url": "https://thegrio.com/2026/12/31/seven-black-music-moments-that-defined-2026/",
+        "source": "thegrio.com",
+        "published": "20261231T170000Z",
         "language": "English"
       },
       {
-        "title": "Al Gore saved his hometown newsroom . Will you support ours ?",
-        "url": "https://augustafreepress.com/news/al-gore-saved-his-hometown-newsroom-will-you-support-ours/",
-        "source": "augustafreepress.com",
-        "published": "20261231T020000Z",
+        "title": "52 - year - old woman accused of holding husband captive during Tuscany trip over €1 . 5 million in cryptocurrency",
+        "url": "https://albeu.com/english/52-year-old-woman-accused-of-holding-husband-captive-during-tuscany-trip-over-e1-5-million-in-cryptocurrency/1161192/",
+        "source": "albeu.com",
+        "published": "20261231T170000Z",
         "language": "English"
       },
       {
-        "title": "AI Hacking Forecast : South Korea Spy Agency Warns Over - Permissioned AI Agents Let One Breach Cascade",
-        "url": "https://www.techtimes.com/articles/333151/20261230/ai-hacking-forecast-south-korea-spy-agency-warns-over-permissioned-ai-agents-let-one-breach-cascade.htm",
-        "source": "techtimes.com",
-        "published": "20261231T020000Z",
+        "title": "LBank Exchange Listed OCN ( OceanSky )",
+        "url": "https://www.elliotlakestandard.ca/press-releases/newsfile/lbank-exchange-listed-ocnoceansky/",
+        "source": "elliotlakestandard.ca",
+        "published": "20261231T170000Z",
         "language": "English"
       },
       {
-        "title": "State AI Laws Face Federal Override Bill as AI CEOs Agree to February House Hearing",
-        "url": "https://www.techtimes.com/articles/333159/20261230/state-ai-laws-face-federal-override-bill-ai-ceos-agree-february-house-hearing.htm",
-        "source": "techtimes.com",
-        "published": "20261231T020000Z",
+        "title": "Trapped in a Cambodian scam compound , he could think of only one place to turn for help : ChatGPT",
+        "url": "http://www.sitkasentinel.com/stories/trapped-in-a-cambodian-scam-compound-he-could-think-of-only-one-place-to-turn-for-help-chatgpt,196584",
+        "source": "sitkasentinel.com",
+        "published": "20261231T170000Z",
         "language": "English"
       },
       {
-        "title": "Fidelity Investments Canada ULC Announces Final December 2026 Cash Distributions for Fidelity ETFs and ETF Series of Fidelity Mutual Funds",
-        "url": "https://www.timminspress.com/press-releases/pr-newswire/fidelity-investments-canada-ulc-announces-final-december-2026-cash-distributions-for-fidelity-etfs-and-etf-series-of-fidelity-mutual-funds/",
-        "source": "timminspress.com",
-        "published": "20261231T020000Z",
+        "title": "BingX Wraps Up a Year of Evolution , Inviting Users to",
+        "url": "http://www.malaysiasun.com/news/279535566/bingx-wraps-up-a-year-of-evolution-inviting-users-to-unwrap-the-future-in-2027",
+        "source": "malaysiasun.com",
+        "published": "20261231T170000Z",
         "language": "English"
       },
       {
-        "title": "Ninepoint Partners Announces Final December 2026 Special Year - End and Annual Notional Distributions for its ETFs and ETF Series Securities",
-        "url": "https://www.timminspress.com/press-releases/globe-newswire/ninepoint-partners-announces-final-december-2026-special-year-end-and-annual-notional-distributions-for-its-etfs-and-etf-series-securities/",
-        "source": "timminspress.com",
-        "published": "20261231T020000Z",
+        "title": "Progressive Charlestown",
+        "url": "https://www.progressive-charlestown.com/search?updated-max=2026-12-28T20:03:00-05:00&max-results=15",
+        "source": "progressive-charlestown.com",
+        "published": "20261231T163000Z",
         "language": "English"
       },
       {
-        "title": "Bitcoin : tests $51K ceiling as ETF inflows return",
-        "url": "https://www.el-balad.com/17081568",
-        "source": "el-balad.com",
-        "published": "20261231T020000Z",
+        "title": "California Prediction Markets : Best Promos and Apps in California",
+        "url": "https://www.rotowire.com/news/california-prediction-markets-best-promos-and-apps-in-california-155023",
+        "source": "rotowire.com",
+        "published": "20261231T163000Z",
         "language": "English"
       },
       {
-        "title": "Ninepoint Partners Announces Final December 2026 Cash Distributions for Certain ETF Series Securities",
-        "url": "https://www.northernnews.ca/press-releases/globe-newswire/ninepoint-partners-announces-final-december-2026-cash-distributions-for-certain-etf-series-securities/",
-        "source": "northernnews.ca",
-        "published": "20261231T013000Z",
+        "title": "Crypto Theft Reaches Record High In 2026 | News Talk 1090 WKBZ - AM",
+        "url": "https://newstalk1090.iheart.com/content/2026-12-31-crypto-theft-reaches-record-high-in-2026/",
+        "source": "newstalk1090.iheart.com",
+        "published": "20261231T163000Z",
         "language": "English"
       },
       {
-        "title": "DVD review : Tuner",
-        "url": "https://www.dailykos.com/stories/2026/12/30/800142004/community/dvd-review-tuner/",
-        "source": "dailykos.com",
-        "published": "20261231T013000Z",
+        "title": "Crypto Theft Reaches Record High In 2026 | Talk Radio 105 . 9",
+        "url": "https://knrs.iheart.com/content/2026-12-31-crypto-theft-reaches-record-high-in-2026/",
+        "source": "knrs.iheart.com",
+        "published": "20261231T163000Z",
         "language": "English"
       },
       {
-        "title": "JUDGE RULES Trump Truth Social Insider Trading Scheme Is Likely Unconstitutional",
-        "url": "https://www.dailykos.com/stories/2026/12/30/800148894/community/judge-rules-trump-medias-priority-access-to-his-truth-social-posts-is-likely-unconstitutional/",
-        "source": "dailykos.com",
-        "published": "20261231T013000Z",
+        "title": "Florida Prediction Markets : Best Promos and Apps in Florida",
+        "url": "https://www.rotowire.com/news/florida-prediction-markets-best-promos-and-apps-in-florida-155024",
+        "source": "rotowire.com",
+        "published": "20261231T163000Z",
         "language": "English"
       }
     ],
     "bloomberg": [
       {
-        "title": "Treasuries Drop as Oil Jumps on Report US May Strike Iran",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-bonds-drop-as-oil-jumps-on-report-trump-may-strike-iran-again",
+        "title": "Mining Veteran Discusses Fallout From Trump's Copper Tariffs",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-31/mining-veteran-on-fallout-from-trump-s-copper-tariffs-video",
         "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 07:50:16 GMT"
+        "published": "Thu, 31 Dec 2026 17:22:01 GMT"
       },
       {
-        "title": "Oil Jump Weighs on Stocks and Bonds Into Year-End: Markets Wrap",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
+        "title": "Health-Care Costs Are at an Unsustainable Rate, HealthEquity CEO Warns",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-31/health-costs-are-on-unsustainable-rate-healthequity-ceo-video",
         "source": "Bloomberg",
-        "published": "Wed, 30 Dec 2026 22:16:28 GMT"
+        "published": "Thu, 31 Dec 2026 17:09:26 GMT"
       },
       {
-        "title": "Nissan Weighs Equity Raise as Debt Wall Looms, Lenders Balk",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-31/nissan-weighs-equity-raise-as-wall-of-debt-looms-lenders-balk",
-        "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 08:30:23 GMT"
-      },
-      {
-        "title": "What Legendary Fed Watcher Lou Crandall Learned in His 44-Year Career",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-31/what-legendary-fed-watcher-lou-crandall-learned-in-his-44-year-career",
-        "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 09:00:22 GMT"
-      },
-      {
-        "title": "Odd Lots: What Crandall Learned in His 44-Year Career (Podcast)",
-        "url": "https://www.bloomberg.com/news/audio/2026-12-31/odd-lots-what-crandall-learned-in-his-44-year-career-podcast",
-        "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 09:00:00 GMT"
-      },
-      {
-        "title": "Malawi to Spend $90 Million on Corn Imports From Zambia",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-31/malawi-to-spend-90-million-on-corn-imports-from-zambia",
-        "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 08:45:51 GMT"
-      },
-      {
-        "title": "European Gas to End Turbulent Year With War Risks Still Dominant",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-31/european-gas-to-end-turbulent-year-with-war-risks-still-dominant",
-        "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 08:40:18 GMT"
-      },
-      {
-        "title": "UK Stocks Gain, French Shares Slide in Reduced European Trading",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-31/uk-stocks-gain-french-shares-slide-in-reduced-european-trading",
-        "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 08:37:14 GMT"
-      },
-      {
-        "title": "India Stocks Head for First Annual Loss Since 2015 After Decade of Gains",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-31/india-stocks-head-for-first-annual-loss-since-2015-after-decade-of-gains",
-        "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 05:30:56 GMT"
-      },
-      {
-        "title": "South Korea Buys Record Dollars in Third Quarter as Won Surges",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-31/south-korea-buys-record-dollars-in-third-quarter-as-won-surges",
-        "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 08:20:27 GMT"
-      },
-      {
-        "title": "European Power Prices Ending Year at Highest Since Energy Crisis",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-31/european-power-prices-ending-year-at-highest-since-energy-crisis",
-        "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 07:59:01 GMT"
-      },
-      {
-        "title": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-31/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite",
-        "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 00:22:11 GMT"
-      },
-      {
-        "title": "Chinese Holdings of Overseas Debt Climb 7% to New All-Time High",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-31/chinese-holdings-of-overseas-debt-climb-7-to-new-all-time-high",
-        "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 07:23:51 GMT"
-      },
-      {
-        "title": "West African Stocks Seen Cooling in 2027 After 19-Year Record",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-31/west-african-stocks-seen-cooling-in-2027-after-19-year-record",
-        "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 07:00:00 GMT"
-      },
-      {
-        "title": "Yes Bank Shares Fall After SMFG’s $5.7 Billion Control Deal",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-31/japan-s-smfg-to-get-control-of-yes-bank-in-5-7-billion-deal",
-        "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 05:03:29 GMT"
-      },
-      {
-        "title": "Turbulent Year for European Stocks Hinged on Iran War and AI",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-31/turbulent-year-for-european-stocks-hinged-on-iran-war-and-ai",
-        "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 06:00:00 GMT"
-      },
-      {
-        "title": "US to Impose 15% Tariff on Refined Copper Imports",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-video",
-        "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 05:40:29 GMT"
-      },
-      {
-        "title": "Wheat Set for First Annual Gain Since 2022 on War Disruptions",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-31/wheat-set-for-first-annual-gain-since-2022-on-war-disruptions",
-        "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 05:06:41 GMT"
-      },
-      {
-        "title": "Oil Braces for 2027 Surplus as Year Ends on Fresh Iran Threats",
+        "title": "Oil Ends Year With Another Jolt as Market Braces For Oversupply",
         "url": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises",
         "source": "Bloomberg",
         "published": "Wed, 30 Dec 2026 23:01:59 GMT"
       },
       {
-        "title": "Copper Spikes After US Announces Tariffs on Imports of the Metal",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-31/copper-spikes-after-us-announces-tariffs-on-imports-of-the-metal",
+        "title": "Big Take: What’s driving US consumer resilience",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-31/big-take-what-s-driving-us-consumer-resilience",
         "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 02:52:22 GMT"
+        "published": "Thu, 31 Dec 2026 17:00:06 GMT"
+      },
+      {
+        "title": "2026 Consumer Spending Holds Firm",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-31/2026-consumer-spending-holds-firm-video",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 16:52:16 GMT"
+      },
+      {
+        "title": "Trump Announces 15% Tariff on Refined Copper",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-announces-15-tariff-on-refined-copper-video",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 16:43:12 GMT"
+      },
+      {
+        "title": "Stocks and Bonds Extend Losses as Oil Prices Surge: Markets Wrap",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
+        "source": "Bloomberg",
+        "published": "Wed, 30 Dec 2026 22:16:28 GMT"
+      },
+      {
+        "title": "Crude Rises, Yields Surge, and Stocks Stumble Ahead of Final Trading Day for 2026",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-31/bloomberg-surveillance-12-31-2026-video",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 16:24:24 GMT"
+      },
+      {
+        "title": "Emerging Stocks Set for Fourth Year of Gains as Oil Heralds Risk",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/emerging-stocks-set-for-fourth-year-of-gains-as-oil-heralds-risk",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 10:42:28 GMT"
+      },
+      {
+        "title": "US Two-Year Yield Jumps to Highest Since 2024 on Inflation Angst",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 00:23:28 GMT"
+      },
+      {
+        "title": "S&P 500 Sinks Toward Key Options Level as Expiration Approaches",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/s-p-500-sinks-toward-key-options-level-as-expiration-approaches",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 15:57:01 GMT"
+      },
+      {
+        "title": "The AI Story Is Getting Weird",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-31/the-ai-story-is-getting-weird",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 15:54:05 GMT"
+      },
+      {
+        "title": "Stocks Extend Losses as Surging Copper, Oil Spur Inflation Fears",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 12:44:18 GMT"
+      },
+      {
+        "title": "BP and ConocoPhillips to Rejoin Oil-Lobbying Group in US West",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/bp-and-conocophillips-to-rejoin-oil-lobbying-group-in-us-west",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 15:28:03 GMT"
+      },
+      {
+        "title": "US Private School Borrowing Hits Near-Record $620 Million in 2026",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-private-school-borrowing-hits-near-record-620-million-in-2026",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 15:09:46 GMT"
+      },
+      {
+        "title": "Ethiopia, Sudan Trade Barbs Amid Concerns of Wider Instability",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/ethiopia-sudan-trade-barbs-amid-concerns-of-wider-instability",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 15:08:49 GMT"
+      },
+      {
+        "title": "MS&AD Seeks 30-Fold Increase in Japan Private Credit Investment",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/ms-ad-seeks-30-fold-increase-in-japan-private-credit-investment",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 15:00:01 GMT"
+      },
+      {
+        "title": "S&P 500 Heads for 4th Quarter with No Winning Month",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-31/s-p-500-heads-for-4th-quarter-with-no-winning-month-video",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 14:43:00 GMT"
+      },
+      {
+        "title": "'Still in Early Innings for AI,' Says Maria Llerena",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-31/-still-in-early-innings-for-ai-says-maria-llerena-video",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 14:41:16 GMT"
+      },
+      {
+        "title": "Clash of the ETF Titans: BlackRock and Vanguard",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/clash-of-the-etf-titans-blackrock-and-vanguard",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 14:16:43 GMT"
       }
     ]
   }
