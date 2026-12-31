@@ -1,12 +1,10 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-31T02:38:56.562080+00:00",
+  "fetched_at": "2026-12-31T09:55:54.419677+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
-    "bloomberg",
-    "penny",
-    "crypto"
+    "bloomberg"
   ],
   "sections": {
     "markets": [
@@ -234,16 +232,70 @@
     ],
     "bloomberg": [
       {
-        "title": "India Rupee Posts Longest Losing Streak in 25 Years on Dollar Demand",
-        "url": "https://www.bloomberg.com/news/newsletters/2026-12-31/india-rupee-posts-longest-losing-streak-in-25-years-on-dollar-demand",
+        "title": "Treasuries Drop as Oil Jumps on Report US May Strike Iran",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-bonds-drop-as-oil-jumps-on-report-trump-may-strike-iran-again",
         "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 02:33:37 GMT"
+        "published": "Thu, 31 Dec 2026 07:50:16 GMT"
       },
       {
-        "title": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap",
+        "title": "Oil Jump Weighs on Stocks and Bonds Into Year-End: Markets Wrap",
         "url": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
         "source": "Bloomberg",
         "published": "Wed, 30 Dec 2026 22:16:28 GMT"
+      },
+      {
+        "title": "Nissan Weighs Equity Raise as Debt Wall Looms, Lenders Balk",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/nissan-weighs-equity-raise-as-wall-of-debt-looms-lenders-balk",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 08:30:23 GMT"
+      },
+      {
+        "title": "What Legendary Fed Watcher Lou Crandall Learned in His 44-Year Career",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/what-legendary-fed-watcher-lou-crandall-learned-in-his-44-year-career",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 09:00:22 GMT"
+      },
+      {
+        "title": "Odd Lots: What Crandall Learned in His 44-Year Career (Podcast)",
+        "url": "https://www.bloomberg.com/news/audio/2026-12-31/odd-lots-what-crandall-learned-in-his-44-year-career-podcast",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 09:00:00 GMT"
+      },
+      {
+        "title": "Malawi to Spend $90 Million on Corn Imports From Zambia",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/malawi-to-spend-90-million-on-corn-imports-from-zambia",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 08:45:51 GMT"
+      },
+      {
+        "title": "European Gas to End Turbulent Year With War Risks Still Dominant",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/european-gas-to-end-turbulent-year-with-war-risks-still-dominant",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 08:40:18 GMT"
+      },
+      {
+        "title": "UK Stocks Gain, French Shares Slide in Reduced European Trading",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/uk-stocks-gain-french-shares-slide-in-reduced-european-trading",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 08:37:14 GMT"
+      },
+      {
+        "title": "India Stocks Head for First Annual Loss Since 2015 After Decade of Gains",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/india-stocks-head-for-first-annual-loss-since-2015-after-decade-of-gains",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 05:30:56 GMT"
+      },
+      {
+        "title": "South Korea Buys Record Dollars in Third Quarter as Won Surges",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/south-korea-buys-record-dollars-in-third-quarter-as-won-surges",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 08:20:27 GMT"
+      },
+      {
+        "title": "European Power Prices Ending Year at Highest Since Energy Crisis",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/european-power-prices-ending-year-at-highest-since-energy-crisis",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 07:59:01 GMT"
       },
       {
         "title": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite",
@@ -252,106 +304,52 @@
         "published": "Thu, 31 Dec 2026 00:22:11 GMT"
       },
       {
-        "title": "China’s LNG Imports Set For Eight-Year Low as War Curbs Demand",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-31/china-s-lng-imports-set-for-eight-year-low-as-war-curbs-demand",
+        "title": "Chinese Holdings of Overseas Debt Climb 7% to New All-Time High",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/chinese-holdings-of-overseas-debt-climb-7-to-new-all-time-high",
         "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 02:12:25 GMT"
+        "published": "Thu, 31 Dec 2026 07:23:51 GMT"
       },
       {
-        "title": "Oil Market Braces for 2027 Surplus After a Year Beset by Crises",
+        "title": "West African Stocks Seen Cooling in 2027 After 19-Year Record",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/west-african-stocks-seen-cooling-in-2027-after-19-year-record",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 07:00:00 GMT"
+      },
+      {
+        "title": "Yes Bank Shares Fall After SMFG’s $5.7 Billion Control Deal",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/japan-s-smfg-to-get-control-of-yes-bank-in-5-7-billion-deal",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 05:03:29 GMT"
+      },
+      {
+        "title": "Turbulent Year for European Stocks Hinged on Iran War and AI",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/turbulent-year-for-european-stocks-hinged-on-iran-war-and-ai",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 06:00:00 GMT"
+      },
+      {
+        "title": "US to Impose 15% Tariff on Refined Copper Imports",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-video",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 05:40:29 GMT"
+      },
+      {
+        "title": "Wheat Set for First Annual Gain Since 2022 on War Disruptions",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/wheat-set-for-first-annual-gain-since-2022-on-war-disruptions",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 05:06:41 GMT"
+      },
+      {
+        "title": "Oil Braces for 2027 Surplus as Year Ends on Fresh Iran Threats",
         "url": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises",
         "source": "Bloomberg",
         "published": "Wed, 30 Dec 2026 23:01:59 GMT"
       },
       {
-        "title": "Copper to Cap Turbulent Year With First Annual Drop Since 2022",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-31/copper-to-cap-turbulent-year-with-first-annual-drop-since-2022",
+        "title": "Copper Spikes After US Announces Tariffs on Imports of the Metal",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-31/copper-spikes-after-us-announces-tariffs-on-imports-of-the-metal",
         "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 00:58:55 GMT"
-      },
-      {
-        "title": "The US Benchmark Yield Is Set to End the Year at 25-Year Peak",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
-        "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 00:23:28 GMT"
-      },
-      {
-        "title": "Singapore Fines CIMB $1.7 Million for Anti-Laundering Lapses",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-31/singapore-fines-cimb-1-7-million-for-anti-laundering-lapses",
-        "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 00:01:17 GMT"
-      },
-      {
-        "title": "Chinese Stocks Cap Bruising Year as AI Boom Fades, Spending Lags",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-31/chinese-stocks-cap-bruising-year-as-ai-boom-fades-spending-lags",
-        "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 00:00:00 GMT"
-      },
-      {
-        "title": "Optimizing Women's Portfolios for \"Wealth Care\": Masters in Business with Sylvia Kwan",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-30/masters-in-business-with-sylvia-kwan-video",
-        "source": "Bloomberg",
-        "published": "Wed, 30 Dec 2026 22:01:05 GMT"
-      },
-      {
-        "title": "Dollar Caps Best Year Since 2024 as Investors See More Gains",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-29/dollar-caps-best-year-since-2024-as-investors-bet-on-more-gains",
-        "source": "Bloomberg",
-        "published": "Tue, 29 Dec 2026 23:57:14 GMT"
-      },
-      {
-        "title": "US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-30/us-stocks-fall-for-third-day-as-tech-drops-video",
-        "source": "Bloomberg",
-        "published": "Wed, 30 Dec 2026 21:20:50 GMT"
-      },
-      {
-        "title": "Stocks Fall as Fed Minutes Show Support for Hikes: Markets Wrap",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
-        "source": "Bloomberg",
-        "published": "Tue, 29 Dec 2026 22:20:55 GMT"
-      },
-      {
-        "title": "US Futures Edge Higher After S&P 500 ‘Death Cross’ Signals Bearish Trend",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-30/us-futures-steady-after-two-days-of-losses-spurred-death-cross",
-        "source": "Bloomberg",
-        "published": "Wed, 30 Dec 2026 12:48:36 GMT"
-      },
-      {
-        "title": "Fed Minutes Show All Officials Supported December Rate Hike",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-30/fed-minutes-show-all-officials-supported-dec-rate-hike-video",
-        "source": "Bloomberg",
-        "published": "Wed, 30 Dec 2026 20:42:12 GMT"
-      },
-      {
-        "title": "Latest Oil Market News and Analysis for Dec. 30",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-29/latest-oil-market-news-and-analysis-for-dec-30",
-        "source": "Bloomberg",
-        "published": "Tue, 29 Dec 2026 23:13:09 GMT"
-      },
-      {
-        "title": "Protein Craze Pumps Up Demand for a Once-Humble Dairy Product",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-30/protein-craze-pumps-up-demand-for-a-once-humble-dairy-product",
-        "source": "Bloomberg",
-        "published": "Wed, 30 Dec 2026 20:00:00 GMT"
-      },
-      {
-        "title": "Three Fed Rate Hikes More Likely Than Two in 2027, Rosengren Says",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-30/three-fed-hikes-more-likely-than-two-in-2027-rosengren-video",
-        "source": "Bloomberg",
-        "published": "Wed, 30 Dec 2026 19:58:10 GMT"
-      },
-      {
-        "title": "Gold Dips as Fed Minutes Signal More Interest-Rate Hikes in 2027",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
-        "source": "Bloomberg",
-        "published": "Tue, 29 Dec 2026 23:32:32 GMT"
-      },
-      {
-        "title": "Minutes Show All Fed Officials Supported December Rate Hike",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-30/all-fed-officials-supported-rate-hike-fomc-minutes-show-video",
-        "source": "Bloomberg",
-        "published": "Wed, 30 Dec 2026 19:30:23 GMT"
+        "published": "Thu, 31 Dec 2026 02:52:22 GMT"
       }
     ]
   }
