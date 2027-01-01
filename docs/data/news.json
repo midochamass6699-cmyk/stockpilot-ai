@@ -1,7 +1,7 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2026-12-31T22:53:52.173199+00:00",
+  "fetched_at": "2027-01-01T03:31:03.017482+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
     "bloomberg",
@@ -182,91 +182,109 @@
     ],
     "crypto": [
       {
-        "title": "US dollar posts best year in more than a decade",
-        "url": "https://www.thenationalnews.com/business/markets/2026/12/31/us-dollar-posts-best-year-in-more-than-a-decade/",
-        "source": "thenationalnews.com",
-        "published": "20261231T223000Z",
+        "title": "Dear IRGC Thieves , were never going to stop : US Treasury Secy Bessent on $475 million Iran crypto seizure",
+        "url": "http://www.srilankasource.com/news/279536420/dear-irgc-thieves-were-never-going-to-stop-us-treasury-secy-bessent-on-475-million-iran-crypto-seizure",
+        "source": "srilankasource.com",
+        "published": "20270101T030000Z",
         "language": "English"
       },
       {
-        "title": "AI Is on the Verge of New Things , Some Good and Some Bad",
-        "url": "https://hotair.com/john-s-2/2026/12/31/ai-is-on-the-verge-of-new-things-some-good-and-some-bad-n3822380",
-        "source": "hotair.com",
-        "published": "20261231T223000Z",
+        "title": "AJA Newsbites – January 1 , 2027",
+        "url": "https://theasian.asia/archives/205917",
+        "source": "theasian.asia",
+        "published": "20270101T030000Z",
         "language": "English"
       },
       {
-        "title": "Scam center was about to sell him for $15k . He asked ChatGPT for help",
-        "url": "https://www.lowellsun.com/2026/12/31/global-scams-the-great-escape/",
-        "source": "lowellsun.com",
-        "published": "20261231T223000Z",
+        "title": "Tolls , taxes , voting rules and fraud protections : New NC laws for 2027",
+        "url": "https://www.wral.com/news/nccapitol/nc-new-laws-january-2027-tax-toll-betting-house-cost-price-crypto-voting/",
+        "source": "wral.com",
+        "published": "20270101T030000Z",
         "language": "English"
       },
       {
-        "title": "A scam center was about to sell him for $15 , 000 . He asked ChatGPT for help",
-        "url": "https://krmg.com/2026/12/31/trapped-in-a-cambodian-scam-compound-he-could-think-of-only-one-place-to-turn-for-help-chatgpt/",
-        "source": "krmg.com",
-        "published": "20261231T223000Z",
+        "title": "Apollo TV Modernizes Subscription Payments for 2027 With Credit and Debit Card Guidance Through Trust Wallet",
+        "url": "http://www.tennesseedaily.com/news/279536440/apollo-tv-modernizes-subscription-payments-for-2027-with-credit-and-debit-card-guidance-through-trust-wallet",
+        "source": "tennesseedaily.com",
+        "published": "20270101T030000Z",
         "language": "English"
       },
       {
-        "title": "The S & P 500 just finished the year up 6 %. Here the full market scorecard .",
-        "url": "https://www.aol.com/articles/p-500-just-finished-6-210111000.html",
-        "source": "aol.com",
-        "published": "20261231T223000Z",
+        "title": "Science & Tech : North Korea stole record $7 billion in crypt",
+        "url": "https://www.newvision.co.ug/category/science/north-korea-stole-record-7-billion-in-cryptoc-NV_246497_012027",
+        "source": "newvision.co.ug",
+        "published": "20270101T030000Z",
         "language": "English"
       },
       {
-        "title": "Stocks slide to end a bumpy 2026 as S & P 500 marks worst return in three years",
-        "url": "https://nypost.com/2026/12/31/business/stocks-slide-to-end-a-bumpy-2026-as-sp-500-marks-worst-return-in-three-years/",
-        "source": "nypost.com",
-        "published": "20261231T223000Z",
+        "title": "$475M seized in Iranian cryptocurrency in 2026 , given to terrorism victims : CENTCOM",
+        "url": "https://komonews.com/news/nation-world/centcom-475-million-seized-in-iranian-cryptocurrency-in-2026-given-to-terrorism-victims-president-trump-israel-rrt",
+        "source": "komonews.com",
+        "published": "20270101T010000Z",
         "language": "English"
       },
       {
-        "title": "YEAR - ENDER - Cyberattacks expose vulnerabilities in France critical infrastructure",
-        "url": "https://aa.com.tr/en/europe/year-ender-cyberattacks-expose-vulnerabilities-in-frances-critical-infrastructure/4177444",
-        "source": "aa.com.tr",
-        "published": "20261231T223000Z",
+        "title": "Foxit Provides Notice of Coordinated Cyberattack Affecting Foxit Systems",
+        "url": "https://www.finanznachrichten.de/nachrichten-2027-01/70499668-foxit-provides-notice-of-coordinated-cyberattack-affecting-foxit-systems-004.htm",
+        "source": "finanznachrichten.de",
+        "published": "20270101T010000Z",
         "language": "English"
       },
       {
-        "title": "ChatGPT helps Chinese man escape Cambodian scam compound where he was being sold for US$15 , 000",
-        "url": "https://jamaica-gleaner.com/article/world-news/20270101/chatgpt-helps-chinese-man-escape-cambodian-scam-compound-where-he-was",
-        "source": "jamaica-gleaner.com",
-        "published": "20261231T223000Z",
+        "title": "Bitcoin Reported 2026 Loss Stood at 43 . 64 % in Dec . 31 Report",
+        "url": "https://econotimes.com/Bitcoin-s-Reported-2026-Loss-Stood-at-43-64-in-Dec-31-Report-1791278",
+        "source": "econotimes.com",
+        "published": "20270101T010000Z",
         "language": "English"
       },
       {
-        "title": "Harvest ETFs Announces Final Annual 2026 Reinvested Harvest High Income Shares ETFs Distributions",
-        "url": "https://calgarysun.com/press-releases/business-wire/harvest-etfs-announces-final-annual-2026-reinvested-harvest-high-income-shares-etfs-distributions/",
-        "source": "calgarysun.com",
-        "published": "20261231T223000Z",
+        "title": "Could Solana Institutional Demand Overtake Ethereum in 2027 ?",
+        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/31/could-solanas-institutional-demand-overtake-ethereums-in-2027/",
+        "source": "247wallst.com",
+        "published": "20270101T010000Z",
         "language": "English"
       },
       {
-        "title": "NIA records highest - ever 92 cases in 2026 , maintains over 90 % conviction rate ; 129 convicted",
-        "url": "http://www.southeastasiapost.com/news/279535792/nia-records-highest-ever-92-cases-in-2026-maintains-over-90-conviction-rate-129-convicted",
-        "source": "southeastasiapost.com",
-        "published": "20261231T221500Z",
+        "title": "Romania Establishes Crypto Licensing Framework Under EU Rules",
+        "url": "https://econotimes.com/Romania-Establishes-Crypto-Licensing-Framework-Under-EU-Rules-1791271",
+        "source": "econotimes.com",
+        "published": "20270101T010000Z",
         "language": "English"
       },
       {
-        "title": "TDCI , AG warn of licensed professional impersonator scams",
-        "url": "https://claiborneprogress.net/2026/12/31/tdci-ag-warn-of-licensed-professional-impersonator-scams/",
-        "source": "claiborneprogress.net",
-        "published": "20261231T221500Z",
+        "title": "Novig Promo Code ROTOWIRE : Deposit $10 , Get $50 in Trade Credits",
+        "url": "https://www.rotowire.com/news/novig-promo-code-rotowire-deposit-10-get-50-in-trade-credits-december-31-155174",
+        "source": "rotowire.com",
+        "published": "20270101T010000Z",
         "language": "English"
       },
       {
-        "title": "Digi Power X Issues Shareholder Letter : 2026 Accomplishments , Financial Position and 2027 Growth Plan",
-        "url": "http://www.torontotelegraph.com/news/279536170/digi-power-x-issues-shareholder-letter-2026-accomplishments-financial-position-and-2027-growth-plan",
-        "source": "torontotelegraph.com",
-        "published": "20261231T221500Z",
+        "title": "Regina police report more than $12M in fraud losses in city in 2026",
+        "url": "https://www.cjme.com/2026/12/31/regina-police-report-more-than-12m-in-fraud-losses-in-city-in-2026/",
+        "source": "cjme.com",
+        "published": "20270101T010000Z",
         "language": "English"
       }
     ],
     "bloomberg": [
+      {
+        "title": "RBI Chief Sees Limited Hit to India’s Growth From Rate Hike",
+        "url": "https://www.bloomberg.com/news/articles/2027-01-01/rbi-chief-sees-limited-hit-to-india-s-growth-from-rate-hike",
+        "source": "Bloomberg",
+        "published": "Fri, 01 Jan 2027 03:11:59 GMT"
+      },
+      {
+        "title": "Ricardo Martinelli, Ex-President of Panama, Convicted in Odebrecht Graft Case",
+        "url": "https://www.bloomberg.com/news/articles/2027-01-01/ricardo-martinelli-ex-president-of-panama-convicted-odebrecht-graft-case",
+        "source": "Bloomberg",
+        "published": "Fri, 01 Jan 2027 01:23:40 GMT"
+      },
+      {
+        "title": "How the Stock Market Crash in ’87 Led to a Marriage Proposal",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-31/how-the-stock-market-crash-in-87-led-to-a-marriage-proposal",
+        "source": "Bloomberg",
+        "published": "Thu, 31 Dec 2026 23:00:05 GMT"
+      },
       {
         "title": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year",
         "url": "https://www.bloomberg.com/news/articles/2026-12-31/spread-your-bets-investing-again-trails-stocks-in-volatile-year",
@@ -368,24 +386,6 @@
         "url": "https://www.bloomberg.com/news/articles/2026-12-31/dollar-extends-rally-to-reach-highest-level-since-march-2025",
         "source": "Bloomberg",
         "published": "Thu, 31 Dec 2026 18:54:30 GMT"
-      },
-      {
-        "title": "The CEO Job Is Being Rewritten",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-31/the-ceo-job-is-being-rewritten-video",
-        "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 18:31:28 GMT"
-      },
-      {
-        "title": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-31/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite",
-        "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 00:22:11 GMT"
-      },
-      {
-        "title": "Mideast War Risk Spikes on Speculation Over New Iran Strikes",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-31/mideast-war-risk-spikes-video",
-        "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 17:52:32 GMT"
       }
     ]
   }
