@@ -1,10 +1,11 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2027-01-01T03:31:03.017482+00:00",
+  "fetched_at": "2027-01-01T11:45:38.587316+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
     "bloomberg",
+    "penny",
     "crypto"
   ],
   "sections": {
@@ -96,188 +97,206 @@
     ],
     "penny": [
       {
+        "title": "BHEL , Lenskart , LG India , BEML , Adani Power , NAM India , PGEL among top picks for up to 47 % upside",
+        "url": "https://www.businesstoday.in/markets/trending-stocks/story/bhel-lenskart-lg-india-beml-adani-power-nam-india-pgel-among-top-picks-for-up-to-47-upside-576753-2027-01-01",
+        "source": "businesstoday.in",
+        "published": "20270101T091500Z",
+        "language": "English"
+      },
+      {
+        "title": "49 , 800 % rally in 3 years ! This small - cap power stock hits 20 % upper circuit today ; should you add it to your portfolio ?",
+        "url": "https://www.livemint.com/market/stock-market-news/after-33-rally-in-week-small-cap-power-stock-ujaas-energy-hits-20-upper-circuit-today-check-target-returns-11798781258383.html",
+        "source": "livemint.com",
+        "published": "20270101T080000Z",
+        "language": "English"
+      },
+      {
+        "title": "Small - cap stock under ₹150 : Bajel Projects skyrockets 14 % on new order worth ₹350 crore | Should you buy sell or hold ?",
+        "url": "https://www.livemint.com/market/stock-market-news/smallcap-stock-under-150-bajel-projects-skyrockets-14-on-new-order-worth-350-crore-should-you-buy-sell-or-hold-11798786323279.html",
+        "source": "livemint.com",
+        "published": "20270101T080000Z",
+        "language": "English"
+      },
+      {
+        "title": "Indian Shares Look Headed For Weak Start",
+        "url": "https://www.finanzen.ch/nachrichten/aktien/indian-shares-look-headed-for-weak-start-1036857884",
+        "source": "finanzen.ch",
+        "published": "20270101T040000Z",
+        "language": "English"
+      },
+      {
+        "title": "Daily Voice : Motilal Oswal MF Ajay Khandelwal identifies 6 promising themes for 2027",
+        "url": "https://www.moneycontrol.com/news/business/markets/daily-voice-ajay-khandelwal-of-motilal-oswal-mf-identifies-6-promising-themes-for-2027-backed-by-structural-demand-profitability-and-improving-returns-14114774.html",
+        "source": "moneycontrol.com",
+        "published": "20270101T030000Z",
+        "language": "English"
+      },
+      {
+        "title": "Public Microcap and Pre - IPO Companies Meet Investors at the 4th Annual DealFlow Discovery Conference",
+        "url": "https://www.insidermonkey.com/news/press-releases/public-microcap-and-pre-ipo-companies-meet-investors-at-the-4th-annual-dealflow-discovery-conference-1883496/",
+        "source": "insidermonkey.com",
+        "published": "20270101T004500Z",
+        "language": "English"
+      },
+      {
+        "title": "Two PSX Stocks Deliver Over 600 % Returns in 2026 ,",
+        "url": "https://dailyk2.com/two-psx-stocks-deliver-over-600-returns-in-2026-topline-report-reveals/",
+        "source": "dailyk2.com",
+        "published": "20261231T201500Z",
+        "language": "English"
+      },
+      {
+        "title": "Mutual fund industry eyes Rs 100 lakh crore AUM milestone in 2027 amid rising retail participation",
+        "url": "http://www.indiagazette.com/news/279535814/mutual-fund-industry-eyes-rs-100-lakh-crore-aum-milestone-in-2027-amid-rising-retail-participation",
+        "source": "indiagazette.com",
+        "published": "20261231T193000Z",
+        "language": "English"
+      },
+      {
+        "title": "Is the January Effect real ? What the research shows",
+        "url": "http://www.timberjay.com/premium/stacker/stories/is-the-january-effect-real-what-the-research-shows,54374",
+        "source": "timberjay.com",
+        "published": "20261231T190000Z",
+        "language": "English"
+      },
+      {
+        "title": "Your money in 2027 , and using AI to grow it",
+        "url": "https://www.hindustantimes.com/opinion/your-money-in-2027-and-using-ai-to-grow-it-101798739418551.html",
+        "source": "hindustantimes.com",
+        "published": "20261231T181500Z",
+        "language": "English"
+      },
+      {
+        "title": "This Overlooked Corner of the Stock Market Beat the S & P 500 Over 35 Years . Is It Time to Buy Again ?",
+        "url": "https://www.fool.com/investing/2026/12/31/overlooked-corner-stock-market-beat-sp-500-over-35-years-is-it-time-to-buy-again/?source=iedfolrf0000001",
+        "source": "fool.com",
+        "published": "20261231T174500Z",
+        "language": "English"
+      },
+      {
         "title": "From defensive play to wealth creators : How pharma stocks stole the show in India equity market in 2026",
         "url": "https://www.livemint.com/market/stock-market-news/from-defensive-play-to-wealth-creators-how-pharma-stocks-stole-the-show-in-indias-equity-market-in-2026-11798727565059.html",
         "source": "livemint.com",
         "published": "20261231T161500Z",
         "language": "English"
-      },
-      {
-        "title": "Sensex gains 707 points , Nifty rises 0 . 72 % in final session of 2026 ; markets snap decade - long winning streak",
-        "url": "http://www.milwaukeesun.com/news/279535301/sensex-gains-707-points-nifty-rises-072-in-final-session-of-2026-markets-snap-decade-long-winning-streak",
-        "source": "milwaukeesun.com",
-        "published": "20261231T160000Z",
-        "language": "English"
-      },
-      {
-        "title": "Russell 2000 Today : What Small - Cap Investors Need to Know This Morning",
-        "url": "https://247wallst.com/investing/2026/12/31/russell-2000-today-what-small-cap-investors-need-to-know-this-morning/",
-        "source": "247wallst.com",
-        "published": "20261231T153000Z",
-        "language": "English"
-      },
-      {
-        "title": "SueWallSt Reminds Shareholders of a Lead Plaintiff Deadline of February 2 , 2027 in Magnitude International Limited Lawsuit",
-        "url": "https://www.prnewswire.com/news-releases/suewallst-reminds-shareholders-of-a-lead-plaintiff-deadline-of-february-2-2027-in-magnitude-international-limited-lawsuit---magh-302976437.html",
-        "source": "prnewswire.com",
-        "published": "20261231T153000Z",
-        "language": "English"
-      },
-      {
-        "title": "CORRECTION - AGF Investments Announces Final Distributions for AGF Investments ETFs for 2026",
-        "url": "https://nationalpost.com/press-releases/globe-newswire/correction-agf-investments-announces-final-distributions-for-agf-investments-etfs-for-2026/",
-        "source": "nationalpost.com",
-        "published": "20261231T130000Z",
-        "language": "English"
-      },
-      {
-        "title": "Equites Prop Fund Ltd ( EQU ) Share Price , Chart , SENS and Consensus",
-        "url": "https://www.sharenet.co.za/jse/EQU",
-        "source": "sharenet.co.za",
-        "published": "20261231T123000Z",
-        "language": "English"
-      },
-      {
-        "title": "I Asked AI to Pick 7 Stocks for 2027 . Surprisingly , the Results Werent Half Bad",
-        "url": "https://www.fool.com/investing/2026/12/31/i-asked-ai-to-pick-7-stocks-for-2027-surprisingly-the-results-weren-t-half-bad/?source=iedfolrf0000001",
-        "source": "fool.com",
-        "published": "20261231T123000Z",
-        "language": "English"
-      },
-      {
-        "title": "Universal Cables shares jump 11 % on volume surge - Smallcap stock delivers 500 % return in 5 years - Check details",
-        "url": "https://www.livemint.com/market/stock-market-news/universal-cables-shares-jump-11-on-volume-surge-smallcap-stock-delivers-500-return-in-5-years-check-details-11798711566078.html",
-        "source": "livemint.com",
-        "published": "20261231T121500Z",
-        "language": "English"
-      },
-      {
-        "title": "Chasing returns , ignoring risk : What mutual fund investors got wrong in 2026 and how to fix it in 2027 Experts suggest",
-        "url": "https://www.livemint.com/money/personal-finance/chasing-returns-ignoring-risk-what-mutual-fund-investors-got-wrong-in-2026-and-how-to-fix-it-in-2027-experts-suggest-11798708429898.html",
-        "source": "livemint.com",
-        "published": "20261231T121500Z",
-        "language": "English"
-      },
-      {
-        "title": "Saudi Market Between Earnings Growth and Liquidity Pressures ... What Awaits It in 2027 ?",
-        "url": "https://english.aawsat.com/business/5358785-saudi-market-between-earnings-growth-and-liquidity-pressures-what-awaits-it-2027",
-        "source": "english.aawsat.com",
-        "published": "20261231T113000Z",
-        "language": "English"
-      },
-      {
-        "title": "Nifty at 30 , 000 ? Deven Choksey sees 20 % upside over 12 – 18 months ; flags key investment themes",
-        "url": "https://www.businesstoday.in/markets/stocks/story/nifty-at-30000-deven-choksey-sees-20-upside-over-12-18-months-flags-key-investment-themes-576615-2026-12-31",
-        "source": "businesstoday.in",
-        "published": "20261231T110000Z",
-        "language": "English"
-      },
-      {
-        "title": "Mukul Agarwal - mentored fund buys 500 , 000 shares in this jewellery stock",
-        "url": "https://www.livemint.com/market/stock-market-news/mukul-agarwal-mentored-fund-buys-500-000-shares-in-this-jewellery-stock-11798702823378.html",
-        "source": "livemint.com",
-        "published": "20261231T101500Z",
-        "language": "English"
       }
     ],
     "crypto": [
       {
-        "title": "Dear IRGC Thieves , were never going to stop : US Treasury Secy Bessent on $475 million Iran crypto seizure",
-        "url": "http://www.srilankasource.com/news/279536420/dear-irgc-thieves-were-never-going-to-stop-us-treasury-secy-bessent-on-475-million-iran-crypto-seizure",
-        "source": "srilankasource.com",
-        "published": "20270101T030000Z",
+        "title": "2027 movie preview : Every film youll want to know about now",
+        "url": "https://mashable.com/entertainment/2027-movie-preview",
+        "source": "mashable.com",
+        "published": "20270101T110000Z",
         "language": "English"
       },
       {
-        "title": "AJA Newsbites – January 1 , 2027",
-        "url": "https://theasian.asia/archives/205917",
-        "source": "theasian.asia",
-        "published": "20270101T030000Z",
+        "title": "Bank of Maharashtra fraud : Cops find Chinese link ; woman accused  converted  crypto into cash",
+        "url": "https://www.hindustantimes.com/india-news/bank-of-maharashtra-fraud-cops-find-chinese-link-woman-accused-converted-crypto-into-cash-101798798235573.html",
+        "source": "hindustantimes.com",
+        "published": "20270101T104500Z",
         "language": "English"
       },
       {
-        "title": "Tolls , taxes , voting rules and fraud protections : New NC laws for 2027",
-        "url": "https://www.wral.com/news/nccapitol/nc-new-laws-january-2027-tax-toll-betting-house-cost-price-crypto-voting/",
-        "source": "wral.com",
-        "published": "20270101T030000Z",
+        "title": "The A - list celebrate New Year in Aspen",
+        "url": "https://www.dailymail.com/tvshowbiz/article-16405379/The-list-celebrate-New-Years-Aspen-Hailey-Justin.html",
+        "source": "dailymail.com",
+        "published": "20270101T104500Z",
         "language": "English"
       },
       {
-        "title": "Apollo TV Modernizes Subscription Payments for 2027 With Credit and Debit Card Guidance Through Trust Wallet",
-        "url": "http://www.tennesseedaily.com/news/279536440/apollo-tv-modernizes-subscription-payments-for-2027-with-credit-and-debit-card-guidance-through-trust-wallet",
-        "source": "tennesseedaily.com",
-        "published": "20270101T030000Z",
+        "title": "Counterpoint : Five political fibs to challenge in 2027",
+        "url": "https://www.abqjournal.com/opinion/counterpoint-five-fibs-for-2027/3190657",
+        "source": "abqjournal.com",
+        "published": "20270101T101500Z",
         "language": "English"
       },
       {
-        "title": "Science & Tech : North Korea stole record $7 billion in crypt",
-        "url": "https://www.newvision.co.ug/category/science/north-korea-stole-record-7-billion-in-cryptoc-NV_246497_012027",
-        "source": "newvision.co.ug",
-        "published": "20270101T030000Z",
+        "title": "Bitcoin Fell 44 % in 2026 . Here What a Crypto Winter Means for Coinbase in 2027 .",
+        "url": "https://www.aol.com/articles/bitcoin-fell-44-2026-heres-075301000.html",
+        "source": "aol.com",
+        "published": "20270101T100000Z",
         "language": "English"
       },
       {
-        "title": "$475M seized in Iranian cryptocurrency in 2026 , given to terrorism victims : CENTCOM",
-        "url": "https://komonews.com/news/nation-world/centcom-475-million-seized-in-iranian-cryptocurrency-in-2026-given-to-terrorism-victims-president-trump-israel-rrt",
-        "source": "komonews.com",
-        "published": "20270101T010000Z",
-        "language": "English"
-      },
-      {
-        "title": "Foxit Provides Notice of Coordinated Cyberattack Affecting Foxit Systems",
-        "url": "https://www.finanznachrichten.de/nachrichten-2027-01/70499668-foxit-provides-notice-of-coordinated-cyberattack-affecting-foxit-systems-004.htm",
-        "source": "finanznachrichten.de",
-        "published": "20270101T010000Z",
-        "language": "English"
-      },
-      {
-        "title": "Bitcoin Reported 2026 Loss Stood at 43 . 64 % in Dec . 31 Report",
-        "url": "https://econotimes.com/Bitcoin-s-Reported-2026-Loss-Stood-at-43-64-in-Dec-31-Report-1791278",
+        "title": "Bitcoin Long Share Drops to 3 . 2 % in Top Trader Futures Positions",
+        "url": "https://econotimes.com/Bitcoin-Long-Share-Drops-to-3-2-in-Top-Traders-Futures-Positions-1791312",
         "source": "econotimes.com",
-        "published": "20270101T010000Z",
+        "published": "20270101T094500Z",
         "language": "English"
       },
       {
-        "title": "Could Solana Institutional Demand Overtake Ethereum in 2027 ?",
-        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/31/could-solanas-institutional-demand-overtake-ethereums-in-2027/",
-        "source": "247wallst.com",
-        "published": "20270101T010000Z",
-        "language": "English"
-      },
-      {
-        "title": "Romania Establishes Crypto Licensing Framework Under EU Rules",
-        "url": "https://econotimes.com/Romania-Establishes-Crypto-Licensing-Framework-Under-EU-Rules-1791271",
+        "title": "Lido Committee Opens Seven Motions to Restrict stVault Issuance",
+        "url": "https://econotimes.com/Lido-Committee-Opens-Seven-Motions-to-Restrict-stVault-Issuance-1791308",
         "source": "econotimes.com",
-        "published": "20270101T010000Z",
+        "published": "20270101T094500Z",
         "language": "English"
       },
       {
-        "title": "Novig Promo Code ROTOWIRE : Deposit $10 , Get $50 in Trade Credits",
-        "url": "https://www.rotowire.com/news/novig-promo-code-rotowire-deposit-10-get-50-in-trade-credits-december-31-155174",
-        "source": "rotowire.com",
-        "published": "20270101T010000Z",
+        "title": "Magma Finance Leads Crypto Losses as 73 of 89 Assets Decline",
+        "url": "https://econotimes.com/Magma-Finance-Leads-Crypto-Losses-as-73-of-89-Assets-Decline-1791309",
+        "source": "econotimes.com",
+        "published": "20270101T094500Z",
         "language": "English"
       },
       {
-        "title": "Regina police report more than $12M in fraud losses in city in 2026",
-        "url": "https://www.cjme.com/2026/12/31/regina-police-report-more-than-12m-in-fraud-losses-in-city-in-2026/",
-        "source": "cjme.com",
-        "published": "20270101T010000Z",
+        "title": "Explore the new cities in the making across the globe",
+        "url": "https://www.wallpaper.com/architecture/new-cities-of-the-world",
+        "source": "wallpaper.com",
+        "published": "20270101T091500Z",
+        "language": "English"
+      },
+      {
+        "title": "Hereford lottery winner Matt Myles turned down 10 , 000 Bitcoin",
+        "url": "https://www.herefordtimes.com/news/26850858.hereford-lottery-winner-matt-myles-turned-10-000-bitcoin/",
+        "source": "herefordtimes.com",
+        "published": "20270101T090000Z",
+        "language": "English"
+      },
+      {
+        "title": "Morning Briefing : Jan . 1 , 2027",
+        "url": "https://aa.com.tr/en/turkiye/morning-briefing-jan-1-2027/4177648",
+        "source": "aa.com.tr",
+        "published": "20270101T090000Z",
+        "language": "English"
+      },
+      {
+        "title": "The 7 top power brokers on Capitol Hill that Europe needs to know",
+        "url": "https://www.politico.eu/article/the-7-top-power-brokers-on-capitol-hill-that-europe-needs-to-know/",
+        "source": "politico.eu",
+        "published": "20270101T084500Z",
         "language": "English"
       }
     ],
     "bloomberg": [
       {
-        "title": "RBI Chief Sees Limited Hit to India’s Growth From Rate Hike",
-        "url": "https://www.bloomberg.com/news/articles/2027-01-01/rbi-chief-sees-limited-hit-to-india-s-growth-from-rate-hike",
+        "title": "India Deploys Rescue Helicopters in Kashmir Avalanche",
+        "url": "https://www.bloomberg.com/news/videos/2027-01-01/india-deploys-rescue-helicopters-in-kashmir-avalanche-video",
         "source": "Bloomberg",
-        "published": "Fri, 01 Jan 2027 03:11:59 GMT"
+        "published": "Fri, 01 Jan 2027 11:32:47 GMT"
       },
       {
-        "title": "Ricardo Martinelli, Ex-President of Panama, Convicted in Odebrecht Graft Case",
-        "url": "https://www.bloomberg.com/news/articles/2027-01-01/ricardo-martinelli-ex-president-of-panama-convicted-odebrecht-graft-case",
+        "title": "Indonesia Launches New Export System to Boost Trade Oversight",
+        "url": "https://www.bloomberg.com/news/articles/2027-01-01/indonesia-launches-new-export-system-to-boost-trade-oversight",
         "source": "Bloomberg",
-        "published": "Fri, 01 Jan 2027 01:23:40 GMT"
+        "published": "Fri, 01 Jan 2027 10:06:54 GMT"
+      },
+      {
+        "title": "The Odd Lots 2026 AMA Episode",
+        "url": "https://www.bloomberg.com/news/articles/2027-01-01/the-odd-lots-2026-ama-episode",
+        "source": "Bloomberg",
+        "published": "Fri, 01 Jan 2027 09:00:17 GMT"
+      },
+      {
+        "title": "Wall Street’s 2027 Risks to Watch Span AI Chaos to Debt Crisis",
+        "url": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
+        "source": "Bloomberg",
+        "published": "Fri, 01 Jan 2027 06:15:00 GMT"
+      },
+      {
+        "title": "Chinese Court Declares Evergrande’s Main Onshore Unit Bankrupt",
+        "url": "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt",
+        "source": "Bloomberg",
+        "published": "Fri, 01 Jan 2027 04:35:14 GMT"
       },
       {
         "title": "How the Stock Market Crash in ’87 Led to a Marriage Proposal",
@@ -368,24 +387,6 @@
         "url": "https://www.bloomberg.com/news/videos/2026-11-12/chief-future-officer-eimear-bonner-chevron-video",
         "source": "Bloomberg",
         "published": "Thu, 12 Nov 2026 02:36:30 GMT"
-      },
-      {
-        "title": "Are Hedge Funds a Growing Risk to the Financial System?",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-31/are-hedge-funds-a-growing-risk-to-the-financial-system-video",
-        "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 19:02:27 GMT"
-      },
-      {
-        "title": "CVS CEO David Joyner on Health Care, Drug Costs | The David Rubenstein Show",
-        "url": "https://www.bloomberg.com/news/videos/2026-11-30/cvs-ceo-david-joyner-the-david-rubenstein-show-video",
-        "source": "Bloomberg",
-        "published": "Mon, 30 Nov 2026 18:41:06 GMT"
-      },
-      {
-        "title": "Dollar Extends Rally to Reach Highest Level Since March 2025",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-31/dollar-extends-rally-to-reach-highest-level-since-march-2025",
-        "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 18:54:30 GMT"
       }
     ]
   }
