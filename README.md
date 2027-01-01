@@ -1,21 +1,41 @@
-# StockPilot AI / TechnoFront
+# Canada Finance Daily
 
-**Official website:** https://technofront.org
+**Website:** https://technofront.org
 
-TechnoFront is a multilingual market-research website for exploring stock-market information, penny-stock activity, cryptocurrency markets, company research and market-analysis tools. The site serves visitors in Canada, the United States and several other language editions.
+Canada Finance Daily is a bilingual English/French financial information dashboard covering Canada and the United States.
 
-## Explore TechnoFront
+## Features
+- Daily-updated public banking, mortgage, savings and economic indicators.
+- Canada and U.S. market filters.
+- English and French editions.
+- Source and observation date on every published indicator.
+- Daily data-movement selection with threshold and weighted scoring.
+- Rotating educational money lesson when no sufficiently recent data movement qualifies.
+- Cloudflare Worker API and D1 historical observations.
 
-- [Visit TechnoFront](https://technofront.org/)
-- [U.S. edition](https://technofront.org/us/)
-- [French edition](https://technofront.org/fr/)
-- [German edition](https://technofront.org/de/)
-- [Spanish edition](https://technofront.org/es/)
+## Project files
+- docs/index.html — English dashboard.
+- docs/fr/index.html — French dashboard.
+- cloudflare/country-router.js — Cloudflare Worker and data-selection engine.
+- wrangler.toml — existing Cloudflare Worker route and D1 binding.
+- cloudflare/README.md — data sources, algorithm and deployment notes.
 
-## Project
+## Data sources
+- Bank of Canada Valet API: https://www.bankofcanada.ca/valet/docs
+- Federal Reserve Economic Data (FRED): https://fred.stlouisfed.org/
+- Freddie Mac Primary Mortgage Market Survey: https://www.freddiemac.com/pmms
 
-This repository contains the website project and its supporting files. Market information and features may change as the project is developed. Always check the website for current availability, data timestamps and applicable disclosures.
+The dashboard shows public benchmarks, not personalized offers or financial advice. Check each source's observation date and the source notes before interpreting a value.
 
-## Important note
+## Deploy
+The existing site is published from the docs directory. The Cloudflare Worker route already attached to technofront.org is retained in the configuration.
 
-TechnoFront provides market information and educational research tools. It is not a broker, does not execute trades, and does not provide guaranteed forecasts or personalized financial advice.
+To update that Worker, from the repository root:
+
+```bash
+npm install
+npx wrangler login
+npx wrangler deploy
+```
+
+The D1 binding reuses the existing stockpilot-visitor-counter database and adds finance tables without dropping existing data. Full instructions are in cloudflare/README.md.

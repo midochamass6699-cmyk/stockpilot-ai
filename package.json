@@ -1,0 +1,14 @@
+{
+  "name": "canada-finance-daily",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev",
+    "d1:info": "wrangler d1 info stockpilot-visitor-counter"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

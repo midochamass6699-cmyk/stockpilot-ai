@@ -1,53 +1,78 @@
-# StockPilot AI SEC Financial Report API
+# Canada Finance Daily — Cloudflare Worker
 
-This Worker provides a small server-side bridge between the GitHub Pages site and the U.S. SEC's public EDGAR APIs.
+The existing Cloudflare Worker name and domain route are intentionally retained so the current technofront.org/* route can be updated in place.
 
-## What it does
+## What this Worker does
+- Serves the new Canada Finance Daily pages from the existing static-site origin.
+- Provides a read-only GET /api/dashboard endpoint and GET /api/health.
+- Collects Bank of Canada Valet and U.S. FRED observations.
+- Stores dated history in new finance_observations and finance_refresh_runs tables in the existing D1 database.
+- Runs a scheduled collection once daily at 22:00 UTC.
+- Returns HTTP 410 for retired TechnoFront/StockPilot paths so old pages are not left visible.
 
-- Searches the SEC company ticker directory by company name or ticker.
-- Retrieves the selected company's SEC submissions and Company Facts.
-- Returns up to three annual reporting periods for supported US-GAAP financial measures.
-- Links to recent original SEC filings.
-- Does not provide stock quotes, predictions, trading signals, or investment recommendations.
+## Data sources
 
-Coverage is not universal. It is limited to companies in the SEC ticker directory with supported annual US-GAAP facts. Missing figures are returned as missing, never estimated.
+### Canada — Bank of Canada Valet API
+No API key is needed for the public Valet API. Series currently collected:
+- V39079 — target for the overnight rate.
+- V80691311 — typical major-bank prime rate.
+- V80691333, V80691334, V80691335 — typical posted 1-, 3- and 5-year conventional mortgage rates.
+- V80691339, V80691340, V80691341 — typical posted 1-, 3- and 5-year GIC rates.
+- V80691337 — daily-interest savings rate for balances over CAD $100,000.
+- V80691338 — non-chequable savings deposit rate.
+- FXUSDCAD — daily average USD/CAD exchange rate.
 
-## Deploy in Cloudflare
+Bank of Canada posted-rate series are benchmarks drawn from major-bank posted rates, not personalized customer offers. The savings series has specific balance/deposit conditions and must not be described as a general high-interest savings offer.
+Source: https://www.bankofcanada.ca/valet/docs
 
-1. Sign in to the Cloudflare dashboard and open **Workers & Pages**.
-2. Choose **Create application** → **Create Worker**.
-3. Name it `stockpilot-sec-api`.
-4. Open the Worker editor, replace the starter code with the complete contents of `cloudflare/financial-report-worker.js`, and deploy.
-5. In the Worker settings, open **Variables and Secrets** and add a text variable named `SEC_USER_AGENT`. Set its value to:
-   `StockPilotAI/1.0 (contact: YOUR_EMAIL_ADDRESS)`
-   Replace the placeholder with a monitored contact email address. The SEC asks automated clients to identify themselves with a User-Agent contact.
-6. Open **Settings** → **Domains & Routes** → **Add** → **Custom Domain**. Enter `api.technofront.org` and follow Cloudflare's prompts. The zone for technofront.org must be active in this Cloudflare account.
-7. Test these URLs in a browser:
-   - `https://api.technofront.org/api/health`
-   - `https://api.technofront.org/api/search?q=Microsoft`
-   The second should return a JSON list including Microsoft and its SEC CIK.
+### United States — FRED
+The Worker downloads public CSV series:
+- DFF — effective federal funds rate.
+- DPRIME — bank prime loan rate.
+- DGS10 — 10-year Treasury constant-maturity yield.
+- MORTGAGE30US — Freddie Mac 30-year fixed mortgage weekly average.
+- MORTGAGE15US — Freddie Mac 15-year fixed mortgage weekly average.
 
-## Website connection
+Freddie Mac PMMS figures are weekly survey averages, not personal mortgage quotes.
+Source: https://fred.stlouisfed.org/
 
-The English and French pages call `https://api.technofront.org`. The custom domain must be active before company search will work.
+## Daily selection algorithm
+1. Fetch each public source and validate the observation date and numeric value.
+2. Upsert all valid dated observations into D1. Previous observations are retained.
+3. Compare the latest observation with the previous observation for the same series.
+4. Apply a per-series movement threshold and weight.
+5. Only feature sufficiently recent observations; weekly series are not presented as daily updates.
+6. Select the highest-scoring meaningful movement. If none qualifies, publish the date-rotating bilingual money lesson.
+7. Always show the source and observation date. If a source does not publish on a given day, the last available observation remains labelled with its actual date.
 
-## API endpoints
+No missing figures are estimated or fabricated.
 
-- `GET /api/health`
-- `GET /api/search?q=Microsoft`
-- `GET /api/company?cik=0000789019`
+## Update the existing Worker
+From the repository root, run:
 
-Only GET requests are supported. CORS is restricted to the StockPilot AI website origins.
+```bash
+npm install
+npx wrangler login
+npx wrangler deploy
+```
 
-## Data and limitations
+The Worker name, existing route, D1 binding, database name and database ID are retained in wrangler.toml. This updates the existing stockpilot-country-router Worker rather than creating a second route.
 
-The Worker uses:
-- `https://www.sec.gov/files/company_tickers.json`
-- `https://data.sec.gov/submissions/CIK##########.json`
-- `https://data.sec.gov/api/xbrl/companyfacts/CIK##########.json`
+The Worker creates the two finance tables using CREATE TABLE IF NOT EXISTS. It does not drop or reset the existing visitor counter, blog tables, or other D1 data.
 
-The first report version uses annual 10-K, 20-F and 40-F filings and USD-denominated US-GAAP facts. It does not fetch real-time or delayed stock prices. Some companies, foreign accounting standards and individual metrics may not be represented. Always inspect the linked original filings.
+After deployment, verify:
+- https://technofront.org/api/health
+- https://technofront.org/api/dashboard
+- https://technofront.org/
+- https://technofront.org/fr/
 
-## Local configuration
+The cron schedule is 22:00 UTC daily (5 p.m. Eastern during standard time, 6 p.m. Eastern during daylight time).
 
-If the Worker is deployed under a different custom domain, change the `API_BASE` constant in both report-generator pages to that exact HTTPS origin.
+## Compliance and display notes
+- Preserve Bank of Canada attribution and link to the original source and terms.
+- FRED identifies the original series source; link to the specific FRED series.
+- The dashboard is educational and informational. It does not provide personal financial advice, loan eligibility decisions, rate guarantees, or lender approvals.
+- The Bank of Canada exchange-rate average is indicative and not a customer transaction quote.
+- A bank's posted mortgage rate and a Freddie Mac weekly average are not equivalent to an offer an individual will receive.
+- The savings benchmark for balances over CAD $100,000 must retain that condition wherever it is displayed.
+- This initial release contains no affiliate links or affiliate conversion features.

@@ -1,6 +1,6 @@
 name = "stockpilot-country-router"
 main = "cloudflare/country-router.js"
-compatibility_date = "2026-11-15"
+compatibility_date = "2026-12-01"
 
 routes = [
   { pattern = "technofront.org/*", zone_name = "technofront.org" }
@@ -10,3 +10,6 @@ routes = [
 binding = "VISITOR_DB"
 database_name = "stockpilot-visitor-counter"
 database_id = "ba5e9778-0343-4b0a-bd1c-5678c3930e98"
+
+[triggers]
+crons = ["0 22 * * *"]
