@@ -1,12 +1,11 @@
 {
   "provider": "Bloomberg Markets RSS + GDELT Project",
   "attribution": "News metadata supplied by the GDELT Project. Headlines link to their original publishers.",
-  "fetched_at": "2027-01-01T11:45:38.587316+00:00",
+  "fetched_at": "2027-01-01T19:06:42.121854+00:00",
   "bloomberg_feed": "https://feeds.bloomberg.com/markets/news.rss",
   "updated_sections": [
     "bloomberg",
-    "penny",
-    "crypto"
+    "penny"
   ],
   "sections": {
     "markets": [
@@ -97,6 +96,48 @@
     ],
     "penny": [
       {
+        "title": "Wall Street Review : Stocks Lose Momentum in Final Week of 2026 Despite Annual Gains",
+        "url": "https://www.theepochtimes.com/business/wall-street-review-stocks-lose-momentum-in-final-week-of-2026-despite-annual-gains-6143493",
+        "source": "theepochtimes.com",
+        "published": "20270101T164500Z",
+        "language": "English"
+      },
+      {
+        "title": "Im no Warren Buffett : I just sold a property for $2 . 5 million . How do I replace the $150 , 000 - a - year rental income ?",
+        "url": "https://www.morningstar.com/news/marketwatch/2027010197/im-no-warren-buffett-i-just-sold-a-property-for-25-million-how-do-i-replace-the-150000-a-year-rental-income",
+        "source": "morningstar.com",
+        "published": "20270101T163000Z",
+        "language": "English"
+      },
+      {
+        "title": "If the Fed Hikes Again in January , Here What History Says Is Coming for the Stock Market",
+        "url": "https://www.aol.com/articles/fed-hikes-again-january-heres-153502000.html",
+        "source": "aol.com",
+        "published": "20270101T163000Z",
+        "language": "English"
+      },
+      {
+        "title": "Pulse of the Street : Benchmarks end week flat as West Asia tensions push oil above $90",
+        "url": "https://www.livemint.com/market/stock-market-news/pulse-of-the-street-benchmarks-end-week-flat-as-west-asia-tensions-push-oil-above-90-11798805836611.html",
+        "source": "livemint.com",
+        "published": "20270101T140000Z",
+        "language": "English"
+      },
+      {
+        "title": "Mutual fund portfolio overlap check : 5 things investors must review before starting new SIPs in 2027 new year",
+        "url": "https://www.livemint.com/money/personal-finance/mutual-fund-portfolio-overlap-check-5-things-investors-must-review-before-starting-new-sip-in-2027-new-year-11798787888064.html",
+        "source": "livemint.com",
+        "published": "20270101T130000Z",
+        "language": "English"
+      },
+      {
+        "title": "Will foreign investors return to Indian stocks in 2027 ? ASK Somnath Mukherjee sees two key tests",
+        "url": "https://www.moneycontrol.com/news/business/markets/will-foreign-investors-return-to-indian-stocks-in-2027-ask-s-somnath-mukherjee-sees-two-key-tests-14115055.html",
+        "source": "moneycontrol.com",
+        "published": "20270101T123000Z",
+        "language": "English"
+      },
+      {
         "title": "BHEL , Lenskart , LG India , BEML , Adani Power , NAM India , PGEL among top picks for up to 47 % upside",
         "url": "https://www.businesstoday.in/markets/trending-stocks/story/bhel-lenskart-lg-india-beml-adani-power-nam-india-pgel-among-top-picks-for-up-to-47-upside-576753-2027-01-01",
         "source": "businesstoday.in",
@@ -136,48 +177,6 @@
         "url": "https://www.insidermonkey.com/news/press-releases/public-microcap-and-pre-ipo-companies-meet-investors-at-the-4th-annual-dealflow-discovery-conference-1883496/",
         "source": "insidermonkey.com",
         "published": "20270101T004500Z",
-        "language": "English"
-      },
-      {
-        "title": "Two PSX Stocks Deliver Over 600 % Returns in 2026 ,",
-        "url": "https://dailyk2.com/two-psx-stocks-deliver-over-600-returns-in-2026-topline-report-reveals/",
-        "source": "dailyk2.com",
-        "published": "20261231T201500Z",
-        "language": "English"
-      },
-      {
-        "title": "Mutual fund industry eyes Rs 100 lakh crore AUM milestone in 2027 amid rising retail participation",
-        "url": "http://www.indiagazette.com/news/279535814/mutual-fund-industry-eyes-rs-100-lakh-crore-aum-milestone-in-2027-amid-rising-retail-participation",
-        "source": "indiagazette.com",
-        "published": "20261231T193000Z",
-        "language": "English"
-      },
-      {
-        "title": "Is the January Effect real ? What the research shows",
-        "url": "http://www.timberjay.com/premium/stacker/stories/is-the-january-effect-real-what-the-research-shows,54374",
-        "source": "timberjay.com",
-        "published": "20261231T190000Z",
-        "language": "English"
-      },
-      {
-        "title": "Your money in 2027 , and using AI to grow it",
-        "url": "https://www.hindustantimes.com/opinion/your-money-in-2027-and-using-ai-to-grow-it-101798739418551.html",
-        "source": "hindustantimes.com",
-        "published": "20261231T181500Z",
-        "language": "English"
-      },
-      {
-        "title": "This Overlooked Corner of the Stock Market Beat the S & P 500 Over 35 Years . Is It Time to Buy Again ?",
-        "url": "https://www.fool.com/investing/2026/12/31/overlooked-corner-stock-market-beat-sp-500-over-35-years-is-it-time-to-buy-again/?source=iedfolrf0000001",
-        "source": "fool.com",
-        "published": "20261231T174500Z",
-        "language": "English"
-      },
-      {
-        "title": "From defensive play to wealth creators : How pharma stocks stole the show in India equity market in 2026",
-        "url": "https://www.livemint.com/market/stock-market-news/from-defensive-play-to-wealth-creators-how-pharma-stocks-stole-the-show-in-indias-equity-market-in-2026-11798727565059.html",
-        "source": "livemint.com",
-        "published": "20261231T161500Z",
         "language": "English"
       }
     ],
@@ -268,6 +267,30 @@
       }
     ],
     "bloomberg": [
+      {
+        "title": "D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026",
+        "url": "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026",
+        "source": "Bloomberg",
+        "published": "Fri, 01 Jan 2027 15:16:47 GMT"
+      },
+      {
+        "title": "Odd Lots: What's One Topic That Needs A Deep Dive?",
+        "url": "https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-what-s-one-topic-that-needs-a-deep-dive",
+        "source": "Bloomberg",
+        "published": "Fri, 01 Jan 2027 14:00:17 GMT"
+      },
+      {
+        "title": "Ghana Picks Chinese Firm to Build $3 Billion Expressway",
+        "url": "https://www.bloomberg.com/news/articles/2027-01-01/ghana-picks-chinese-firm-to-build-3-billion-expressway",
+        "source": "Bloomberg",
+        "published": "Fri, 01 Jan 2027 13:44:10 GMT"
+      },
+      {
+        "title": "Indian Companies Raise $33.9 Billion Under RBI’s Swap Window",
+        "url": "https://www.bloomberg.com/news/articles/2027-01-01/indian-companies-raise-33-9-billion-under-rbi-s-swap-window",
+        "source": "Bloomberg",
+        "published": "Fri, 01 Jan 2027 12:04:56 GMT"
+      },
       {
         "title": "India Deploys Rescue Helicopters in Kashmir Avalanche",
         "url": "https://www.bloomberg.com/news/videos/2027-01-01/india-deploys-rescue-helicopters-in-kashmir-avalanche-video",
@@ -363,30 +386,6 @@
         "url": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
         "source": "Bloomberg",
         "published": "Thu, 31 Dec 2026 00:23:28 GMT"
-      },
-      {
-        "title": "Chanel CEO Leena Nair on Preserving Heritage, AI & Leadership | The David Rubenstein Show",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-10/chanel-ceo-leena-nair-the-david-rubenstein-show-video",
-        "source": "Bloomberg",
-        "published": "Thu, 10 Dec 2026 13:53:22 GMT"
-      },
-      {
-        "title": "Trump Weighs Additional Iran Strikes",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-weighs-additional-iran-strikes-video",
-        "source": "Bloomberg",
-        "published": "Thu, 31 Dec 2026 19:30:40 GMT"
-      },
-      {
-        "title": "John Travolta on Saturday Night Fever, Grease & 50 Years in Hollywood | The David Rubenstein Show",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-03/the-david-rubenstein-show-john-travolta-video",
-        "source": "Bloomberg",
-        "published": "Thu, 03 Dec 2026 13:52:35 GMT"
-      },
-      {
-        "title": "Chief Future Officer: Eimear Bonner, Chevron | Patience Sustains Progress",
-        "url": "https://www.bloomberg.com/news/videos/2026-11-12/chief-future-officer-eimear-bonner-chevron-video",
-        "source": "Bloomberg",
-        "published": "Thu, 12 Nov 2026 02:36:30 GMT"
       }
     ]
   }
