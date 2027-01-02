@@ -111,28 +111,31 @@ meilleur système de caméras de surveillance; meilleure caméra de surveillance
 ### F. Educational and troubleshooting searches
 comment fonctionne une caméra IP; comment fonctionne un système CCTV; comment connecter une caméra au NVR; caméra de surveillance hors ligne; caméra IP non détectée; NVR ne détecte pas la caméra; caméra PoE sans alimentation; caméra ne filme plus; enregistreur ne détecte pas le disque dur; configuration accès à distance; compatibilité caméra et NVR; stockage local ou nuage; entretien système de surveillance.
 
-## 5. New pages recommended (do not create until checking Search Console demand and existing-page overlap)
+## 5. New pages implemented
 
-Priority 1 — high relevance to the store:
-1. /guides/poe-security-cameras/ — PoE security cameras, IP cameras over Ethernet, PoE camera buying guide.
-2. /guides/ip-security-cameras/ — IP cameras, network cameras, ONVIF basics and compatibility.
-3. /guides/wired-vs-wireless-security-cameras/ — wired vs wireless; PoE vs Wi-Fi.
-4. /guides/nvr-vs-dvr/ — NVR vs DVR comparison and recorder selection.
-5. /guides/security-camera-storage-calculator/ — storage capacity, bitrate, retention days, HDD sizing.
-6. /guides/security-camera-resolution-guide/ — 1080p vs 2K vs 4K, megapixels, field of view.
-7. /guides/security-camera-night-vision/ — infrared, color night vision, low-light and WDR.
-8. /guides/security-camera-accessories/ — connectors, power supplies, junction boxes, mounts, injectors and extenders.
+The following eight new guide topics have been created in both English and French and added to the XML sitemap:
+1. /guides/nvr-vs-dvr/ — NVR vs DVR comparison and recorder selection.
+2. /guides/poe-security-cameras/ — PoE camera power, switches, cabling and power budgets.
+3. /guides/ip-security-cameras/ — IP cameras, network protocols and ONVIF compatibility.
+4. /guides/wired-vs-wireless-security-cameras/ — wired Ethernet/PoE vs Wi-Fi systems.
+5. /guides/security-camera-storage-guide/ — storage capacity, bitrate and recording retention.
+6. /guides/security-camera-resolution-guide/ — 1080p vs 2K vs 4K, pixels and image quality.
+7. /guides/security-camera-night-vision/ — infrared, color night vision and low-light limitations.
+8. /guides/security-camera-accessories/ — cables, mounts, power supplies and connectors.
 
-Priority 2 — useful informational traffic:
-9. /guides/how-many-security-cameras-do-i-need/
-10. /guides/security-camera-system-compatibility/
-11. /guides/security-camera-remote-viewing/
-12. /guides/security-camera-troubleshooting/
-13. /guides/ptz-vs-fixed-security-cameras/
-14. /guides/dome-vs-bullet-vs-turret-cameras/
-15. /guides/indoor-vs-outdoor-security-cameras/
+French equivalents are published under the matching /fr/guides/ paths. The English and French homepages now link to these guides in a dedicated editorial guide section. The sitemap contains 52 URLs, including the homepage pair and 25 English/French guide pairs.
 
-Build equivalent French pages under /fr/guides/ with natural Quebec French titles and copy. These are proposed URLs, not pages already published.
+### Further content opportunities (not yet created)
+
+1. /guides/how-many-security-cameras-do-i-need/
+2. /guides/security-camera-system-compatibility/
+3. /guides/security-camera-remote-viewing/
+4. /guides/security-camera-troubleshooting/
+5. /guides/ptz-vs-fixed-security-cameras/
+6. /guides/dome-vs-bullet-vs-turret-cameras/
+7. /guides/indoor-vs-outdoor-security-cameras/
+
+Build French equivalents only after validating demand and ensuring the articles provide genuinely localized information.
 
 ## 6. On-page implementation rules
 
