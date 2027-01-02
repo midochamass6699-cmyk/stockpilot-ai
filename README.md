@@ -1,36 +1,45 @@
-# Canada Finance Daily
+# TechnoFront — Home Improvement & Smart Living
 
-**Website:** https://technofront.org
+**Website:** https://technofront.org  
+**Audience:** Homeowners in Canada and the United States  
+**Languages:** English and French
 
-Canada Finance Daily is a bilingual English/French financial information dashboard covering Canada and the United States.
+TechnoFront is a home improvement information and shopping platform. It helps homeowners plan projects, compare materials and understand useful products before buying.
 
-## Features
-- Daily-updated public banking, mortgage, savings and economic indicators.
-- Canada and U.S. market filters.
-- English and French editions.
-- Source and observation date on every published indicator.
-- Daily data-movement selection with threshold and weighted scoring.
-- Rotating educational money lesson when no sufficiently recent data movement qualifies.
-- Cloudflare Worker API and D1 historical observations.
+## Main departments
+- Kitchen
+- Bathroom
+- Interior & Flooring
+- Garage & Workshop
+- Smart Home & Security
+- Outdoor Living
+- Tools & Materials
 
-## Project files
-- docs/index.html — English dashboard.
-- docs/fr/index.html — French dashboard.
-- cloudflare/country-router.js — Cloudflare Worker and data-selection engine.
-- wrangler.toml — existing Cloudflare Worker route and D1 binding.
-- cloudflare/README.md — data sources, algorithm and deployment notes.
+The previous CCTV catalogue and technical buying guides are preserved under:
+- English: https://technofront.org/smart-home-security/cctv-catalogue/
+- French: https://technofront.org/fr/securite-maison-intelligente/
 
-## Data sources
-- Bank of Canada Valet API: https://www.bankofcanada.ca/valet/docs
-- Federal Reserve Economic Data (FRED): https://fred.stlouisfed.org/
-- Freddie Mac Primary Mortgage Market Survey: https://www.freddiemac.com/pmms
+## Site structure
+- `docs/index.html` — English home improvement homepage.
+- `docs/fr/index.html` — French home improvement homepage.
+- `docs/<department>/index.html` — English department landing pages.
+- `docs/fr/<department>/index.html` — French department landing pages.
+- `docs/smart-home-security/cctv-catalogue/index.html` — preserved English CCTV storefront.
+- `docs/fr/securite-maison-intelligente/index.html` — preserved French CCTV storefront.
+- `docs/guides/` and `docs/fr/guides/` — existing technical CCTV buying guides.
+- `docs/sitemap.xml` — sitemap for the published pages.
+- `cloudflare/country-router.js` — Cloudflare Worker request routing and security headers.
+- `wrangler.toml` — existing Worker route and D1 binding.
 
-The dashboard shows public benchmarks, not personalized offers or financial advice. Check each source's observation date and the source notes before interpreting a value.
+## Affiliate links
+Amazon Canada product-search links currently use the existing Canadian tracking ID `contenu00-20`. Amazon US tracking must be configured with the separate US Associates tracking ID before US product links can earn commissions. Never reuse the Canadian ID for Amazon.com.
 
-## Deploy
-The existing site is published from the docs directory. The Cloudflare Worker route already attached to technofront.org is retained in the configuration.
+TechnoFront may earn commissions from qualifying purchases. Recommendations should remain relevant, clearly disclosed and based on useful product information. Always verify current prices, availability, compatibility, product specifications and local building requirements.
 
-To update that Worker, from the repository root:
+## Publish and deploy
+The static website is maintained in the `docs` directory. The Cloudflare Worker route is separate from the static files and must allow the department and guide paths.
+
+From the repository root, deploy the Worker with:
 
 ```bash
 npm install
@@ -38,4 +47,18 @@ npx wrangler login
 npx wrangler deploy
 ```
 
-The D1 binding reuses the existing stockpilot-visitor-counter database and adds finance tables without dropping existing data. Full instructions are in cloudflare/README.md.
+The existing Worker name, route, D1 binding and database are retained. Do not delete or recreate the D1 database.
+
+After publishing, verify:
+- https://technofront.org/
+- https://technofront.org/fr/
+- https://technofront.org/kitchen/
+- https://technofront.org/smart-home-security/
+- https://technofront.org/smart-home-security/cctv-catalogue/
+- https://technofront.org/sitemap.xml
+
+## Editorial principles
+- Publish original, useful guides rather than thin keyword pages.
+- Distinguish Canadian and US measurements, climate, product availability and code requirements where relevant.
+- Do not invent product specifications, prices, reviews or project costs.
+- Recommend qualified professionals for regulated or hazardous work.
