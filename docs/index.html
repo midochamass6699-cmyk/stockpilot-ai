@@ -68,6 +68,12 @@ body{background:#edf2f6;color:var(--ink)}
 .hero-featured{max-width:none;justify-self:stretch;display:flex;flex-direction:column;gap:8px;background:#f7fafc;color:#15283b;border-color:#c7d8e5}.hero-featured .kind{color:#1267a6}.hero-product-image{flex:1;min-height:145px}.featured-illustration{height:145px;max-width:100%}.hero-featured-copy{margin-top:auto}
 @media(max-width:980px){.hero-layout{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-copy{grid-column:1/-1;min-height:0}.hero-installer-card,.hero-featured{min-height:290px}}
 @media(max-width:620px){.hero-layout{grid-template-columns:1fr;gap:11px}.hero-copy{grid-column:auto;padding:17px}.hero-copy h1{font-size:29px}.hero-installer-card,.hero-featured{min-height:0;padding:15px}.hero-featured{display:grid;grid-template-columns:minmax(105px,.8fr) minmax(0,1.2fr);align-items:center}.hero-featured .kind{grid-column:1/-1}.hero-product-image{min-height:120px}.featured-illustration{height:115px}.hero-featured-copy{margin:0}}
+
+/* Keep all three hero panels in one horizontal row on desktop and tablet */
+.hero .hero-layout{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:14px!important;align-items:stretch!important}
+.hero .hero-copy{grid-column:auto!important}
+.hero .hero-copy,.hero .hero-installer-card,.hero .hero-featured{width:auto!important;min-width:0!important}
+@media(max-width:680px){.hero .hero-layout{grid-template-columns:1fr!important}.hero .hero-copy{grid-column:auto!important}}
 </style></head><body>
 <div class="utility"><div class="wrap"><span>TECHNOFRONT SECURITY STORE</span><span>CAMERAS · RECORDING · NETWORKING · ACCESSORIES</span></div></div>
 <header class="head"><div class="wrap"><div class="headrow"><a class="brand" href="/">TECHNOFRONT<small>SECURITY STORE</small></a><form class="search" id="searchForm"><input id="q" type="search" placeholder="SEARCH CCTV, 4K, PoE, NVR, NIGHT VISION…" aria-label="Search CCTV products"><button type="submit">SEARCH</button></form><a class="lang" href="/fr/">FRANÇAIS ↗</g/a></div></div><div class="nav"><div class="wrap navrow"><a href="#products">SHOP CCTV</a><a href="#category-guides">CATEGORIES</a><a href="#category-guides">LEARNING CENTRE</a><a href="#video-guides">INSTALLATION VIDEOS</a><a href="#cctv-tools">TOOLS</a><a href="#installer-finder">FIND AN INSTALLER</a><a href="#faq">FAQ</a></div></div></header>
